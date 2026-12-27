@@ -1,0 +1,135 @@
+{
+  "planets": {
+    "explain": {
+      "simple": "The Sun pulls on every planet. Without this pull Earth would fly straight on into the dark. Without its speed it would fall into the Sun. Both together make it fall around the Sun again and again, without ever getting closer. The farther out a planet is, the weaker the pull and the slower it moves.",
+      "school": "Gravity acts between all masses and drops with the square of the distance: twice as far means a quarter of the force. It bends the path of a planet into an ellipse with the Sun in one focus. Near the Sun the planet is fast, far away slow. Kepler's third law connects year and distance: T² grows like a³. Mass and size of the planet do not matter for its year.",
+      "advanced": "From F = GMm/r² follow conservation of energy and angular momentum and with them all three of Kepler's laws. The total energy decides the kind of orbit: negative gives an ellipse, zero a parabola, positive a hyperbola. The positions here come from JPL orbital elements for 1800 to 2050, good to about a sixth of a degree; outside that span the error grows. In your own system the planet's mass is neglected and the path is integrated numerically (leapfrog). Planet sizes are not to scale."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Astronauts float in the space station, 400 km up. Why?",
+        "a": "They fall around Earth together with the station",
+        "b": "There is no gravity up there",
+        "c": "The air in the station carries them",
+        "why": "At that height gravity is still about 90 % as strong as on the ground. Station and people fall equally fast, so nothing presses them to the floor."
+      },
+      "q2": {
+        "ask": "Mars is farther from the Sun than Earth. How long is its year?",
+        "a": "Longer: the way is longer and Mars is slower",
+        "b": "Shorter: Mars is smaller",
+        "c": "Equally long: the Sun pulls on both",
+        "why": "A Mars year lasts 1.9 Earth years. Watch both planets with a high time speed."
+      },
+      "q3": {
+        "ask": "Suppose Earth had twice its mass but the same speed. What would its orbit be like?",
+        "a": "The same",
+        "b": "Closer to the Sun",
+        "c": "Farther from the Sun",
+        "why": "Twice the mass is pulled twice as hard, but is also twice as hard to turn. It cancels out, just as with falling."
+      }
+    },
+    "choose": "What do you want to see?",
+    "view": { "solar": "Solar system", "launch": "Launch a planet" },
+    "solarScene": "The Sun with its eight planets on their orbits. The planets can also be chosen in the list.",
+    "launchScene": "A planet and its path around a star. Result: {outcome}.",
+    "list": "Planets",
+    "today": "Today",
+    "pace": "Speed of time",
+    "perSecond": "{days} days per second",
+    "real": "True distances (the inner planets move very close together)",
+    "au": "{value} AU",
+    "days": "{value} days",
+    "years": "{value} years",
+    "hours": "{value} hours",
+    "suns": "{value} × Sun",
+    "fact": {
+      "distance": "Distance from the Sun",
+      "year": "One year",
+      "day": "Noon to noon",
+      "diameter": "Diameter",
+      "weight": "10 kg feel like",
+      "temperature": "Mean temperature",
+      "moons": "Known moons"
+    },
+    "launchSpeed": "Speed at launch",
+    "star": "Mass of the star",
+    "again": "Launch again",
+    "live": { "years": "Time since launch", "distance": "Distance from the star", "speed": "Speed" },
+    "outcome": {
+      "crash": {
+        "name": "It falls into the star",
+        "simple": "Too slow. The pull wins, and the planet falls into the star. Give it more speed.",
+        "school": "The sideways speed is so small that the path hits the star. For a circle it would need {circle} km/s.",
+        "advanced": "It is still an ellipse, but its nearest point lies inside the star (radius of the Sun: 0.0047 AU). Reaching the Sun from Earth is hard for the same reason: a probe has to lose almost all of Earth's 30 km/s."
+      },
+      "circle": {
+        "name": "Almost a circle",
+        "simple": "Just right! The planet falls around the star and always stays equally far away.",
+        "school": "At {circle} km/s gravity bends the path exactly into a circle. One round takes {year} years.",
+        "advanced": "The gravitational pull equals the centripetal force: v = √(GM/r). The distance stays between {nearest} and {farthest} AU."
+      },
+      "ellipse": {
+        "name": "A stretched orbit",
+        "simple": "The planet comes back again and again. Near the star it races, far away it dawdles.",
+        "school": "The path is an ellipse between {nearest} and {farthest} AU, one round takes {year} years. The star is not in the middle but in one focus.",
+        "advanced": "The line from star to planet sweeps equal areas in equal times (angular momentum is conserved). The period depends only on the semi-major axis and the star's mass: T² = a³/M in years, AU and solar masses."
+      },
+      "escape": {
+        "name": "Gone for ever",
+        "simple": "Too fast. The star cannot hold the planet, and it never comes back.",
+        "school": "From {escape} km/s the planet escapes. It still gets slower on the way, but never slow enough to turn back.",
+        "advanced": "The escape speed is √2 times the speed for a circle. Above it the path is a hyperbola. In 2017 the first known visitor from another star system, ʻOumuamua, passed on such a path."
+      }
+    }
+  },
+  "planet": {
+    "mercury": {
+      "name": "Mercury",
+      "simple": "The smallest planet and the fastest. By day it is hot enough to melt lead, by night bitterly cold.",
+      "school": "It has almost no air that could hold the heat: about 430 °C by day, −180 °C at night. It turns so slowly that a day lasts longer than a year.",
+      "advanced": "Spin and orbit are locked 3:2. Its perihelion advances 43 arcseconds per century more than Newton's theory allows; general relativity explains it."
+    },
+    "venus": {
+      "name": "Venus",
+      "simple": "Wrapped in thick clouds and hotter than Mercury, although it is farther from the Sun. You often see it as a bright evening star.",
+      "school": "Its air is almost pure carbon dioxide and presses 92 times as hard as ours. The greenhouse effect heats the ground to 464 °C.",
+      "advanced": "It rotates backwards, once in 243 days. The solid body turns slowly, but the clouds race around it in about four days (superrotation)."
+    },
+    "earth": {
+      "name": "Earth",
+      "simple": "Our home. The only place we know where something lives.",
+      "school": "It has liquid water on its surface, air to breathe and a magnetic field against particles from the Sun. The seasons come from the tilted axis, not from the distance.",
+      "advanced": "Without the natural greenhouse effect the mean would be about −18 °C. Plate tectonics and weathering of rock regulate the carbon dioxide over millions of years."
+    },
+    "mars": {
+      "name": "Mars",
+      "simple": "Red with rust. It has the highest volcano of all planets, and robots drive around on it.",
+      "school": "The air is thin and made of carbon dioxide. Dry river beds show that water once flowed there. Olympus Mons is about 22 km high.",
+      "advanced": "After the loss of its global magnetic field the solar wind carried off much of the atmosphere. At about 6 mbar water hardly stays liquid: it freezes or evaporates."
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "simple": "The giant. All other planets would fit into it. Its red spot is a storm bigger than Earth.",
+      "school": "A ball of hydrogen and helium without solid ground. It has more than twice the mass of all other planets together.",
+      "advanced": "Inside, pressure turns hydrogen metallic, which feeds the strongest magnetic field of all planets. Io is heated by tides and is the most volcanic body in the solar system."
+    },
+    "saturn": {
+      "name": "Saturn",
+      "simple": "The one with the big rings. They are made of countless lumps of ice.",
+      "school": "The rings are over 270,000 km wide but mostly only about ten metres thick. On average Saturn is lighter than water.",
+      "advanced": "Gaps in the rings come partly from resonances with moons: the Cassini Division from the 2:1 resonance with Mimas. Enceladus sprays water from an ocean below its ice."
+    },
+    "uranus": {
+      "name": "Uranus",
+      "simple": "It rolls around the Sun lying on its side. At its poles day and night last 42 years each.",
+      "school": "Its axis is tilted by 98 degrees, perhaps after a collision. Methane in its atmosphere swallows red light, so it looks blue-green.",
+      "advanced": "As an ice giant it consists largely of water, ammonia and methane under high pressure. Unlike the other giants it gives off hardly any heat of its own."
+    },
+    "neptune": {
+      "name": "Neptune",
+      "simple": "The outermost planet, cold and dark. The fastest winds of all blow there.",
+      "school": "It was found with paper and pencil: Uranus did not move as expected, so people calculated where another planet had to be. In 1846 it was there.",
+      "advanced": "Winds reach about 2,000 km/h. The moon Triton orbits backwards and is probably a captured body from the Kuiper belt. Pluto is locked with Neptune in a 3:2 resonance."
+    }
+  }
+}

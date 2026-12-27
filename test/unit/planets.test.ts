@@ -1,5 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
+import en from '@/planets/en.json';
 import { distanceOf, launched, limitsOf, move, outcomeOf } from '@/planets/launch';
 import { daysOf, type Place, placeAt, planetOf, PLANETS, yearOf } from '@/planets/orbits';
 
@@ -7,9 +8,10 @@ const degrees = ([x, y]: Place) => ((Math.atan2(y, x) * 180) / Math.PI + 360) % 
 const distance = ([x, y, z]: Place) => Math.hypot(x, y, z);
 
 describe('planets', () => {
-  it.each(PLANETS)('$id returns after one year', (planet) => {
+  it.each(PLANETS)('$id returns after one year and has texts', (planet) => {
     const [start, later] = [0, yearOf(planet) * 365.256].map((days) => placeAt(planet, days));
     expect(Math.hypot(...start!.map((value, i) => value - later![i]!)) / planet.orbit.axis).toBeLessThan(0.02);
+    expect(en.planet).toHaveProperty(planet.id);
   });
 
   it('Earth is nearest to the Sun in early January and stands at 180° in March', () => {

@@ -1,0 +1,135 @@
+{
+  "planets": {
+    "explain": {
+      "simple": "Die Sonne zieht an jedem Planeten. Ohne diesen Zug flöge die Erde geradeaus ins Dunkle. Ohne ihre Geschwindigkeit fiele sie in die Sonne. Beides zusammen lässt sie immer wieder um die Sonne herumfallen, ohne je näher zu kommen. Je weiter draußen ein Planet ist, desto schwächer der Zug und desto langsamer läuft er.",
+      "school": "Schwerkraft wirkt zwischen allen Massen und nimmt mit dem Quadrat des Abstands ab: doppelt so weit heißt ein Viertel der Kraft. Sie biegt die Bahn eines Planeten zu einer Ellipse, in deren einem Brennpunkt die Sonne steht. Nahe der Sonne ist der Planet schnell, weit weg langsam. Das dritte Keplersche Gesetz verbindet Jahr und Abstand: T² wächst wie a³. Masse und Größe des Planeten spielen für sein Jahr keine Rolle.",
+      "advanced": "Aus F = GMm/r² folgen die Erhaltung von Energie und Drehimpuls und damit alle drei Keplerschen Gesetze. Die Gesamtenergie entscheidet über die Art der Bahn: negativ ergibt eine Ellipse, null eine Parabel, positiv eine Hyperbel. Die Positionen stammen aus Bahnelementen des JPL für 1800 bis 2050 und stimmen auf etwa ein Sechstel Grad; außerhalb dieser Zeit wächst der Fehler. In deinem eigenen System ist die Masse des Planeten vernachlässigt, die Bahn wird numerisch berechnet (Leapfrog). Die Größen der Planeten sind nicht maßstäblich."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Astronauten schweben in der Raumstation, 400 km hoch. Warum?",
+        "a": "Sie fallen zusammen mit der Station um die Erde herum",
+        "b": "Dort oben gibt es keine Schwerkraft",
+        "c": "Die Luft in der Station trägt sie",
+        "why": "In dieser Höhe ist die Schwerkraft noch etwa 90 % so stark wie am Boden. Station und Menschen fallen gleich schnell, deshalb drückt sie nichts auf den Boden."
+      },
+      "q2": {
+        "ask": "Der Mars ist weiter von der Sonne weg als die Erde. Wie lang ist sein Jahr?",
+        "a": "Länger: Der Weg ist länger, und der Mars ist langsamer",
+        "b": "Kürzer: Der Mars ist kleiner",
+        "c": "Gleich lang: Die Sonne zieht an beiden",
+        "why": "Ein Marsjahr dauert 1,9 Erdjahre. Beobachte beide Planeten mit schneller Zeit."
+      },
+      "q3": {
+        "ask": "Angenommen, die Erde hätte die doppelte Masse, aber dieselbe Geschwindigkeit. Wie wäre ihre Bahn?",
+        "a": "Genauso",
+        "b": "Näher an der Sonne",
+        "c": "Weiter weg von der Sonne",
+        "why": "An der doppelten Masse zieht die Sonne doppelt so stark, sie lässt sich aber auch doppelt so schwer umlenken. Das hebt sich auf, genau wie beim Fallen."
+      }
+    },
+    "choose": "Was möchtest du sehen?",
+    "view": { "solar": "Sonnensystem", "launch": "Planet starten" },
+    "solarScene": "Die Sonne mit ihren acht Planeten auf ihren Bahnen. Die Planeten lassen sich auch in der Liste auswählen.",
+    "launchScene": "Ein Planet und seine Bahn um einen Stern. Ergebnis: {outcome}.",
+    "list": "Planeten",
+    "today": "Heute",
+    "pace": "Tempo der Zeit",
+    "perSecond": "{days} Tage pro Sekunde",
+    "real": "Echte Abstände (die inneren Planeten rücken eng zusammen)",
+    "au": "{value} AE",
+    "days": "{value} Tage",
+    "years": "{value} Jahre",
+    "hours": "{value} Stunden",
+    "suns": "{value} × Sonne",
+    "fact": {
+      "distance": "Abstand zur Sonne",
+      "year": "Ein Jahr",
+      "day": "Mittag bis Mittag",
+      "diameter": "Durchmesser",
+      "weight": "10 kg wirken wie",
+      "temperature": "Mittlere Temperatur",
+      "moons": "Bekannte Monde"
+    },
+    "launchSpeed": "Startgeschwindigkeit",
+    "star": "Masse des Sterns",
+    "again": "Noch einmal starten",
+    "live": { "years": "Zeit seit dem Start", "distance": "Abstand zum Stern", "speed": "Geschwindigkeit" },
+    "outcome": {
+      "crash": {
+        "name": "Er stürzt in den Stern",
+        "simple": "Zu langsam. Der Zug gewinnt, und der Planet fällt in den Stern. Gib ihm mehr Schwung.",
+        "school": "Die seitliche Geschwindigkeit ist so klein, dass die Bahn den Stern trifft. Für einen Kreis bräuchte er {circle} km/s.",
+        "advanced": "Auch das ist eine Ellipse, aber ihr nächster Punkt liegt im Stern (Radius der Sonne: 0,0047 AE). Aus demselben Grund ist die Sonne von der Erde aus schwer zu erreichen: Eine Sonde muss fast die ganzen 30 km/s der Erde abbauen."
+      },
+      "circle": {
+        "name": "Fast ein Kreis",
+        "simple": "Genau richtig! Der Planet fällt um den Stern herum und bleibt immer gleich weit weg.",
+        "school": "Bei {circle} km/s biegt die Schwerkraft die Bahn genau zu einem Kreis. Eine Runde dauert {year} Jahre.",
+        "advanced": "Die Anziehung ist gleich der nötigen Zentripetalkraft: v = √(GM/r). Der Abstand bleibt zwischen {nearest} und {farthest} AE."
+      },
+      "ellipse": {
+        "name": "Eine gestreckte Bahn",
+        "simple": "Der Planet kommt immer wieder zurück. Nahe am Stern rast er, weit draußen trödelt er.",
+        "school": "Die Bahn ist eine Ellipse zwischen {nearest} und {farthest} AE, eine Runde dauert {year} Jahre. Der Stern steht nicht in der Mitte, sondern in einem Brennpunkt.",
+        "advanced": "Die Linie vom Stern zum Planeten überstreicht in gleichen Zeiten gleiche Flächen (Drehimpulserhaltung). Die Umlaufzeit hängt nur von der großen Halbachse und der Sternmasse ab: T² = a³/M in Jahren, AE und Sonnenmassen."
+      },
+      "escape": {
+        "name": "Für immer weg",
+        "simple": "Zu schnell. Der Stern kann den Planeten nicht halten, und er kommt nie zurück.",
+        "school": "Ab {escape} km/s entkommt der Planet. Er wird unterwegs zwar langsamer, aber nie langsam genug, um umzukehren.",
+        "advanced": "Die Fluchtgeschwindigkeit ist das √2-Fache der Kreisgeschwindigkeit. Darüber ist die Bahn eine Hyperbel. 2017 zog der erste bekannte Besucher aus einem anderen Sternsystem, ʻOumuamua, auf so einer Bahn vorbei."
+      }
+    }
+  },
+  "planet": {
+    "mercury": {
+      "name": "Merkur",
+      "simple": "Der kleinste Planet und der schnellste. Tags ist er heiß genug, um Blei zu schmelzen, nachts bitterkalt.",
+      "school": "Er hat fast keine Luft, die Wärme halten könnte: etwa 430 °C am Tag, −180 °C in der Nacht. Er dreht sich so langsam, dass ein Tag länger dauert als ein Jahr.",
+      "advanced": "Drehung und Umlauf sind 3:2 gekoppelt. Sein Perihel wandert 43 Bogensekunden pro Jahrhundert mehr, als Newtons Theorie erlaubt; die allgemeine Relativitätstheorie erklärt das."
+    },
+    "venus": {
+      "name": "Venus",
+      "simple": "In dicke Wolken gehüllt und heißer als der Merkur, obwohl sie weiter von der Sonne weg ist. Oft siehst du sie als hellen Abendstern.",
+      "school": "Ihre Luft ist fast reines Kohlendioxid und drückt 92-mal so stark wie unsere. Der Treibhauseffekt heizt den Boden auf 464 °C.",
+      "advanced": "Sie dreht sich rückwärts, einmal in 243 Tagen. Der feste Körper dreht sich langsam, die Wolken rasen dagegen in etwa vier Tagen herum (Superrotation)."
+    },
+    "earth": {
+      "name": "Erde",
+      "simple": "Unser Zuhause. Der einzige Ort, von dem wir wissen, dass dort etwas lebt.",
+      "school": "Sie hat flüssiges Wasser an der Oberfläche, Luft zum Atmen und ein Magnetfeld gegen Teilchen von der Sonne. Die Jahreszeiten kommen von der schrägen Achse, nicht vom Abstand.",
+      "advanced": "Ohne den natürlichen Treibhauseffekt läge das Mittel bei etwa −18 °C. Plattentektonik und Verwitterung von Gestein regeln das Kohlendioxid über Jahrmillionen."
+    },
+    "mars": {
+      "name": "Mars",
+      "simple": "Rot vor Rost. Er hat den höchsten Vulkan aller Planeten, und Roboter fahren auf ihm herum.",
+      "school": "Die Luft ist dünn und besteht aus Kohlendioxid. Trockene Flussbetten zeigen, dass dort einmal Wasser floss. Der Olympus Mons ist etwa 22 km hoch.",
+      "advanced": "Nach dem Verlust des globalen Magnetfelds trug der Sonnenwind viel von der Atmosphäre fort. Bei etwa 6 mbar bleibt Wasser kaum flüssig: Es gefriert oder verdampft."
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "simple": "Der Riese. Alle anderen Planeten würden in ihn hineinpassen. Sein roter Fleck ist ein Sturm, größer als die Erde.",
+      "school": "Eine Kugel aus Wasserstoff und Helium ohne festen Boden. Er hat mehr als doppelt so viel Masse wie alle anderen Planeten zusammen.",
+      "advanced": "Im Inneren macht der Druck Wasserstoff metallisch, das speist das stärkste Magnetfeld aller Planeten. Io wird durch Gezeiten geheizt und ist der vulkanisch aktivste Körper im Sonnensystem."
+    },
+    "saturn": {
+      "name": "Saturn",
+      "simple": "Der mit den großen Ringen. Sie bestehen aus unzähligen Eisbrocken.",
+      "school": "Die Ringe sind über 270.000 km breit, aber meist nur etwa zehn Meter dick. Im Durchschnitt ist Saturn leichter als Wasser.",
+      "advanced": "Lücken in den Ringen entstehen teils durch Resonanzen mit Monden: die Cassini-Teilung durch die 2:1-Resonanz mit Mimas. Enceladus sprüht Wasser aus einem Ozean unter seinem Eis."
+    },
+    "uranus": {
+      "name": "Uranus",
+      "simple": "Er rollt auf der Seite liegend um die Sonne. An seinen Polen dauern Tag und Nacht je 42 Jahre.",
+      "school": "Seine Achse ist um 98 Grad gekippt, vielleicht nach einem Zusammenstoß. Methan in seiner Atmosphäre schluckt rotes Licht, deshalb sieht er blaugrün aus.",
+      "advanced": "Als Eisriese besteht er großteils aus Wasser, Ammoniak und Methan unter hohem Druck. Anders als die anderen Riesen gibt er kaum eigene Wärme ab."
+    },
+    "neptune": {
+      "name": "Neptun",
+      "simple": "Der äußerste Planet, kalt und dunkel. Dort wehen die schnellsten Winde von allen.",
+      "school": "Er wurde mit Papier und Bleistift gefunden: Uranus lief nicht wie erwartet, also rechnete man aus, wo noch ein Planet sein musste. 1846 war er da.",
+      "advanced": "Die Winde erreichen etwa 2.000 km/h. Der Mond Triton läuft rückwärts und ist wohl ein eingefangener Körper aus dem Kuipergürtel. Pluto ist mit Neptun in einer 3:2-Resonanz gekoppelt."
+    }
+  }
+}
