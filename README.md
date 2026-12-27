@@ -11,6 +11,8 @@ npm run dev
 
 Then open the address it prints.
 
+Start with the glass of water: scroll, pinch or click to go deeper. At the top you choose the level (simple, school, advanced), the language and the theme.
+
 Developers: setup, structure and rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License

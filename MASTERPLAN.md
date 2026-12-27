@@ -4,23 +4,43 @@ Learn physics, chemistry and biology by looking inside things: zoom from everyda
 
 ## 1. Goal
 
-Who uses it, for what, and what "done" looks like for the first release. (Fill in.)
+Anyone who is curious, from a child to a student, learns chemistry, biology and physics by looking inside things and trying them out. Every topic explains itself at three levels: simple, school and advanced.
+
+We grow sideways: first a base in all three subjects, then every round deepens each subject by one step. No subject runs ahead.
+
+The first release is done when the base stands, reads well at all three levels in English and German, and works on a phone.
 
 ## 2. Architecture
 
-- Package by feature ([ADR-001](docs/adr/001-package-by-feature.md)), own UI library `Sl*` ([ADR-002](docs/adr/002-own-ui-library.md)), tooling ([ADR-003](docs/adr/003-tooling.md)).
+- Package by feature ([ADR-001](docs/adr/001-package-by-feature.md)), own UI library `Sl*` ([ADR-002](docs/adr/002-own-ui-library.md)), tooling ([ADR-003](docs/adr/003-tooling.md)), 3D scenes ([ADR-007](docs/adr/007-three-scenes.md)).
 - Rules for code: [docs/llm-wiki/](docs/llm-wiki/README.md).
 
 ## 3. Status
 
-### Phase 1 – first usable version
+### Phase 1 – the base in all subjects
 
 - [x] Project created with create-web-stack (2026-12-26)
-- [ ] Describe the goal in section 1
-- [ ] Plan the features of phase 1 as tasks here, one line each, in order
+- [x] Shared: levels, languages, themes, 3D scenes, quiz per topic
+- [x] Chemistry: zoom into 20 substances down to the proton, periodic table (flat and 3D), balancing reactions
+- [x] Biology: the cell, DNA, evolution
+- [x] Physics: throwing and falling, waves, circuit
+- [ ] Browser tests green in CI
+- [ ] Texts checked by someone who teaches the subject
+
+### Phase 2 – one step deeper in each subject
+
+- [ ] Chemistry: build a molecule, electron orbitals, acids and bases
+- [ ] Biology: zoom into a leaf and into blood, photosynthesis, organs of the body
+- [ ] Physics: planets and gravity, light and lenses, energy
+- [ ] Shared: remember quiz progress
+
+### Phase 3 – connections
+
+- [ ] Paths that cross subjects, such as from sunlight to sugar to muscle
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Base for all three subjects: nine topics, three levels, English and German.
 - 2026-12-26: Project created with create-web-stack.

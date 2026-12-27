@@ -1,21 +1,64 @@
-import { mount } from '@vue/test-utils';
+import { flushPromises, mount } from '@vue/test-utils';
 import { createPinia } from 'pinia';
-import { describe, expect, it } from 'vitest';
-import HomePage from '@/home/HomePage.vue';
+import { beforeEach, describe, expect, it } from 'vitest';
+import App from '@/app/App.vue';
+import { router } from '@/app/router';
+import { useSettings } from '@/settings/settings';
 import { i18n } from '@/shared/i18n/i18n';
+import { TOPICS } from '@/topics/topics';
 
-/** A component test through what the user sees and does: text on the page, a click. */
-function mountHome() {
-  return mount(HomePage, { global: { plugins: [createPinia(), i18n] } });
+/** The whole app through what the user sees. happy-dom has no WebGL, so this also covers devices without 3D. */
+async function open(path: string) {
+  const pinia = createPinia();
+  const app = mount(App, { global: { plugins: [pinia, i18n, router] } });
+  await router.push(path);
+  await flushPromises();
+  return { app, settings: useSettings(pinia) };
 }
 
-describe('HomePage', () => {
-  it('shows the app name and switches the theme', async () => {
-    const page = mountHome();
-    expect(page.get('h1').text()).toBe('Science Lab');
+beforeEach(() => localStorage.clear());
 
-    await page.get('button').trigger('click');
+describe('app', () => {
+  it('starts with water and links every topic', async () => {
+    const { app } = await open('/');
+    expect(app.get('h1').text()).toBe('What is inside water?');
+    const links = app.findAll('main a').map((link) => link.attributes('href'));
+    expect(links).toEqual(expect.arrayContaining(TOPICS.map((topic) => topic.path)));
+  });
 
+  it.each(TOPICS)('opens $path with title, explanation and quiz, without missing texts', async ({ id, path }) => {
+    const { app } = await open(path);
+    expect(app.get('h1').text()).toBe(i18n.global.t(`topics.${id}.title`));
+    expect(app.text()).toContain('Check yourself');
+    // a missing text shows its key, e.g. "cell.explain.simple"
+    expect(app.text()).not.toMatch(new RegExp(`\\b(${id}|topics|quiz)\\.[a-z]`));
+  });
+
+  it('switches level, language and theme', async () => {
+    const { app, settings } = await open('/physics/motion');
+    expect(app.text()).toContain('Once the ball has left your hand');
+    settings.level = 'advanced';
+    settings.locale = 'de';
+    await flushPromises();
+    expect(app.text()).toContain('Ohne Reibung ist die Wurfweite');
+    expect(document.documentElement.lang).toBe('de');
+    settings.locale = 'en';
+    await flushPromises();
+    await app.get('button[aria-label="Dark theme"]').trigger('click');
     expect(document.documentElement.dataset.theme).toBe('science-lab-dark');
+  });
+
+  it('answers a wrong and a right quiz choice', async () => {
+    const { app } = await open('/chemistry/inside');
+    const answer = (text: string) => app.findAll('button').find((button) => button.text() === text)!;
+    await answer('A drop').trigger('click');
+    expect(app.text()).toContain('Not quite');
+    await answer('A water molecule').trigger('click');
+    expect(app.text()).toContain('Correct.');
+  });
+
+  it('says so when an element or substance does not exist', async () => {
+    expect((await open('/chemistry/elements/Xx')).app.text()).toContain('Page not found');
+    expect((await open('/chemistry/inside/kryptonite')).app.text()).toContain('Page not found');
   });
 });

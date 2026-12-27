@@ -4,6 +4,13 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Look inside 20 everyday substances: zoom from the thing itself to molecules or crystals, atoms, the nucleus and the proton.
+- Periodic table with all 118 elements, flat or as 3D blocks, and a page with an atom model for each element.
+- Chemical reactions to balance.
+- Biology: animal, plant and bacterial cells, DNA, and evolution with beetles.
+- Physics: throwing on Earth, Moon and Jupiter, water waves, and a circuit with two lamps.
+- Three levels for every text, a short quiz per topic, English and German, light and dark.
+
 ## 0.1.0 – 2026-12-26
 
 - Project created with create-web-stack.

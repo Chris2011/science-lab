@@ -1,14 +1,40 @@
 import { expect, test } from '@playwright/test';
 
-test('the start page shows the app and switches the theme', async ({ page }) => {
+test('zooms from the glass of water to a hydrogen atom and on to the periodic table', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Science Lab');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('What is inside water?');
+  await page.getByRole('button', { name: 'Zoom in' }).click();
+  await expect(page.getByRole('heading', { name: 'Many molecules' })).toBeVisible();
+  await page.getByRole('button', { name: 'Zoom in' }).click();
+  await page.getByRole('button', { name: 'Hydrogen' }).click();
+  await expect(page.getByRole('heading', { name: 'One atom' })).toBeVisible();
+  await page.getByRole('link', { name: 'Hydrogen in the periodic table' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Hydrogen');
+});
 
-  // a page that arrives as finished HTML reacts only once its script runs, so click until it does
-  await expect(async () => {
-    await page.getByRole('button', { name: 'Dark theme' }).click({ timeout: 1000 });
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'science-lab-dark', { timeout: 1000 });
-  }).toPass();
+test('switches the theme', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Dark theme' }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'science-lab-dark');
+});
+
+test('no page scrolls sideways', async ({ page }) => {
+  for (const path of [
+    '/',
+    '/chemistry/elements',
+    '/chemistry/reactions',
+    '/biology/cell',
+    '/biology/dna',
+    '/physics/motion',
+    '/physics/circuit',
+  ]) {
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth),
+      path,
+    ).toBeLessThanOrEqual(0);
+  }
 });
 
 test('an unknown address shows the not-found page with a way back', async ({ page }) => {
