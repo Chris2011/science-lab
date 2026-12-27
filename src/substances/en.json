@@ -31,17 +31,13 @@
     "search": "Search a substance or formula",
     "nothing": "Nothing found for “{search}”",
     "back": "All substances",
-    "ruler": "Zoom stages",
     "scene": "{name}, stage: {stage}",
-    "hint": "Scroll, pinch or click to look inside",
     "temperature": "Temperature",
     "matter": { "solid": "Solid", "liquid": "Liquid", "gas": "Gas" },
     "decomposes": "Above {celsius} °C it turns into other substances, so the thermometer ends here.",
     "touching": "Show atoms at full size",
     "openAtom": "Click an atom to open it, or choose one:",
-    "inTable": "{element} in the periodic table",
-    "deeper": "Zoom in",
-    "restart": "Back to the start"
+    "inTable": "{element} in the periodic table"
   },
   "stage": {
     "thing": { "name": "What you see" },

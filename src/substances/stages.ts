@@ -10,7 +10,3 @@ export const STAGE_SIZE: Record<StageId, number> = { thing: -1, particles: -8, u
 export function stageTextKey(stage: StageId, substance: Substance): string {
   return stage === 'particles' || stage === 'unit' ? `stage.${stage}.${substance.bond}` : `stage.${stage}`;
 }
-
-export function clampDepth(depth: number): number {
-  return Math.min(STAGES.length - 1, Math.max(0, depth));
-}

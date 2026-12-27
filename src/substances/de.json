@@ -31,17 +31,13 @@
     "search": "Stoff oder Formel suchen",
     "nothing": "Nichts gefunden zu „{search}“",
     "back": "Alle Stoffe",
-    "ruler": "Zoomstufen",
     "scene": "{name}, Stufe: {stage}",
-    "hint": "Scrolle, zoome mit zwei Fingern oder klicke, um hineinzuschauen",
     "temperature": "Temperatur",
     "matter": { "solid": "Fest", "liquid": "Flüssig", "gas": "Gasförmig" },
     "decomposes": "Über {celsius} °C wird daraus etwas anderes, deshalb endet das Thermometer hier.",
     "touching": "Atome in voller Größe zeigen",
     "openAtom": "Klicke auf ein Atom, um es zu öffnen, oder wähle eins:",
-    "inTable": "{element} im Periodensystem",
-    "deeper": "Hineinzoomen",
-    "restart": "Zurück zum Anfang"
+    "inTable": "{element} im Periodensystem"
   },
   "stage": {
     "thing": { "name": "Was du siehst" },

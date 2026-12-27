@@ -1,17 +1,23 @@
+<script lang="ts">
+export interface ZoomStep {
+  name: string;
+  /** About how wide the picture is, as power of ten in metres. */
+  power: number;
+}
+</script>
+
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
 import { SlButton } from '@/shared/ui';
-import { STAGE_SIZE, STAGES, stageTextKey } from './stages';
-import type { Substance } from './substances';
 
 /** The stages from big to small as a ruler; a click jumps there. The mark follows the zoom. */
 const depth = defineModel<number>({ required: true });
-const { substance } = defineProps<{ substance: Substance }>();
+const { steps } = defineProps<{ steps: ZoomStep[] }>();
 const { t } = useI18n();
 </script>
 
 <template>
-  <nav :aria-label="t('substances.ruler')" class="relative rounded-r-field bg-chemistry/80">
+  <nav :aria-label="t('zoom.ruler')" class="relative rounded-r-field bg-neutral/25">
     <!-- each step is 3 rem high; the mark sits on the current one -->
     <span
       aria-hidden="true"
@@ -19,7 +25,7 @@ const { t } = useI18n();
       :style="{ transform: `translateY(${depth * 3}rem)` }"
     />
     <ol class="border-l-6 border-neutral-content/25">
-      <li v-for="(stage, i) in STAGES" :key="stage">
+      <li v-for="(step, i) in steps" :key="i">
         <SlButton
           variant="bare"
           class="flex h-12 w-full flex-col justify-center rounded-r-field px-3 text-left leading-tight text-neutral-content hover:bg-neutral-content/15"
@@ -27,9 +33,9 @@ const { t } = useI18n();
           :aria-current="Math.round(depth) === i ? 'step' : undefined"
           @click="depth = i"
         >
-          <span class="text-sm">{{ t(`${stageTextKey(stage, substance)}.name`) }}</span>
+          <span class="text-sm">{{ step.name }}</span>
           <span class="text-xs font-normal"
-            >10<sup>{{ STAGE_SIZE[stage] }}</sup> m</span
+            >10<sup>{{ step.power }}</sup> m</span
           >
         </SlButton>
       </li>

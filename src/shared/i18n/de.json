@@ -53,6 +53,12 @@
     "pause": "Bewegung anhalten",
     "play": "Bewegung starten"
   },
+  "zoom": {
+    "ruler": "Zoomstufen",
+    "hint": "Scrolle, zoome mit zwei Fingern oder klicke, um hineinzuschauen",
+    "deeper": "Hineinzoomen",
+    "restart": "Zurück zum Anfang"
+  },
   "notFound": {
     "title": "Seite nicht gefunden",
     "home": "Zurück zum Start"

@@ -44,6 +44,12 @@
     "pause": "Pause the movement",
     "play": "Start the movement"
   },
+  "zoom": {
+    "ruler": "Zoom stages",
+    "hint": "Scroll, pinch or click to look inside",
+    "deeper": "Zoom in",
+    "restart": "Back to the start"
+  },
   "notFound": {
     "title": "Page not found",
     "home": "Back to the start"

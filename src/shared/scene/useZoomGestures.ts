@@ -1,17 +1,17 @@
 import { useDebounceFn, useEventListener } from '@vueuse/core';
 import type { Ref, ShallowRef } from 'vue';
-import { clampDepth, STAGES } from './stages';
+import { clampDepth } from './zoomLayers';
 
 const WHEEL_SPEED = 0.0022;
 
 /** Mouse wheel, trackpad and two-finger pinch on `area` move `depth`; it settles on the nearest stage afterwards. */
-export function useZoomGestures(area: Readonly<ShallowRef<HTMLElement | null>>, depth: Ref<number>) {
+export function useZoomGestures(area: Readonly<ShallowRef<HTMLElement | null>>, depth: Ref<number>, stages: () => number) {
   const settle = useDebounceFn(() => {
     depth.value = Math.round(depth.value);
   }, 260);
 
   function move(by: number) {
-    depth.value = clampDepth(depth.value + by);
+    depth.value = clampDepth(depth.value + by, stages());
     settle();
   }
 
@@ -21,7 +21,7 @@ export function useZoomGestures(area: Readonly<ShallowRef<HTMLElement | null>>, 
     (event: WheelEvent) => {
       const outwards = event.deltaY > 0;
       // at either end the wheel scrolls the page, so nobody gets stuck on the scene
-      if ((outwards && depth.value <= 0) || (!outwards && depth.value >= STAGES.length - 1)) {
+      if ((outwards && depth.value <= 0) || (!outwards && depth.value >= stages() - 1)) {
         return;
       }
       event.preventDefault();
