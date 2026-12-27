@@ -30,6 +30,10 @@
     },
     "evolution": { "title": "Evolution", "lead": "Let beetles live in a world with birds and watch their colour change over generations." },
     "motion": { "title": "Throwing and falling", "lead": "Throw a ball on Earth, the Moon or Jupiter and compare the paths." },
+    "planets": {
+      "title": "Planets and gravity",
+      "lead": "See where the planets are today, then launch one of your own and find out whether it stays."
+    },
     "waves": { "title": "Waves", "lead": "Dip two fingers into water and see how waves add up and cancel out." },
     "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." }
   },

@@ -39,6 +39,10 @@
       "title": "Werfen und Fallen",
       "lead": "Wirf einen Ball auf der Erde, dem Mond oder dem Jupiter und vergleiche die Bahnen."
     },
+    "planets": {
+      "title": "Planeten und Schwerkraft",
+      "lead": "Sieh, wo die Planeten heute stehen, und starte dann einen eigenen: Bleibt er oder fliegt er davon?"
+    },
     "waves": { "title": "Wellen", "lead": "Tauche zwei Finger ins Wasser und sieh, wie sich Wellen verstärken und auslöschen." },
     "circuit": { "title": "Stromkreis", "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen." }
   },

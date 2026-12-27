@@ -10,6 +10,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 - Chemical reactions to balance.
 - Zoom into a leaf: cell layers, cell, chloroplast, membrane, chlorophyll, by day and by night.
 - Biology: animal, plant and bacterial cells, DNA, and evolution with beetles.
+- Planets on their real orbits for any date, and a planet of your own to launch around a star.
 - Physics: throwing on Earth, Moon and Jupiter, water waves, and a circuit with two lamps.
 - Three levels for every text, a short quiz per topic, English and German, light and dark.
 

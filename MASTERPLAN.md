@@ -33,7 +33,8 @@ The first release is done when the base stands, reads well at all three levels i
 - [ ] Chemistry: electron orbitals, acids and bases
 - [x] Biology: zoom into a leaf down to chlorophyll, with photosynthesis
 - [ ] Biology: zoom into blood, organs of the body
-- [ ] Physics: planets and gravity, light and lenses, energy
+- [x] Physics: planets and gravity
+- [ ] Physics: light and lenses, energy
 - [ ] Shared: remember quiz progress
 
 ### Phase 3 – connections
@@ -44,6 +45,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Planets at their real places (JPL orbital elements) and a planet of your own to launch.
 - 2026-12-27: Zoom into a leaf in six stages; the zoom is shared code now (`ZoomView`).
 - 2026-12-27: Building molecules with 23 to find; the shape is computed from electron pair repulsion. First CI run was green.
 - 2026-12-27: Base for all three subjects: nine topics, three levels, English and German.
