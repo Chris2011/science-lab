@@ -2,22 +2,22 @@
 export interface ZoomStep {
   name: string;
   /** About how wide the picture is, as power of ten in metres. */
-  power: number;
+  power?: number;
+  /** What to say below the name when there is no size. */
+  note?: string;
 }
 </script>
 
 <script setup lang="ts">
-import { useI18n } from 'vue-i18n';
 import { SlButton } from '@/shared/ui';
 
 /** The stages from big to small as a ruler; a click jumps there. The mark follows the zoom. */
 const depth = defineModel<number>({ required: true });
-const { steps } = defineProps<{ steps: ZoomStep[] }>();
-const { t } = useI18n();
+const { steps, label } = defineProps<{ steps: ZoomStep[]; label: string }>();
 </script>
 
 <template>
-  <nav :aria-label="t('zoom.ruler')" class="relative rounded-r-field bg-neutral/25">
+  <nav :aria-label="label" class="relative rounded-r-field bg-neutral/25">
     <!-- each step is 3 rem high; the mark sits on the current one -->
     <span
       aria-hidden="true"
@@ -35,7 +35,9 @@ const { t } = useI18n();
         >
           <span class="text-sm">{{ step.name }}</span>
           <span class="text-xs font-normal"
-            >10<sup>{{ step.power }}</sup> m</span
+            ><template v-if="step.power !== undefined"
+              >10<sup>{{ step.power }}</sup> m</template
+            ><template v-else>{{ step.note }}</template></span
           >
         </SlButton>
       </li>
