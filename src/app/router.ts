@@ -9,6 +9,7 @@ export const router = createRouter({
     { path: '/chemistry/inside/:id', name: 'substance', component: () => import('@/substances/SubstancePage.vue'), props: true },
     { path: '/chemistry/elements', name: 'elements', component: () => import('@/elements/ElementsPage.vue') },
     { path: '/chemistry/elements/:symbol', name: 'element', component: () => import('@/elements/ElementPage.vue'), props: true },
+    { path: '/chemistry/orbitals', name: 'orbitals', component: () => import('@/orbitals/OrbitalsPage.vue') },
     { path: '/chemistry/build', name: 'bonding', component: () => import('@/bonding/BondingPage.vue') },
     { path: '/chemistry/reactions', name: 'reactions', component: () => import('@/reactions/ReactionsPage.vue') },
     { path: '/biology/cell', name: 'cell', component: () => import('@/cell/CellPage.vue') },

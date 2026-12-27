@@ -5,6 +5,7 @@ export type Subject = (typeof SUBJECTS)[number];
 export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'substances', subject: 'chemistry', path: '/chemistry/inside' },
   { id: 'elements', subject: 'chemistry', path: '/chemistry/elements' },
+  { id: 'orbitals', subject: 'chemistry', path: '/chemistry/orbitals' },
   { id: 'bonding', subject: 'chemistry', path: '/chemistry/build' },
   { id: 'reactions', subject: 'chemistry', path: '/chemistry/reactions' },
   { id: 'cell', subject: 'biology', path: '/biology/cell' },

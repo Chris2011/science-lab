@@ -6,6 +6,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 - Look inside 20 everyday substances: zoom from the thing itself to molecules or crystals, atoms, the nucleus and the proton.
 - Periodic table with all 118 elements, flat or as 3D blocks, and a page with an atom model for each element.
+- Orbitals: clouds from 1s to 4f to turn and cut open, and atoms to fill electron by electron.
 - Build molecules from six kinds of atoms and find 23 known ones.
 - Chemical reactions to balance.
 - Zoom into a leaf: cell layers, cell, chloroplast, membrane, chlorophyll, by day and by night.

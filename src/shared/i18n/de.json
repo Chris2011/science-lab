@@ -20,6 +20,10 @@
       "title": "Periodensystem",
       "lead": "Alle 118 Bausteine der Welt. Öffne einen und sieh dir sein Atom an, oder vergleiche sie in 3D."
     },
+    "orbitals": {
+      "title": "Orbitale",
+      "lead": "Wo sind die Elektronen wirklich? Sieh dir ihre Wolken an und fülle ein Atom Elektron für Elektron."
+    },
     "bonding": { "title": "Moleküle bauen", "lead": "Verbinde Atome, bis kein Arm mehr frei ist, und finde heraus, was du gebaut hast." },
     "reactions": {
       "title": "Chemische Reaktionen",

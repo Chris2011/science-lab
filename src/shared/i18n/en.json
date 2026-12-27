@@ -20,6 +20,10 @@
       "title": "Periodic table",
       "lead": "All 118 building blocks of the world. Pick one to see its atom, or compare them in 3D."
     },
+    "orbitals": {
+      "title": "Orbitals",
+      "lead": "Where are the electrons really? Look at their clouds and fill an atom electron by electron."
+    },
     "bonding": { "title": "Build a molecule", "lead": "Connect atoms until no arm is free, and find out what you have made." },
     "reactions": { "title": "Chemical reactions", "lead": "Atoms never vanish, they only change partners. Make both sides match." },
     "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
