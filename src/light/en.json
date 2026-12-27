@@ -1,0 +1,136 @@
+{
+  "light": {
+    "explain": {
+      "simple": "Light flies straight on until it meets something. In water and glass it is slower than in air. If it arrives at a slant, it bends at the border, like a cart that rolls from the road onto sand with one wheel first. A lens is curved so that all light from one point meets in one point again. That is how a picture forms, in a camera and in your eye.",
+      "school": "The refractive index n tells how much slower light is in a material: 1.33 in water, 1.52 in glass, 2.42 in diamond. Law of refraction: n₁ · sin α = n₂ · sin β. A lens bends light twice, at its front and back. For thin lenses 1/f = 1/g + 1/b holds, with focal length f, distance of the object g and distance of the picture b. Your eye changes the focal length of its lens to see near and far things sharply.",
+      "advanced": "Refraction follows from Fermat's principle (light takes the path whose travel time does not change for small detours) or from the continuity of the wave along the border. The Fresnel equations give the reflected share; shown is the mean of both polarisations. The lens is calculated as a thin one with paraxial rays, so without spherical and chromatic aberration. The indices for six wavelengths come from measured dispersion formulas: N-BK7 glass, water at 20 °C, diamond."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why does a straw in a glass of water look broken?",
+        "a": "Light bends when it leaves the water",
+        "b": "The water really bends the straw",
+        "c": "Water makes everything bigger",
+        "why": "Your brain assumes that light always came in a straight line. So it sees the part under water in the wrong place."
+      },
+      "q2": {
+        "ask": "How do you get a magnifying glass to enlarge things?",
+        "a": "Hold it closer to the thing than its focal length",
+        "b": "Hold it as far away as possible",
+        "c": "Hold it exactly at its focal length",
+        "why": "Only then does the upright, enlarged picture appear. From further away everything is upside down. Try it with the gathering lens."
+      },
+      "q3": {
+        "ask": "Light runs through a glass fibre around half the world. Why does it not get out at the side?",
+        "a": "It meets the wall at such a slant that it is reflected completely",
+        "b": "The fibre is painted black",
+        "c": "Light always follows a curve",
+        "why": "This is total reflection. It only happens on the way from the slower to the faster material, here from the core to the cladding."
+      }
+    },
+    "choose": "What do you want to see?",
+    "view": { "lens": "Lens", "surface": "Border", "prism": "Prism" },
+    "material": { "air": "Air", "water": "Water", "glass": "Glass", "diamond": "Diamond" },
+    "lens": {
+      "scene": "Object on the left of a lens, three rays from its tip and the picture. Result: {result}.",
+      "kind": "Kind of lens",
+      "gather": "Gathering lens",
+      "scatter": "Scattering lens",
+      "object": "Distance of the object",
+      "focal": "Focal length (F)",
+      "fact": { "distance": "Picture to lens", "size": "Size of the picture", "power": "Lens power" },
+      "smaller": {
+        "name": "Small and upside down",
+        "simple": "The blue arrow is the picture. It is smaller and stands on its head. Your eye works like this: the picture on the retina is upside down, and the brain turns it round.",
+        "school": "The object is further away than twice the focal length. The picture is real: put a screen there and you see it. Cameras and eyes work this way.",
+        "advanced": "For g → ∞ the picture moves into the focal plane and its size becomes f · angle. That is why telephoto lenses have long focal lengths. The eye has about 59 dioptres, two thirds of it from the cornea."
+      },
+      "same": {
+        "name": "Exactly the same size",
+        "simple": "Object and picture are equally big and equally far from the lens.",
+        "school": "The object stands at twice the focal length, and so does the picture. Copiers use this for 1 to 1 copies.",
+        "advanced": "At g = b = 2f the distance between object and real picture is smallest: 4f. If the screen is closer than that, no position of the lens gives a sharp picture. Bessel's method measures focal lengths this way."
+      },
+      "bigger": {
+        "name": "Big and upside down",
+        "simple": "The picture is bigger than the object. A projector does that: a small picture inside, a huge one on the wall.",
+        "school": "The object is between one and two focal lengths away. The picture is real, enlarged and turned round. That is why slides go into the projector upside down.",
+        "advanced": "The objective of a microscope works in this range, just beyond the focus. The eyepiece then looks at the intermediate picture like a magnifier."
+      },
+      "none": {
+        "name": "No picture",
+        "simple": "The light leaves the lens side by side and never meets. The other way round, sunlight is gathered in this point: hot enough to start a fire!",
+        "school": "The object is exactly in the focus. The rays leave in parallel, the picture lies at infinity. Lighthouses and torches use this to send light far away.",
+        "advanced": "Such a setup is called a collimator. A relaxed eye sees the object sharply through the lens, because it is adjusted to parallel light."
+      },
+      "magnifier": {
+        "name": "Magnifier",
+        "simple": "Now the picture is upright and bigger. You only see it when you look through the lens: that is a magnifying glass.",
+        "school": "The object is closer than the focal length. Behind the lens the light runs apart; it only seems to come from the dashed picture. No screen can catch it: it is virtual.",
+        "advanced": "The usual magnification of a magnifier is 25 cm / f with a relaxed eye. Long-sighted people wear gathering lenses for the same reason: the virtual picture lies far enough away for their eyes."
+      },
+      "spread": {
+        "name": "Small and upright",
+        "simple": "This lens spreads light. Through it everything looks smaller. Glasses for short-sighted people are made like this.",
+        "school": "A scattering lens always makes a virtual, upright, smaller picture between object and lens. In short sight the eye gathers too strongly; such glasses balance it out.",
+        "advanced": "The focal length is negative, the formula stays the same. Paired with gathering lenses of another glass, scattering lenses cancel most of the colour errors: the achromat."
+      }
+    },
+    "surface": {
+      "scene": "Beam of light at the border between two materials. Result: {result}.",
+      "from": "Light comes from",
+      "to": "and meets",
+      "swap": "Swap",
+      "angle": "Angle to the vertical on the surface",
+      "fact": { "through": "Angle behind", "back": "Thrown back", "limit": "Total reflection from" },
+      "same": {
+        "name": "No border",
+        "simple": "Both sides are the same, so the light notices nothing.",
+        "school": "Without a change of speed there is neither bending nor reflection. Glass in oil with the same index becomes invisible.",
+        "advanced": "Immersion oil under the microscope uses this: with the index of the glass, no light is lost to refraction, and the aperture can exceed 1."
+      },
+      "straight": {
+        "name": "Straight through",
+        "simple": "Light that arrives straight on does not bend. But a little is still thrown back.",
+        "school": "At 0° the direction stays the same, only the speed changes. Glass throws back about 4 % on every surface, so you see yourself in a shop window.",
+        "advanced": "The reflected share is ((n₁ − n₂)/(n₁ + n₂))². Coatings a quarter of a wavelength thick make the two reflections cancel, as on camera lenses and glasses."
+      },
+      "towards": {
+        "name": "Bent inwards",
+        "simple": "The new material slows the light down. That makes it bend towards the dashed line.",
+        "school": "Light enters an optically denser material, so the angle gets smaller. That is why a pool looks shallower than it is.",
+        "advanced": "The frequency stays the same, the wavelength shrinks by the factor n₁/n₂. At Brewster's angle, 53° for water, the reflected light is fully polarised; polarising sunglasses block such glare."
+      },
+      "away": {
+        "name": "Bent outwards",
+        "simple": "In the new material the light is faster. It bends away from the dashed line. Turn up the angle and watch what happens!",
+        "school": "Light enters an optically thinner material, so the angle gets bigger. At the limit angle it runs along the surface.",
+        "advanced": "Looking up from under water, you see the whole sky squeezed into a circle about 97° wide (Snell's window). Outside it the surface acts as a mirror."
+      },
+      "total": {
+        "name": "Everything thrown back",
+        "simple": "No light gets out any more. The border has become a perfect mirror. That is how light stays inside glass fibres.",
+        "school": "Beyond the limit angle all light is reflected: total reflection. The internet runs through glass fibres this way. In diamond the limit angle is tiny, hence the sparkle.",
+        "advanced": "Behind the border an evanescent wave still exists; its strength falls exponentially within about a wavelength. A second glass close enough picks light up again (frustrated total reflection), as in some fingerprint sensors."
+      }
+    },
+    "prism": {
+      "scene": "White light meets a prism. Result: {result}.",
+      "material": "Prism made of",
+      "exaggerate": "Exaggerate the difference between the colours",
+      "result": "In reality violet and red leave the prism {angle}° apart.",
+      "spread": {
+        "name": "White becomes colourful",
+        "simple": "White light is a mixture of all colours. Violet bends the most, red the least, so they come apart. A rainbow is made the same way, in raindrops.",
+        "school": "The refractive index depends on the wavelength: this is dispersion. The colours differ by only about one percent, but from a few metres away you see a wide band. Newton showed in 1672 that the prism does not make the colours, it only sorts them.",
+        "advanced": "The deviation is smallest when the light runs symmetrically through the prism: n = sin((A + δ)/2) / sin(A/2) is used to measure indices. The cause of dispersion are resonances in the ultraviolet. Six wavelengths are drawn, real white light has all of them."
+      },
+      "mirrored": {
+        "name": "Mirror inside",
+        "simple": "The light meets the wall inside at too much of a slant and is thrown back. In diamond this happens nearly always: that is its sparkle.",
+        "school": "Inside, the angle is beyond the limit: total reflection. Binoculars use prisms as mirrors, which reflect better than metal.",
+        "advanced": "The limit angle is 24° for diamond and 41° for glass. In a cut gem the facets send light back upwards and split it on the way (fire). Not drawn are the weak reflections at every other border."
+      }
+    }
+  }
+}

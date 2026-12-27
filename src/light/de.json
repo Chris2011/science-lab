@@ -1,0 +1,136 @@
+{
+  "light": {
+    "explain": {
+      "simple": "Licht fliegt geradeaus, bis es auf etwas trifft. In Wasser und Glas ist es langsamer als in Luft. Kommt es schräg an, knickt es an der Grenze ab, wie ein Wagen, der mit einem Rad zuerst von der Straße in den Sand rollt. Eine Linse ist so gewölbt, dass sich alles Licht von einem Punkt wieder in einem Punkt trifft. So entsteht ein Bild, in der Kamera und in deinem Auge.",
+      "school": "Die Brechzahl n sagt, wie viel langsamer Licht in einem Stoff ist: 1,33 in Wasser, 1,52 in Glas, 2,42 in Diamant. Brechungsgesetz: n₁ · sin α = n₂ · sin β. Eine Linse bricht das Licht zweimal, vorn und hinten. Für dünne Linsen gilt 1/f = 1/g + 1/b mit Brennweite f, Gegenstandsweite g und Bildweite b. Dein Auge ändert die Brennweite seiner Linse, um Nahes und Fernes scharf zu sehen.",
+      "advanced": "Die Brechung folgt aus dem Fermatschen Prinzip (Licht nimmt den Weg, dessen Laufzeit sich bei kleinen Umwegen nicht ändert) oder aus der Stetigkeit der Welle entlang der Grenze. Die Fresnelschen Formeln liefern den reflektierten Anteil; gezeigt ist das Mittel beider Polarisationen. Die Linse ist als dünne Linse mit achsnahen Strahlen gerechnet, also ohne sphärische und chromatische Fehler. Die Brechzahlen für sechs Wellenlängen stammen aus gemessenen Dispersionsformeln: Glas N-BK7, Wasser bei 20 °C, Diamant."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum sieht ein Strohhalm im Wasserglas geknickt aus?",
+        "a": "Licht knickt ab, wenn es das Wasser verlässt",
+        "b": "Das Wasser verbiegt den Halm wirklich",
+        "c": "Wasser macht alles größer",
+        "why": "Dein Gehirn nimmt an, dass Licht immer geradeaus kam. Darum sieht es den Teil unter Wasser an der falschen Stelle."
+      },
+      "q2": {
+        "ask": "Wie vergrößert eine Lupe?",
+        "a": "Man hält sie näher an das Ding als ihre Brennweite",
+        "b": "Man hält sie so weit weg wie möglich",
+        "c": "Man hält sie genau in Brennweite",
+        "why": "Nur dann entsteht das aufrechte, vergrößerte Bild. Von weiter weg steht alles auf dem Kopf. Probiere es mit der Sammellinse."
+      },
+      "q3": {
+        "ask": "Licht läuft durch eine Glasfaser um die halbe Welt. Warum kommt es nicht an der Seite heraus?",
+        "a": "Es trifft so schräg auf die Wand, dass es ganz zurückgeworfen wird",
+        "b": "Die Faser ist schwarz angemalt",
+        "c": "Licht folgt immer einer Kurve",
+        "why": "Das ist Totalreflexion. Es gibt sie nur auf dem Weg vom langsameren in das schnellere Material, hier vom Kern zum Mantel."
+      }
+    },
+    "choose": "Was möchtest du sehen?",
+    "view": { "lens": "Linse", "surface": "Grenze", "prism": "Prisma" },
+    "material": { "air": "Luft", "water": "Wasser", "glass": "Glas", "diamond": "Diamant" },
+    "lens": {
+      "scene": "Gegenstand links von einer Linse, drei Strahlen von seiner Spitze und das Bild. Ergebnis: {result}.",
+      "kind": "Art der Linse",
+      "gather": "Sammellinse",
+      "scatter": "Zerstreuungslinse",
+      "object": "Abstand des Gegenstands",
+      "focal": "Brennweite (F)",
+      "fact": { "distance": "Bild zur Linse", "size": "Größe des Bildes", "power": "Brechkraft" },
+      "smaller": {
+        "name": "Klein und kopfüber",
+        "simple": "Der blaue Pfeil ist das Bild. Es ist kleiner und steht auf dem Kopf. So arbeitet dein Auge: Das Bild auf der Netzhaut steht kopf, und das Gehirn dreht es um.",
+        "school": "Der Gegenstand ist weiter weg als die doppelte Brennweite. Das Bild ist reell: Stell dort einen Schirm hin, und du siehst es. So arbeiten Kamera und Auge.",
+        "advanced": "Für g → ∞ rückt das Bild in die Brennebene, seine Größe wird f · Winkel. Darum haben Teleobjektive lange Brennweiten. Das Auge hat etwa 59 Dioptrien, zwei Drittel davon liefert die Hornhaut."
+      },
+      "same": {
+        "name": "Genau gleich groß",
+        "simple": "Gegenstand und Bild sind gleich groß und gleich weit von der Linse weg.",
+        "school": "Der Gegenstand steht in doppelter Brennweite, das Bild auch. Kopierer nutzen das für Kopien 1 zu 1.",
+        "advanced": "Bei g = b = 2f ist der Abstand zwischen Gegenstand und reellem Bild am kleinsten: 4f. Steht der Schirm näher, gibt keine Stellung der Linse ein scharfes Bild. Das Bessel-Verfahren misst so Brennweiten."
+      },
+      "bigger": {
+        "name": "Groß und kopfüber",
+        "simple": "Das Bild ist größer als der Gegenstand. So macht es ein Beamer: innen ein kleines Bild, an der Wand ein riesiges.",
+        "school": "Der Gegenstand ist zwischen einer und zwei Brennweiten entfernt. Das Bild ist reell, vergrößert und umgedreht. Darum steckt man Dias kopfüber in den Projektor.",
+        "advanced": "In diesem Bereich, kurz hinter dem Brennpunkt, arbeitet das Objektiv eines Mikroskops. Das Okular betrachtet das Zwischenbild dann wie eine Lupe."
+      },
+      "none": {
+        "name": "Kein Bild",
+        "simple": "Das Licht verlässt die Linse nebeneinander und trifft sich nie. Andersherum sammelt sich Sonnenlicht in diesem Punkt: heiß genug, um Feuer zu machen!",
+        "school": "Der Gegenstand steht genau im Brennpunkt. Die Strahlen verlassen die Linse parallel, das Bild liegt im Unendlichen. Leuchttürme und Taschenlampen schicken so Licht in die Ferne.",
+        "advanced": "So ein Aufbau heißt Kollimator. Ein entspanntes Auge sieht den Gegenstand durch die Linse scharf, weil es auf paralleles Licht eingestellt ist."
+      },
+      "magnifier": {
+        "name": "Lupe",
+        "simple": "Jetzt ist das Bild aufrecht und größer. Du siehst es nur, wenn du durch die Linse schaust: Das ist eine Lupe.",
+        "school": "Der Gegenstand ist näher als die Brennweite. Hinter der Linse läuft das Licht auseinander; es scheint nur vom gestrichelten Bild zu kommen. Kein Schirm kann es auffangen: Es ist virtuell.",
+        "advanced": "Die übliche Vergrößerung einer Lupe ist 25 cm / f bei entspanntem Auge. Weitsichtige tragen aus demselben Grund Sammellinsen: Das virtuelle Bild liegt für ihre Augen weit genug weg."
+      },
+      "spread": {
+        "name": "Klein und aufrecht",
+        "simple": "Diese Linse streut das Licht. Durch sie sieht alles kleiner aus. So sind Brillen für Kurzsichtige gemacht.",
+        "school": "Eine Zerstreuungslinse macht immer ein virtuelles, aufrechtes, verkleinertes Bild zwischen Gegenstand und Linse. Bei Kurzsichtigkeit bricht das Auge zu stark; solche Brillen gleichen das aus.",
+        "advanced": "Die Brennweite ist negativ, die Formel bleibt gleich. Zusammen mit Sammellinsen aus anderem Glas heben Zerstreuungslinsen die meisten Farbfehler auf: der Achromat."
+      }
+    },
+    "surface": {
+      "scene": "Lichtstrahl an der Grenze zwischen zwei Stoffen. Ergebnis: {result}.",
+      "from": "Licht kommt aus",
+      "to": "und trifft auf",
+      "swap": "Tauschen",
+      "angle": "Winkel zum Lot",
+      "fact": { "through": "Winkel dahinter", "back": "Zurückgeworfen", "limit": "Totalreflexion ab" },
+      "same": {
+        "name": "Keine Grenze",
+        "simple": "Beide Seiten sind gleich, das Licht merkt nichts.",
+        "school": "Ohne Wechsel der Geschwindigkeit gibt es weder Knick noch Spiegelung. Glas in Öl mit derselben Brechzahl wird unsichtbar.",
+        "advanced": "Immersionsöl am Mikroskop nutzt das: Mit der Brechzahl des Glases geht kein Licht durch Brechung verloren, und die Apertur kann über 1 liegen."
+      },
+      "straight": {
+        "name": "Geradeaus hindurch",
+        "simple": "Licht, das gerade ankommt, knickt nicht ab. Ein wenig wird aber trotzdem zurückgeworfen.",
+        "school": "Bei 0° bleibt die Richtung gleich, nur das Tempo ändert sich. Glas wirft an jeder Oberfläche etwa 4 % zurück, darum siehst du dich im Schaufenster.",
+        "advanced": "Der reflektierte Anteil ist ((n₁ − n₂)/(n₁ + n₂))². Schichten von einer Viertelwellenlänge Dicke lassen sich die beiden Reflexe auslöschen, etwa auf Objektiven und Brillen."
+      },
+      "towards": {
+        "name": "Nach innen geknickt",
+        "simple": "Der neue Stoff bremst das Licht. Dadurch knickt es zur gestrichelten Linie hin.",
+        "school": "Licht kommt in einen optisch dichteren Stoff, der Winkel wird kleiner. Darum wirkt ein Schwimmbecken flacher, als es ist.",
+        "advanced": "Die Frequenz bleibt gleich, die Wellenlänge schrumpft um den Faktor n₁/n₂. Beim Brewster-Winkel, 53° für Wasser, ist das reflektierte Licht vollständig polarisiert; Polarisationsbrillen sperren solche Spiegelungen aus."
+      },
+      "away": {
+        "name": "Nach außen geknickt",
+        "simple": "Im neuen Stoff ist das Licht schneller. Es knickt von der gestrichelten Linie weg. Dreh den Winkel größer und sieh, was passiert!",
+        "school": "Licht kommt in einen optisch dünneren Stoff, der Winkel wird größer. Beim Grenzwinkel läuft es an der Oberfläche entlang.",
+        "advanced": "Wer unter Wasser nach oben schaut, sieht den ganzen Himmel in einen Kreis von etwa 97° gedrängt (Snelliussches Fenster). Außerhalb wirkt die Oberfläche wie ein Spiegel."
+      },
+      "total": {
+        "name": "Alles zurückgeworfen",
+        "simple": "Kein Licht kommt mehr hinaus. Die Grenze ist ein perfekter Spiegel geworden. So bleibt Licht in Glasfasern.",
+        "school": "Jenseits des Grenzwinkels wird alles Licht reflektiert: Totalreflexion. So läuft das Internet durch Glasfasern. Bei Diamant ist der Grenzwinkel winzig, daher das Funkeln.",
+        "advanced": "Hinter der Grenze gibt es noch eine evaneszente Welle; ihre Stärke fällt innerhalb etwa einer Wellenlänge exponentiell ab. Ein zweites Glas dicht genug daran nimmt wieder Licht auf (verhinderte Totalreflexion), etwa in manchen Fingerabdrucksensoren."
+      }
+    },
+    "prism": {
+      "scene": "Weißes Licht trifft auf ein Prisma. Ergebnis: {result}.",
+      "material": "Prisma aus",
+      "exaggerate": "Unterschied der Farben übertreiben",
+      "result": "In Wirklichkeit verlassen Violett und Rot das Prisma {angle}° auseinander.",
+      "spread": {
+        "name": "Aus Weiß wird Bunt",
+        "simple": "Weißes Licht ist eine Mischung aus allen Farben. Violett knickt am stärksten ab, Rot am wenigsten, so trennen sie sich. Genauso entsteht ein Regenbogen, in Regentropfen.",
+        "school": "Die Brechzahl hängt von der Wellenlänge ab: Das ist Dispersion. Die Farben unterscheiden sich nur um etwa ein Prozent, aber aus ein paar Metern Entfernung siehst du ein breites Band. Newton zeigte 1672, dass das Prisma die Farben nicht macht, sondern nur sortiert.",
+        "advanced": "Die Ablenkung ist am kleinsten, wenn das Licht symmetrisch durch das Prisma läuft: Mit n = sin((A + δ)/2) / sin(A/2) misst man Brechzahlen. Ursache der Dispersion sind Resonanzen im Ultravioletten. Gezeichnet sind sechs Wellenlängen, echtes weißes Licht hat alle."
+      },
+      "mirrored": {
+        "name": "Spiegel im Inneren",
+        "simple": "Das Licht trifft innen zu schräg auf die Wand und wird zurückgeworfen. Im Diamanten passiert das fast immer: Das ist sein Funkeln.",
+        "school": "Innen liegt der Winkel jenseits der Grenze: Totalreflexion. Ferngläser nutzen Prismen als Spiegel, die besser reflektieren als Metall.",
+        "advanced": "Der Grenzwinkel beträgt 24° bei Diamant und 41° bei Glas. In einem geschliffenen Stein schicken die Facetten das Licht nach oben zurück und zerlegen es dabei (Feuer). Nicht gezeichnet sind die schwachen Reflexe an jeder anderen Grenze."
+      }
+    }
+  }
+}
