@@ -15,6 +15,7 @@ export const router = createRouter({
     { path: '/biology/evolution', name: 'evolution', component: () => import('@/evolution/EvolutionPage.vue') },
     { path: '/physics/motion', name: 'motion', component: () => import('@/motion/MotionPage.vue') },
     { path: '/physics/waves', name: 'waves', component: () => import('@/waves/WavesPage.vue') },
+    { path: '/physics/circuit', name: 'circuit', component: () => import('@/circuit/CircuitPage.vue') },
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('@/home/NotFoundPage.vue') },
   ],
   scrollBehavior: (to, from, saved) => saved ?? (to.hash ? { el: to.hash } : to.path === from.path ? {} : { top: 0 }),

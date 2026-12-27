@@ -1,0 +1,41 @@
+{
+  "circuit": {
+    "explain": {
+      "simple": "In einem Draht sitzen überall winzige Elektronen. Die Batterie schiebt sie im Kreis herum. Wo sie sich durch den dünnen Draht der Lampe zwängen müssen, glüht er. Sie werden nicht verbraucht: Es kommen genauso viele zurück, wie losgelaufen sind. Ist der Kreis unterbrochen, bleibt sofort alles stehen.",
+      "school": "Spannung ist der Antrieb, Stromstärke die Menge, die pro Sekunde fließt, Widerstand das Hindernis. Stromstärke = Spannung / Widerstand. In Reihe fließt durch beide Lampen derselbe Strom, und sie teilen sich die Spannung. Parallel bekommt jede Lampe die volle Spannung, wie bei den Steckdosen zu Hause.",
+      "advanced": "Es gelten die Kirchhoffschen Regeln: In einem Knoten ergeben die Ströme zusammen null, in einer Masche die Spannungen. Elektronen driften in Wirklichkeit weniger als einen Millimeter pro Sekunde; das elektrische Feld breitet sich fast mit Lichtgeschwindigkeit aus, deshalb leuchtet die Lampe sofort. Das Modell hat eine ideale Batterie und konstante Widerstände; ein echter Glühfaden hat heiß etwa zehnmal so viel Widerstand wie kalt."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Zwei gleiche Lampen in Reihe. Welche leuchtet heller?",
+        "a": "Beide gleich hell",
+        "b": "Die, die von den Elektronen zuerst erreicht wird",
+        "c": "Die näher am Pluspol",
+        "why": "Durch beide fließt derselbe Strom. Unterwegs wird nichts verbraucht."
+      },
+      "q2": {
+        "ask": "Du verdoppelst die Spannung. Was passiert mit der Stromstärke?",
+        "a": "Sie verdoppelt sich",
+        "b": "Sie halbiert sich",
+        "c": "Sie bleibt gleich",
+        "why": "Stromstärke = Spannung / Widerstand. Die Leistung der Lampe wird sogar viermal so groß."
+      },
+      "q3": {
+        "ask": "Warum sind Steckdosen zu Hause parallel geschaltet?",
+        "a": "Jedes Gerät bekommt die volle Spannung und läuft für sich",
+        "b": "Das spart Strom",
+        "c": "Damit der Strom nur in eine Richtung fließt",
+        "why": "In Reihe gingen alle Geräte aus, sobald du eines ausschaltest."
+      }
+    },
+    "wiring": { "label": "Schaltung", "series": "In Reihe", "parallel": "Parallel" },
+    "voltage": "Spannung der Batterie",
+    "lamp": "Widerstand von Lampe {number}",
+    "lampName": "Lampe {number}",
+    "volts": "Spannung",
+    "amps": "Stromstärke",
+    "watts": "Leistung",
+    "total": "Zusammen: {resistance}, die Batterie liefert {current}.",
+    "scene": "Batterie mit zwei Lampen, {wiring}. Strom aus der Batterie: {current}. Die Punkte sind Elektronen."
+  }
+}

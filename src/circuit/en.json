@@ -1,0 +1,41 @@
+{
+  "circuit": {
+    "explain": {
+      "simple": "Tiny electrons sit everywhere in a wire. The battery pushes them round in a circle. Where they have to squeeze through the thin wire of the lamp, it glows. They are not used up: just as many come back as left. If the circle is broken, everything stops at once.",
+      "school": "Voltage is the push, current the amount flowing per second, resistance the obstacle. Current = voltage / resistance. In series the same current flows through both lamps and they share the voltage. In parallel each lamp gets the full voltage, as with the sockets at home.",
+      "advanced": "Kirchhoff's rules hold: at a node the currents add up to zero, around a loop the voltages do. Electrons really drift at less than a millimetre per second; the electric field spreads at nearly the speed of light, which is why the lamp comes on at once. The model has an ideal battery and constant resistance; a real filament has about ten times more resistance hot than cold."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Two equal lamps in series. Which one is brighter?",
+        "a": "Both are equally bright",
+        "b": "The one the electrons reach first",
+        "c": "The one closer to plus",
+        "why": "The same current flows through both. Nothing is used up on the way."
+      },
+      "q2": {
+        "ask": "You double the voltage. What happens to the current?",
+        "a": "It doubles",
+        "b": "It halves",
+        "c": "It stays the same",
+        "why": "Current = voltage / resistance. The lamp's power even becomes four times as much."
+      },
+      "q3": {
+        "ask": "Why are the sockets at home wired in parallel?",
+        "a": "Every device gets the full voltage and works on its own",
+        "b": "It saves electricity",
+        "c": "So that the current flows only one way",
+        "why": "In series, all devices would go off as soon as you switch one off."
+      }
+    },
+    "wiring": { "label": "Wiring", "series": "In series", "parallel": "In parallel" },
+    "voltage": "Voltage of the battery",
+    "lamp": "Resistance of lamp {number}",
+    "lampName": "Lamp {number}",
+    "volts": "Voltage",
+    "amps": "Current",
+    "watts": "Power",
+    "total": "Together: {resistance}, the battery delivers {current}.",
+    "scene": "Battery with two lamps, {wiring}. Current from the battery: {current}. The dots are electrons."
+  }
+}
