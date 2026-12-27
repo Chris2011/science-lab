@@ -12,6 +12,15 @@ test('zooms from the glass of water to a hydrogen atom and on to the periodic ta
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Hydrogen');
 });
 
+test('builds water atom by atom', async ({ page }) => {
+  await page.goto('/chemistry/build');
+  await page.getByRole('button', { name: /^Oxygen/ }).click();
+  await page.getByRole('button', { name: /^Hydrogen/ }).click();
+  await page.getByRole('button', { name: /^Hydrogen/ }).click();
+  await expect(page.getByRole('heading', { name: 'Water' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Found: 1 of 23' })).toBeVisible();
+});
+
 test('switches the theme', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Dark theme' }).click();
@@ -22,10 +31,13 @@ test('no page scrolls sideways', async ({ page }) => {
   for (const path of [
     '/',
     '/chemistry/elements',
+    '/chemistry/build',
     '/chemistry/reactions',
     '/biology/cell',
+    '/biology/leaf',
     '/biology/dna',
     '/physics/motion',
+    '/physics/planets',
     '/physics/circuit',
   ]) {
     await page.goto(path);
