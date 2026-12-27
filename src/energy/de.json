@@ -1,0 +1,78 @@
+{
+  "energy": {
+    "explain": {
+      "simple": "Energie geht nie verloren und entsteht nie aus dem Nichts. Sie wechselt nur ihre Form: Aus Höhe wird Tempo, aus Tempo wird Wärme. Wenn wir sagen, Energie ist verbraucht, meinen wir: Sie ist zu Wärme geworden, mit der wir nicht mehr viel anfangen können.",
+      "school": "Die Summe aller Energien bleibt gleich: E = m·g·h + ½·m·v² + Wärme. Je höher die Kugel startet, desto schneller ist sie unten. Doppeltes Tempo braucht die vierfache Energie. Reibung macht aus Bewegung Wärme, die sich verteilt und nicht von selbst zurückkommt.",
+      "advanced": "Die Energieerhaltung folgt daraus, dass sich die Naturgesetze mit der Zeit nicht ändern (Noether-Theorem). Dass Wärme nicht von selbst wieder zu Bewegung wird, ist eine Frage der Entropie. Die Simulation behandelt die Kugel als gleitenden Punkt: Rotationsenergie (2/7 der Bewegungsenergie bei einer Vollkugel) und die zusätzliche Anpresskraft in Kurven fehlen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ohne Reibung: Wie hoch steigt die Kugel auf der anderen Seite?",
+        "a": "So hoch, wie sie gestartet ist",
+        "b": "Etwas weniger hoch",
+        "c": "Höher, wenn sie schwer ist",
+        "why": "Die ganze Energie ist noch da. Am Umkehrpunkt ist sie wieder Höhe, genauso viel wie am Start."
+      },
+      "q2": {
+        "ask": "Ein Auto fährt doppelt so schnell. Wie viel mehr Bewegungsenergie hat es?",
+        "a": "Viermal so viel",
+        "b": "Doppelt so viel",
+        "c": "Anderthalbmal so viel",
+        "why": "Das Tempo zählt im Quadrat: ½·m·v². Darum wird auch der Bremsweg viermal so lang."
+      },
+      "q3": {
+        "ask": "Die Kugel liegt unten still. Wo ist ihre Energie?",
+        "a": "Als Wärme verteilt in Bahn, Kugel und Luft",
+        "b": "Sie ist weg",
+        "c": "Noch als Bewegung in der Kugel",
+        "why": "Die Reibung hat alles ein winziges bisschen erwärmt. Der Balken zeigt es: Er ist so lang wie vorher."
+      }
+    },
+    "choose": "Was möchtest du ansehen?",
+    "view": { "track": "Kugel auf der Bahn", "everyday": "Energie im Alltag" },
+    "scene": "Holzbahn mit zwei Tälern und einem Hügel dazwischen; eine Kugel startet in {height} Höhe",
+    "height": "Starthöhe",
+    "mass": "Masse der Kugel",
+    "again": "Neu starten",
+    "speed": "Tempo: {speed}",
+    "kind": { "height": "Höhe", "motion": "Bewegung", "heat": "Wärme", "total": "Zusammen" },
+    "friction": { "label": "Reibung", "none": "Keine", "little": "Wenig", "much": "Viel" },
+    "track": {
+      "over": {
+        "name": "Über den Hügel",
+        "simple": "Die Kugel startet höher als der Hügel in der Mitte, also kommt sie hinüber. Auf der anderen Seite steigt sie genauso hoch, wie sie gestartet ist, und kommt dann zurück.",
+        "school": "Ganz unten ist die ganze Höhe zu Bewegung geworden: v = √(2·g·h). Die Masse kürzt sich heraus: Eine schwere Kugel ist genauso schnell wie eine leichte, trägt aber mehr Energie.",
+        "advanced": "Das Tempo hängt nur vom Höhenunterschied ab, nicht von der Form der Bahn, weil die Schwerkraft eine konservative Kraft ist. Nur die Dauer hängt von der Form ab."
+      },
+      "under": {
+        "name": "Im Tal gefangen",
+        "simple": "Der Hügel ist 2,5 m hoch. Die Kugel startet tiefer und kommt nicht hinüber, egal wie lange du wartest.",
+        "school": "Für den Hügel braucht die Kugel mindestens die Energie m·g·2,5 m. Sie hat weniger und kehrt dort um, wo ihre ganze Bewegung zu Höhe geworden ist.",
+        "advanced": "Der Hügel ist eine Potentialbarriere. Klassisch ist sie mit zu wenig Energie unüberwindbar. Sehr kleine Teilchen kommen manchmal trotzdem hindurch: der Tunneleffekt, durch den die Sonne scheint."
+      },
+      "friction": {
+        "name": "Die Wärme wächst",
+        "simple": "Die Kugel reibt an der Bahn. Mit jedem Meter wird etwas Energie zu Wärme, bis die Kugel still liegt. Der Balken bleibt gleich lang!",
+        "school": "Die Reibungskraft verrichtet entlang des Weges Arbeit: W = F·s. Diese Energie ist nicht verloren, kann die Kugel aber nicht mehr heben. Eine echte Kugel wird dabei nur um Hundertstel Grad wärmer.",
+        "advanced": "Die Bremskraft ist hier μ·m·g·cos α mit μ = 0,03 oder 0,12. Die mechanische Energie bleibt nicht erhalten, weil die Reibung vom Weg abhängt, die Gesamtenergie schon. Die Wärme verteilt sich auf so viele Teilchen, dass ihre Rückkehr praktisch unmöglich ist."
+      }
+    },
+    "source": {
+      "label": "Woher kommt die Energie?",
+      "banana": "100 g Banane",
+      "chocolate": "100 g Milchschokolade",
+      "electricity": "1 Kilowattstunde"
+    },
+    "use": {
+      "lift": "hoch könnte sie einen Menschen von {person} kg heben",
+      "lamp": "lang könnte sie eine LED-Lampe mit {lamp} W betreiben",
+      "water": "Wasser könnte sie von 20 °C zum Kochen bringen",
+      "car": "schnell könnte sie ein Auto von {car} kg machen"
+    },
+    "everyday": {
+      "simple": "Das könnte die Energie leisten, wenn unterwegs nichts verloren ginge. In Wirklichkeit wird viel davon Wärme: Deine Muskeln machen nur etwa ein Viertel zu Bewegung.",
+      "school": "Energie im Essen steht in Kilojoule oder Kilokalorien auf der Packung: 1 kcal = 4,184 kJ. Eine Kilowattstunde sind 1000 W für eine Stunde, also 3600 kJ. Wasser zu erhitzen braucht erstaunlich viel, Licht sehr wenig.",
+      "advanced": "Nährwerte nennen die Energie, die der Körper nutzen kann, etwas weniger als der Brennwert im Labor. Wärmekraftmaschinen können selbst theoretisch nicht alles nutzen: η ≤ 1 − T_kalt/T_heiß (Carnot). Beim Auto fehlen Luftwiderstand und Rollreibung."
+    }
+  }
+}

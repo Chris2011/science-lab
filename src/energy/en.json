@@ -1,0 +1,78 @@
+{
+  "energy": {
+    "explain": {
+      "simple": "Energy is never lost and never appears from nothing. It only changes its form: height becomes speed, speed becomes heat. When we say energy is used up, we mean that it has become heat we can no longer do much with.",
+      "school": "The sum of all energies stays the same: E = m·g·h + ½·m·v² + heat. The higher the ball starts, the faster it is at the bottom. Double the speed takes four times the energy. Friction turns motion into heat, which spreads and does not come back by itself.",
+      "advanced": "Conservation of energy follows from the laws of nature not changing with time (Noether's theorem). That heat does not turn back into motion by itself is a matter of entropy. The simulation treats the ball as a sliding point: energy of rotation (2/7 of the motion for a solid ball) and the extra pressing force in bends are left out."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Without friction: how high does the ball rise on the other side?",
+        "a": "As high as it started",
+        "b": "A little lower",
+        "c": "Higher if it is heavy",
+        "why": "All of the energy is still there. At the turning point it is height again, the same as at the start."
+      },
+      "q2": {
+        "ask": "A car drives twice as fast. How much more energy of motion does it have?",
+        "a": "Four times as much",
+        "b": "Twice as much",
+        "c": "Half as much again",
+        "why": "The speed counts squared: ½·m·v². That is why the braking distance also becomes four times as long."
+      },
+      "q3": {
+        "ask": "The ball lies still at the bottom. Where is its energy?",
+        "a": "Spread out as heat in track, ball and air",
+        "b": "It is gone",
+        "c": "Still in the ball as motion",
+        "why": "Friction has warmed everything a tiny bit. The bar shows it: it is as long as before."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "track": "Ball on a track", "everyday": "Energy in everyday life" },
+    "scene": "Wooden track with two valleys and a hill in between; a ball starts at a height of {height}",
+    "height": "Start height",
+    "mass": "Mass of the ball",
+    "again": "Start again",
+    "speed": "Speed: {speed}",
+    "kind": { "height": "Height", "motion": "Motion", "heat": "Heat", "total": "Total" },
+    "friction": { "label": "Friction", "none": "None", "little": "Little", "much": "Much" },
+    "track": {
+      "over": {
+        "name": "Over the hill",
+        "simple": "The ball starts higher than the hill in the middle, so it gets over. On the other side it rises just as high as it started, and then it comes back.",
+        "school": "At the bottom all of the height has become motion: v = √(2·g·h). The mass cancels out, so a heavy ball is just as fast as a light one but carries more energy.",
+        "advanced": "The speed depends only on the difference in height, not on the shape of the track, because gravity is a conservative force. Only the time taken depends on the shape."
+      },
+      "under": {
+        "name": "Caught in the valley",
+        "simple": "The hill is 2.5 m high. The ball starts below that and does not get over, however long you wait.",
+        "school": "To cross the hill the ball needs at least the energy m·g·2.5 m. It has less, so it turns round where all its motion has become height.",
+        "advanced": "The hill is a potential barrier. In classical physics it cannot be crossed with too little energy. Very small particles can sometimes pass one anyway: the tunnel effect, which makes the Sun shine."
+      },
+      "friction": {
+        "name": "Heat grows",
+        "simple": "The ball rubs on the track. With every metre some energy becomes heat, until the ball lies still. The bar stays the same length!",
+        "school": "The friction force does work along the way: W = F·s. This energy is not lost but can no longer lift the ball. A real ball warms up by only hundredths of a degree.",
+        "advanced": "The braking force here is μ·m·g·cos α with μ = 0.03 or 0.12. Mechanical energy is not conserved because friction depends on the path taken; total energy is. The heat is spread over so many particles that its return is practically impossible."
+      }
+    },
+    "source": {
+      "label": "Where does the energy come from?",
+      "banana": "100 g of banana",
+      "chocolate": "100 g of milk chocolate",
+      "electricity": "1 kilowatt hour"
+    },
+    "use": {
+      "lift": "high it could lift a person of {person} kg",
+      "lamp": "long it could run an LED lamp of {lamp} W",
+      "water": "of water it could heat from 20 °C to boiling",
+      "car": "fast it could make a car of {car} kg"
+    },
+    "everyday": {
+      "simple": "This is what the energy would do if nothing were lost on the way. In reality much of it becomes heat: your muscles turn only about a quarter into motion.",
+      "school": "Food energy is given in kilojoules or kilocalories: 1 kcal = 4.184 kJ. One kilowatt hour is 1000 W for one hour, so 3600 kJ. Heating water needs a surprising amount, light very little.",
+      "advanced": "Food values are the energy the body can use, a little less than the heat of combustion. Heat engines cannot use everything even in theory: η ≤ 1 − T_cold/T_hot (Carnot). For the car, air resistance and rolling friction are left out."
+    }
+  }
+}
