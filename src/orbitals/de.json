@@ -35,6 +35,7 @@
     "type": "Form",
     "shape": "Richtung",
     "cut": "Aufschneiden",
+    "scale": "Hier ist jedes Orbital gleich groß gezeichnet. Wie groß es wirklich ist, sagt die erste Zahl.",
     "fact": {
       "radius": "90 % der Punkte liegen innerhalb von (Wasserstoff)",
       "round": "Leere Schalen im Inneren",

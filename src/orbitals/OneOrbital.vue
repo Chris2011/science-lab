@@ -78,6 +78,7 @@ const facts = computed(() => {
           <dd class="text-right font-bold tabular-nums">{{ fact.value }}</dd>
         </template>
       </dl>
+      <p class="text-sm">{{ t('orbitals.scale') }}</p>
       <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm">
         <li v-for="(color, sign) in SIGN_COLORS" :key="sign" class="flex items-center gap-2">
           <span class="size-3 rounded-full border border-base-content/40" :style="{ background: color }" />{{ t(`orbitals.sign.${sign}`) }}

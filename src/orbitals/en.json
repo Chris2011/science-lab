@@ -35,6 +35,7 @@
     "type": "Shape",
     "shape": "Direction",
     "cut": "Cut it open",
+    "scale": "Every orbital is drawn equally big here. The first number tells how big it really is.",
     "fact": {
       "radius": "90 % of the dots lie within (hydrogen)",
       "round": "Empty shells inside",
