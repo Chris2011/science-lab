@@ -13,6 +13,10 @@
   "subjects": { "chemistry": "Chemie", "biology": "Biologie", "physics": "Physik" },
   "topics": {
     "onPath": "Dieses Thema gehört zu einem Pfad:",
+    "breath": {
+      "title": "Der Weg eines Atemzugs",
+      "lead": "Folge dem Sauerstoff: von der Luft durch Lunge und Blut in die Zelle und als Kohlendioxid wieder hinaus."
+    },
     "sunToMuscle": {
       "title": "Vom Sonnenlicht zum Muskel",
       "lead": "Folge der Energie: von der Sonne durch Blatt, Zucker und Blut bis zu deinem nächsten Schritt auf der Treppe."

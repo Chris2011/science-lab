@@ -1,0 +1,112 @@
+{
+  "breath": {
+    "explain": {
+      "simple": "You breathe in because your cells need oxygen. With it they burn sugar and get energy from it. That leaves carbon dioxide, and you breathe it out. Nobody pushes the gases: they move by themselves from where there is much of them to where there is little.",
+      "school": "Each gas in a mixture has its own share of the pressure, the partial pressure. It falls for oxygen from the air through lungs and blood to the cell. For carbon dioxide it falls the other way. This slope alone moves the gases through the thin walls: diffusion. Over long ways it would be too slow, so breathing and the heart carry them there.",
+      "advanced": "The bars show rounded values for a healthy adult at rest at sea level, from OpenStax Anatomy and Physiology. For the cell and the acid they are those of tissue and venous blood; in the mitochondria oxygen is much lower still. In the lungs the oxygen pressure is lower than outside because fresh air mixes with used air and water vapour, and because the blood keeps taking oxygen away. How often you breathe is set mainly by the carbon dioxide, through the pH in the brain, not by the oxygen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What makes oxygen move from the lungs into the blood?",
+        "a": "There is more of it in the lungs than in the blood",
+        "b": "The heart sucks it in",
+        "c": "The red cells catch it with little arms",
+        "why": "Gases move by themselves to where their own pressure is lower. That is diffusion, and it costs no energy."
+      },
+      "q2": {
+        "ask": "Why does carbon dioxide make the blood more acidic?",
+        "a": "With water it forms carbonic acid, which gives off H⁺",
+        "b": "It uses up the oxygen",
+        "c": "It contains H⁺ itself",
+        "why": "CO₂ has no hydrogen at all. The H⁺ comes from the water it reacts with. When you breathe out, the reaction runs back."
+      },
+      "q3": {
+        "ask": "What is most of the air you breathe in?",
+        "a": "Nitrogen",
+        "b": "Oxygen",
+        "c": "Carbon dioxide",
+        "why": "About 78 % is nitrogen, 21 % oxygen. The nitrogen goes in and out again almost unchanged."
+      }
+    },
+    "pressure": {
+      "oxygen": "Oxygen: {pressure} kPa",
+      "carbonDioxide": "Carbon dioxide: {pressure} kPa"
+    },
+    "part": {
+      "nitrogen": "Nitrogen",
+      "argon": "Argon",
+      "oxygen": "Oxygen",
+      "carbonDioxide": "Carbon dioxide",
+      "lungs": "Lungs",
+      "diaphragm": "Diaphragm",
+      "alveolus": "Air sac",
+      "vessel": "Blood vessel",
+      "mitochondrion": "Mitochondrion",
+      "water": "Water",
+      "carbonicAcid": "Carbonic acid",
+      "bicarbonate": "Hydrogen carbonate",
+      "proton": "H⁺",
+      "sound": "Sound"
+    },
+    "station": {
+      "air": {
+        "short": "Air",
+        "name": "Air is all around you",
+        "simple": "Air is not nothing. It is made of tiny particles that fly about and bump into each other. Of a hundred, 78 are nitrogen and only 21 oxygen.",
+        "school": "Gravity holds the air to the Earth. The air above you has weight, and that makes the air pressure: about 101 kPa at sea level. Oxygen has 21 % of it. High on a mountain the share is the same, but the pressure is lower, so each breath brings less.",
+        "advanced": "Partial pressure is share times total pressure (Dalton's law). The particles here are dry air and drawn far too close: in real air they are about ten diameters apart, and at room temperature they fly at nearly 500 m/s. One of the hundred is argon."
+      },
+      "lungs": {
+        "short": "Lungs",
+        "name": "The chest draws the air in",
+        "simple": "Below the lungs lies a flat muscle, the diaphragm. When it pulls down, the lungs get wider and air flows in. When it lets go, the air flows out again.",
+        "school": "The lungs have no muscles to breathe with. Diaphragm and ribs widen the chest, so the pressure inside falls below that outside, and air flows in. Breathing out happens at rest by itself: the stretched lungs pull back.",
+        "advanced": "By Boyle's law a larger volume means a lower pressure; at rest a difference of about 0.1 kPa is enough. Of the 500 ml of a breath, part only fills the airways and never reaches the air sacs. The picture shows the movement larger than it is at rest."
+      },
+      "alveolus": {
+        "short": "Air sac",
+        "name": "The oxygen changes sides",
+        "simple": "The lungs end in tiny bubbles with blood flowing around them. Oxygen goes from the bubble into the blood, carbon dioxide comes out. The blood turns from dark to bright red.",
+        "school": "Adults have about 480 million of these air sacs, called alveoli, each about 0.2 mm wide. Together that is a huge surface with a very thin wall. So the gases change sides quickly. In the picture the blood cells are drawn far too big.",
+        "advanced": "Fick's law: the flow grows with area and pressure difference and falls with the thickness of the wall. The blood is nearly full of oxygen after about a third of its way, which leaves a reserve for sport. The carbon dioxide needs only a small slope because it dissolves far better."
+      },
+      "haemoglobin": {
+        "short": "Iron",
+        "name": "Iron holds the oxygen",
+        "simple": "In the red blood cells is a protein with four iron atoms. Each one holds one oxygen molecule. In the lungs they load it, in the body they let it go.",
+        "school": "Water dissolves little oxygen: only about 1.5 % of it travels loose in the blood. The rest is bound to the iron of haemoglobin. The iron does not rust while doing so; the bond stays loose, so it can open again.",
+        "advanced": "Fe²⁺ binds O₂ reversibly. The first molecule makes it easier for the next (cooperativity), which gives the S-shaped curve: full in the lungs, giving off a lot at a slightly lower pressure. Carbon monoxide binds far more strongly to the same place, and that is why it is deadly."
+      },
+      "cell": {
+        "short": "Cell",
+        "name": "The cell burns its food",
+        "simple": "Now the oxygen is there. In the small power stations of the cell, the mitochondria, it helps to burn sugar without a flame. That gives you energy and keeps you warm. Carbon dioxide and water are left.",
+        "school": "Cell respiration: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. The energy goes into ATP and heat. The oxygen you breathe in ends up in water, not in the carbon dioxide.",
+        "advanced": "O₂ is the last acceptor of the electrons: O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. The chain before it pumps protons through the inner membrane, and ATP synthase uses their way back. The oxygen of the CO₂ comes from the food and from water. Without O₂ the chain stops within seconds."
+      },
+      "acid": {
+        "short": "Acid",
+        "name": "Carbon dioxide makes the blood acidic",
+        "simple": "The carbon dioxide joins with water in the blood and becomes an acid, as in sparkling water. In this form it travels to the lungs. There all of it runs backwards.",
+        "school": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺. About 70 % of the carbon dioxide travels as hydrogen carbonate. If you hold your breath, H⁺ increases, and your brain notices: you have to breathe.",
+        "advanced": "The enzyme carbonic anhydrase in the red cells makes the first step fast. Haemoglobin takes up most of the H⁺, so the pH of the blood stays between 7.35 and 7.45. The pair HCO₃⁻/CO₂ is the most important buffer of the blood, because lungs and kidneys can adjust both sides. The molecules are drawn flat and with single sticks."
+      },
+      "voice": {
+        "short": "Voice",
+        "name": "You breathe out and speak",
+        "simple": "The used air goes out again. On its way it can still do something: it makes your vocal folds swing. That is your voice. And the plants take up the carbon dioxide.",
+        "school": "The outgoing air makes the vocal folds in the throat open and close, often more than a hundred times per second. This makes pressure waves: sound. The air you breathe out still contains a lot of oxygen, which is why it can help another person in first aid.",
+        "advanced": "The folds swing by themselves through the interplay of air pressure, tension and flow. Throat and mouth amplify certain ranges, the formants, and make vowels of them. The bars show the air from the air sacs, which comes at the end of a breath. The rings stand for zones of higher pressure."
+      }
+    },
+    "rest": {
+      "title": "Work it out: how much air do you need?",
+      "hours": "You rest for",
+      "breaths": "breaths",
+      "air": "of air in and out",
+      "oxygen": "of oxygen used",
+      "carbonDioxide": "of carbon dioxide made",
+      "note": "For an adult at rest: 15 breaths per minute with half a litre each. In sport it is many times that."
+    }
+  }
+}

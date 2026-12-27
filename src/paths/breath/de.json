@@ -1,0 +1,112 @@
+{
+  "breath": {
+    "explain": {
+      "simple": "Du atmest ein, weil deine Zellen Sauerstoff brauchen. Damit verbrennen sie Zucker und gewinnen Energie daraus. Übrig bleibt Kohlendioxid, und das atmest du aus. Niemand schiebt die Gase: Sie wandern von allein dorthin, wo weniger von ihnen ist.",
+      "school": "Jedes Gas in einem Gemisch hat seinen eigenen Anteil am Druck, den Partialdruck. Für Sauerstoff fällt er von der Luft über Lunge und Blut bis zur Zelle. Für Kohlendioxid fällt er andersherum. Allein dieses Gefälle bewegt die Gase durch die dünnen Wände: Diffusion. Über lange Wege wäre das zu langsam, darum bringen Atmung und Herz sie hin.",
+      "advanced": "Die Balken zeigen gerundete Werte für gesunde Erwachsene in Ruhe auf Meereshöhe, aus OpenStax Anatomy and Physiology. Bei Zelle und Säure sind es die von Gewebe und venösem Blut; in den Mitochondrien ist der Sauerstoff noch viel niedriger. In der Lunge ist der Sauerstoffdruck kleiner als draußen, weil sich frische Luft mit verbrauchter und mit Wasserdampf mischt und weil das Blut ständig Sauerstoff mitnimmt. Wie oft du atmest, bestimmt vor allem das Kohlendioxid über den pH-Wert im Gehirn, nicht der Sauerstoff."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum wandert Sauerstoff aus der Lunge ins Blut?",
+        "a": "In der Lunge ist mehr davon als im Blut",
+        "b": "Das Herz saugt ihn an",
+        "c": "Die roten Zellen fangen ihn mit kleinen Armen",
+        "why": "Gase wandern von allein dorthin, wo ihr eigener Druck kleiner ist. Das heißt Diffusion und kostet keine Energie."
+      },
+      "q2": {
+        "ask": "Warum macht Kohlendioxid das Blut saurer?",
+        "a": "Mit Wasser bildet es Kohlensäure, und die gibt H⁺ ab",
+        "b": "Es verbraucht den Sauerstoff",
+        "c": "Es enthält selbst H⁺",
+        "why": "CO₂ hat gar keinen Wasserstoff. Das H⁺ kommt aus dem Wasser, mit dem es reagiert. Beim Ausatmen läuft die Reaktion zurück."
+      },
+      "q3": {
+        "ask": "Woraus besteht die Luft, die du einatmest, zum größten Teil?",
+        "a": "Aus Stickstoff",
+        "b": "Aus Sauerstoff",
+        "c": "Aus Kohlendioxid",
+        "why": "Etwa 78 % sind Stickstoff, 21 % Sauerstoff. Der Stickstoff geht fast unverändert hinein und wieder hinaus."
+      }
+    },
+    "pressure": {
+      "oxygen": "Sauerstoff: {pressure} kPa",
+      "carbonDioxide": "Kohlendioxid: {pressure} kPa"
+    },
+    "part": {
+      "nitrogen": "Stickstoff",
+      "argon": "Argon",
+      "oxygen": "Sauerstoff",
+      "carbonDioxide": "Kohlendioxid",
+      "lungs": "Lunge",
+      "diaphragm": "Zwerchfell",
+      "alveolus": "Lungenbläschen",
+      "vessel": "Blutgefäß",
+      "mitochondrion": "Mitochondrium",
+      "water": "Wasser",
+      "carbonicAcid": "Kohlensäure",
+      "bicarbonate": "Hydrogencarbonat",
+      "proton": "H⁺",
+      "sound": "Schall"
+    },
+    "station": {
+      "air": {
+        "short": "Luft",
+        "name": "Luft ist überall um dich",
+        "simple": "Luft ist nicht nichts. Sie besteht aus winzigen Teilchen, die umherfliegen und zusammenstoßen. Von hundert sind 78 Stickstoff und nur 21 Sauerstoff.",
+        "school": "Die Schwerkraft hält die Luft an der Erde. Die Luft über dir hat ein Gewicht, und das macht den Luftdruck: etwa 101 kPa auf Meereshöhe. Davon hat Sauerstoff 21 %. Hoch auf einem Berg ist der Anteil gleich, aber der Druck kleiner, also bringt jeder Atemzug weniger.",
+        "advanced": "Partialdruck ist Anteil mal Gesamtdruck (Gesetz von Dalton). Die Teilchen hier sind trockene Luft und viel zu dicht gezeichnet: In echter Luft liegen etwa zehn Durchmesser dazwischen, und bei Zimmertemperatur fliegen sie mit fast 500 m/s. Eines von den hundert ist Argon."
+      },
+      "lungs": {
+        "short": "Lunge",
+        "name": "Der Brustkorb zieht die Luft herein",
+        "simple": "Unter der Lunge liegt ein flacher Muskel, das Zwerchfell. Zieht es nach unten, wird die Lunge weiter und Luft strömt ein. Lässt es los, strömt sie wieder hinaus.",
+        "school": "Die Lunge hat keine Muskeln zum Atmen. Zwerchfell und Rippen weiten den Brustkorb, dadurch sinkt der Druck innen unter den Druck außen, und Luft strömt ein. Das Ausatmen geht in Ruhe von allein: Die gedehnte Lunge zieht sich zurück.",
+        "advanced": "Nach dem Gesetz von Boyle bedeutet mehr Volumen weniger Druck; in Ruhe genügt ein Unterschied von etwa 0,1 kPa. Von den 500 ml eines Atemzugs füllt ein Teil nur die Atemwege und erreicht die Lungenbläschen nie. Das Bild zeigt die Bewegung größer, als sie in Ruhe ist."
+      },
+      "alveolus": {
+        "short": "Bläschen",
+        "name": "Der Sauerstoff wechselt die Seite",
+        "simple": "Die Lunge endet in winzigen Bläschen, um die Blut fließt. Sauerstoff geht vom Bläschen ins Blut, Kohlendioxid kommt heraus. Das Blut wird von dunkelrot zu hellrot.",
+        "school": "Erwachsene haben etwa 480 Millionen dieser Lungenbläschen, auch Alveolen genannt, jedes etwa 0,2 mm groß. Zusammen ist das eine riesige Fläche mit einer sehr dünnen Wand. So wechseln die Gase schnell die Seite. Die Blutzellen sind im Bild viel zu groß.",
+        "advanced": "Ficksches Gesetz: Der Fluss wächst mit Fläche und Druckunterschied und sinkt mit der Dicke der Wand. Nach etwa einem Drittel des Wegs ist das Blut fast voll mit Sauerstoff, das lässt Reserve für Sport. Dem Kohlendioxid genügt ein kleines Gefälle, weil es sich viel besser löst."
+      },
+      "haemoglobin": {
+        "short": "Eisen",
+        "name": "Eisen hält den Sauerstoff",
+        "simple": "In den roten Blutzellen steckt ein Eiweiß mit vier Eisenatomen. Jedes hält ein Sauerstoffmolekül fest. In der Lunge laden sie es auf, im Körper lassen sie es los.",
+        "school": "Wasser löst wenig Sauerstoff: Nur etwa 1,5 % reisen lose im Blut. Der Rest hängt am Eisen des Hämoglobins. Das Eisen rostet dabei nicht; die Bindung bleibt locker, darum geht sie wieder auf.",
+        "advanced": "Fe²⁺ bindet O₂ umkehrbar. Das erste Molekül macht es dem nächsten leichter (Kooperativität), daher die S-förmige Kurve: voll in der Lunge, und schon bei etwas kleinerem Druck wird viel abgegeben. Kohlenmonoxid bindet weit stärker an dieselbe Stelle, darum ist es tödlich."
+      },
+      "cell": {
+        "short": "Zelle",
+        "name": "Die Zelle verbrennt ihre Nahrung",
+        "simple": "Jetzt ist der Sauerstoff da. In den kleinen Kraftwerken der Zelle, den Mitochondrien, hilft er, Zucker ohne Flamme zu verbrennen. Das gibt dir Energie und hält dich warm. Übrig bleiben Kohlendioxid und Wasser.",
+        "school": "Zellatmung: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Die Energie geht in ATP und Wärme. Der eingeatmete Sauerstoff landet im Wasser, nicht im Kohlendioxid.",
+        "advanced": "O₂ nimmt am Ende die Elektronen auf: O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. Die Kette davor pumpt Protonen durch die innere Membran, und die ATP-Synthase nutzt ihren Rückweg. Der Sauerstoff im CO₂ stammt aus der Nahrung und aus Wasser. Ohne O₂ steht die Kette in Sekunden still."
+      },
+      "acid": {
+        "short": "Säure",
+        "name": "Kohlendioxid macht das Blut sauer",
+        "simple": "Das Kohlendioxid verbindet sich im Blut mit Wasser und wird zu einer Säure, wie im Sprudelwasser. So reist es zur Lunge. Dort läuft alles rückwärts.",
+        "school": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺. Etwa 70 % des Kohlendioxids reisen als Hydrogencarbonat. Hältst du die Luft an, wird es mehr H⁺, und dein Gehirn merkt das: Du musst atmen.",
+        "advanced": "Das Enzym Carboanhydrase in den roten Zellen macht den ersten Schritt schnell. Hämoglobin nimmt das meiste H⁺ auf, darum bleibt der pH-Wert des Bluts zwischen 7,35 und 7,45. Das Paar HCO₃⁻/CO₂ ist der wichtigste Puffer des Bluts, weil Lunge und Nieren beide Seiten regeln können. Die Moleküle sind flach und nur mit einfachen Stäben gezeichnet."
+      },
+      "voice": {
+        "short": "Stimme",
+        "name": "Du atmest aus und sprichst",
+        "simple": "Die verbrauchte Luft geht wieder hinaus. Unterwegs kann sie noch etwas: Sie lässt deine Stimmlippen schwingen. Das ist deine Stimme. Und das Kohlendioxid nehmen die Pflanzen auf.",
+        "school": "Die ausströmende Luft lässt die Stimmlippen im Hals auf- und zugehen, oft mehr als hundertmal pro Sekunde. So entstehen Druckwellen: Schall. In der ausgeatmeten Luft ist noch viel Sauerstoff, darum kann sie bei der Ersten Hilfe einem anderen Menschen helfen.",
+        "advanced": "Die Stimmlippen schwingen von selbst durch das Zusammenspiel von Luftdruck, Spannung und Strömung. Rachen und Mund verstärken bestimmte Bereiche, die Formanten, und machen daraus Vokale. Die Balken zeigen die Luft aus den Lungenbläschen, die am Ende eines Atemzugs kommt. Die Ringe stehen für Zonen mit höherem Druck."
+      }
+    },
+    "rest": {
+      "title": "Rechne nach: Wie viel Luft brauchst du?",
+      "hours": "Du ruhst",
+      "breaths": "Atemzüge",
+      "air": "Luft hinein und hinaus",
+      "oxygen": "Sauerstoff verbraucht",
+      "carbonDioxide": "Kohlendioxid erzeugt",
+      "note": "Für einen Erwachsenen in Ruhe: 15 Atemzüge pro Minute mit je einem halben Liter. Beim Sport ist es ein Vielfaches."
+    }
+  }
+}
