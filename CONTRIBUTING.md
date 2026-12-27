@@ -54,4 +54,4 @@ Move the "Unreleased" entries of `CHANGELOG.md` under a new version heading, rai
 
 Runtime libraries and their licences: Vue (MIT), VueUse (MIT), vue-router (MIT), Pinia (MIT), vue-i18n (MIT), Lucide icons (ISC), Three.js (MIT), Atkinson Hyperlegible Next (font, OFL-1.1).
 
-Element data and molecule shapes come from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and are stored in `src/elements/elements.json` and `src/molecules/molecules.json`.
+Element data and molecule shapes come from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and are stored in `src/elements/elements.json` and `src/molecules/molecules.json`. Planet data comes from [JPL](https://ssd.jpl.nasa.gov/planets/approx_pos.html) (orbits) and the [NASA fact sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), stored in `src/planets/planets.json`.
