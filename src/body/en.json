@@ -1,0 +1,104 @@
+{
+  "body": {
+    "explain": {
+      "simple": "Every organ has its own job, and none can do without the others. The blood connects them: it brings oxygen and sugar and takes away waste. When you run, your heart pumps about three times as much, and most of it goes to the muscles. The brain always gets the same.",
+      "school": "Organs consist of several tissues and work together in systems, such as the digestive system. The heart pumps the same amount through the lungs and through the body. Small arteries widen or narrow and so share out the blood: more for muscles and skin during sport, less for digestion and kidneys.",
+      "advanced": "Flow follows F = Δp/R. Local metabolites (CO₂, H⁺, K⁺, adenosine) widen the arterioles of working muscle, while the sympathetic nervous system narrows those of gut and kidneys. The brain keeps its flow constant by autoregulation. The figures are for a healthy young person; the shapes and positions of the organs are simplified."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "You sprint. Which organ still gets just as much blood as before?",
+        "a": "The brain",
+        "b": "The stomach",
+        "c": "The kidneys",
+        "why": "750 ml per minute, at rest and during sport. Digestion and kidneys have to wait."
+      },
+      "q2": {
+        "ask": "Which organ do all of the blood cells pass on every round?",
+        "a": "The lungs",
+        "b": "The liver",
+        "c": "The skin",
+        "why": "The right half of the heart pumps all of the blood through the lungs, the left half shares it out in the body."
+      },
+      "q3": {
+        "ask": "Why does the skin get more blood during sport?",
+        "a": "It gives off heat",
+        "b": "It produces more hair",
+        "c": "It needs more oxygen to breathe",
+        "why": "Muscles produce a lot of heat. Warm blood close to the surface and sweat cool the body."
+      }
+    },
+    "choose": "What is the person doing?",
+    "activity": { "rest": "Resting", "mild": "Light exercise", "hard": "Full effort" },
+    "scene": "See-through human body with its organs; balls of blood run from the heart to the organs",
+    "organs": "Organs",
+    "balls": "Each ball stands for {ml} ml of blood per minute. Drawn is only the way from the heart to the organs, not the way back.",
+    "flow": {
+      "title": "Blood per minute",
+      "total": "Total",
+      "muscle": "Muscles",
+      "heart": "Heart muscle",
+      "brain": "Brain",
+      "skin": "Skin",
+      "kidneys": "Kidneys",
+      "digestion": "Digestion",
+      "other": "Others (such as liver, spleen)"
+    }
+  },
+  "organ": {
+    "brain": {
+      "name": "Brain",
+      "simple": "It thinks, feels, remembers and steers everything, even breathing while you sleep. It needs blood all the time: after a few seconds without it you faint.",
+      "school": "About 86 billion nerve cells. The cerebrum thinks, the cerebellum coordinates movements, the brain stem controls breathing and heartbeat. It makes up 2 % of the body but uses about 20 % of the energy at rest.",
+      "advanced": "Most of its energy goes into the Na⁺/K⁺ pumps that restore the ion gradients after each signal. Active regions get more blood within seconds (neurovascular coupling); functional MRI measures exactly this. The blood–brain barrier lets only selected substances through."
+    },
+    "lungs": {
+      "name": "Lungs",
+      "simple": "Here oxygen from the air gets into the blood, and carbon dioxide gets out. Spread out flat, the inside of the lungs would cover a large flat.",
+      "school": "The windpipe branches again and again and ends in some hundred million air sacs (alveoli). Their walls are so thin that gases simply diffuse through. The left lung is smaller because the heart needs room.",
+      "advanced": "By Fick's law gas exchange grows with area and partial pressure difference and falls with thickness (below 1 µm here). Surfactant lowers the surface tension, or the small alveoli would collapse. In badly aired regions the vessels narrow (Euler–Liljestrand)."
+    },
+    "heart": {
+      "name": "Heart",
+      "simple": "A muscle the size of your fist that never takes a break. It beats about 100,000 times a day. It lies almost in the middle, with its tip to the left.",
+      "school": "Two pumps in one: the right half sends blood to the lungs, the left half to the body. Valves make sure it flows only one way. The heart supplies itself through its own coronary arteries.",
+      "advanced": "The sinoatrial node sets the beat, delayed at the AV node. Cardiac output = rate × stroke volume; more filling makes it beat harder (Frank–Starling). The heart takes most of the oxygen out of its blood even at rest, so more demand can only be met by more flow."
+    },
+    "liver": {
+      "name": "Liver",
+      "simple": "The body's chemical factory. It stores sugar, breaks down poisons such as alcohol and makes bile for digesting fat. It can partly grow back.",
+      "school": "Blood from the intestine first flows through the liver. It stores glucose as glycogen, turns ammonia into urea and builds proteins of the blood. In the table it counts under Others.",
+      "advanced": "Two inflows: the hepatic artery and, with about three quarters of the blood, the portal vein. The table counts blood from the gut only once, under digestion. Cytochrome P450 enzymes oxidise drugs, which is why some medicines influence each other."
+    },
+    "stomach": {
+      "name": "Stomach",
+      "simple": "It kneads the food and mixes it with acid. The acid kills germs and helps to break down protein. Mucus protects the stomach from itself.",
+      "school": "Gastric juice contains hydrochloric acid at a pH of about 1. The enzyme pepsin starts to split proteins and works only in such acid. Hardly anything enters the blood here yet; that happens in the intestine.",
+      "advanced": "Parietal cells pump H⁺ out with an H⁺/K⁺-ATPase, against a gradient of about a million to one; proton pump inhibitors block it. Pepsinogen activates itself at low pH. The bacterium Helicobacter pylori survives by making ammonia from urea."
+    },
+    "intestine": {
+      "name": "Intestine",
+      "simple": "The small intestine, several metres long, takes the nutrients out of the food. The large intestine takes back the water. Trillions of helpful bacteria live there.",
+      "school": "Folds, villi and microvilli make the surface of the small intestine huge. Enzymes split starch, protein and fat into small parts that pass into blood and lymph.",
+      "advanced": "Glucose enters the cells together with Na⁺ (SGLT1) and leaves them through GLUT2. Fats travel as chylomicrons through the lymph. Bacteria in the colon ferment fibre to short-chain fatty acids, which feed the cells of its wall."
+    },
+    "kidneys": {
+      "name": "Kidneys",
+      "simple": "They clean the blood. What is too much or harmful leaves with the urine. All your blood passes them many times a day.",
+      "school": "Around a million tiny filters per kidney press out some 180 litres a day. Almost all of it is taken back; only one to two litres become urine. The kidneys also control water, salts and blood pressure.",
+      "advanced": "The loop of Henle builds up a salt gradient by countercurrent multiplication; the hormone ADH decides how much water follows it. The kidneys receive far more blood than they need for themselves, so they can give some up during exercise."
+    },
+    "muscle": {
+      "name": "Muscles",
+      "simple": "They pull, but they cannot push. That is why there are always two that work against each other, like biceps and triceps. During sport they need over ten times as much blood.",
+      "school": "Muscle fibres contain threads of actin and myosin that slide into each other. This uses ATP. If oxygen runs short, lactate is formed. Only some of the energy becomes movement, most of it becomes heat.",
+      "advanced": "Ca²⁺ from the sarcoplasmic reticulum frees the binding sites on actin; each myosin head uses one ATP per stroke. Creatine phosphate lasts for seconds, glycolysis for minutes, oxidation for hours. The efficiency is about 20 to 25 %."
+    },
+    "skin": {
+      "name": "Skin",
+      "simple": "Your largest organ. It keeps germs out and water in, feels touch and warmth and cools you with sweat.",
+      "school": "Three layers: epidermis, dermis and subcutis. The epidermis renews itself in about a month. With sunlight the skin makes vitamin D, but too much UV damages the DNA of its cells.",
+      "advanced": "Blood flow in the skin serves heat balance rather than its own needs: vessels in the dermis carry heat to the surface, and evaporating sweat takes away about 2.4 kJ per gram. In the cold, short cuts between arterioles and venules (anastomoses) close."
+    }
+  }
+}

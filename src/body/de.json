@@ -1,0 +1,104 @@
+{
+  "body": {
+    "explain": {
+      "simple": "Jedes Organ hat seine eigene Aufgabe, und keins kommt ohne die anderen aus. Das Blut verbindet sie: Es bringt Sauerstoff und Zucker und nimmt Abfall mit. Wenn du rennst, pumpt dein Herz etwa dreimal so viel, und das meiste geht in die Muskeln. Das Gehirn bekommt immer gleich viel.",
+      "school": "Organe bestehen aus mehreren Geweben und arbeiten in Systemen zusammen, etwa im Verdauungssystem. Das Herz pumpt gleich viel durch die Lunge wie durch den Körper. Kleine Arterien werden weiter oder enger und verteilen so das Blut: beim Sport mehr für Muskeln und Haut, weniger für Verdauung und Nieren.",
+      "advanced": "Für die Durchblutung gilt F = Δp/R. Lokale Stoffwechselprodukte (CO₂, H⁺, K⁺, Adenosin) weiten die Arteriolen im arbeitenden Muskel, während der Sympathikus die von Darm und Nieren verengt. Das Gehirn hält seine Durchblutung durch Autoregulation konstant. Die Zahlen gelten für einen gesunden jungen Menschen; Form und Lage der Organe sind vereinfacht."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Du sprintest. Welches Organ bekommt trotzdem genauso viel Blut wie vorher?",
+        "a": "Das Gehirn",
+        "b": "Der Magen",
+        "c": "Die Nieren",
+        "why": "750 ml pro Minute, in Ruhe und beim Sport. Verdauung und Nieren müssen warten."
+      },
+      "q2": {
+        "ask": "Durch welches Organ kommen alle Blutzellen bei jeder Runde?",
+        "a": "Die Lunge",
+        "b": "Die Leber",
+        "c": "Die Haut",
+        "why": "Die rechte Herzhälfte pumpt das gesamte Blut durch die Lunge, die linke verteilt es im Körper."
+      },
+      "q3": {
+        "ask": "Warum wird die Haut beim Sport stärker durchblutet?",
+        "a": "Sie gibt Wärme ab",
+        "b": "Sie bildet mehr Haare",
+        "c": "Sie braucht mehr Sauerstoff zum Atmen",
+        "why": "Muskeln erzeugen viel Wärme. Warmes Blut dicht unter der Oberfläche und Schweiß kühlen den Körper."
+      }
+    },
+    "choose": "Was macht der Mensch gerade?",
+    "activity": { "rest": "Ruhen", "mild": "Leichter Sport", "hard": "Volle Leistung" },
+    "scene": "Durchsichtiger menschlicher Körper mit seinen Organen; Blutkugeln laufen vom Herzen zu den Organen",
+    "organs": "Organe",
+    "balls": "Jede Kugel steht für {ml} ml Blut pro Minute. Gezeichnet ist nur der Weg vom Herzen zu den Organen, nicht der Rückweg.",
+    "flow": {
+      "title": "Blut pro Minute",
+      "total": "Zusammen",
+      "muscle": "Muskeln",
+      "heart": "Herzmuskel",
+      "brain": "Gehirn",
+      "skin": "Haut",
+      "kidneys": "Nieren",
+      "digestion": "Verdauung",
+      "other": "Andere (etwa Leber, Milz)"
+    }
+  },
+  "organ": {
+    "brain": {
+      "name": "Gehirn",
+      "simple": "Es denkt, fühlt, erinnert sich und steuert alles, sogar das Atmen im Schlaf. Es braucht ständig Blut: Nach wenigen Sekunden ohne wird man ohnmächtig.",
+      "school": "Etwa 86 Milliarden Nervenzellen. Das Großhirn denkt, das Kleinhirn stimmt Bewegungen ab, der Hirnstamm steuert Atmung und Herzschlag. Es macht 2 % des Körpers aus, braucht aber in Ruhe etwa 20 % der Energie.",
+      "advanced": "Die meiste Energie fließt in die Na⁺/K⁺-Pumpen, die nach jedem Signal die Ionengradienten wiederherstellen. Aktive Regionen werden binnen Sekunden stärker durchblutet (neurovaskuläre Kopplung); genau das misst die funktionelle MRT. Die Blut-Hirn-Schranke lässt nur ausgewählte Stoffe durch."
+    },
+    "lungs": {
+      "name": "Lunge",
+      "simple": "Hier kommt Sauerstoff aus der Luft ins Blut und Kohlendioxid hinaus. Flach ausgebreitet würde das Innere der Lunge eine große Wohnung bedecken.",
+      "school": "Die Luftröhre verzweigt sich immer weiter und endet in einigen hundert Millionen Lungenbläschen (Alveolen). Ihre Wände sind so dünn, dass Gase einfach hindurch diffundieren. Der linke Lungenflügel ist kleiner, weil das Herz Platz braucht.",
+      "advanced": "Nach dem Fickschen Gesetz wächst der Gasaustausch mit Fläche und Partialdruckdifferenz und sinkt mit der Dicke (hier unter 1 µm). Surfactant senkt die Oberflächenspannung, sonst fielen kleine Alveolen zusammen. In schlecht belüfteten Bereichen verengen sich die Gefäße (Euler-Liljestrand)."
+    },
+    "heart": {
+      "name": "Herz",
+      "simple": "Ein Muskel so groß wie deine Faust, der nie Pause macht. Er schlägt etwa 100.000-mal am Tag. Das Herz liegt fast in der Mitte, mit der Spitze nach links.",
+      "school": "Zwei Pumpen in einer: Die rechte Hälfte schickt Blut in die Lunge, die linke in den Körper. Klappen sorgen dafür, dass es nur in eine Richtung fließt. Sich selbst versorgt das Herz über eigene Herzkranzgefäße.",
+      "advanced": "Der Sinusknoten gibt den Takt vor, der AV-Knoten verzögert ihn. Herzzeitvolumen = Frequenz × Schlagvolumen; stärkere Füllung führt zu kräftigerem Schlag (Frank-Starling). Das Herz entzieht seinem Blut schon in Ruhe den meisten Sauerstoff, mehr Bedarf lässt sich also nur durch mehr Durchblutung decken."
+    },
+    "liver": {
+      "name": "Leber",
+      "simple": "Die Chemiefabrik des Körpers. Sie speichert Zucker, baut Gifte wie Alkohol ab und macht Galle, mit der Fett verdaut wird. Sie kann teilweise nachwachsen.",
+      "school": "Blut aus dem Darm fließt zuerst durch die Leber. Sie speichert Glucose als Glykogen, macht aus Ammoniak Harnstoff und baut Eiweiße des Blutes auf. In der Tabelle zählt sie zu Andere.",
+      "advanced": "Zwei Zuflüsse: die Leberarterie und, mit etwa drei Vierteln des Blutes, die Pfortader. Die Tabelle zählt das Blut aus dem Darm nur einmal, bei der Verdauung. Cytochrom-P450-Enzyme oxidieren Medikamente, daher beeinflussen sich manche Arzneien gegenseitig."
+    },
+    "stomach": {
+      "name": "Magen",
+      "simple": "Er knetet das Essen durch und mischt es mit Säure. Die Säure tötet Keime und hilft, Eiweiß zu zerlegen. Schleim schützt den Magen vor sich selbst.",
+      "school": "Magensaft enthält Salzsäure mit einem pH-Wert von etwa 1. Das Enzym Pepsin beginnt Eiweiße zu spalten und arbeitet nur in so saurer Umgebung. Ins Blut gelangt hier noch kaum etwas, das passiert im Darm.",
+      "advanced": "Belegzellen pumpen H⁺ mit einer H⁺/K⁺-ATPase hinaus, gegen ein Gefälle von etwa einer Million zu eins; Protonenpumpenhemmer blockieren sie. Pepsinogen aktiviert sich bei niedrigem pH selbst. Das Bakterium Helicobacter pylori überlebt, indem es aus Harnstoff Ammoniak macht."
+    },
+    "intestine": {
+      "name": "Darm",
+      "simple": "Der Dünndarm, mehrere Meter lang, holt die Nährstoffe aus dem Essen. Der Dickdarm holt das Wasser zurück. Dort leben Billionen nützlicher Bakterien.",
+      "school": "Falten, Zotten und Mikrovilli machen die Oberfläche des Dünndarms riesig. Enzyme spalten Stärke, Eiweiß und Fett in kleine Teile, die in Blut und Lymphe übergehen.",
+      "advanced": "Glucose gelangt zusammen mit Na⁺ in die Zellen (SGLT1) und verlässt sie über GLUT2. Fette reisen als Chylomikronen durch die Lymphe. Bakterien im Dickdarm vergären Ballaststoffe zu kurzkettigen Fettsäuren, die die Zellen seiner Wand ernähren."
+    },
+    "kidneys": {
+      "name": "Nieren",
+      "simple": "Sie reinigen das Blut. Was zu viel oder schädlich ist, geht mit dem Urin hinaus. Dein ganzes Blut kommt viele Male am Tag bei ihnen vorbei.",
+      "school": "Rund eine Million winziger Filter pro Niere pressen etwa 180 Liter am Tag ab. Fast alles wird zurückgeholt; nur ein bis zwei Liter werden Urin. Die Nieren regeln auch Wasser, Salze und Blutdruck.",
+      "advanced": "Die Henle-Schleife baut durch Gegenstrommultiplikation ein Salzgefälle auf; das Hormon ADH bestimmt, wie viel Wasser ihm folgt. Die Nieren bekommen weit mehr Blut, als sie selbst brauchen, und können darum beim Sport etwas abgeben."
+    },
+    "muscle": {
+      "name": "Muskeln",
+      "simple": "Sie können ziehen, aber nicht schieben. Darum arbeiten immer zwei gegeneinander, wie Bizeps und Trizeps. Beim Sport brauchen sie über zehnmal so viel Blut.",
+      "school": "Muskelfasern enthalten Fäden aus Aktin und Myosin, die ineinandergleiten. Das verbraucht ATP. Wird der Sauerstoff knapp, entsteht Laktat. Nur ein Teil der Energie wird Bewegung, das meiste wird Wärme.",
+      "advanced": "Ca²⁺ aus dem sarkoplasmatischen Retikulum gibt die Bindungsstellen am Aktin frei; jeder Myosinkopf braucht ein ATP pro Schlag. Kreatinphosphat reicht für Sekunden, Glykolyse für Minuten, Oxidation für Stunden. Der Wirkungsgrad liegt bei etwa 20 bis 25 %."
+    },
+    "skin": {
+      "name": "Haut",
+      "simple": "Dein größtes Organ. Sie hält Keime draußen und Wasser drinnen, spürt Berührung und Wärme und kühlt dich mit Schweiß.",
+      "school": "Drei Schichten: Oberhaut, Lederhaut und Unterhaut. Die Oberhaut erneuert sich in etwa einem Monat. Mit Sonnenlicht bildet die Haut Vitamin D, zu viel UV schädigt aber die DNA ihrer Zellen.",
+      "advanced": "Die Durchblutung der Haut dient mehr dem Wärmehaushalt als dem eigenen Bedarf: Gefäße der Lederhaut tragen Wärme an die Oberfläche, und verdunstender Schweiß nimmt etwa 2,4 kJ pro Gramm mit. Bei Kälte schließen sich Kurzschlüsse zwischen Arteriolen und Venolen (Anastomosen)."
+    }
+  }
+}
