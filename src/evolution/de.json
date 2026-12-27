@@ -1,0 +1,42 @@
+{
+  "evolution": {
+    "explain": {
+      "simple": "Vögel finden Käfer, die auffallen. Käfer, die zum Boden passen, bleiben am Leben und bekommen Kinder, die ihnen ähneln. Nach vielen Generationen passen fast alle Käfer zum Boden. Kein Käfer hat das gewollt, und keiner hat seine eigene Farbe geändert.",
+      "school": "Evolution braucht drei Dinge: Unterschiede zwischen den Lebewesen, Vererbung und Auslese. Mutationen bringen zufällig Unterschiede hinein. Die Auslese ist kein Zufall: Wer besser zur Umwelt passt, hat mehr Nachkommen. Stell die Mutation auf null und ändere den Boden: Die Käfer können sich nicht mehr anpassen.",
+      "advanced": "Das Modell ist eine Trunkierungsselektion auf ein quantitatives Merkmal: Die Hälfte der Population überlebt, die Fortpflanzung ist asexuell, die Populationsgröße konstant. Sehen die Vögel nichts, bleibt nur Gendrift, sichtbar als Zufallsbewegung des Mittelwerts. Das Gleichgewicht aus Mutation und Selektion lässt eine dauerhafte Streuung um das Optimum. Rekombination, Dominanz und Häufigkeitsabhängigkeit fehlen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum werden die Käfer auf dunklem Boden dunkler?",
+        "a": "Dunkle werden seltener gefressen und haben mehr Kinder",
+        "b": "Sie strengen sich an, dunkler zu werden",
+        "c": "Der Boden färbt auf sie ab",
+        "why": "Einzelne Käfer ändern sich nie. Es ändert sich, wie häufig jede Farbe ist."
+      },
+      "q2": {
+        "ask": "Was passiert ohne Mutation, wenn sich der Boden ändert?",
+        "a": "Sie können nur Farben nutzen, die es noch gibt",
+        "b": "Sie passen sich doppelt so schnell an",
+        "c": "Neue Farben entstehen von selbst",
+        "why": "Auslese kann nur unter Vorhandenem wählen. Neue Varianten kommen aus Mutationen."
+      },
+      "q3": {
+        "ask": "Was ist an der Evolution Zufall?",
+        "a": "Welche Mutationen auftreten",
+        "b": "Welche Farbe zum Boden passt",
+        "c": "Gar nichts",
+        "why": "Mutationen sind zufällig, die Auslese durch die Umwelt nicht. Zusammen ergibt das eine Richtung."
+      }
+    },
+    "scene": "Käfer auf dem Boden. Mittlere Helligkeit der Käfer {mean} %, des Bodens {ground} %.",
+    "ground": "Helligkeit des Bodens",
+    "hunting": "Wie gut die Vögel sehen",
+    "mutation": "Wie stark Kinder abweichen (Mutation)",
+    "run": "Zeit laufen lassen",
+    "pause": "Anhalten",
+    "step": "Eine Generation",
+    "restart": "Neue Käfer",
+    "status": "Generation {generation}, mittlere Helligkeit {mean} %",
+    "chart": "Mittlere Helligkeit der Käfer über die letzten Generationen, gestrichelt: der Boden"
+  }
+}

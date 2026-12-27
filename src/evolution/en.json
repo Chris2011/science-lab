@@ -1,0 +1,42 @@
+{
+  "evolution": {
+    "explain": {
+      "simple": "Birds find beetles that stand out. Beetles that match the ground stay alive and have children that look like them. After many generations almost all beetles match the ground. No beetle wanted that and none changed its own colour.",
+      "school": "Evolution needs three things: differences between individuals, inheritance and selection. Mutations bring differences by chance. Selection is not chance: who fits the environment better has more offspring. Set the mutation to zero and change the ground: the beetles can no longer adapt.",
+      "advanced": "The model is truncation selection on one quantitative trait: half of the population survives, reproduction is asexual, population size is constant. With hunting at zero only genetic drift remains, visible as a random walk of the mean. The balance of mutation and selection leaves a lasting spread around the optimum. Recombination, dominance and frequency dependence are left out."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why do the beetles become darker on dark ground?",
+        "a": "Dark ones are eaten less often and have more children",
+        "b": "They try hard to become darker",
+        "c": "The ground rubs off on them",
+        "why": "Single beetles never change. What changes is how common each colour is."
+      },
+      "q2": {
+        "ask": "What happens without mutation when the ground changes?",
+        "a": "They can only use the colours that are still there",
+        "b": "They adapt twice as fast",
+        "c": "New colours appear by themselves",
+        "why": "Selection can only choose from what exists. New variants come from mutation."
+      },
+      "q3": {
+        "ask": "What is left to chance in evolution?",
+        "a": "Which mutations appear",
+        "b": "Which colour suits the ground",
+        "c": "Nothing at all",
+        "why": "Mutations are random, selection by the environment is not. Together they give direction."
+      }
+    },
+    "scene": "Beetles on the ground. Mean brightness of the beetles {mean} %, of the ground {ground} %.",
+    "ground": "Brightness of the ground",
+    "hunting": "How well the birds see",
+    "mutation": "How much children differ (mutation)",
+    "run": "Let time run",
+    "pause": "Stop",
+    "step": "One generation",
+    "restart": "New beetles",
+    "status": "Generation {generation}, mean brightness {mean} %",
+    "chart": "Mean brightness of the beetles over the last generations; dashed: the ground"
+  }
+}
