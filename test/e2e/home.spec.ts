@@ -14,9 +14,10 @@ test('zooms from the glass of water to a hydrogen atom and on to the periodic ta
 
 test('builds water atom by atom', async ({ page }) => {
   await page.goto('/chemistry/build');
-  await page.getByRole('button', { name: /^Oxygen/ }).click();
-  await page.getByRole('button', { name: /^Hydrogen/ }).click();
-  await page.getByRole('button', { name: /^Hydrogen/ }).click();
+  const atoms = page.getByRole('group', { name: 'Add an atom' });
+  await atoms.getByRole('button', { name: 'Oxygen' }).click();
+  await atoms.getByRole('button', { name: 'Hydrogen' }).click();
+  await atoms.getByRole('button', { name: 'Hydrogen' }).click();
   await expect(page.getByRole('heading', { name: 'Water' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Found: 1 of 23' })).toBeVisible();
 });
