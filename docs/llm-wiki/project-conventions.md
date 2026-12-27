@@ -16,7 +16,7 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/app/router.ts` | The routes; each page lives in its feature folder and loads on demand |
 | `src/home/` | The start page |
 | `src/settings/` | App settings (level, language, theme) |
-| `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz` |
+| `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz`, and the solved questions (`progress.ts`, browser storage only) |
 | `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/`, `src/acids/` | Chemistry |
 | `src/cell/`, `src/leaf/`, `src/blood/`, `src/body/`, `src/dna/`, `src/evolution/` | Biology |
 | `src/motion/`, `src/planets/`, `src/waves/`, `src/light/`, `src/energy/`, `src/circuit/` | Physics |

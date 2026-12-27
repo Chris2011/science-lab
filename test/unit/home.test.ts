@@ -57,6 +57,31 @@ describe('app', () => {
     expect(app.text()).toContain('Correct.');
   });
 
+  it('remembers solved questions and shows them on the start page', async () => {
+    const first = await open('/chemistry/inside');
+    const answer = (app: typeof first.app, text: string) => app.findAll('button').find((button) => button.text() === text)!;
+    expect(first.app.text()).toContain('Question 1 of 3');
+    await answer(first.app, 'A drop').trigger('click');
+    expect(localStorage.getItem('quiz') ?? '{}').toBe('{}');
+    await answer(first.app, 'A water molecule').trigger('click');
+    await flushPromises();
+    first.app.unmount();
+
+    // a new visit: only the browser storage is left
+    const start = await open('/');
+    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 3 solved');
+    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 18 solved');
+    expect(start.app.get('#physics').text()).not.toContain('Quiz:');
+    start.app.unmount();
+    expect((await open('/chemistry/inside')).app.text()).toContain('Question 2 of 3');
+  });
+
+  it.each(['null', '[]', '{"motion":"all"}', '{"motion":[7,-1,"1"]}', 'broken'])('survives odd stored progress: %s', async (stored) => {
+    localStorage.setItem('quiz', stored);
+    const { app } = await open('/');
+    expect(app.get('#physics').text()).not.toContain('Quiz:');
+  });
+
   it('says so when an element or substance does not exist', async () => {
     expect((await open('/chemistry/elements/Xx')).app.text()).toContain('Page not found');
     expect((await open('/chemistry/inside/kryptonite')).app.text()).toContain('Page not found');

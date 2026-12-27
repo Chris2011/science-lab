@@ -22,6 +22,14 @@ test('builds water atom by atom', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Found: 1 of 23' })).toBeVisible();
 });
 
+test('keeps a solved quiz question after a reload', async ({ page }) => {
+  await page.goto('/chemistry/inside');
+  await page.getByRole('button', { name: 'A water molecule' }).click();
+  await expect(page.getByText('Solved', { exact: true })).toBeVisible();
+  await page.goto('/');
+  await expect(page.getByText('Quiz: 1 of 3 solved')).toBeVisible();
+});
+
 test('switches the theme', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Dark theme' }).click();

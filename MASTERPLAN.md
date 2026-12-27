@@ -38,7 +38,7 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Physics: planets and gravity
 - [x] Physics: light and lenses
 - [x] Physics: energy
-- [ ] Shared: remember quiz progress
+- [x] Shared: remember quiz progress
 
 ### Phase 3 – connections
 
@@ -48,6 +48,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Quiz progress, kept in the browser and shown on the start page. Phase 2 is done.
 - 2026-12-27: Energy: a ball on a track with friction, and what the energy in food could do.
 - 2026-12-27: Organs of the body with the blood flow at rest and during exercise.
 - 2026-12-27: Acids and bases: pH scale and a titration computed from the charge balance.
