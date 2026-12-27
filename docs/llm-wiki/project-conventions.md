@@ -18,7 +18,7 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/settings/` | App settings (level, language, theme) |
 | `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz` |
 | `src/elements/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/` | Chemistry |
-| `src/cell/`, `src/dna/`, `src/evolution/` | Biology |
+| `src/cell/`, `src/leaf/`, `src/dna/`, `src/evolution/` | Biology |
 | `src/motion/`, `src/waves/`, `src/circuit/` | Physics |
 | `src/shared/` | Generic code only: `errors.ts` and the folders below |
 | `src/shared/ui/` | The `Sl*` UI library, imported from `@/shared/ui` |

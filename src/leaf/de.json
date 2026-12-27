@@ -1,0 +1,88 @@
+{
+  "leaf": {
+    "explain": {
+      "simple": "Ein Blatt ist eine Küche, die mit Sonnenlicht läuft. Es nimmt Wasser aus den Wurzeln und Kohlendioxid aus der Luft und kocht daraus Zucker. Übrig bleibt Sauerstoff, und den atmest du. Aus dem Zucker baut sich die Pflanze selbst: Holz, Blüten und Früchte.",
+      "school": "Photosynthese: 6 CO₂ + 6 H₂O + Licht → C₆H₁₂O₆ + 6 O₂. Sie hat zwei Teile. In den Membranen des Chloroplasten spaltet Licht Wasser und lädt kleine Energieträger auf. Rund um die Membranen baut die Pflanze mit dieser Energie Zucker aus Kohlendioxid. Der zweite Teil braucht selbst kein Licht, kommt ohne frische Energie aber bald zum Stehen.",
+      "advanced": "Der lineare Elektronenfluss läuft vom Wasser über Photosystem II, Plastochinon, Cytochrom b₆f, Plastocyanin und Photosystem I zu NADP⁺. Das Protonengefälle treibt die ATP-Synthase an. Je CO₂ verbraucht der Calvin-Zyklus 3 ATP und 2 NADPH. Das Enzym RuBisCO bindet auch Sauerstoff, was C₃-Pflanzen etwa ein Viertel ihres Gewinns kostet (Photorespiration); C₄- und CAM-Pflanzen reichern CO₂ vorher an. Die Modelle sind nicht maßstäblich."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ein Baum legt 100 kg trockenes Holz zu. Woher kommt der größte Teil dieser Masse?",
+        "a": "Aus dem Kohlendioxid der Luft",
+        "b": "Aus dem Boden",
+        "c": "Aus dem Sonnenlicht",
+        "why": "Holz ist vor allem Kohlenstoff und Sauerstoff, und beide stammen aus CO₂. Der Boden liefert nur ein paar Kilogramm Mineralstoffe."
+      },
+      "q2": {
+        "ask": "Woher kommt der Sauerstoff, den Pflanzen abgeben?",
+        "a": "Aus gespaltenem Wasser",
+        "b": "Aus Kohlendioxid",
+        "c": "Aus dem Boden",
+        "why": "Photosystem II holt sich Elektronen aus Wasser. Der Sauerstoff des Wassers bleibt übrig und verlässt das Blatt."
+      },
+      "q3": {
+        "ask": "Warum schließen die meisten Blätter nachts ihre Poren?",
+        "a": "Ohne Licht brauchen sie kein Kohlendioxid, und sie sparen Wasser",
+        "b": "Damit kein Licht hinauskommt",
+        "c": "Damit keine Insekten hineinkommen",
+        "why": "Offene Poren verlieren immer Wasserdampf. Das lohnt sich nur, solange das Blatt das Kohlendioxid nutzen kann."
+      }
+    },
+    "scene": "Zoom in ein Blatt, Stufe: {stage}",
+    "sunlight": "Sonnenlicht",
+    "toCell": "Alle Teile der Zelle",
+    "toMagnesium": "Magnesium im Periodensystem",
+    "part": {
+      "epidermis": "Obere Haut",
+      "palisade": "Palisadenzellen",
+      "spongy": "Schwammgewebe",
+      "vein": "Blattader",
+      "stoma": "Pore",
+      "stack": "Scheibenstapel",
+      "stroma": "Stroma",
+      "photosystem2": "Photosystem II",
+      "cytochrome": "Protonenpumpe",
+      "photosystem1": "Photosystem I",
+      "synthase": "ATP-Synthase",
+      "magnesium": "Mg"
+    },
+    "stage": {
+      "leaf": {
+        "name": "Das Blatt",
+        "simple": "Flach und breit, damit viel Licht darauf fällt. Die Linien sind Leitungen: Sie bringen Wasser und holen den Zucker ab.",
+        "school": "Ein Blatt ist meist weniger als einen Millimeter dick, so erreichen Licht und Luft jede Zelle. Die Adern halten es außerdem gespannt wie die Streben eines Regenschirms.",
+        "advanced": "Eine große Fläche fängt Licht, verliert aber auch Wasser. Die Blattform ist ein Kompromiss: kleine, dicke Blätter mit Wachsschicht an trockenen Orten, große, dünne im Schatten."
+      },
+      "tissue": {
+        "name": "Querschnitt",
+        "simple": "Oben eine klare Haut, darunter hohe grüne Zellen dicht an dicht. Unten ist eine Pore, die Luft hereinlässt. Schalte die Sonne aus und sieh zu, wie sie sich schließt.",
+        "school": "Die Palisadenzellen fangen das meiste Licht. Im Schwammgewebe zieht Luft zwischen den Zellen hindurch. Kohlendioxid (rot) kommt durch die Pore herein, Sauerstoff (weiß) geht hinaus. In der Ader bringen blaue Rohre Wasser, orange holen den Zucker ab.",
+        "advanced": "Schließzellen nehmen K⁺ auf, Wasser folgt, und ihre ungleich dicken Wände biegen sie auseinander. Bei Trockenheit schließt das Hormon Abscisinsäure die Stomata. Das Xylem liegt zur Blattoberseite hin, das Phloem zur Unterseite."
+      },
+      "cell": {
+        "name": "Eine Blattzelle",
+        "simple": "Die grünen Bohnen darin sind die Chloroplasten. Dort entsteht der Zucker. Eine Zelle im Blatt hat Dutzende davon.",
+        "school": "Eine Palisadenzelle hat etwa 30 bis 70 Chloroplasten, mehr als dieses vereinfachte Modell zeigt. Sie können wandern: Bei schwachem Licht verteilen sie sich, bei grellem stellen sie sich hintereinander.",
+        "advanced": "Die Chloroplasten bewegen sich entlang von Aktinfilamenten, gesteuert von Blaulichtrezeptoren, den Phototropinen. Die große Vakuole drückt sie an die Wand, wo der Weg für CO₂ kurz ist."
+      },
+      "chloroplast": {
+        "name": "Ein Chloroplast",
+        "simple": "Innen liegen grüne Scheiben, gestapelt wie Münzen. Sie fangen das Licht. In der Flüssigkeit ringsum entsteht der Zucker.",
+        "school": "Die Scheiben heißen Thylakoide, ihre Stapel Grana. Die Flüssigkeit ist das Stroma. Das weiße Korn ist Stärke, Zucker als Vorrat für die Nacht, und der kleine Ring ist die eigene DNA des Chloroplasten.",
+        "advanced": "Alle Thylakoide bilden ein zusammenhängendes Membransystem mit einem einzigen Innenraum. Photosystem II sitzt vor allem in den Stapeln, Photosystem I und ATP-Synthase in den ungestapelten Teilen. Der Chloroplast stammt von einem Cyanobakterium ab und trägt noch etwa 100 eigene Gene."
+      },
+      "membrane": {
+        "name": "Die Membran",
+        "simple": "Das ist die Haut einer grünen Scheibe. Licht trifft die grünen Maschinen und schiebt winzige Elektronen weiter. Das pumpt rote Kugeln nach unten. Strömen sie zurück, drehen sie eine Turbine, die Energiepäckchen auflädt.",
+        "school": "Photosystem II spaltet Wasser und gibt Elektronen weiter. Unterwegs bringt die Pumpe Protonen (rot) nach innen. Sie fließen durch die ATP-Synthase zurück, die sich dreht und ATP herstellt. Photosystem I gibt den Elektronen einen zweiten Schub.",
+        "advanced": "Das Gefälle besteht fast nur aus dem pH-Unterschied (etwa pH 8 zu unter 6). In Chloroplasten braucht eine Umdrehung des c-Rings 14 Protonen und liefert 3 ATP. Nicht gezeichnet: Plastochinon, Plastocyanin, Ferredoxin und dass auch die Wasserspaltung Protonen freisetzt."
+      },
+      "chlorophyll": {
+        "name": "Chlorophyll",
+        "simple": "Dieses Molekül macht Blätter grün. Es schluckt rotes und blaues Licht und lässt das grüne übrig. In der Mitte sitzt ein Magnesiumatom.",
+        "school": "Der flache Ring fängt das Licht: Ein Elektron springt auf eine höhere Stufe. Der lange Schwanz hält das Molekül fest. Im Herbst baut die Pflanze Chlorophyll ab, und gelbe Farbstoffe, die immer schon da waren, kommen zum Vorschein.",
+        "advanced": "Chlorophyll a absorbiert bei etwa 430 und 662 nm (in Ether). Das konjugierte π-System ist ein Chlorin. Hier vereinfacht: Wasserstoff, Seitengruppen und der fünfte Ring fehlen, der Phytolschwanz ist gekürzt. Das Häm in deinem Blut hat einen sehr ähnlichen Ring, mit Eisen statt Magnesium."
+      }
+    }
+  }
+}

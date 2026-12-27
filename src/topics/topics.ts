@@ -8,6 +8,7 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'bonding', subject: 'chemistry', path: '/chemistry/build' },
   { id: 'reactions', subject: 'chemistry', path: '/chemistry/reactions' },
   { id: 'cell', subject: 'biology', path: '/biology/cell' },
+  { id: 'leaf', subject: 'biology', path: '/biology/leaf' },
   { id: 'dna', subject: 'biology', path: '/biology/dna' },
   { id: 'evolution', subject: 'biology', path: '/biology/evolution' },
   { id: 'motion', subject: 'physics', path: '/physics/motion' },

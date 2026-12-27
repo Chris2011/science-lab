@@ -8,6 +8,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 - Periodic table with all 118 elements, flat or as 3D blocks, and a page with an atom model for each element.
 - Build molecules from six kinds of atoms and find 23 known ones.
 - Chemical reactions to balance.
+- Zoom into a leaf: cell layers, cell, chloroplast, membrane, chlorophyll, by day and by night.
 - Biology: animal, plant and bacterial cells, DNA, and evolution with beetles.
 - Physics: throwing on Earth, Moon and Jupiter, water waves, and a circuit with two lamps.
 - Three levels for every text, a short quiz per topic, English and German, light and dark.

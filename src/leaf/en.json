@@ -1,0 +1,88 @@
+{
+  "leaf": {
+    "explain": {
+      "simple": "A leaf is a kitchen that runs on sunlight. It takes water from the roots and carbon dioxide from the air and cooks sugar from them. What is left over is oxygen, and that is what you breathe. The plant builds itself from the sugar: wood, flowers and fruit.",
+      "school": "Photosynthesis: 6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂. It has two parts. In the membranes of the chloroplast light splits water and charges small energy carriers. Around the membranes the plant uses this energy to build sugar from carbon dioxide. The second part needs no light itself, but it stops soon without fresh energy.",
+      "advanced": "Linear electron flow runs from water through photosystem II, plastoquinone, cytochrome b₆f, plastocyanin and photosystem I to NADP⁺. The proton gradient drives ATP synthase. Per CO₂ the Calvin cycle uses 3 ATP and 2 NADPH. The enzyme RuBisCO also binds oxygen, which costs C₃ plants roughly a quarter of their gain (photorespiration); C₄ and CAM plants concentrate CO₂ first. The models are not to scale."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A tree gains 100 kg of dry wood. Where does most of that mass come from?",
+        "a": "From the carbon dioxide of the air",
+        "b": "From the soil",
+        "c": "From the sunlight",
+        "why": "Wood is mostly carbon and oxygen, and both come from CO₂. The soil only gives a few kilograms of minerals."
+      },
+      "q2": {
+        "ask": "Where does the oxygen that plants give off come from?",
+        "a": "From split water",
+        "b": "From carbon dioxide",
+        "c": "From the soil",
+        "why": "Photosystem II takes electrons from water. The oxygen of the water is left over and leaves the leaf."
+      },
+      "q3": {
+        "ask": "Why do most leaves close their pores at night?",
+        "a": "Without light they need no carbon dioxide, and they save water",
+        "b": "So that no light gets out",
+        "c": "So that no insects come in",
+        "why": "Open pores always lose water vapour. That is only worth it while the leaf can use the carbon dioxide."
+      }
+    },
+    "scene": "Zoom into a leaf, stage: {stage}",
+    "sunlight": "Sunlight",
+    "toCell": "All parts of the cell",
+    "toMagnesium": "Magnesium in the periodic table",
+    "part": {
+      "epidermis": "Upper skin",
+      "palisade": "Palisade cells",
+      "spongy": "Spongy tissue",
+      "vein": "Vein",
+      "stoma": "Pore",
+      "stack": "Stack of discs",
+      "stroma": "Stroma",
+      "photosystem2": "Photosystem II",
+      "cytochrome": "Proton pump",
+      "photosystem1": "Photosystem I",
+      "synthase": "ATP synthase",
+      "magnesium": "Mg"
+    },
+    "stage": {
+      "leaf": {
+        "name": "The leaf",
+        "simple": "Flat and wide, so that much light falls on it. The lines are pipes: they bring water and carry sugar away.",
+        "school": "A leaf is mostly less than a millimetre thick, so light and air reach every cell. The veins also hold it stretched out like the ribs of an umbrella.",
+        "advanced": "A large surface catches light but also loses water. Leaf shape is a compromise: small, thick leaves with a waxy layer in dry places, large thin ones in the shade."
+      },
+      "tissue": {
+        "name": "Cross-section",
+        "simple": "On top a clear skin, below it tall green cells close together. At the bottom is a pore that lets air in. Switch off the sun and watch it close.",
+        "school": "The palisade cells catch most of the light. In the spongy tissue air moves between the cells. Carbon dioxide (red) comes in through the pore, oxygen (white) goes out. In the vein, blue pipes bring water and orange ones carry sugar away.",
+        "advanced": "Guard cells take up K⁺, water follows, and their uneven walls make them bend apart. Drought closes the stomata through the hormone abscisic acid. Xylem runs towards the upper side of the leaf, phloem towards the lower."
+      },
+      "cell": {
+        "name": "A leaf cell",
+        "simple": "The green beans in it are the chloroplasts. That is where the sugar is made. A cell of the leaf has dozens of them.",
+        "school": "A palisade cell holds about 30 to 70 chloroplasts, more than this simplified model shows. They can move: in weak light they spread out, in glaring light they line up behind each other.",
+        "advanced": "Chloroplast movement runs along actin filaments and is steered by blue light receptors, the phototropins. The large vacuole presses the chloroplasts against the wall, where the path for CO₂ is short."
+      },
+      "chloroplast": {
+        "name": "A chloroplast",
+        "simple": "Inside are green discs, stacked like coins. They catch the light. In the liquid around them the sugar is made.",
+        "school": "The discs are called thylakoids, their stacks grana. The liquid is the stroma. The white grain is starch, sugar stored for the night, and the small ring is the chloroplast's own DNA.",
+        "advanced": "All thylakoids form one connected membrane system with a single inner space. Photosystem II sits mostly in the stacks, photosystem I and ATP synthase in the unstacked parts. The chloroplast descends from a cyanobacterium and still codes about 100 genes itself."
+      },
+      "membrane": {
+        "name": "The membrane",
+        "simple": "This is the skin of one green disc. Light hits the green machines and pushes tiny electrons along. That pumps red balls downwards. When they stream back, they turn a turbine that charges energy packets.",
+        "school": "Photosystem II splits water and passes electrons on. On their way the pump brings protons (red) to the inside. They flow back through ATP synthase, which turns and makes ATP. Photosystem I gives the electrons a second push.",
+        "advanced": "The gradient consists almost entirely of the pH difference (about pH 8 to below 6). In chloroplasts one turn of the c-ring takes 14 protons and yields 3 ATP. Not drawn: plastoquinone, plastocyanin, ferredoxin, and that water splitting releases protons too."
+      },
+      "chlorophyll": {
+        "name": "Chlorophyll",
+        "simple": "This molecule makes leaves green. It swallows red and blue light and leaves the green over. In the middle sits a magnesium atom.",
+        "school": "The flat ring catches the light: an electron jumps to a higher level. The long tail holds the molecule in place. In autumn the plant breaks chlorophyll down, and yellow pigments that were always there show up.",
+        "advanced": "Chlorophyll a absorbs at about 430 and 662 nm (in ether). The conjugated π system is a chlorin. Simplified here: hydrogen, side groups and the fifth ring are missing, the phytol tail is cut short. The haem in your blood has a very similar ring, with iron in place of magnesium."
+      }
+    }
+  }
+}
