@@ -1,0 +1,127 @@
+{
+  "cell": {
+    "explain": {
+      "simple": "A cell is like a tiny town: there is a town hall with the plans, power stations, factories, a post office and a waste service. You consist of about 30 trillion such towns. They are so small that around ten fit side by side into the thickness of a sheet of paper.",
+      "school": "All living things consist of cells, and every cell comes from another cell. Animals, plants and fungi have a nucleus and other compartments with their own membranes. Bacteria do without: their DNA lies free inside the cell.",
+      "advanced": "Compartments allow reactions that would disturb each other to run side by side and make gradients possible, such as the proton gradient that drives ATP synthase. Mitochondria and chloroplasts have their own ring-shaped DNA, 70S-type ribosomes and a double membrane: strong evidence that they descend from bacteria taken up long ago (endosymbiosis). Sizes in the model are not to scale."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Which part does a plant cell have that an animal cell does not?",
+        "a": "Chloroplasts",
+        "b": "A nucleus",
+        "c": "Mitochondria",
+        "why": "In chloroplasts plants make sugar with sunlight. But they have mitochondria too, to use that sugar."
+      },
+      "q2": {
+        "ask": "What do mitochondria do?",
+        "a": "They make the energy in food usable",
+        "b": "They store the DNA of the whole cell",
+        "c": "They keep the cell in shape",
+        "why": "Muscle cells need much energy and therefore have very many of them."
+      },
+      "q3": {
+        "ask": "How do bacteria differ from your cells?",
+        "a": "They have no nucleus",
+        "b": "They have no DNA",
+        "c": "They are not alive",
+        "why": "Their DNA lies free in the cell. They are also about ten times smaller."
+      }
+    },
+    "choose": "Kind of cell",
+    "kind": { "animal": "Animal cell", "plant": "Plant cell", "bacterium": "Bacterium" },
+    "parts": "Parts of the cell",
+    "scene": "Open model: {kind}. The parts can be chosen in the list.",
+    "about": {
+      "animal": {
+        "simple": "You are built from cells like this one.",
+        "school": "Typical size: 10 to 30 µm. Animal cells have no wall, so they can take many shapes.",
+        "advanced": "Without a cell wall the shape is given by the cytoskeleton of actin, microtubules and intermediate filaments, which is not drawn here."
+      },
+      "plant": {
+        "simple": "Leaves, wood and apples are built from cells like this one.",
+        "school": "Typical size: 10 to 100 µm. Wall and vacuole press against each other and keep the plant upright.",
+        "advanced": "The turgor pressure reaches 5 to 10 bar. Neighbouring cells are connected through the wall by plasmodesmata, which are not drawn here."
+      },
+      "bacterium": {
+        "simple": "Bacteria live everywhere, also in your belly, where they help you.",
+        "school": "Typical size: 1 to 5 µm. Under good conditions some divide every 20 minutes.",
+        "advanced": "The model shows a rod with one flagellum. Gram-negative species have a second, outer membrane; many carry extra small DNA rings, the plasmids."
+      }
+    }
+  },
+  "organelle": {
+    "membrane": {
+      "name": "Cell membrane",
+      "simple": "The thin skin of the cell. It decides who may come in and who must stay out.",
+      "school": "A double layer of fat-like molecules with proteins in it. The proteins are gates and pumps for certain substances.",
+      "advanced": "A phospholipid bilayer about 7 nm thick. Gases pass freely, ions only through channels and pumps; the Na⁺/K⁺ pump alone uses a large part of the ATP at rest."
+    },
+    "wall": {
+      "name": "Cell wall",
+      "simple": "A firm shell around the cell. It gives support, like a cardboard box around a balloon.",
+      "school": "In plants it is made of cellulose, in bacteria of murein. It lets water through and keeps the cell from bursting.",
+      "advanced": "Cellulose is β-1,4-linked glucose bundled into microfibrils. Penicillin blocks the cross-linking of murein, so growing bacteria burst while our cells are unharmed."
+    },
+    "nucleus": {
+      "name": "Nucleus",
+      "simple": "The town hall: here lie the building plans of the whole body, the DNA.",
+      "school": "The nucleus protects the DNA. Copies of single plans leave through pores in its envelope. In a human nucleus about two metres of DNA are rolled up.",
+      "advanced": "DNA is wound around histones as chromatin; how tightly decides which genes are readable. In the nucleolus, the dark ball, ribosomal RNA is made and ribosome parts are assembled."
+    },
+    "mitochondrion": {
+      "name": "Mitochondrion",
+      "simple": "The power station. It burns sugar with oxygen and gives the cell energy.",
+      "school": "Here cellular respiration takes place: from glucose and oxygen come carbon dioxide, water and ATP, the energy currency of the cell.",
+      "advanced": "The respiratory chain in the folded inner membrane pumps protons out; flowing back they turn ATP synthase. About 30 ATP per glucose. Mitochondria are inherited almost only from the mother."
+    },
+    "chloroplast": {
+      "name": "Chloroplast",
+      "simple": "The solar kitchen: it makes sugar from light, water and air. It is what makes leaves green.",
+      "school": "Here photosynthesis takes place. The green pigment chlorophyll catches light. The stacks inside hold it.",
+      "advanced": "In the thylakoids photosystems II and I split water and deliver ATP and NADPH; in the stroma the enzyme RuBisCO binds CO₂ in the Calvin cycle."
+    },
+    "reticulum": {
+      "name": "Endoplasmic reticulum",
+      "simple": "A network of corridors where proteins and fats are made and moved.",
+      "school": "The rough part carries ribosomes and makes proteins for export. The smooth part makes fats and breaks down poisons.",
+      "advanced": "Proteins with a signal sequence are threaded into the lumen while being made, folded there and given sugar chains. The smooth ER stores Ca²⁺, the signal for muscle contraction."
+    },
+    "golgi": {
+      "name": "Golgi apparatus",
+      "simple": "The post office: it packs proteins into little bubbles and sends them to the right place.",
+      "school": "Proteins from the endoplasmic reticulum are finished, sorted and shipped in vesicles, inside the cell or out of it.",
+      "advanced": "On the way from the cis to the trans side sugar chains are modified. Mannose-6-phosphate, for example, is the address label for lysosomes."
+    },
+    "ribosome": {
+      "name": "Ribosomes",
+      "simple": "Tiny factories. They read the plans and put proteins together piece by piece.",
+      "school": "A ribosome reads the mRNA three letters at a time and links the matching amino acids into a chain. A cell has up to millions of them.",
+      "advanced": "The catalytic centre is RNA, not protein: a ribozyme. Bacteria have 70S, eukaryotes 80S ribosomes in the cytoplasm; many antibiotics use the difference."
+    },
+    "vacuole": {
+      "name": "Vacuole",
+      "simple": "A big water tank. When it is empty, the plant droops.",
+      "school": "It stores water, sugar, colours and waste. Its pressure against the cell wall keeps leaves and stems firm.",
+      "advanced": "Can take up more than 80 % of the volume. Proton pumps in its membrane (tonoplast) make it acidic; the pigments of many flowers are dissolved in it."
+    },
+    "lysosome": {
+      "name": "Lysosomes",
+      "simple": "The waste service. They take apart what is broken and recycle it.",
+      "school": "Bubbles full of digestive enzymes. They break down old cell parts and swallowed bacteria into reusable pieces.",
+      "advanced": "The enzymes work at about pH 5; if a lysosome leaks, they are nearly inactive in the neutral cytosol. Missing enzymes cause storage diseases such as Tay-Sachs."
+    },
+    "nucleoid": {
+      "name": "Free DNA",
+      "simple": "The building plan. In bacteria it lies free as a tangled ring.",
+      "school": "Bacteria have no nucleus. Their single, ring-shaped chromosome is about a thousand times longer than the cell and tightly folded.",
+      "advanced": "Without an envelope, transcription and translation are coupled: ribosomes start while the mRNA is still being written. E. coli has about 4.6 million base pairs."
+    },
+    "flagellum": {
+      "name": "Flagellum",
+      "simple": "A propeller. With it the bacterium swims.",
+      "school": "The thread does not beat like a tail, it rotates. A tiny motor in the cell membrane drives it.",
+      "advanced": "The motor is driven by the flow of protons and reaches several hundred turns per second. By changing direction the cell tumbles and thus steers along chemical gradients."
+    }
+  }
+}

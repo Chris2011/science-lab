@@ -1,0 +1,127 @@
+{
+  "cell": {
+    "explain": {
+      "simple": "Eine Zelle ist wie eine winzige Stadt: Es gibt ein Rathaus mit den Plänen, Kraftwerke, Fabriken, eine Post und eine Müllabfuhr. Du bestehst aus rund 30 Billionen solcher Städte. Sie sind so klein, dass etwa zehn nebeneinander in die Dicke eines Blatts Papier passen.",
+      "school": "Alle Lebewesen bestehen aus Zellen, und jede Zelle stammt von einer anderen ab. Tiere, Pflanzen und Pilze haben einen Zellkern und weitere Räume mit eigener Membran. Bakterien kommen ohne aus: Ihre DNA liegt frei in der Zelle.",
+      "advanced": "Getrennte Räume erlauben Reaktionen nebeneinander, die sich sonst stören würden, und machen Gefälle möglich, etwa das Protonengefälle, das die ATP-Synthase antreibt. Mitochondrien und Chloroplasten haben eigene ringförmige DNA, Ribosomen vom 70S-Typ und eine Doppelmembran: ein starker Hinweis, dass sie von Bakterien abstammen, die vor langer Zeit aufgenommen wurden (Endosymbiose). Die Größen im Modell sind nicht maßstäblich."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Welchen Teil hat eine Pflanzenzelle, den eine Tierzelle nicht hat?",
+        "a": "Chloroplasten",
+        "b": "Einen Zellkern",
+        "c": "Mitochondrien",
+        "why": "In Chloroplasten machen Pflanzen Zucker mit Sonnenlicht. Mitochondrien haben sie aber auch, um diesen Zucker zu nutzen."
+      },
+      "q2": {
+        "ask": "Was machen Mitochondrien?",
+        "a": "Sie machen die Energie aus der Nahrung nutzbar",
+        "b": "Sie speichern die DNA der ganzen Zelle",
+        "c": "Sie halten die Zelle in Form",
+        "why": "Muskelzellen brauchen viel Energie und haben deshalb besonders viele davon."
+      },
+      "q3": {
+        "ask": "Worin unterscheiden sich Bakterien von deinen Zellen?",
+        "a": "Sie haben keinen Zellkern",
+        "b": "Sie haben keine DNA",
+        "c": "Sie leben nicht",
+        "why": "Ihre DNA liegt frei in der Zelle. Außerdem sind sie etwa zehnmal kleiner."
+      }
+    },
+    "choose": "Art der Zelle",
+    "kind": { "animal": "Tierzelle", "plant": "Pflanzenzelle", "bacterium": "Bakterium" },
+    "parts": "Teile der Zelle",
+    "scene": "Geöffnetes Modell: {kind}. Die Teile lassen sich in der Liste auswählen.",
+    "about": {
+      "animal": {
+        "simple": "Aus solchen Zellen bist du gebaut.",
+        "school": "Typische Größe: 10 bis 30 µm. Tierzellen haben keine Wand, deshalb können sie viele Formen annehmen.",
+        "advanced": "Ohne Zellwand gibt das Zellskelett aus Aktin, Mikrotubuli und Intermediärfilamenten die Form vor; es ist hier nicht gezeichnet."
+      },
+      "plant": {
+        "simple": "Aus solchen Zellen bestehen Blätter, Holz und Äpfel.",
+        "school": "Typische Größe: 10 bis 100 µm. Wand und Vakuole drücken gegeneinander und halten die Pflanze aufrecht.",
+        "advanced": "Der Turgordruck erreicht 5 bis 10 bar. Nachbarzellen sind durch die Wand über Plasmodesmen verbunden, die hier nicht gezeichnet sind."
+      },
+      "bacterium": {
+        "simple": "Bakterien leben überall, auch in deinem Bauch, wo sie dir helfen.",
+        "school": "Typische Größe: 1 bis 5 µm. Unter guten Bedingungen teilen sich manche alle 20 Minuten.",
+        "advanced": "Das Modell zeigt ein Stäbchen mit einer Geißel. Gramnegative Arten haben eine zweite, äußere Membran; viele tragen zusätzliche kleine DNA-Ringe, die Plasmide."
+      }
+    }
+  },
+  "organelle": {
+    "membrane": {
+      "name": "Zellmembran",
+      "simple": "Die dünne Haut der Zelle. Sie entscheidet, wer hereindarf und wer draußen bleibt.",
+      "school": "Eine Doppelschicht aus fettähnlichen Molekülen, in der Proteine stecken. Die Proteine sind Tore und Pumpen für bestimmte Stoffe.",
+      "advanced": "Eine etwa 7 nm dicke Phospholipid-Doppelschicht. Gase treten frei hindurch, Ionen nur über Kanäle und Pumpen; allein die Na⁺/K⁺-Pumpe verbraucht in Ruhe einen großen Teil des ATP."
+    },
+    "wall": {
+      "name": "Zellwand",
+      "simple": "Eine feste Hülle um die Zelle. Sie gibt Halt, wie ein Karton um einen Luftballon.",
+      "school": "Bei Pflanzen besteht sie aus Cellulose, bei Bakterien aus Murein. Sie lässt Wasser durch und verhindert, dass die Zelle platzt.",
+      "advanced": "Cellulose ist β-1,4-verknüpfte Glucose, gebündelt zu Mikrofibrillen. Penicillin blockiert die Quervernetzung von Murein, wachsende Bakterien platzen, während unsere Zellen unversehrt bleiben."
+    },
+    "nucleus": {
+      "name": "Zellkern",
+      "simple": "Das Rathaus: Hier liegen die Baupläne des ganzen Körpers, die DNA.",
+      "school": "Der Kern schützt die DNA. Abschriften einzelner Pläne verlassen ihn durch Poren in seiner Hülle. In einem menschlichen Zellkern sind rund zwei Meter DNA aufgewickelt.",
+      "advanced": "Die DNA ist als Chromatin um Histone gewickelt; wie dicht, entscheidet mit, welche Gene lesbar sind. Im Nucleolus, der dunklen Kugel, entsteht ribosomale RNA und werden Ribosomenteile zusammengebaut."
+    },
+    "mitochondrion": {
+      "name": "Mitochondrium",
+      "simple": "Das Kraftwerk. Es verbrennt Zucker mit Sauerstoff und gibt der Zelle Energie.",
+      "school": "Hier läuft die Zellatmung ab: Aus Glucose und Sauerstoff werden Kohlendioxid, Wasser und ATP, die Energiewährung der Zelle.",
+      "advanced": "Die Atmungskette in der gefalteten inneren Membran pumpt Protonen hinaus; ihr Rückfluss dreht die ATP-Synthase. Etwa 30 ATP je Glucose. Mitochondrien werden fast nur von der Mutter vererbt."
+    },
+    "chloroplast": {
+      "name": "Chloroplast",
+      "simple": "Die Solarküche: Sie macht Zucker aus Licht, Wasser und Luft. Von ihr haben Blätter ihr Grün.",
+      "school": "Hier findet die Photosynthese statt. Der grüne Farbstoff Chlorophyll fängt Licht ein. Er sitzt in den Stapeln im Inneren.",
+      "advanced": "In den Thylakoiden spalten die Photosysteme II und I Wasser und liefern ATP und NADPH; im Stroma bindet das Enzym RuBisCO CO₂ im Calvin-Zyklus."
+    },
+    "reticulum": {
+      "name": "Endoplasmatisches Retikulum",
+      "simple": "Ein Netz aus Gängen, in dem Proteine und Fette hergestellt und bewegt werden.",
+      "school": "Der raue Teil trägt Ribosomen und stellt Proteine für den Export her. Der glatte Teil bildet Fette und baut Gifte ab.",
+      "advanced": "Proteine mit Signalsequenz werden schon während der Herstellung ins Lumen gefädelt, dort gefaltet und mit Zuckerketten versehen. Das glatte ER speichert Ca²⁺, das Signal zur Muskelkontraktion."
+    },
+    "golgi": {
+      "name": "Golgi-Apparat",
+      "simple": "Die Post: Sie packt Proteine in kleine Bläschen und schickt sie an den richtigen Ort.",
+      "school": "Proteine aus dem endoplasmatischen Retikulum werden fertiggestellt, sortiert und in Vesikeln verschickt, innerhalb der Zelle oder nach außen.",
+      "advanced": "Auf dem Weg von der cis- zur trans-Seite werden Zuckerketten verändert. Mannose-6-phosphat ist zum Beispiel das Adressetikett für Lysosomen."
+    },
+    "ribosome": {
+      "name": "Ribosomen",
+      "simple": "Winzige Fabriken. Sie lesen die Pläne und setzen Proteine Stück für Stück zusammen.",
+      "school": "Ein Ribosom liest die mRNA in Dreierschritten und verknüpft die passenden Aminosäuren zu einer Kette. Eine Zelle hat bis zu mehrere Millionen davon.",
+      "advanced": "Das katalytische Zentrum ist RNA, kein Protein: ein Ribozym. Bakterien haben 70S-, Eukaryoten im Cytoplasma 80S-Ribosomen; viele Antibiotika nutzen den Unterschied."
+    },
+    "vacuole": {
+      "name": "Vakuole",
+      "simple": "Ein großer Wassertank. Ist er leer, lässt die Pflanze die Blätter hängen.",
+      "school": "Sie speichert Wasser, Zucker, Farbstoffe und Abfall. Ihr Druck gegen die Zellwand hält Blätter und Stängel straff.",
+      "advanced": "Kann mehr als 80 % des Volumens einnehmen. Protonenpumpen in ihrer Membran (Tonoplast) machen sie sauer; in ihr sind die Farbstoffe vieler Blüten gelöst."
+    },
+    "lysosome": {
+      "name": "Lysosomen",
+      "simple": "Die Müllabfuhr. Sie zerlegen, was kaputt ist, und verwerten es wieder.",
+      "school": "Bläschen voller Verdauungsenzyme. Sie bauen alte Zellteile und aufgenommene Bakterien zu wiederverwendbaren Stücken ab.",
+      "advanced": "Die Enzyme arbeiten bei etwa pH 5; läuft ein Lysosom aus, sind sie im neutralen Cytosol fast unwirksam. Fehlende Enzyme verursachen Speicherkrankheiten wie Tay-Sachs."
+    },
+    "nucleoid": {
+      "name": "Freie DNA",
+      "simple": "Der Bauplan. Bei Bakterien liegt er frei als verknäulter Ring.",
+      "school": "Bakterien haben keinen Zellkern. Ihr einziges, ringförmiges Chromosom ist etwa tausendmal länger als die Zelle und dicht gefaltet.",
+      "advanced": "Ohne Kernhülle sind Transkription und Translation gekoppelt: Ribosomen beginnen, während die mRNA noch geschrieben wird. E. coli hat etwa 4,6 Millionen Basenpaare."
+    },
+    "flagellum": {
+      "name": "Geißel",
+      "simple": "Ein Propeller. Damit schwimmt das Bakterium.",
+      "school": "Der Faden schlägt nicht wie ein Schwanz, er dreht sich. Ein winziger Motor in der Zellmembran treibt ihn an.",
+      "advanced": "Der Motor wird vom Protonenfluss angetrieben und schafft mehrere hundert Umdrehungen pro Sekunde. Durch Richtungswechsel taumelt die Zelle und steuert so entlang chemischer Gefälle."
+    }
+  }
+}
