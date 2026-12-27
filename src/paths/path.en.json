@@ -1,0 +1,9 @@
+{
+  "path": {
+    "scene": "Path “{path}”, now at the station: {station}",
+    "stations": "Stations",
+    "hint": "Scroll, pinch or click to go on",
+    "next": "Next station",
+    "deeper": "Go deeper: {topic}"
+  }
+}

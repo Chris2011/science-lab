@@ -1,0 +1,9 @@
+{
+  "path": {
+    "scene": "Pfad „{path}“, gerade an der Station: {station}",
+    "stations": "Stationen",
+    "hint": "Scrollen, aufziehen oder klicken, um weiterzugehen",
+    "next": "Nächste Station",
+    "deeper": "Tiefer hinein: {topic}"
+  }
+}

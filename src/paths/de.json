@@ -28,12 +28,7 @@
         "why": "Es geht keine Energie verloren, aber Wärme kann den Muskel nicht mehr bewegen. Darum wird dir beim Steigen warm."
       }
     },
-    "scene": "Pfad von der Sonne zum Muskel, gerade an der Station: {station}",
-    "stations": "Stationen",
-    "hint": "Scrollen, aufziehen oder klicken, um weiterzugehen",
-    "next": "Nächste Station",
     "left": "Von {start} J Sonnenlicht sind noch {left} J nutzbar",
-    "deeper": "Tiefer hinein: {topic}",
     "part": {
       "sun": "Sonne",
       "earth": "Erde",

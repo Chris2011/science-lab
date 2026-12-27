@@ -28,12 +28,7 @@
         "why": "No energy is lost, but heat can no longer move the muscle. That is why you get warm when you climb."
       }
     },
-    "scene": "Path from the sun to the muscle, now at the station: {station}",
-    "stations": "Stations",
-    "hint": "Scroll, pinch or click to go on",
-    "next": "Next station",
     "left": "Of {start} J of sunlight, {left} J are still usable",
-    "deeper": "Go deeper: {topic}",
     "part": {
       "sun": "Sun",
       "earth": "Earth",
