@@ -1,0 +1,44 @@
+{
+  "motion": {
+    "explain": {
+      "simple": "Once the ball has left your hand, only gravity pulls on it, always straight down. Sideways it keeps flying as fast as before. Both together give the curve. On the Moon the pull is weak, so the ball flies much farther.",
+      "school": "The motion splits into two independent parts: sideways at constant speed, vertically with the acceleration g. The mass plays no role as long as there is no air. Without air the ball flies farthest at 45°, and 30° and 60° reach equally far.",
+      "advanced": "Without drag the range is v²·sin(2α)/g and the path a parabola. With air the drag grows with the square of the speed, the path becomes asymmetric and the best angle drops below 45°. The simulation integrates the equations of motion for a tennis ball numerically in steps of 2 ms; spin (Magnus effect) and wind are left out."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Without air, a hammer and a feather fall from the same height. What happens?",
+        "a": "Both land at the same time",
+        "b": "The hammer lands first",
+        "c": "The feather keeps floating",
+        "why": "Gravity accelerates all things equally. An astronaut showed it on the Moon in 1971."
+      },
+      "q2": {
+        "ask": "At which angle does a ball fly farthest without air?",
+        "a": "45°",
+        "b": "30°",
+        "c": "80°",
+        "why": "Flatter it lands too soon, steeper it mostly flies upwards. Try out 30° and 60°."
+      },
+      "q3": {
+        "ask": "Which force pulls the ball at the highest point of its path?",
+        "a": "Gravity, as strong as before",
+        "b": "None, it stands still for a moment",
+        "c": "The force of the throw",
+        "why": "Gravity never takes a break. The throw only gave the ball its speed; the force ended at your hand."
+      }
+    },
+    "where": "Where do you throw?",
+    "world": { "earth": "Earth", "moon": "Moon", "mars": "Mars", "jupiter": "Jupiter" },
+    "speed": "Speed",
+    "angle": "Angle",
+    "air": "With air resistance (on the Moon there is no air)",
+    "distance": "Distance",
+    "height": "Height",
+    "duration": "Flight time",
+    "throw": "Throw",
+    "clear": "Remove old paths",
+    "fast": "Shown {factor} times faster than real.",
+    "scene": "Path of the ball: {distance} far, {height} high."
+  }
+}

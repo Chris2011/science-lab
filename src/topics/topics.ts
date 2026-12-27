@@ -9,4 +9,5 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'cell', subject: 'biology', path: '/biology/cell' },
   { id: 'dna', subject: 'biology', path: '/biology/dna' },
   { id: 'evolution', subject: 'biology', path: '/biology/evolution' },
+  { id: 'motion', subject: 'physics', path: '/physics/motion' },
 ];

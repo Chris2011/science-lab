@@ -13,6 +13,7 @@ export const router = createRouter({
     { path: '/biology/cell', name: 'cell', component: () => import('@/cell/CellPage.vue') },
     { path: '/biology/dna', name: 'dna', component: () => import('@/dna/DnaPage.vue') },
     { path: '/biology/evolution', name: 'evolution', component: () => import('@/evolution/EvolutionPage.vue') },
+    { path: '/physics/motion', name: 'motion', component: () => import('@/motion/MotionPage.vue') },
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('@/home/NotFoundPage.vue') },
   ],
   scrollBehavior: (to, from, saved) => saved ?? (to.hash ? { el: to.hash } : to.path === from.path ? {} : { top: 0 }),

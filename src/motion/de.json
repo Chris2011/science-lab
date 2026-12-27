@@ -1,0 +1,44 @@
+{
+  "motion": {
+    "explain": {
+      "simple": "Hat der Ball deine Hand verlassen, zieht nur noch die Schwerkraft an ihm, immer gerade nach unten. Zur Seite fliegt er so schnell weiter wie zuvor. Beides zusammen ergibt den Bogen. Auf dem Mond ist der Zug schwach, deshalb fliegt der Ball dort viel weiter.",
+      "school": "Die Bewegung zerfällt in zwei unabhängige Teile: seitlich mit gleichbleibender Geschwindigkeit, senkrecht mit der Beschleunigung g. Die Masse spielt keine Rolle, solange keine Luft da ist. Ohne Luft fliegt der Ball bei 45° am weitesten, und 30° und 60° kommen gleich weit.",
+      "advanced": "Ohne Reibung ist die Wurfweite v²·sin(2α)/g und die Bahn eine Parabel. Mit Luft wächst der Widerstand mit dem Quadrat der Geschwindigkeit, die Bahn wird unsymmetrisch und der beste Winkel sinkt unter 45°. Die Simulation löst die Bewegungsgleichungen für einen Tennisball numerisch in Schritten von 2 ms; Drall (Magnus-Effekt) und Wind fehlen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ohne Luft fallen ein Hammer und eine Feder aus gleicher Höhe. Was passiert?",
+        "a": "Beide landen gleichzeitig",
+        "b": "Der Hammer landet zuerst",
+        "c": "Die Feder schwebt weiter",
+        "why": "Die Schwerkraft beschleunigt alles gleich. Ein Astronaut hat es 1971 auf dem Mond gezeigt."
+      },
+      "q2": {
+        "ask": "Bei welchem Winkel fliegt ein Ball ohne Luft am weitesten?",
+        "a": "45°",
+        "b": "30°",
+        "c": "80°",
+        "why": "Flacher landet er zu früh, steiler fliegt er vor allem nach oben. Probier 30° und 60° aus."
+      },
+      "q3": {
+        "ask": "Welche Kraft wirkt am höchsten Punkt der Bahn auf den Ball?",
+        "a": "Die Schwerkraft, so stark wie vorher",
+        "b": "Keine, er steht kurz still",
+        "c": "Die Wurfkraft",
+        "why": "Die Schwerkraft macht nie Pause. Der Wurf gab dem Ball nur seine Geschwindigkeit, die Kraft endete an deiner Hand."
+      }
+    },
+    "where": "Wo wirfst du?",
+    "world": { "earth": "Erde", "moon": "Mond", "mars": "Mars", "jupiter": "Jupiter" },
+    "speed": "Geschwindigkeit",
+    "angle": "Winkel",
+    "air": "Mit Luftwiderstand (auf dem Mond gibt es keine Luft)",
+    "distance": "Weite",
+    "height": "Höhe",
+    "duration": "Flugzeit",
+    "throw": "Werfen",
+    "clear": "Alte Bahnen entfernen",
+    "fast": "{factor}-mal schneller gezeigt als in echt.",
+    "scene": "Bahn des Balls: {distance} weit, {height} hoch."
+  }
+}
