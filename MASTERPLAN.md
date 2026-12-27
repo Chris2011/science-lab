@@ -43,12 +43,14 @@ The first release is done when the base stands, reads well at all three levels i
 ### Phase 3 – connections
 
 - [x] First path: from sunlight through leaf, sugar and blood to the muscle
+- [x] Second path: a breath from the air to the cell and back
 - [ ] More paths that cross subjects
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Second path: seven stations of a breath, with the pressure of oxygen and carbon dioxide at each. What both paths share is in `src/paths/PathView.vue`.
 - 2026-12-27: First path through the subjects: six stations from the sun to climbing stairs, with the energy that is left at each.
 - 2026-12-27: Quiz progress, kept in the browser and shown on the start page. Phase 2 is done.
 - 2026-12-27: Energy: a ball on a track with friction, and what the energy in food could do.

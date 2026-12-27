@@ -26,4 +26,5 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
 /** Paths lead through several topics of different subjects; `topics` in the order of the way. Each of them links back to the path. */
 export const PATHS: { id: string; path: string; topics: string[] }[] = [
   { id: 'sunToMuscle', path: '/paths/sun-to-muscle', topics: ['light', 'leaf', 'reactions', 'blood', 'body', 'energy'] },
+  { id: 'breath', path: '/paths/breath', topics: ['planets', 'body', 'blood', 'elements', 'cell', 'acids', 'waves'] },
 ];

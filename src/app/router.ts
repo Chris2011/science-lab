@@ -26,6 +26,7 @@ export const router = createRouter({
     { path: '/physics/light', name: 'light', component: () => import('@/light/LightPage.vue') },
     { path: '/physics/circuit', name: 'circuit', component: () => import('@/circuit/CircuitPage.vue') },
     { path: '/paths/sun-to-muscle', name: 'sunToMuscle', component: () => import('@/paths/SunToMusclePage.vue') },
+    { path: '/paths/breath', name: 'breath', component: () => import('@/paths/breath/BreathPage.vue') },
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('@/home/NotFoundPage.vue') },
   ],
   scrollBehavior: (to, from, saved) => saved ?? (to.hash ? { el: to.hash } : to.path === from.path ? {} : { top: 0 }),
