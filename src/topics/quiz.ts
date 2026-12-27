@@ -9,3 +9,6 @@ const IDS = ['a', 'b', 'c'];
 export function optionsOf(question: number): Option[] {
   return IDS.map((_, i) => IDS[(i + question + 1) % IDS.length]!).map((id) => ({ id, correct: id === 'a' }));
 }
+
+/** Every topic asks this many questions. */
+export const QUESTIONS = 3;

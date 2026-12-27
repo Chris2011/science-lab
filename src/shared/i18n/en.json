@@ -47,6 +47,9 @@
     "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." }
   },
   "quiz": {
+    "question": "Question {number} of {all}",
+    "solved": "Solved",
+    "progress": "Quiz: {solved} of {all} solved",
     "title": "Check yourself",
     "right": "Correct.",
     "wrong": "Not quite. Try another answer.",

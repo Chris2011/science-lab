@@ -65,6 +65,9 @@
     "circuit": { "title": "Stromkreis", "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen." }
   },
   "quiz": {
+    "question": "Frage {number} von {all}",
+    "solved": "Gelöst",
+    "progress": "Quiz: {solved} von {all} gelöst",
     "title": "Teste dich",
     "right": "Richtig.",
     "wrong": "Noch nicht. Probier eine andere Antwort.",

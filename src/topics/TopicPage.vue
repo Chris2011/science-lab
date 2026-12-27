@@ -22,6 +22,6 @@ const { t } = useI18n();
       <h2 class="text-2xl font-bold">{{ t('topics.why') }}</h2>
       <LevelText class="text-lg" :text="`${topic}.explain`" />
     </section>
-    <TopicQuiz :text="`${topic}.quiz`" />
+    <TopicQuiz :topic="topic" />
   </article>
 </template>

@@ -1,18 +1,29 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { SlAlert, SlButton } from '@/shared/ui';
-import { optionsOf } from './quiz';
+import { SlAlert, SlButton, SlIcon } from '@/shared/ui';
+import { useProgress } from './progress';
+import { optionsOf, QUESTIONS } from './quiz';
 
-/** Three questions per topic: `<text>.q1.{ask,a,b,c,why}` …; option `a` is the right one. */
-const { text } = defineProps<{ text: string }>();
+/** Three questions per topic: `<topic>.quiz.q1.{ask,a,b,c,why}` …; option `a` is the right one. */
+const { topic } = defineProps<{ topic: string }>();
 const { t } = useI18n();
+const progress = useProgress();
 
-const question = ref(0);
+const solved = computed(() => progress.solved(topic));
+/** Whoever comes back goes on with the first open question. */
+const firstOpen = Array.from({ length: QUESTIONS }, (_, i) => i).find((i) => !solved.value.includes(i));
+const question = ref(firstOpen ?? 0);
 const chosen = ref<string>();
-const QUESTIONS = 3;
-const base = computed(() => `${text}.q${question.value + 1}`);
+const base = computed(() => `${topic}.quiz.q${question.value + 1}`);
 const options = computed(() => optionsOf(question.value));
+
+function choose({ id, correct }: { id: string; correct: boolean }) {
+  chosen.value = id;
+  if (correct) {
+    progress.solve(topic, question.value);
+  }
+}
 
 function next() {
   chosen.value = undefined;
@@ -23,6 +34,10 @@ function next() {
 <template>
   <section class="flex max-w-2xl flex-col gap-4">
     <h2 class="text-2xl font-bold">{{ t('quiz.title') }}</h2>
+    <p class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
+      <span>{{ t('quiz.question', { number: question + 1, all: QUESTIONS }) }}</span>
+      <span v-if="solved.includes(question)" class="flex items-center gap-1"><SlIcon name="check" />{{ t('quiz.solved') }}</span>
+    </p>
     <p class="text-lg">{{ t(`${base}.ask`) }}</p>
     <div class="flex flex-col items-start gap-2">
       <SlButton
@@ -31,7 +46,7 @@ function next() {
         class="h-auto min-h-11 justify-start py-2 text-left font-normal"
         :variant="chosen === option.id ? (option.correct ? 'success' : 'error') : 'outline'"
         :aria-pressed="chosen === option.id"
-        @click="chosen = option.id"
+        @click="choose(option)"
       >
         {{ t(`${base}.${option.id}`) }}
       </SlButton>
