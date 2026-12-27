@@ -14,6 +14,7 @@ export const router = createRouter({
     { path: '/chemistry/reactions', name: 'reactions', component: () => import('@/reactions/ReactionsPage.vue') },
     { path: '/biology/cell', name: 'cell', component: () => import('@/cell/CellPage.vue') },
     { path: '/biology/leaf', name: 'leaf', component: () => import('@/leaf/LeafPage.vue') },
+    { path: '/biology/blood', name: 'blood', component: () => import('@/blood/BloodPage.vue') },
     { path: '/biology/dna', name: 'dna', component: () => import('@/dna/DnaPage.vue') },
     { path: '/biology/evolution', name: 'evolution', component: () => import('@/evolution/EvolutionPage.vue') },
     { path: '/physics/motion', name: 'motion', component: () => import('@/motion/MotionPage.vue') },

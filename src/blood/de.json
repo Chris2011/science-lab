@@ -1,0 +1,81 @@
+{
+  "blood": {
+    "explain": {
+      "simple": "Blut ist der Lieferdienst deines Körpers. Es bringt Sauerstoff und Nahrung zu jeder Zelle und nimmt Abfall mit. Rote Zellen tragen den Sauerstoff, weiße bekämpfen Keime, und Blutplättchen schließen Wunden. Alle schwimmen in einer gelblichen Flüssigkeit, dem Plasma. Das Herz treibt sie im Kreis, etwa einmal pro Minute.",
+      "school": "Ein Erwachsener hat etwa 5 bis 6 Liter Blut. Etwas mehr als die Hälfte ist Plasma: Wasser mit Eiweißen, Salzen und Zucker. Fast alle Zellen darin sind rote. In der Lunge nimmt Hämoglobin Sauerstoff auf, im Gewebe gibt es ihn ab. Kohlendioxid reist meist als Hydrogencarbonat gelöst im Plasma zurück.",
+      "advanced": "Hämoglobin bindet Sauerstoff kooperativ: Ist ein Häm beladen, wechselt das Tetramer vom T- in den R-Zustand, und die anderen binden leichter. Daraus folgt die S-förmige Kurve mit halber Sättigung bei etwa 27 mmHg. Niedriger pH-Wert, mehr CO₂, Wärme und 2,3-BPG verschieben sie nach rechts, arbeitende Muskeln bekommen so mehr Sauerstoff (Bohr-Effekt). Das Eiweißmodell ist die gemessene Struktur 2DN1 aus der Protein Data Bank; die Formänderung ist hier nicht dargestellt."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Welche Farbe hat Blut ohne Sauerstoff?",
+        "a": "Dunkelrot",
+        "b": "Blau",
+        "c": "Gelb",
+        "why": "Venen sehen nur durch die Haut blau aus, weil die Haut das Licht streut. Blut aus einer Vene ist dunkelrot. Probiere den Schalter."
+      },
+      "q2": {
+        "ask": "Rote Blutzellen haben keinen Zellkern. Wozu ist das gut?",
+        "a": "So ist mehr Platz für Hämoglobin",
+        "b": "Sie können sich schneller teilen",
+        "c": "Davon werden sie rot",
+        "why": "Ohne Kern sind sie voller Hämoglobin und leicht biegsam. Dafür können sie sich nicht reparieren und leben nur etwa 120 Tage."
+      },
+      "q3": {
+        "ask": "Warum ist Kohlenmonoxid so giftig?",
+        "a": "Es besetzt das Eisen, wo Sauerstoff hingehört",
+        "b": "Es löst die roten Zellen auf",
+        "c": "Es lässt das Blut gefrieren",
+        "why": "Kohlenmonoxid hält sich mehr als 200-mal so fest am Eisen wie Sauerstoff. Das Blut trägt dann zu wenig Sauerstoff, obwohl man noch atmen kann."
+      }
+    },
+    "scene": "Zoom ins Blut, Stufe: {stage}",
+    "oxygen": "Blut trägt Sauerstoff",
+    "toIron": "Eisen im Periodensystem",
+    "toLeaf": "Derselbe Ring in Grün: Chlorophyll",
+    "part": {
+      "wall": "Außenschicht",
+      "muscle": "Muskel",
+      "lining": "Innenhaut",
+      "red": "Rote Zelle",
+      "white": "Weiße Zelle",
+      "platelet": "Blutplättchen",
+      "alpha": "α-Kette",
+      "beta": "β-Kette",
+      "iron": "Fe",
+      "oxygen": "O₂",
+      "histidine": "Eiweiß"
+    },
+    "stage": {
+      "vessel": {
+        "name": "Eine kleine Arterie",
+        "simple": "Ein Rohr mit Blut darin. Bei jedem Herzschlag bekommt es einen Schub; du spürst ihn am Handgelenk. Schalte den Sauerstoff aus, dann wird das Blut dunkler.",
+        "school": "Arterien führen vom Herzen weg. Ihre Wand hat drei Schichten; der Muskel in der Mitte macht das Gefäß enger oder weiter. In der Mitte fließt das Blut am schnellsten. Die Zellen sind hier viel zu groß gezeichnet.",
+        "advanced": "In einer laminaren Strömung fällt die Geschwindigkeit zur Wand hin wie eine Parabel ab. Der Widerstand wächst mit 1/r⁴ (Hagen-Poiseuille): Kleine Änderungen der Arteriolenweite steuern deshalb den Blutdruck. Die Innenhaut gibt Stickstoffmonoxid ab, das den Muskel entspannt."
+      },
+      "cells": {
+        "name": "Blutzellen",
+        "simple": "Die meisten sind rote Zellen, flach und eingedellt. Die große ist eine weiße Zelle, sie frisst Keime. Die kleinen Krümel sind Blutplättchen, sie stopfen Wunden.",
+        "school": "Ein Mikroliter Blut, ein winziges Tröpfchen, enthält etwa 5 Millionen rote Zellen, 250.000 Blutplättchen und nur rund 7.000 weiße Zellen. Das Bild zeigt also viel zu viele weiße.",
+        "advanced": "Die gezeigte weiße Zelle ist ein Neutrophiler mit gelapptem Kern, die häufigste Art. Blutplättchen sind Bruchstücke von Megakaryozyten. Alle Blutzellen stammen von denselben Stammzellen im Knochenmark ab, etwa 2 Millionen rote pro Sekunde."
+      },
+      "redCell": {
+        "name": "Eine rote Zelle",
+        "simple": "Aufgeschnitten enthält sie nichts als rote Kugeln: Hämoglobin. Einen Kern hat sie nicht. Sie ist so weich, dass sie sich durch die feinsten Gefäße zwängt.",
+        "school": "Sie ist 8 Tausendstel Millimeter breit und enthält etwa 270 Millionen Hämoglobin-Moleküle. Die Delle gibt ihr mehr Oberfläche, so kommt Sauerstoff schnell hinein und hinaus. Die feinsten Gefäße sind enger als die Zelle selbst.",
+        "advanced": "Der Umriss folgt Messungen von Evans und Fung (1972). Ein Netz aus Spektrin unter der Membran macht sie elastisch. Ohne Mitochondrien lebt sie von Gärung und verbraucht ihre Ladung nicht. Bei der Sichelzellkrankheit lässt eine einzige vertauschte Aminosäure das Hämoglobin zu Fasern verklumpen."
+      },
+      "haemoglobin": {
+        "name": "Hämoglobin",
+        "simple": "Ein Knäuel aus vier Fäden. Jeder hält eine rote Scheibe mit Eisen, und jede Scheibe trägt ein Sauerstoff-Molekül. Schalte den Sauerstoff aus und sieh zu, wie er geht.",
+        "school": "Hämoglobin ist ein Eiweiß aus vier Ketten mit zusammen 574 Aminosäuren. Jede Kette hat ein Häm mit einem Eisenatom. Ein Molekül trägt also vier O₂.",
+        "advanced": "Zwei α-Ketten (141 Aminosäuren) und zwei β-Ketten (146). Der Faden folgt den Cα-Atomen bei 1,25 Å Auflösung; die Korkenzieher-Abschnitte sind α-Helices. Fetales Hämoglobin hat γ- statt β-Ketten, bindet 2,3-BPG schwächer und übernimmt so Sauerstoff aus dem Blut der Mutter."
+      },
+      "haem": {
+        "name": "Das Häm",
+        "simple": "In der Mitte sitzt ein Eisenatom. Es hält den Sauerstoff fest, aber locker genug, um ihn wieder loszulassen. Darum brauchst du Eisen im Essen.",
+        "school": "Vier Stickstoffatome des Rings und eines vom Eiweiß halten das Eisen, der Sauerstoff nimmt den sechsten Platz. Das Eisen rostet dabei nicht. Das Häm gibt dem Blut seine rote Farbe.",
+        "advanced": "Sauerstoff bindet mit einem Ende und gewinkelt. Im Desoxyhämoglobin ist das Fe²⁺ high-spin und liegt etwa 0,4 Å außerhalb des Rings; beim Binden wird es low-spin, rückt in die Ebene und zieht das proximale Histidin mit. Das löst den Wechsel von T nach R aus. Positionen aus 2DN1, ohne Wasserstoff."
+      }
+    }
+  }
+}

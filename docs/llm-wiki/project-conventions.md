@@ -18,11 +18,11 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/settings/` | App settings (level, language, theme) |
 | `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz` |
 | `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/` | Chemistry |
-| `src/cell/`, `src/leaf/`, `src/dna/`, `src/evolution/` | Biology |
+| `src/cell/`, `src/leaf/`, `src/blood/`, `src/dna/`, `src/evolution/` | Biology |
 | `src/motion/`, `src/planets/`, `src/waves/`, `src/circuit/` | Physics |
 | `src/shared/` | Generic code only: `errors.ts` and the folders below |
 | `src/shared/ui/` | The `Sl*` UI library, imported from `@/shared/ui` |
-| `src/shared/scene/` | 3D scenes: `SceneView` runs a `SceneSetup` function ([ADR-007](../adr/007-three-scenes.md)); `ZoomView` and `zoomLayers.ts` for a zoom through stages |
+| `src/shared/scene/` | 3D scenes: `SceneView` runs a `SceneSetup` function ([ADR-007](../adr/007-three-scenes.md)); `ZoomView` and `zoomLayers.ts` for a zoom through stages, `stagedZoom.ts` when each stage is one fixed model |
 | `src/shared/i18n/` | vue-i18n setup and the core texts (`en.json`, `de.json`) |
 | `src-tauri/` | The app shell for desktop and mobile (Rust, Tauri 2, [ADR-005](../adr/005-apps-with-tauri.md)); no app logic here |
 | `Dockerfile`, `docker/`, `compose.yaml` | The production image: build + nginx ([ADR-006](../adr/006-docker.md)) |

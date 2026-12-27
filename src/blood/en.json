@@ -1,0 +1,81 @@
+{
+  "blood": {
+    "explain": {
+      "simple": "Blood is the delivery service of your body. It brings oxygen and food to every cell and takes waste away. Red cells carry the oxygen, white cells fight germs, and platelets close wounds. All of them swim in a yellowish liquid, the plasma. The heart drives them round, about once a minute.",
+      "school": "An adult has about 5 to 6 litres of blood. A little more than half is plasma: water with proteins, salts and sugar. Almost all cells in it are red cells. In the lungs haemoglobin takes up oxygen, in the tissues it lets go of it. Carbon dioxide mostly travels back dissolved in the plasma as hydrogen carbonate.",
+      "advanced": "Haemoglobin binds oxygen cooperatively: once one haem is loaded, the tetramer changes from the T to the R state and the others bind more easily. This gives the S-shaped curve with half saturation at about 27 mmHg. Lower pH, more CO₂, warmth and 2,3-BPG shift it to the right, so working muscle gets more oxygen (Bohr effect). The protein model is the measured structure 2DN1 from the Protein Data Bank; the shape change is not shown here."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What colour is blood without oxygen?",
+        "a": "Dark red",
+        "b": "Blue",
+        "c": "Yellow",
+        "why": "Veins only look blue through the skin, because of how skin scatters light. Blood drawn from a vein is dark red. Try the switch."
+      },
+      "q2": {
+        "ask": "Red cells have no nucleus. What is that good for?",
+        "a": "It leaves more room for haemoglobin",
+        "b": "They can divide faster",
+        "c": "It makes them red",
+        "why": "Without a nucleus they are full of haemoglobin and easy to bend. In return they cannot repair themselves and live only about 120 days."
+      },
+      "q3": {
+        "ask": "Why is carbon monoxide so poisonous?",
+        "a": "It sits on the iron, where oxygen should be",
+        "b": "It dissolves the red cells",
+        "c": "It makes the blood freeze",
+        "why": "Carbon monoxide holds on to the iron more than 200 times as firmly as oxygen. The blood then carries too little oxygen, although you can still breathe."
+      }
+    },
+    "scene": "Zoom into blood, stage: {stage}",
+    "oxygen": "Blood carries oxygen",
+    "toIron": "Iron in the periodic table",
+    "toLeaf": "The same ring in green: chlorophyll",
+    "part": {
+      "wall": "Outer layer",
+      "muscle": "Muscle",
+      "lining": "Inner skin",
+      "red": "Red cell",
+      "white": "White cell",
+      "platelet": "Platelet",
+      "alpha": "α chain",
+      "beta": "β chain",
+      "iron": "Fe",
+      "oxygen": "O₂",
+      "histidine": "Protein"
+    },
+    "stage": {
+      "vessel": {
+        "name": "A small artery",
+        "simple": "A pipe with blood in it. With every heartbeat it gets a push; you feel it at your wrist. Switch off the oxygen and the blood gets darker.",
+        "school": "Arteries lead away from the heart. Their wall has three layers; the muscle in the middle makes the vessel narrower or wider. Blood flows fastest in the middle. The cells are drawn much too big here.",
+        "advanced": "In a laminar flow the speed falls towards the wall like a parabola. Resistance grows with 1/r⁴ (Hagen–Poiseuille): small changes in the width of the arterioles therefore control blood pressure. The lining gives off nitric oxide, which relaxes the muscle."
+      },
+      "cells": {
+        "name": "Blood cells",
+        "simple": "Most are red cells, flat and dented. The big one is a white cell, it eats germs. The small crumbs are platelets, they plug wounds.",
+        "school": "One microlitre of blood, a tiny droplet, holds about 5 million red cells, 250,000 platelets and only some 7,000 white cells. So the picture shows far too many white ones.",
+        "advanced": "The white cell shown is a neutrophil with a lobed nucleus, the most common kind. Platelets are fragments of megakaryocytes. All blood cells come from the same stem cells in the bone marrow, about 2 million red ones every second."
+      },
+      "redCell": {
+        "name": "A red cell",
+        "simple": "Cut open, it holds nothing but red balls: haemoglobin. It has no nucleus. It is so soft that it squeezes through the finest vessels.",
+        "school": "It is 8 thousandths of a millimetre wide and holds about 270 million haemoglobin molecules. The dent gives it more surface, so oxygen gets in and out quickly. The finest vessels are narrower than the cell itself.",
+        "advanced": "The outline follows measurements by Evans and Fung (1972). A net of spectrin under the membrane makes it elastic. Without mitochondria it lives on fermentation and does not use up its cargo. In sickle cell disease a single swapped amino acid makes the haemoglobin clump into fibres."
+      },
+      "haemoglobin": {
+        "name": "Haemoglobin",
+        "simple": "A tangle of four threads. Each holds a red disc with iron, and each disc carries one oxygen molecule. Switch the oxygen off and watch it leave.",
+        "school": "Haemoglobin is a protein of four chains with 574 amino acids in all. Every chain has a haem with an iron atom. So one molecule carries four O₂.",
+        "advanced": "Two α chains (141 amino acids) and two β chains (146). The thread follows the Cα atoms at 1.25 Å resolution; the corkscrew sections are α helices. Fetal haemoglobin has γ instead of β chains, binds 2,3-BPG more weakly and so takes oxygen from the mother's blood."
+      },
+      "haem": {
+        "name": "The haem",
+        "simple": "In the middle sits one atom of iron. It holds on to the oxygen, loosely enough to let go again. That is why you need iron in your food.",
+        "school": "Four nitrogen atoms of the ring and one of the protein hold the iron, oxygen takes the sixth place. The iron does not rust while doing this. The haem gives blood its red colour.",
+        "advanced": "Oxygen binds end-on and bent. In deoxyhaemoglobin the Fe²⁺ is high-spin and sits about 0.4 Å out of the ring; on binding it becomes low-spin, moves into the plane and pulls the proximal histidine along. That starts the T to R change. Positions from 2DN1, without hydrogen."
+      }
+    }
+  }
+}
