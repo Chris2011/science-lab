@@ -1,7 +1,8 @@
 import { Group, Mesh, SphereGeometry, Vector3 } from 'three';
 import { elementOf } from '@/elements/elements';
 import { plastic, stick, textLabel } from '@/shared/scene/parts';
-import { LIGHT_COLOR, type LeafModel, type NameOf } from './model';
+import type { StageModel } from '@/shared/scene/stagedZoom';
+import { LIGHT_COLOR, type NameOf } from './model';
 
 type Atom = [symbol: string, x: number, y: number, z: number];
 
@@ -60,7 +61,7 @@ export function chlorophyllAtoms(): { atoms: Atom[]; bonds: [number, number][] }
 const SCALE = 0.42;
 
 /** The molecule that catches the light. In the light it glows up again and again: an electron takes up the energy. */
-export function createChlorophyll(nameOf: NameOf): LeafModel {
+export function createChlorophyll(nameOf: NameOf): StageModel {
   const group = new Group();
   const { atoms, bonds } = chlorophyllAtoms();
   const at = atoms.map(([, x, y, z]) => new Vector3(x - 1.4, y + 1, z).multiplyScalar(SCALE));

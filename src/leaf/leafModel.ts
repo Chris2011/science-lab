@@ -12,8 +12,10 @@ import {
 } from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { seededRandom } from '@/shared/random';
+import { copies, meshAt, travellers } from '@/shared/scene/copies';
 import { plastic, textLabel } from '@/shared/scene/parts';
-import { copies, LIGHT_COLOR, type LeafModel, meshAt, type NameOf, travellers } from './model';
+import type { StageModel } from '@/shared/scene/stagedZoom';
+import { LIGHT_COLOR, type NameOf } from './model';
 
 const LENGTH = 5.4;
 
@@ -30,7 +32,7 @@ function tube(points: Vector3[], radius: number) {
 }
 
 /** The leaf as you hold it. */
-export function createLeaf(): LeafModel {
+export function createLeaf(): StageModel {
   const blade = new PlaneGeometry(1, 2, 60, 24);
   const position = blade.attributes.position!;
   for (let i = 0; i < position.count; i++) {
@@ -61,7 +63,7 @@ export function createLeaf(): LeafModel {
 }
 
 /** The leaf cut across: cell layers, a vein and a pore that opens in the light. */
-export function createTissue(nameOf: NameOf): LeafModel {
+export function createTissue(nameOf: NameOf): StageModel {
   const random = seededRandom(5);
   const group = new Group();
   const clear = plastic('#d8efb8', 0.6);

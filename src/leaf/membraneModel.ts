@@ -1,8 +1,10 @@
 import { CapsuleGeometry, CylinderGeometry, Group, SphereGeometry, Vector3 } from 'three';
 import { seededRandom } from '@/shared/random';
 import { ELECTRON_COLOR, PROTON_COLOR } from '@/elements/atomModel';
+import { copies, meshAt, travellers } from '@/shared/scene/copies';
 import { plastic, textLabel } from '@/shared/scene/parts';
-import { copies, LIGHT_COLOR, type LeafModel, meshAt, type NameOf, travellers } from './model';
+import type { StageModel } from '@/shared/scene/stagedZoom';
+import { LIGHT_COLOR, type NameOf } from './model';
 
 const HALF = 0.42;
 /** Places of the four machines along the membrane. */
@@ -40,7 +42,7 @@ function lipids() {
 }
 
 /** The skin of one disc: light drives electrons along it, protons pile up below and flow back through a turbine. */
-export function createMembrane(nameOf: NameOf): LeafModel {
+export function createMembrane(nameOf: NameOf): StageModel {
   const group = new Group();
   group.add(...lipids());
   const second = blob('#2f9a3a', [

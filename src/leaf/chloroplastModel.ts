@@ -1,13 +1,15 @@
 import { CapsuleGeometry, CylinderGeometry, Group, SphereGeometry, TorusGeometry, Vector3 } from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { createCell } from '@/cell/cellModel';
+import { copies, meshAt } from '@/shared/scene/copies';
 import { plastic, textLabel } from '@/shared/scene/parts';
-import { copies, type LeafModel, meshAt, type NameOf } from './model';
+import type { StageModel } from '@/shared/scene/stagedZoom';
+import type { NameOf } from './model';
 
 const CELL_SCALE = 0.72;
 
 /** The plant cell of the cell topic; the zoom goes into one of its chloroplasts. */
-export function createLeafCell(): LeafModel {
+export function createLeafCell(): StageModel {
   const group = new Group();
   const parts = createCell('plant');
   group.add(...parts.map((part) => part.group));
@@ -31,7 +33,7 @@ const PILES: [x: number, z: number, discs: number][] = [
 const DISC = 0.13;
 
 /** A chloroplast with see-through hulls: piles of discs hold the green pigment, thin bridges connect them. */
-export function createChloroplast(nameOf: NameOf): LeafModel {
+export function createChloroplast(nameOf: NameOf): StageModel {
   const group = new Group();
   for (const [radius, opacity] of [
     [1.5, 0.16],
