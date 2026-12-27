@@ -29,9 +29,17 @@
       "title": "Chemische Reaktionen",
       "lead": "Atome verschwinden nie, sie wechseln nur die Partner. Bring beide Seiten ins Gleichgewicht."
     },
+    "acids": {
+      "title": "Säuren und Basen",
+      "lead": "Prüfe Flüssigkeiten aus der Küche und tropfe Lauge in eine Säure, bis beide weg sind."
+    },
     "cell": { "title": "Die Zelle", "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet." },
     "leaf": { "title": "Zoom ins Blatt", "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird." },
     "blood": { "title": "Zoom ins Blut", "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt." },
+    "body": {
+      "title": "Organe des Körpers",
+      "lead": "Schau in einen Menschen hinein und sieh, wohin das Blut beim Ruhen und Rennen fließt."
+    },
     "dna": {
       "title": "DNA",
       "lead": "Der Bauplan des Lebens, geschrieben mit vier Buchstaben. Ändere ihn und sieh, was die Zelle daraus macht."
@@ -44,6 +52,7 @@
       "title": "Werfen und Fallen",
       "lead": "Wirf einen Ball auf der Erde, dem Mond oder dem Jupiter und vergleiche die Bahnen."
     },
+    "energy": { "title": "Energie", "lead": "Lass eine Kugel rollen und sieh zu, wie aus Höhe Tempo und aus Tempo Wärme wird." },
     "planets": {
       "title": "Planeten und Schwerkraft",
       "lead": "Sieh, wo die Planeten heute stehen, und starte dann einen eigenen: Bleibt er oder fliegt er davon?"

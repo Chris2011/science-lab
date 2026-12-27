@@ -31,13 +31,13 @@ The first release is done when the base stands, reads well at all three levels i
 
 - [x] Chemistry: build a molecule
 - [x] Chemistry: electron orbitals
-- [ ] Chemistry: acids and bases
+- [x] Chemistry: acids and bases
 - [x] Biology: zoom into a leaf down to chlorophyll, with photosynthesis
 - [x] Biology: zoom into blood down to the iron in haemoglobin
-- [ ] Biology: organs of the body
+- [x] Biology: organs of the body
 - [x] Physics: planets and gravity
 - [x] Physics: light and lenses
-- [ ] Physics: energy
+- [x] Physics: energy
 - [ ] Shared: remember quiz progress
 
 ### Phase 3 – connections
@@ -48,6 +48,9 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Energy: a ball on a track with friction, and what the energy in food could do.
+- 2026-12-27: Organs of the body with the blood flow at rest and during exercise.
+- 2026-12-27: Acids and bases: pH scale and a titration computed from the charge balance.
 - 2026-12-27: Light and lenses: thin lens, refraction and a prism with measured refractive indices.
 - 2026-12-27: Zoom into blood in five stages with the measured structure of haemoglobin (PDB 2DN1).
 - 2026-12-27: Orbitals from the exact solutions for hydrogen, and filling the first 36 atoms.

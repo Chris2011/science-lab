@@ -9,6 +9,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 - Orbitals: clouds from 1s to 4f to turn and cut open, and atoms to fill electron by electron.
 - Build molecules from six kinds of atoms and find 23 known ones.
 - Chemical reactions to balance.
+- Energy: a ball on a track turns height into motion and heat; what chocolate or a kilowatt hour could do.
+- Organs of the body: nine organs in a see-through person, with the blood flow at rest and during exercise.
+- Acids and bases: 13 everyday liquids, three indicators, and neutralising a strong or weak acid.
 - Zoom into a leaf: cell layers, cell, chloroplast, membrane, chlorophyll, by day and by night.
 - Zoom into blood: vessel, cells, red cell, haemoglobin, haem, with and without oxygen.
 - Biology: animal, plant and bacterial cells, DNA, and evolution with beetles.
