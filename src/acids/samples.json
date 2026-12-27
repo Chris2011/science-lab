@@ -1,0 +1,15 @@
+[
+  { "id": "gastric", "ph": 1 },
+  { "id": "lemon", "ph": 2 },
+  { "id": "orange", "ph": 3 },
+  { "id": "tomato", "ph": 4 },
+  { "id": "coffee", "ph": 5 },
+  { "id": "urine", "ph": 6 },
+  { "id": "water", "ph": 7 },
+  { "id": "sea", "ph": 8 },
+  { "id": "bakingSoda", "ph": 9 },
+  { "id": "magnesia", "ph": 10 },
+  { "id": "ammonia", "ph": 11 },
+  { "id": "soap", "ph": 12 },
+  { "id": "bleach", "ph": 13 }
+]
