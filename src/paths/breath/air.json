@@ -1,0 +1,12 @@
+{
+  "millimetresOfMercury": {
+    "outside": { "oxygen": 158.8, "carbonDioxide": 0.3 },
+    "alveolus": { "oxygen": 104, "carbonDioxide": 40 },
+    "arteries": { "oxygen": 100, "carbonDioxide": 40 },
+    "tissue": { "oxygen": 40, "carbonDioxide": 45 }
+  },
+  "breathsPerMinute": 15,
+  "litresPerBreath": 0.5,
+  "oxygenLitresPerMinute": 0.25,
+  "carbonDioxideLitresPerMinute": 0.2
+}
