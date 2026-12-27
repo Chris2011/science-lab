@@ -49,6 +49,10 @@
       "lead": "Sieh, wo die Planeten heute stehen, und starte dann einen eigenen: Bleibt er oder fliegt er davon?"
     },
     "waves": { "title": "Wellen", "lead": "Tauche zwei Finger ins Wasser und sieh, wie sich Wellen verstärken und auslöschen." },
+    "light": {
+      "title": "Licht und Linsen",
+      "lead": "Knicke Licht mit Wasser, Glas und Diamant und finde heraus, wie eine Linse ein Bild macht."
+    },
     "circuit": { "title": "Stromkreis", "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen." }
   },
   "quiz": {

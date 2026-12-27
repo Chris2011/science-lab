@@ -13,6 +13,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 - Zoom into blood: vessel, cells, red cell, haemoglobin, haem, with and without oxygen.
 - Biology: animal, plant and bacterial cells, DNA, and evolution with beetles.
 - Planets on their real orbits for any date, and a planet of your own to launch around a star.
+- Light and lenses: pictures through a lens, the border between two materials, and a prism.
 - Physics: throwing on Earth, Moon and Jupiter, water waves, and a circuit with two lamps.
 - Three levels for every text, a short quiz per topic, English and German, light and dark.
 

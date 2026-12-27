@@ -36,7 +36,8 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Biology: zoom into blood down to the iron in haemoglobin
 - [ ] Biology: organs of the body
 - [x] Physics: planets and gravity
-- [ ] Physics: light and lenses, energy
+- [x] Physics: light and lenses
+- [ ] Physics: energy
 - [ ] Shared: remember quiz progress
 
 ### Phase 3 – connections
@@ -47,6 +48,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Light and lenses: thin lens, refraction and a prism with measured refractive indices.
 - 2026-12-27: Zoom into blood in five stages with the measured structure of haemoglobin (PDB 2DN1).
 - 2026-12-27: Orbitals from the exact solutions for hydrogen, and filling the first 36 atoms.
 - 2026-12-27: Planets at their real places (JPL orbital elements) and a planet of your own to launch.

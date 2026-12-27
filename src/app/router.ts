@@ -20,6 +20,7 @@ export const router = createRouter({
     { path: '/physics/motion', name: 'motion', component: () => import('@/motion/MotionPage.vue') },
     { path: '/physics/planets', name: 'planets', component: () => import('@/planets/PlanetsPage.vue') },
     { path: '/physics/waves', name: 'waves', component: () => import('@/waves/WavesPage.vue') },
+    { path: '/physics/light', name: 'light', component: () => import('@/light/LightPage.vue') },
     { path: '/physics/circuit', name: 'circuit', component: () => import('@/circuit/CircuitPage.vue') },
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('@/home/NotFoundPage.vue') },
   ],
