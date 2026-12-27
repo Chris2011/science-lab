@@ -1,0 +1,100 @@
+{
+  "sunToMuscle": {
+    "explain": {
+      "simple": "When you climb stairs, you run on sunlight. A plant caught it and packed it into sugar. You ate the sugar, your blood carried it to the muscles, and there it became movement. At every change some energy turns to heat. The air goes in a circle: you breathe out what the plant needs, and it gives you oxygen in return.",
+      "school": "Two reactions run against each other. In the leaf: 6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂. In the muscle the same backwards, only in small steps, and the energy goes into ATP. The atoms circle, but the energy flows through once: from the sun, through living things, out into space as heat.",
+      "advanced": "The bar uses the best case for a C3 plant: 4.6 % of the sunlight becomes plant matter (Zhu, Long and Ort 2008). Fields reach less. Climbing turns about 20 % of the food energy into height. Left out are the plant's parts you do not eat, digestion and your resting metabolism. Strictly, ATP synthesis depends on free energy ΔG, not on the heat of combustion used here."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Where does the energy come from when you run?",
+        "a": "From sunlight that a plant stored",
+        "b": "From the oxygen you breathe",
+        "c": "The muscles produce it themselves",
+        "why": "Even meat and milk lead back to plants. Oxygen is needed to release the energy, but the store is the food."
+      },
+      "q2": {
+        "ask": "What happens to the carbon atoms of the sugar?",
+        "a": "You breathe them out as carbon dioxide",
+        "b": "They are used up",
+        "c": "They turn into energy",
+        "why": "Atoms do not vanish in a chemical reaction. A leaf can build them into sugar again."
+      },
+      "q3": {
+        "ask": "Why does so little of the sunlight end up as movement?",
+        "a": "At every change most of it becomes heat",
+        "b": "The sun is too far away",
+        "c": "The sugar gets lost in the blood",
+        "why": "No energy is lost, but heat can no longer move the muscle. That is why you get warm when you climb."
+      }
+    },
+    "scene": "Path from the sun to the muscle, now at the station: {station}",
+    "stations": "Stations",
+    "hint": "Scroll, pinch or click to go on",
+    "next": "Next station",
+    "left": "Of {start} J of sunlight, {left} J are still usable",
+    "deeper": "Go deeper: {topic}",
+    "part": {
+      "sun": "Sun",
+      "earth": "Earth",
+      "sugar": "Sugar",
+      "myosin": "Myosin",
+      "actin": "Actin",
+      "disc": "Z-disc",
+      "heat": "Heat"
+    },
+    "station": {
+      "sun": {
+        "short": "Sun",
+        "name": "The sun shines",
+        "simple": "Deep inside the sun small atoms melt together into bigger ones. That makes light. It needs a little over eight minutes to reach us.",
+        "school": "In the core hydrogen fuses to helium. A tiny part of the mass becomes energy: E = m·c². Only about half a billionth of the light hits the Earth. Sizes and distance are not to scale here.",
+        "advanced": "The proton–proton chain turns four protons into ⁴He and releases 26.7 MeV. The energy takes many thousands of years to get out of the core. The spectrum is close to that of a black body at 5772 K, with its peak in visible light."
+      },
+      "leaf": {
+        "short": "Leaf",
+        "name": "A leaf catches the light",
+        "simple": "The light falls into the leaf. Air comes in through small pores below, water through the veins. From these the leaf makes sugar.",
+        "school": "Chlorophyll takes in red and blue light and reflects green. The energy splits water; oxygen leaves through the pores. With the hydrogen the leaf turns carbon dioxide into sugar.",
+        "advanced": "Two photosystems in a row lift electrons from water to NADPH and build a proton gradient for ATP. The Calvin cycle uses both to fix CO₂ with the enzyme RuBisCO. At least eight photons are needed for each CO₂."
+      },
+      "sugar": {
+        "short": "Sugar",
+        "name": "Sugar stores the energy",
+        "simple": "This is one molecule of glucose, a simple sugar. Six carbon atoms, twelve of hydrogen, six of oxygen: made of nothing but air and water.",
+        "school": "Glucose with oxygen has more energy than carbon dioxide and water: 2805 kJ per mole. Plants join it into starch and cellulose. From starch in bread or potatoes your digestion makes glucose again.",
+        "advanced": "The energy is not in the C–H bonds alone but in the difference to the products, above all because of the weak O=O bond. Shown is the ring form; in water α- and β-glucose are in balance through the open chain."
+      },
+      "blood": {
+        "short": "Blood",
+        "name": "The blood delivers",
+        "simple": "The sugar swims in the blood, the red cells carry the oxygen. Together they travel to the muscle. The white dots are the sugar, drawn far too big.",
+        "school": "About one gram of glucose per litre is dissolved in the plasma. The hormone insulin opens the way into muscle cells, and working muscles take it up even without. Oxygen comes bound to haemoglobin.",
+        "advanced": "Insulin and contraction both bring the transporter GLUT4 to the cell membrane. Warmth, CO₂ and acid in the working muscle lower the affinity of haemoglobin for oxygen (Bohr effect), so more is released exactly where it is needed."
+      },
+      "muscle": {
+        "short": "Muscle",
+        "name": "The muscle pulls",
+        "simple": "In the muscle lie thick and thin threads. The thick ones have little heads that grab the thin ones and pull. So the muscle gets shorter.",
+        "school": "The cell burns the sugar step by step and charges ATP with the energy. Each myosin head uses one ATP per pull. The threads do not get shorter, they slide into each other. One such unit is about two thousandths of a millimetre long.",
+        "advanced": "Oxidation of one glucose yields about 30 ATP. The lengths here are real (myosin 1.6 µm, actin 1.0 µm, sarcomere 2.5 to 2.1 µm), the distances are widened, and the heads are drawn fewer and slower. Unlike in the picture, the lattice widens a little when it shortens, as the volume stays the same."
+      },
+      "climbing": {
+        "short": "Climbing",
+        "name": "You climb",
+        "simple": "The leg stretches and lifts you up. Only a fifth of the energy becomes height. The rest is heat, so you get warm and sweat. And you breathe out what the leaf needs: the circle closes.",
+        "school": "Height energy is m·g·h. Of 1000 J of sunlight about 9 J have arrived here. The carbon dioxide you breathe out holds the carbon of the sugar, and plants build new sugar from it.",
+        "advanced": "The efficiency of about 20 % is the product of two steps: food to ATP, and ATP to work. When you walk down again, the height energy also becomes heat in the muscles, which brake. In the end all of the sunlight leaves the Earth as infrared radiation."
+      }
+    },
+    "climb": {
+      "title": "Work it out: how much sun is in your stairs?",
+      "meters": "You climb",
+      "work": "of work to lift {person} kg",
+      "sugar": "of glucose burned for it",
+      "sunshine": "of full sun on one square metre of leaf, at best",
+      "carbonDioxide": "of carbon dioxide breathed out for it",
+      "note": "Counted is only the climbing, not what your body needs anyway. One storey is about 3 m."
+    }
+  }
+}

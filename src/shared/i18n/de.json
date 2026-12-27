@@ -4,6 +4,7 @@
     "headline": "Was steckt in Wasser?",
     "lead": "Zoom hinein: vom Glas zum Molekül, zum Atom, bis zum Kleinsten, was wir kennen.",
     "more": "In andere Dinge hineinschauen",
+    "paths": "Pfade durch die Fächer",
     "darkTheme": "Dunkles Design",
     "lightTheme": "Helles Design"
   },
@@ -11,6 +12,11 @@
   "level": { "label": "Wie tief sollen die Erklärungen gehen?", "simple": "Einfach", "school": "Schule", "advanced": "Vertieft" },
   "subjects": { "chemistry": "Chemie", "biology": "Biologie", "physics": "Physik" },
   "topics": {
+    "onPath": "Dieses Thema gehört zu einem Pfad:",
+    "sunToMuscle": {
+      "title": "Vom Sonnenlicht zum Muskel",
+      "lead": "Folge der Energie: von der Sonne durch Blatt, Zucker und Blut bis zu deinem nächsten Schritt auf der Treppe."
+    },
     "why": "Was passiert da?",
     "substances": {
       "title": "In Dinge hineinschauen",

@@ -4,6 +4,7 @@
     "headline": "What is inside water?",
     "lead": "Zoom in: from the glass to the molecule, to the atom, to the smallest thing we know.",
     "more": "Look inside other things",
+    "paths": "Paths through the subjects",
     "darkTheme": "Dark theme",
     "lightTheme": "Light theme"
   },
@@ -11,6 +12,11 @@
   "level": { "label": "How deep should the explanations go?", "simple": "Simple", "school": "School", "advanced": "Advanced" },
   "subjects": { "chemistry": "Chemistry", "biology": "Biology", "physics": "Physics" },
   "topics": {
+    "onPath": "This topic is part of a path:",
+    "sunToMuscle": {
+      "title": "From sunlight to muscle",
+      "lead": "Follow the energy: from the sun through leaf, sugar and blood to your next step up the stairs."
+    },
     "why": "What is going on?",
     "substances": {
       "title": "Look inside things",

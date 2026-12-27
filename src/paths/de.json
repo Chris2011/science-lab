@@ -1,0 +1,100 @@
+{
+  "sunToMuscle": {
+    "explain": {
+      "simple": "Wenn du Treppen steigst, läufst du mit Sonnenlicht. Eine Pflanze hat es eingefangen und in Zucker gepackt. Du hast den Zucker gegessen, dein Blut hat ihn zu den Muskeln gebracht, und dort wurde er zu Bewegung. Bei jedem Wechsel wird ein Teil der Energie zu Wärme. Die Luft geht im Kreis: Du atmest aus, was die Pflanze braucht, und sie gibt dir dafür Sauerstoff.",
+      "school": "Zwei Reaktionen laufen gegeneinander. Im Blatt: 6 CO₂ + 6 H₂O + Licht → C₆H₁₂O₆ + 6 O₂. Im Muskel dasselbe rückwärts, nur in kleinen Schritten, und die Energie geht in ATP. Die Atome gehen im Kreis, die Energie fließt nur einmal hindurch: von der Sonne durch die Lebewesen und als Wärme hinaus ins All.",
+      "advanced": "Der Balken rechnet mit dem besten Fall für eine C3-Pflanze: 4,6 % des Sonnenlichts werden Pflanzenmasse (Zhu, Long und Ort 2008). Felder erreichen weniger. Beim Steigen werden etwa 20 % der Nahrungsenergie zu Höhe. Nicht dabei sind Pflanzenteile, die man nicht isst, die Verdauung und der Grundumsatz. Streng genommen hängt die ATP-Bildung von der freien Energie ΔG ab, nicht von der hier benutzten Verbrennungswärme."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Woher kommt die Energie, wenn du rennst?",
+        "a": "Aus Sonnenlicht, das eine Pflanze gespeichert hat",
+        "b": "Aus dem Sauerstoff, den du atmest",
+        "c": "Die Muskeln erzeugen sie selbst",
+        "why": "Auch Fleisch und Milch führen zurück zu Pflanzen. Sauerstoff braucht man, um die Energie freizusetzen, der Speicher ist aber die Nahrung."
+      },
+      "q2": {
+        "ask": "Was passiert mit den Kohlenstoffatomen des Zuckers?",
+        "a": "Du atmest sie als Kohlendioxid aus",
+        "b": "Sie werden verbraucht",
+        "c": "Sie werden zu Energie",
+        "why": "Atome verschwinden bei einer chemischen Reaktion nicht. Ein Blatt kann sie wieder in Zucker einbauen."
+      },
+      "q3": {
+        "ask": "Warum wird so wenig vom Sonnenlicht zu Bewegung?",
+        "a": "Bei jedem Wechsel wird das meiste zu Wärme",
+        "b": "Die Sonne ist zu weit weg",
+        "c": "Der Zucker geht im Blut verloren",
+        "why": "Es geht keine Energie verloren, aber Wärme kann den Muskel nicht mehr bewegen. Darum wird dir beim Steigen warm."
+      }
+    },
+    "scene": "Pfad von der Sonne zum Muskel, gerade an der Station: {station}",
+    "stations": "Stationen",
+    "hint": "Scrollen, aufziehen oder klicken, um weiterzugehen",
+    "next": "Nächste Station",
+    "left": "Von {start} J Sonnenlicht sind noch {left} J nutzbar",
+    "deeper": "Tiefer hinein: {topic}",
+    "part": {
+      "sun": "Sonne",
+      "earth": "Erde",
+      "sugar": "Zucker",
+      "myosin": "Myosin",
+      "actin": "Aktin",
+      "disc": "Z-Scheibe",
+      "heat": "Wärme"
+    },
+    "station": {
+      "sun": {
+        "short": "Sonne",
+        "name": "Die Sonne scheint",
+        "simple": "Tief in der Sonne verschmelzen kleine Atome zu größeren. Dabei entsteht Licht. Bis zu uns braucht es etwas mehr als acht Minuten.",
+        "school": "Im Kern verschmilzt Wasserstoff zu Helium. Ein winziger Teil der Masse wird zu Energie: E = m·c². Nur etwa ein halbes Milliardstel des Lichts trifft die Erde. Größen und Abstand sind hier nicht maßstäblich.",
+        "advanced": "Die Proton-Proton-Kette macht aus vier Protonen ⁴He und setzt 26,7 MeV frei. Aus dem Kern hinaus braucht die Energie viele tausend Jahre. Das Spektrum gleicht fast dem eines schwarzen Körpers mit 5772 K, mit dem Maximum im sichtbaren Licht."
+      },
+      "leaf": {
+        "short": "Blatt",
+        "name": "Ein Blatt fängt das Licht",
+        "simple": "Das Licht fällt ins Blatt. Luft kommt unten durch kleine Poren herein, Wasser durch die Adern. Daraus macht das Blatt Zucker.",
+        "school": "Chlorophyll nimmt rotes und blaues Licht auf und wirft grünes zurück. Die Energie spaltet Wasser; der Sauerstoff geht durch die Poren hinaus. Mit dem Wasserstoff macht das Blatt aus Kohlendioxid Zucker.",
+        "advanced": "Zwei Fotosysteme hintereinander heben Elektronen vom Wasser bis zum NADPH und bauen einen Protonengradienten für ATP auf. Der Calvin-Zyklus nutzt beides, um mit dem Enzym RuBisCO CO₂ zu binden. Pro CO₂ sind mindestens acht Photonen nötig."
+      },
+      "sugar": {
+        "short": "Zucker",
+        "name": "Zucker speichert die Energie",
+        "simple": "Das ist ein Molekül Glucose, ein einfacher Zucker, auch Traubenzucker genannt. Sechs Atome Kohlenstoff, zwölf Wasserstoff, sechs Sauerstoff: gemacht nur aus Luft und Wasser.",
+        "school": "Glucose und Sauerstoff haben mehr Energie als Kohlendioxid und Wasser: 2805 kJ pro Mol. Pflanzen verketten sie zu Stärke und Zellulose. Aus der Stärke in Brot oder Kartoffeln macht deine Verdauung wieder Glucose.",
+        "advanced": "Die Energie steckt nicht allein in den C–H-Bindungen, sondern im Unterschied zu den Produkten, vor allem wegen der schwachen O=O-Bindung. Gezeigt ist die Ringform; in Wasser stehen α- und β-Glucose über die offene Kette im Gleichgewicht."
+      },
+      "blood": {
+        "short": "Blut",
+        "name": "Das Blut liefert",
+        "simple": "Der Zucker schwimmt im Blut, die roten Zellen tragen den Sauerstoff. Zusammen reisen sie zum Muskel. Die weißen Punkte sind der Zucker, viel zu groß gezeichnet.",
+        "school": "Etwa ein Gramm Glucose pro Liter ist im Blutplasma gelöst. Das Hormon Insulin öffnet den Weg in die Muskelzellen, arbeitende Muskeln nehmen sie auch ohne auf. Der Sauerstoff kommt an Hämoglobin gebunden.",
+        "advanced": "Insulin und Kontraktion bringen beide den Transporter GLUT4 in die Zellmembran. Wärme, CO₂ und Säure im arbeitenden Muskel senken die Affinität des Hämoglobins für Sauerstoff (Bohr-Effekt), also wird genau dort mehr abgegeben, wo er gebraucht wird."
+      },
+      "muscle": {
+        "short": "Muskel",
+        "name": "Der Muskel zieht",
+        "simple": "Im Muskel liegen dicke und dünne Fäden. Die dicken haben kleine Köpfe, die die dünnen greifen und ziehen. So wird der Muskel kürzer.",
+        "school": "Die Zelle verbrennt den Zucker Schritt für Schritt und lädt mit der Energie ATP auf. Jeder Myosinkopf braucht pro Zug ein ATP. Die Fäden werden nicht kürzer, sie gleiten ineinander. So eine Einheit ist etwa zwei Tausendstel Millimeter lang.",
+        "advanced": "Die Oxidation einer Glucose liefert etwa 30 ATP. Die Längen sind hier echt (Myosin 1,6 µm, Aktin 1,0 µm, Sarkomer 2,5 bis 2,1 µm), die Abstände sind vergrößert, und es sind weniger und langsamere Köpfe. Anders als im Bild wird das Gitter beim Verkürzen etwas weiter, weil das Volumen gleich bleibt."
+      },
+      "climbing": {
+        "short": "Steigen",
+        "name": "Du steigst",
+        "simple": "Das Bein streckt sich und hebt dich hoch. Nur ein Fünftel der Energie wird Höhe. Der Rest ist Wärme, darum schwitzt du. Und du atmest aus, was das Blatt braucht: Der Kreis schließt sich.",
+        "school": "Höhenenergie ist m·g·h. Von 1000 J Sonnenlicht sind hier etwa 9 J angekommen. Im ausgeatmeten Kohlendioxid steckt der Kohlenstoff des Zuckers, und Pflanzen bauen daraus neuen.",
+        "advanced": "Der Wirkungsgrad von etwa 20 % ist das Produkt zweier Schritte: Nahrung zu ATP und ATP zu Arbeit. Gehst du wieder hinunter, wird auch die Höhenenergie zu Wärme, in den bremsenden Muskeln. Am Ende verlässt das ganze Sonnenlicht die Erde als Infrarotstrahlung."
+      }
+    },
+    "climb": {
+      "title": "Rechne nach: Wie viel Sonne steckt in deiner Treppe?",
+      "meters": "Du steigst",
+      "work": "Arbeit, um {person} kg zu heben",
+      "sugar": "Traubenzucker dafür verbrannt",
+      "sunshine": "volle Sonne auf einen Quadratmeter Blatt, im besten Fall",
+      "carbonDioxide": "Kohlendioxid dafür ausgeatmet",
+      "note": "Gezählt ist nur das Steigen, nicht, was dein Körper sowieso braucht. Ein Stockwerk sind etwa 3 m."
+    }
+  }
+}
