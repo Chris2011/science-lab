@@ -6,4 +6,5 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'substances', subject: 'chemistry', path: '/chemistry/inside' },
   { id: 'elements', subject: 'chemistry', path: '/chemistry/elements' },
   { id: 'reactions', subject: 'chemistry', path: '/chemistry/reactions' },
+  { id: 'cell', subject: 'biology', path: '/biology/cell' },
 ];
