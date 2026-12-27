@@ -1,0 +1,5 @@
+[
+  { "id": "banana", "kilojoules": 371 },
+  { "id": "chocolate", "kilojoules": 2240 },
+  { "id": "electricity", "kilojoules": 3600 }
+]
