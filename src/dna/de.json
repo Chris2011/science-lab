@@ -1,0 +1,64 @@
+{
+  "dna": {
+    "explain": {
+      "simple": "DNA ist ein sehr langer Text mit nur vier Buchstaben: A, T, G und C. Drei Buchstaben zusammen nennen einen Baustein, und viele Bausteine hintereinander ergeben ein Protein. Proteine erledigen fast alle Arbeit in deinem Körper. Ändert sich ein Buchstabe, ändert sich vielleicht das Protein, vielleicht passiert auch gar nichts.",
+      "school": "Zwei Stränge winden sich umeinander. A paart sich immer mit T und G mit C, deshalb enthält jeder Strang den Plan für den anderen: So wird die DNA kopiert, bevor sich eine Zelle teilt. Für ein Protein schreibt die Zelle zuerst eine Abschrift (mRNA, mit U statt T). Ribosomen lesen sie dann in Dreiergruppen, den Codons.",
+      "advanced": "Die Seite zeigt den codierenden Strang von 5′ nach 3′ und liest ab dem ersten Buchstaben; die echte Translation beginnt an einem AUG in passender Umgebung. Der Code ist redundant: 61 Codons stehen für 20 Aminosäuren, meist mit Spielraum an der dritten Stelle, deshalb sind viele Punktmutationen stumm. Ein eingefügter oder fehlender Buchstabe verschiebt das Leseraster und ändert alles danach. Bei Eukaryoten werden vor der Translation außerdem Introns herausgeschnitten."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Auf einem Strang steht ATG. Was steht an dieser Stelle auf dem Partnerstrang?",
+        "a": "TAC",
+        "b": "ATG",
+        "c": "GCA",
+        "why": "A paart sich mit T, T mit A und G mit C."
+      },
+      "q2": {
+        "ask": "Wie viele Buchstaben nennen eine Aminosäure?",
+        "a": "Drei",
+        "b": "Einer",
+        "c": "Vier",
+        "why": "Mit zwei Buchstaben gäbe es nur 16 Wörter, zu wenig für 20 Aminosäuren. Drei ergeben 64."
+      },
+      "q3": {
+        "ask": "Warum bleibt ein geänderter Buchstabe manchmal ohne Folgen?",
+        "a": "Mehrere Codons nennen dieselbe Aminosäure",
+        "b": "Die Zelle repariert ihn immer",
+        "c": "DNA wird gar nicht gelesen",
+        "why": "GCT, GCC, GCA und GCG bedeuten alle Alanin. Probier es: Ändere den dritten Buchstaben eines Codons."
+      }
+    },
+    "scene": "Doppelhelix mit der Sequenz {sequence}",
+    "base": { "A": "A, Adenin", "T": "T, Thymin", "G": "G, Guanin", "C": "C, Cytosin" },
+    "sequence": "DNA-Buchstaben (A, T, G, C, höchstens {max})",
+    "mutate": "Zufälligen Buchstaben ändern",
+    "reset": "Ursprüngliche Sequenz",
+    "open": "Stränge öffnen",
+    "copy": "Abschrift für das Ribosom (mRNA)",
+    "protein": "Das Protein daraus",
+    "stop": "Stopp",
+    "tooShort": "Gib mindestens drei Buchstaben ein.",
+    "amino": {
+      "A": "Alanin",
+      "R": "Arginin",
+      "N": "Asparagin",
+      "D": "Asparaginsäure",
+      "C": "Cystein",
+      "Q": "Glutamin",
+      "E": "Glutaminsäure",
+      "G": "Glycin",
+      "H": "Histidin",
+      "I": "Isoleucin",
+      "L": "Leucin",
+      "K": "Lysin",
+      "M": "Methionin",
+      "F": "Phenylalanin",
+      "P": "Prolin",
+      "S": "Serin",
+      "T": "Threonin",
+      "W": "Tryptophan",
+      "Y": "Tyrosin",
+      "V": "Valin"
+    }
+  }
+}

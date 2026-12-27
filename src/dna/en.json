@@ -1,0 +1,64 @@
+{
+  "dna": {
+    "explain": {
+      "simple": "DNA is a very long text with only four letters: A, T, G and C. Three letters together name one building block, and many building blocks in a row make a protein. Proteins do almost all the work in your body. If one letter changes, the protein may change too, or nothing happens at all.",
+      "school": "Two strands wind around each other. A always pairs with T, and G with C, so each strand holds the plan for the other: that is how DNA is copied before a cell divides. To build a protein, the cell first writes a copy (mRNA, with U instead of T). Ribosomes then read it in groups of three, the codons.",
+      "advanced": "The page shows the coding strand from 5′ to 3′ and reads from the first letter on; real translation starts at an AUG in a suitable context. The code is redundant: 61 codons stand for 20 amino acids, mostly with freedom in the third position, so many point mutations are silent. Inserting or deleting a letter shifts the reading frame and changes everything after it. In eukaryotes, introns are also spliced out before translation."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "One strand reads ATG. What does the partner strand say at this spot?",
+        "a": "TAC",
+        "b": "ATG",
+        "c": "GCA",
+        "why": "A pairs with T, T with A and G with C."
+      },
+      "q2": {
+        "ask": "How many letters name one amino acid?",
+        "a": "Three",
+        "b": "One",
+        "c": "Four",
+        "why": "With two letters there would be only 16 words, too few for 20 amino acids. Three give 64."
+      },
+      "q3": {
+        "ask": "Why does a changed letter sometimes have no effect?",
+        "a": "Several codons name the same amino acid",
+        "b": "The cell always repairs it",
+        "c": "DNA is not read at all",
+        "why": "GCT, GCC, GCA and GCG all mean alanine. Try it: change the third letter of a codon."
+      }
+    },
+    "scene": "Double helix with the sequence {sequence}",
+    "base": { "A": "A, adenine", "T": "T, thymine", "G": "G, guanine", "C": "C, cytosine" },
+    "sequence": "DNA letters (A, T, G, C, up to {max})",
+    "mutate": "Change a random letter",
+    "reset": "Original sequence",
+    "open": "Open the strands",
+    "copy": "Copy for the ribosome (mRNA)",
+    "protein": "The protein built from it",
+    "stop": "Stop",
+    "tooShort": "Enter at least three letters.",
+    "amino": {
+      "A": "Alanine",
+      "R": "Arginine",
+      "N": "Asparagine",
+      "D": "Aspartic acid",
+      "C": "Cysteine",
+      "Q": "Glutamine",
+      "E": "Glutamic acid",
+      "G": "Glycine",
+      "H": "Histidine",
+      "I": "Isoleucine",
+      "L": "Leucine",
+      "K": "Lysine",
+      "M": "Methionine",
+      "F": "Phenylalanine",
+      "P": "Proline",
+      "S": "Serine",
+      "T": "Threonine",
+      "W": "Tryptophan",
+      "Y": "Tyrosine",
+      "V": "Valine"
+    }
+  }
+}
