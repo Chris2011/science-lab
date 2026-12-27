@@ -24,12 +24,13 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Chemistry: zoom into 20 substances down to the proton, periodic table (flat and 3D), balancing reactions
 - [x] Biology: the cell, DNA, evolution
 - [x] Physics: throwing and falling, waves, circuit
-- [ ] Browser tests green in CI
+- [x] Browser tests green in CI
 - [ ] Texts checked by someone who teaches the subject
 
 ### Phase 2 – one step deeper in each subject
 
-- [ ] Chemistry: build a molecule, electron orbitals, acids and bases
+- [x] Chemistry: build a molecule
+- [ ] Chemistry: electron orbitals, acids and bases
 - [ ] Biology: zoom into a leaf and into blood, photosynthesis, organs of the body
 - [ ] Physics: planets and gravity, light and lenses, energy
 - [ ] Shared: remember quiz progress
@@ -42,5 +43,6 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-27: Building molecules with 23 to find; the shape is computed from electron pair repulsion. First CI run was green.
 - 2026-12-27: Base for all three subjects: nine topics, three levels, English and German.
 - 2026-12-26: Project created with create-web-stack.

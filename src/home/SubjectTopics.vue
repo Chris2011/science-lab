@@ -18,7 +18,7 @@ const COLORS: Record<Subject, string> = { chemistry: 'bg-chemistry', biology: 'b
     :class="COLORS[subject]"
   >
     <h2 class="text-3xl font-extrabold tracking-tight">{{ t(`subjects.${subject}`) }}</h2>
-    <ul class="mt-5 grid gap-x-8 gap-y-6 md:grid-cols-3">
+    <ul class="mt-5 grid gap-x-8 gap-y-6 sm:grid-cols-2 xl:grid-cols-4">
       <li v-for="topic in topics" :key="topic.id">
         <SlButton :to="topic.path" variant="bare" class="group flex flex-col gap-1">
           <span class="text-xl font-bold underline decoration-2 underline-offset-4 group-hover:decoration-4">{{

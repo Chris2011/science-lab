@@ -6,6 +6,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 - Look inside 20 everyday substances: zoom from the thing itself to molecules or crystals, atoms, the nucleus and the proton.
 - Periodic table with all 118 elements, flat or as 3D blocks, and a page with an atom model for each element.
+- Build molecules from six kinds of atoms and find 23 known ones.
 - Chemical reactions to balance.
 - Biology: animal, plant and bacterial cells, DNA, and evolution with beetles.
 - Physics: throwing on Earth, Moon and Jupiter, water waves, and a circuit with two lamps.

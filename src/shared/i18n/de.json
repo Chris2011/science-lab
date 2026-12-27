@@ -20,6 +20,7 @@
       "title": "Periodensystem",
       "lead": "Alle 118 Bausteine der Welt. Öffne einen und sieh dir sein Atom an, oder vergleiche sie in 3D."
     },
+    "bonding": { "title": "Moleküle bauen", "lead": "Verbinde Atome, bis kein Arm mehr frei ist, und finde heraus, was du gebaut hast." },
     "reactions": {
       "title": "Chemische Reaktionen",
       "lead": "Atome verschwinden nie, sie wechseln nur die Partner. Bring beide Seiten ins Gleichgewicht."
