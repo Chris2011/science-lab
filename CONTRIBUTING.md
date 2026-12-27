@@ -52,4 +52,6 @@ Move the "Unreleased" entries of `CHANGELOG.md` under a new version heading, rai
 
 ## Dependencies
 
-Runtime libraries and their licences: Vue (MIT), VueUse (MIT), vue-router (MIT), Pinia (MIT), vue-i18n (MIT), Lucide icons (ISC).
+Runtime libraries and their licences: Vue (MIT), VueUse (MIT), vue-router (MIT), Pinia (MIT), vue-i18n (MIT), Lucide icons (ISC), Three.js (MIT), Atkinson Hyperlegible Next (font, OFL-1.1).
+
+Element data and molecule shapes come from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and are stored in `src/elements/elements.json` and `src/molecules/molecules.json`.

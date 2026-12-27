@@ -1,4 +1,16 @@
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
 @import 'tailwindcss';
+
+/* One pigment per subject, the same in both themes: the stage of every scene. Everything on it uses the dark theme:
+   put `data-theme="science-lab-dark"` on the element with the pigment. */
+@theme {
+  --color-chemistry: #14389b;
+  --color-biology: #0d5c45;
+  --color-physics: #943b06;
+  /* what shines or is thrown on such a stage */
+  --color-glow: #ffd84a;
+  --font-sans: 'Atkinson Hyperlegible Next Variable', ui-sans-serif, system-ui, sans-serif;
+}
 
 /*
  * Colours come only from the two themes below; components use theme names (bg-base-100, text-primary …),
@@ -17,7 +29,7 @@
   --color-base-200: #f6f7fb;
   --color-base-300: #e4e7f0;
   --color-base-content: #141b2d;
-  --color-primary: #4f46e5;
+  --color-primary: #14389b;
   --color-primary-content: #ffffff;
   --color-secondary: #0b8ee8;
   --color-secondary-content: #ffffff;
@@ -49,8 +61,8 @@
   --color-base-200: #131828;
   --color-base-300: #2c3550;
   --color-base-content: #e8ecf6;
-  --color-primary: #8b85ff;
-  --color-primary-content: #0e1020;
+  --color-primary: #8fb0ff;
+  --color-primary-content: #0a1530;
   --color-secondary: #45b8ff;
   --color-secondary-content: #04192a;
   --color-accent: #b07cff;
@@ -80,7 +92,7 @@ body {
   min-height: 100dvh;
   background: var(--color-base-100);
   color: var(--color-base-content);
-  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-sans);
 }
 
 @layer base {

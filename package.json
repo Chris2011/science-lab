@@ -44,9 +44,11 @@
     "{src,test}/**/*.{json,css,md}": "oxfmt --no-error-on-unmatched-pattern"
   },
   "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
     "@lucide/vue": "^1.89.0",
     "@vueuse/core": "^15.0.0",
     "pinia": "^4.1.0",
+    "three": "^0.188.0",
     "vue": "^3.5.47",
     "vue-i18n": "^11.4.20",
     "vue-router": "^5.6.1"
@@ -57,6 +59,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@tauri-apps/cli": "^2.13.0",
     "@types/node": "^26.6.11",
+    "@types/three": "^0.188.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/test-utils": "^2.6.0",
     "daisyui": "^5.8.0",
