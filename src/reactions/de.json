@@ -1,0 +1,85 @@
+{
+  "reactions": {
+    "explain": {
+      "simple": "Bei einer Reaktion lassen Atome einander los und setzen sich neu zusammen, wie Bausteine. Keins geht verloren, keins kommt aus dem Nichts. Deshalb müssen es vorher und nachher von jeder Sorte gleich viele sein.",
+      "school": "Eine Reaktionsgleichung zeigt, welche Stoffe in welcher Anzahl reagieren. Die kleinen Zahlen gehören zum Stoff und bleiben, nur die Zahlen davor darfst du ändern. Bindungen brechen, das kostet Energie, und neue entstehen, das setzt Energie frei. Den Unterschied spürst du als Wärme oder Kälte.",
+      "advanced": "Die Zahlen folgen aus der Erhaltung jedes Elements: ein homogenes lineares Gleichungssystem, gesucht ist die kleinste ganzzahlige Lösung. Ob eine Reaktion abläuft, entscheidet die Gibbs-Energie ΔG = ΔH − TΔS, wie schnell, die Aktivierungsenergie. Ein Katalysator senkt nur die zweite."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ein Stück Holz verbrennt, übrig bleibt nur wenig Asche. Wo ist der Rest?",
+        "a": "In der Luft, als Kohlendioxid und Wasserdampf",
+        "b": "Das Feuer hat ihn vernichtet",
+        "c": "Er ist zu Licht geworden",
+        "why": "Alle Atome sind noch da. Fängst du die Gase auf und wiegst sie, fehlt nichts."
+      },
+      "q2": {
+        "ask": "Wie darfst du eine Gleichung ausgleichen?",
+        "a": "Die Zahlen vor den Formeln ändern",
+        "b": "Die kleinen Zahlen in den Formeln ändern",
+        "c": "Ein Element weglassen",
+        "why": "H₂O₂ statt H₂O wäre ein anderer Stoff: Wasserstoffperoxid."
+      },
+      "q3": {
+        "ask": "Warum wird es warm, wenn Gas verbrennt?",
+        "a": "Die neuen Bindungen setzen mehr Energie frei, als das Lösen der alten kostet",
+        "b": "Atome werden zu Wärme",
+        "c": "Sauerstoff ist immer heiß",
+        "why": "Die Energie steckte in den Bindungen, die Atome selbst bleiben gleich."
+      }
+    },
+    "choose": "Reaktion",
+    "less": "Ein {formula} weniger",
+    "more": "Ein {formula} mehr",
+    "becomes": "wird zu",
+    "atoms": "Atome",
+    "before": "Vorher",
+    "after": "Nachher",
+    "equal": "gleich",
+    "unequal": "noch nicht",
+    "solve": "Lösung zeigen",
+    "result": {
+      "open": "Die Seiten passen noch nicht zusammen. Ändere die Zahlen mit Plus und Minus.",
+      "multiple": "Ausgeglichen. Es gibt auch eine Lösung mit kleineren Zahlen.",
+      "smallest": "Ausgeglichen: auf beiden Seiten dieselben Atome."
+    }
+  },
+  "reaction": {
+    "water": {
+      "name": "Wasser entsteht",
+      "simple": "Wasserstoff verbrennt mit einem Knall und wird zu Wasser. Mit dieser Reaktion fliegen Raketen.",
+      "school": "Das ist die Knallgasreaktion. Brennstoffzellen lassen sie langsam ablaufen und gewinnen daraus Strom.",
+      "advanced": "ΔH = −286 kJ pro Mol flüssiges Wasser. In Luft ist die Mischung zwischen etwa 4 und 77 % Wasserstoff explosiv."
+    },
+    "methane": {
+      "name": "Erdgas verbrennt",
+      "simple": "Das passiert in der Flamme eines Gasherds. Wasser und Kohlendioxid gehen in die Luft.",
+      "school": "Methan verbrennt vollständig, wenn genug Sauerstoff da ist. Bei zu wenig entsteht giftiges Kohlenmonoxid.",
+      "advanced": "ΔH = −890 kJ/mol. Die Flamme ist eine Radikalkettenreaktion mit weit über hundert Elementarschritten."
+    },
+    "salt": {
+      "name": "Kochsalz entsteht",
+      "simple": "Ein weiches Metall und ein grünes Giftgas werden zu ganz normalem Salz, mit grellgelber Flamme.",
+      "school": "Jedes Natriumatom gibt ein Elektron an ein Chloratom ab. Die Ionen ziehen sich an und bauen einen Kristall.",
+      "advanced": "ΔH = −411 kJ/mol. Der Born-Haber-Kreisprozess zeigt, dass die Gitterenergie die Ionisierung des Natriums mehr als bezahlt."
+    },
+    "ammonia": {
+      "name": "Ammoniak entsteht",
+      "simple": "Stickstoff aus der Luft wird zu Ammoniak, und daraus wird Dünger für die Felder.",
+      "school": "Das ist das Haber-Bosch-Verfahren. Es braucht hohen Druck, Hitze und einen Eisenkatalysator, weil Stickstoff kaum reagiert.",
+      "advanced": "ΔH = −92 kJ für N₂ + 3 H₂. Die Reaktion ist ein Gleichgewicht: Druck erhöht die Ausbeute, Hitze senkt sie, wird aber für das Tempo gebraucht."
+    },
+    "rust": {
+      "name": "Eisen rostet",
+      "simple": "Eisen verbindet sich mit Sauerstoff aus der Luft und wird braun und bröselig. Das geht nur, wenn Wasser dabei ist.",
+      "school": "Rosten ist eine langsame Oxidation. Rost braucht mehr Platz als Eisen und blättert ab, deshalb rostet das Metall darunter weiter.",
+      "advanced": "Die Gleichung ist vereinfacht: Echter Rost enthält Wasser (FeO(OH), Fe₂O₃·nH₂O) und entsteht elektrochemisch, mit getrennten Anoden und Kathoden auf dem Metall."
+    },
+    "photosynthesis": {
+      "name": "Photosynthese",
+      "simple": "Pflanzen bauen mit der Kraft der Sonne Zucker aus Luft und Wasser. Den Sauerstoff, der übrig bleibt, atmest du.",
+      "school": "Lichtenergie wird in Glucose gespeichert. Die Atmung lässt dieselbe Gleichung rückwärts laufen und setzt die Energie wieder frei.",
+      "advanced": "Die Lichtreaktionen spalten Wasser, das O₂ stammt also aus H₂O und nicht aus CO₂. Der Calvin-Zyklus bindet danach CO₂ mit ATP und NADPH. ΔG ≈ +2.870 kJ pro Mol Glucose."
+    }
+  }
+}

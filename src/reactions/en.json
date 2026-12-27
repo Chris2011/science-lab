@@ -1,0 +1,85 @@
+{
+  "reactions": {
+    "explain": {
+      "simple": "In a reaction, atoms let go of each other and join up in a new way, like building blocks. None gets lost and none appears out of nowhere. So there must be equally many of each kind before and after.",
+      "school": "A reaction equation shows which substances react and in what numbers. The small numbers belong to the substance and must not change, only the numbers in front may. Bonds break, which costs energy, and new ones form, which releases energy. The difference is what you feel as heat or cold.",
+      "advanced": "The numbers follow from the conservation of each element: a homogeneous system of linear equations whose smallest whole-number solution is wanted. Whether a reaction runs is decided by the Gibbs energy ΔG = ΔH − TΔS; how fast it runs, by the activation energy. A catalyst lowers only the latter."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A piece of wood burns and only a little ash is left. Where did the rest go?",
+        "a": "Into the air, as carbon dioxide and water vapour",
+        "b": "It was destroyed by the fire",
+        "c": "It turned into light",
+        "why": "All atoms are still there. If you catch the gases and weigh them, nothing is missing."
+      },
+      "q2": {
+        "ask": "How may you balance an equation?",
+        "a": "Change the numbers in front of the formulas",
+        "b": "Change the small numbers in the formulas",
+        "c": "Leave out an element",
+        "why": "H₂O₂ instead of H₂O would be a different substance: hydrogen peroxide."
+      },
+      "q3": {
+        "ask": "Why does a burning gas make things warm?",
+        "a": "The new bonds release more energy than breaking the old ones costs",
+        "b": "Atoms turn into heat",
+        "c": "Oxygen is always hot",
+        "why": "The energy was stored in the bonds; the atoms themselves stay the same."
+      }
+    },
+    "choose": "Reaction",
+    "less": "One less {formula}",
+    "more": "One more {formula}",
+    "becomes": "becomes",
+    "atoms": "Atoms",
+    "before": "Before",
+    "after": "After",
+    "equal": "equal",
+    "unequal": "not yet",
+    "solve": "Show the solution",
+    "result": {
+      "open": "The sides do not match yet. Change the numbers with plus and minus.",
+      "multiple": "Balanced. There is also a solution with smaller numbers.",
+      "smallest": "Balanced: the same atoms on both sides."
+    }
+  },
+  "reaction": {
+    "water": {
+      "name": "Water forms",
+      "simple": "Hydrogen burns with a bang and becomes water. Rockets fly on this reaction.",
+      "school": "This is the oxyhydrogen reaction. Fuel cells let it run slowly and get electricity from it.",
+      "advanced": "ΔH = −286 kJ per mole of liquid water. The mixture explodes between about 4 and 77 % hydrogen in air."
+    },
+    "methane": {
+      "name": "Natural gas burns",
+      "simple": "This happens in the flame of a gas stove. Water and carbon dioxide go into the air.",
+      "school": "Methane burns completely if there is enough oxygen. With too little, poisonous carbon monoxide forms.",
+      "advanced": "ΔH = −890 kJ/mol. The flame is a radical chain reaction with well over a hundred elementary steps."
+    },
+    "salt": {
+      "name": "Table salt forms",
+      "simple": "A soft metal and a green poisonous gas become ordinary salt, with a bright yellow flame.",
+      "school": "Each sodium atom gives one electron to a chlorine atom. The ions attract each other and build a crystal.",
+      "advanced": "ΔH = −411 kJ/mol. The Born-Haber cycle shows that the lattice energy more than pays for the ionisation of sodium."
+    },
+    "ammonia": {
+      "name": "Ammonia forms",
+      "simple": "Nitrogen from the air becomes ammonia, and from that comes fertiliser for the fields.",
+      "school": "This is the Haber-Bosch process. It needs high pressure, heat and an iron catalyst, because nitrogen hardly reacts.",
+      "advanced": "ΔH = −92 kJ for N₂ + 3 H₂. The reaction is an equilibrium: pressure helps the yield, heat lowers it but is needed for the speed."
+    },
+    "rust": {
+      "name": "Iron rusts",
+      "simple": "Iron joins with oxygen from the air and turns brown and crumbly. It only happens when there is water.",
+      "school": "Rusting is a slow oxidation. Rust takes up more room than iron and flakes off, so the metal below keeps rusting.",
+      "advanced": "The equation is simplified: real rust contains water (FeO(OH), Fe₂O₃·nH₂O) and forms electrochemically, with separate anodes and cathodes on the metal."
+    },
+    "photosynthesis": {
+      "name": "Photosynthesis",
+      "simple": "Plants build sugar from air and water with the power of the Sun. The oxygen left over is what you breathe.",
+      "school": "Light energy is stored in glucose. Breathing runs the same equation backwards and releases the energy again.",
+      "advanced": "The light reactions split water, so the O₂ comes from H₂O, not from CO₂. The Calvin cycle then binds CO₂ with ATP and NADPH. ΔG ≈ +2,870 kJ per mole of glucose."
+    }
+  }
+}
