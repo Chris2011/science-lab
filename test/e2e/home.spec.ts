@@ -32,13 +32,16 @@ test('no page scrolls sideways', async ({ page }) => {
   for (const path of [
     '/',
     '/chemistry/elements',
+    '/chemistry/orbitals',
     '/chemistry/build',
     '/chemistry/reactions',
     '/biology/cell',
     '/biology/leaf',
+    '/biology/blood',
     '/biology/dna',
     '/physics/motion',
     '/physics/planets',
+    '/physics/light',
     '/physics/circuit',
   ]) {
     await page.goto(path);
