@@ -12,6 +12,7 @@ import {
   signatureOf,
   strengthen,
 } from '@/bonding/draft';
+import en from '@/bonding/en.json';
 import { KNOWN_MOLECULES, recognise } from '@/bonding/knownMolecules';
 import { shapeOf } from '@/bonding/shape';
 import { atomsIn } from '@/reactions/reactions';
@@ -26,10 +27,11 @@ function angle(draft: Draft, a: number, center: number, b: number) {
 }
 
 describe('building molecules', () => {
-  it.each(KNOWN_MOLECULES)('$id is complete, and matches its formula $formula', ({ id, formula, draft }) => {
+  it.each(KNOWN_MOLECULES)('$id is complete, matches its formula $formula and has texts', ({ id, formula, draft }) => {
     expect(allFreeArms(draft)).toBe(0);
     expect(atomsIn(formulaOf(draft))).toEqual(atomsIn(formula));
     expect(recognise(draft)?.id).toBe(id);
+    expect(en.bonding.known).toHaveProperty(id);
   });
 
   it('recognises a molecule however it was built', () => {

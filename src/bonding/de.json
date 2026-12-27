@@ -1,0 +1,93 @@
+{
+  "bonding": {
+    "explain": {
+      "simple": "Jede Atomsorte hat eine feste Zahl von Armen. Wasserstoff hat einen, Sauerstoff zwei, Stickstoff drei, Kohlenstoff vier. Zwei Atome halten sich Arm in Arm fest. Ist kein Arm mehr frei, ist das Molekül fertig. Mit seinen vier Armen kann Kohlenstoff lange Ketten bauen, deshalb besteht alles Lebendige aus ihm.",
+      "school": "Ein Arm steht für ein Elektron, das sich das Atom mit einem Partner teilt. Zwei geteilte Elektronen sind eine Bindung. Die meisten Atome streben acht Elektronen in der Außenschale an, Wasserstoff zwei. Sauerstoff hat sechs, ihm fehlen also zwei, und er geht zwei Bindungen ein. Zwei Atome können sich auch vier oder sechs Elektronen teilen: eine Doppel- oder Dreifachbindung.",
+      "advanced": "Das Modell umfasst ungeladene Moleküle ohne Ringe, die der Oktettregel folgen. Kohlenmonoxid, Ozon, Stickoxide oder Schwefelsäure brauchen Formalladungen, ungepaarte Elektronen oder mehr als ein Oktett. Die Form folgt der Abstoßung der Elektronenpaare (VSEPR): Bindungen und freie Elektronenpaare halten so viel Abstand wie möglich. Freie Paare brauchen etwas mehr Platz, deshalb hat echtes Wasser 104,5° statt der hier gezeichneten 109,5° und Schwefelwasserstoff nur 92°. Nicht jedes Molekül, das die Regeln einhält, ist stabil: Lange Sauerstoffketten zerfallen sofort."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum ist Wasser H₂O und nicht H₃O?",
+        "a": "Sauerstoff geht zwei Bindungen ein, also ist Platz für zwei Wasserstoffatome",
+        "b": "Wasserstoff ist zu schwer",
+        "c": "Mit einem dritten Wasserstoffatom wäre es Eis",
+        "why": "Probier es aus: Nach zwei Wasserstoffatomen ist kein Arm mehr frei. H₃O⁺ gibt es zwar, aber es trägt eine Ladung."
+      },
+      "q2": {
+        "ask": "Zwei Stickstoffatome sind allein miteinander. Was tun sie?",
+        "a": "Sie teilen sich drei Elektronenpaare",
+        "b": "Sie gehen eine Bindung ein und lassen zwei Arme frei",
+        "c": "Sie stoßen sich ab",
+        "why": "Die Dreifachbindung ist eine der stärksten überhaupt. Deshalb reagiert der Stickstoff der Luft mit fast nichts."
+      },
+      "q3": {
+        "ask": "Ethanol und Dimethylether sind beide C₂H₆O. Sind sie derselbe Stoff?",
+        "a": "Nein, die Atome sind in anderer Reihenfolge verbunden",
+        "b": "Ja, die Formel ist gleich",
+        "c": "Ja, nur die Farbe ist anders",
+        "why": "Das eine ist der Alkohol im Wein, das andere ein Gas für Spraydosen. Moleküle mit gleicher Formel und anderem Bau heißen Isomere."
+      }
+    },
+    "scene": "Modell des Moleküls {formula}. Die Atome lassen sich auch in der Liste auswählen.",
+    "start": "Dein Molekül",
+    "empty": "Wähle das erste Atom. Sauerstoff ist ein guter Anfang.",
+    "free": "Freie Arme: {count}. Das nächste Atom kommt an das mit dem gelben Rand.",
+    "full": "Bei {count} Atomen ist hier Schluss. Nimm einen Schritt zurück oder fang neu an.",
+    "unknown": "Kein Arm ist frei: Die Regeln sind eingehalten. In der Sammlung ist es nicht, und vielleicht ist es in Wirklichkeit nicht stabil.",
+    "add": "Atom hinzufügen",
+    "arms": "Arme: {count}",
+    "stronger": "Stärkere Bindung",
+    "fill": "Mit Wasserstoff auffüllen",
+    "undo": "Rückgängig",
+    "clear": "Neu anfangen",
+    "select": "Weiterbauen an:",
+    "collection": "Gefunden: {found} von {all}",
+    "hidden": "Noch nicht gefunden",
+    "known": {
+      "hydrogen": { "name": "Wasserstoff", "fact": "Das leichteste Gas. Beim Verbrennen entsteht nur Wasser." },
+      "water": {
+        "name": "Wasser",
+        "fact": "Durch die geknickte Form hat es eine positive und eine negative Seite. Deshalb halten Tropfen zusammen."
+      },
+      "hydrogenChloride": {
+        "name": "Chlorwasserstoff",
+        "fact": "Ein stechendes Gas. In Wasser gelöst ist es Salzsäure, wie in deinem Magen."
+      },
+      "ammonia": { "name": "Ammoniak", "fact": "Riecht scharf. Aus ihm entsteht der Dünger für etwa die Hälfte der Nahrung auf der Welt." },
+      "hydrogenSulfide": { "name": "Schwefelwasserstoff", "fact": "Der Geruch fauler Eier. In größeren Mengen ist er sehr giftig." },
+      "methane": { "name": "Methan", "fact": "Der Hauptteil von Erdgas. Kühe rülpsen es aus, und es heizt das Klima auf." },
+      "oxygen": { "name": "Sauerstoff", "fact": "Ein gutes Fünftel der Luft. Bei jedem Atemzug geht es um dieses Molekül." },
+      "nitrogen": { "name": "Stickstoff", "fact": "Fast vier Fünftel der Luft. Seine Dreifachbindung macht ihn sehr träge." },
+      "hydrogenPeroxide": {
+        "name": "Wasserstoffperoxid",
+        "fact": "Wasser mit einem Sauerstoffatom zu viel. Das gibt es leicht ab, und das bleicht Haare und tötet Keime."
+      },
+      "carbonDioxide": { "name": "Kohlendioxid", "fact": "Du atmest es aus, Pflanzen nehmen es auf, und in Limonade macht es die Blasen." },
+      "methanol": { "name": "Methanol", "fact": "Der kleinste Alkohol. Schon ein kleiner Schluck kann blind machen." },
+      "formaldehyde": { "name": "Formaldehyd", "fact": "Flach wie ein Blatt Papier. Man macht daraus Leim für Spanplatten." },
+      "hydrogenCyanide": {
+        "name": "Blausäure",
+        "fact": "Ein starkes Gift, das für manche Menschen nach Bittermandel riecht. Es kommt auch im Weltall vor."
+      },
+      "ethene": {
+        "name": "Ethen",
+        "fact": "Reife Äpfel geben es ab und lassen Bananen daneben schneller reifen. Plastiktüten werden daraus gemacht."
+      },
+      "ethyne": { "name": "Ethin (Acetylen)", "fact": "Es brennt mit Sauerstoff bei über 3.000 °C, heiß genug, um Stahl zu schweißen." },
+      "formicAcid": { "name": "Ameisensäure", "fact": "Ameisen verspritzen sie gegen ihre Feinde." },
+      "ethanol": { "name": "Ethanol", "fact": "Der Alkohol in Bier und Wein. Hefe macht ihn aus Zucker." },
+      "dimethylEther": { "name": "Dimethylether", "fact": "Dieselben Atome wie in Ethanol, anders verbunden: ein Gas für Spraydosen." },
+      "aceticAcid": { "name": "Essigsäure", "fact": "Sie macht Essig sauer." },
+      "acetone": { "name": "Aceton", "fact": "Es löst Nagellack und trocknet in Sekunden." },
+      "urea": {
+        "name": "Harnstoff",
+        "fact": "Damit wird dein Körper Stickstoff los. 1828 war er der erste Stoff des Lebens, der im Labor aus Mineralsalzen entstand."
+      },
+      "propane": { "name": "Propan", "fact": "Das Gas im Campingkocher." },
+      "chloroform": {
+        "name": "Chloroform",
+        "fact": "Damit wurden Kranke im 19. Jahrhundert betäubt, bis man merkte, wie gefährlich es ist."
+      }
+    }
+  }
+}

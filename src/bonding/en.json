@@ -1,0 +1,93 @@
+{
+  "bonding": {
+    "explain": {
+      "simple": "Every kind of atom has a fixed number of arms. Hydrogen has one, oxygen two, nitrogen three, carbon four. Two atoms hold on to each other arm in arm. When no arm is left free, the molecule is finished. With its four arms carbon can build long chains, and that is why all living things are made of it.",
+      "school": "An arm stands for an electron that the atom shares with a partner. Two shared electrons are one bond. Most atoms look for eight electrons in their outer shell, hydrogen for two. Oxygen has six, so it is short of two and makes two bonds. Two atoms can also share four or six electrons: a double or triple bond.",
+      "advanced": "The model covers uncharged molecules that follow the octet rule and contain no rings. Carbon monoxide, ozone, nitrogen oxides or sulfuric acid need formal charges, unpaired electrons or more than an octet. The shape follows electron pair repulsion (VSEPR): bonds and lone pairs keep as far apart as they can. Lone pairs take up a little more room, so real water has 104.5° instead of the 109.5° drawn here, and hydrogen sulfide only 92°. Not every molecule that obeys the rules is stable: long oxygen chains fall apart at once."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why is water H₂O and not H₃O?",
+        "a": "Oxygen makes two bonds, so there is room for two hydrogens",
+        "b": "Hydrogen is too heavy",
+        "c": "A third hydrogen would make it ice",
+        "why": "Try it: after two hydrogen atoms no arm is free. H₃O⁺ does exist, but it carries a charge."
+      },
+      "q2": {
+        "ask": "Two nitrogen atoms are left alone with each other. What do they do?",
+        "a": "They share three pairs of electrons",
+        "b": "They make one bond and keep two arms free",
+        "c": "They repel each other",
+        "why": "The triple bond is one of the strongest there is. That is why the nitrogen in the air hardly reacts with anything."
+      },
+      "q3": {
+        "ask": "Ethanol and dimethyl ether are both C₂H₆O. Are they the same substance?",
+        "a": "No, the atoms are connected in a different order",
+        "b": "Yes, the formula is the same",
+        "c": "Yes, only the colour differs",
+        "why": "One is the alcohol in wine, the other a gas for spray cans. Molecules with the same formula but a different build are called isomers."
+      }
+    },
+    "scene": "Model of the molecule {formula}. The atoms can also be chosen in the list.",
+    "start": "Your molecule",
+    "empty": "Choose the first atom. Oxygen is a good start.",
+    "free": "Free arms: {count}. The next atom goes to the one with the yellow edge.",
+    "full": "{count} atoms is the limit here. Undo a step or start again.",
+    "unknown": "No arm is free: this obeys the rules. It is not in the collection, and it may not be stable in reality.",
+    "add": "Add an atom",
+    "arms": "Arms: {count}",
+    "stronger": "Stronger bond",
+    "fill": "Fill up with hydrogen",
+    "undo": "Undo",
+    "clear": "Start again",
+    "select": "Build on at:",
+    "collection": "Found: {found} of {all}",
+    "hidden": "Not found yet",
+    "known": {
+      "hydrogen": { "name": "Hydrogen", "fact": "The lightest gas. It burns to nothing but water." },
+      "water": { "name": "Water", "fact": "The bent shape gives it a positive and a negative side, and that makes drops stick together." },
+      "hydrogenChloride": {
+        "name": "Hydrogen chloride",
+        "fact": "A stinging gas. Dissolved in water it is hydrochloric acid, as in your stomach."
+      },
+      "ammonia": { "name": "Ammonia", "fact": "Smells sharp. Fertiliser for about half of the world's food is made from it." },
+      "hydrogenSulfide": { "name": "Hydrogen sulfide", "fact": "The smell of rotten eggs. In larger amounts it is very poisonous." },
+      "methane": { "name": "Methane", "fact": "The main part of natural gas. Cows burp it, and it warms the climate." },
+      "oxygen": { "name": "Oxygen", "fact": "A good fifth of the air. Every breath is about this molecule." },
+      "nitrogen": { "name": "Nitrogen", "fact": "Almost four fifths of the air. Its triple bond makes it very calm." },
+      "hydrogenPeroxide": {
+        "name": "Hydrogen peroxide",
+        "fact": "Water with one oxygen too many. It gives it away easily, and that bleaches hair and kills germs."
+      },
+      "carbonDioxide": { "name": "Carbon dioxide", "fact": "You breathe it out, plants take it in, and in lemonade it makes the bubbles." },
+      "methanol": { "name": "Methanol", "fact": "The smallest alcohol. Even a small sip can make people blind." },
+      "formaldehyde": { "name": "Formaldehyde", "fact": "Flat like a sheet of paper. It is used to make glue for chipboard." },
+      "hydrogenCyanide": {
+        "name": "Hydrogen cyanide",
+        "fact": "A strong poison that smells of bitter almonds to some people. It also exists in space."
+      },
+      "ethene": {
+        "name": "Ethene",
+        "fact": "Ripe apples give it off and make bananas next to them ripen faster. Plastic bags are made from it."
+      },
+      "ethyne": { "name": "Ethyne (acetylene)", "fact": "It burns with oxygen at over 3,000 °C, hot enough to weld steel." },
+      "formicAcid": { "name": "Formic acid", "fact": "Ants spray it at their enemies." },
+      "ethanol": { "name": "Ethanol", "fact": "The alcohol in beer and wine, made from sugar by yeast." },
+      "dimethylEther": {
+        "name": "Dimethyl ether",
+        "fact": "The same atoms as in ethanol, connected differently: a gas used in spray cans."
+      },
+      "aceticAcid": { "name": "Acetic acid", "fact": "It makes vinegar sour." },
+      "acetone": { "name": "Acetone", "fact": "It takes off nail polish and dries within seconds." },
+      "urea": {
+        "name": "Urea",
+        "fact": "Your body gets rid of nitrogen with it. In 1828 it was the first substance of life made in a lab from mineral salts."
+      },
+      "propane": { "name": "Propane", "fact": "The gas in camping stoves." },
+      "chloroform": {
+        "name": "Chloroform",
+        "fact": "It put patients to sleep in the 19th century, until people noticed how dangerous it is."
+      }
+    }
+  }
+}
