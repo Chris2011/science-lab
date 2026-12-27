@@ -1,0 +1,15 @@
+{
+  "home": {
+    "title": "Science Lab",
+    "lead": "Learn physics, chemistry and biology by looking inside things: zoom from everyday substances down to atoms, at every level.",
+    "darkTheme": "Dunkles Design",
+    "lightTheme": "Helles Design"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "home": "Zurück zum Start"
+  },
+  "errors": {
+    "unknown": "Etwas ist schiefgegangen: {detail}"
+  }
+}

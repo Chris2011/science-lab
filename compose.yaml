@@ -1,0 +1,10 @@
+# docker compose up --build            → the production build on http://localhost:8080
+# PORT=9000 docker compose up --build  → another port on this computer
+services:
+  app:
+    build: .
+    image: science-lab:latest
+    security_opt: ['no-new-privileges:true']
+    ports:
+      # only on this computer; publish on all interfaces only behind a reverse proxy
+      - '127.0.0.1:${PORT:-8080}:80'

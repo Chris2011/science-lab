@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "typescript", "unicorn", "oxc", "import", "vue"],
+  "env": {
+    "browser": true,
+    "es2024": true
+  },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "rules": {
+    // Always use braces, even for one-line bodies; the formatter then puts the body on its own lines
+    "curly": ["error", "all"],
+    "eqeqeq": ["error", "always", { "null": "ignore" }],
+    "no-var": "error",
+    "prefer-const": "error",
+    "typescript/consistent-type-imports": "warn",
+    // Side-effect imports (styles, test setup) are intentional
+    "import/no-unassigned-import": ["warn", { "allow": ["**/*.css", "fake-indexeddb/auto"] }],
+    // Helpers inside composables and setup() read better next to their callers
+    "unicorn/consistent-function-scoping": "off"
+  },
+  "ignorePatterns": ["**/node_modules/**", "**/dist/**"]
+}

@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+
+/*
+ * Colours come only from the two themes below; components use theme names (bg-base-100, text-primary …),
+ * never raw colours. `data-theme` on <html> is set by src/settings/settings.ts.
+ */
+/* daisyUI provides the component classes (btn, card, modal …) – used only inside src/shared/ui. */
+@plugin 'daisyui' {
+  themes: false;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'science-lab-light';
+  default: true;
+  color-scheme: light;
+  --color-base-100: #ffffff;
+  --color-base-200: #f6f7fb;
+  --color-base-300: #e4e7f0;
+  --color-base-content: #141b2d;
+  --color-primary: #4f46e5;
+  --color-primary-content: #ffffff;
+  --color-secondary: #0b8ee8;
+  --color-secondary-content: #ffffff;
+  --color-accent: #8b3dff;
+  --color-accent-content: #ffffff;
+  --color-neutral: #141b2d;
+  --color-neutral-content: #eef1f8;
+  --color-info: #0b8ee8;
+  --color-info-content: #ffffff;
+  --color-success: #12805c;
+  --color-success-content: #ffffff;
+  --color-warning: #a35f00;
+  --color-warning-content: #ffffff;
+  --color-error: #c8302c;
+  --color-error-content: #ffffff;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'science-lab-dark';
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: #1b2133;
+  --color-base-200: #131828;
+  --color-base-300: #2c3550;
+  --color-base-content: #e8ecf6;
+  --color-primary: #8b85ff;
+  --color-primary-content: #0e1020;
+  --color-secondary: #45b8ff;
+  --color-secondary-content: #04192a;
+  --color-accent: #b07cff;
+  --color-accent-content: #160a2b;
+  --color-neutral: #0c1020;
+  --color-neutral-content: #e8ecf6;
+  --color-info: #45b8ff;
+  --color-info-content: #04192a;
+  --color-success: #3fcf95;
+  --color-success-content: #04261a;
+  --color-warning: #ffc152;
+  --color-warning-content: #2b1b00;
+  --color-error: #ff7570;
+  --color-error-content: #2b0606;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* `dark:` follows the chosen theme, not only the OS setting. */
+@custom-variant dark (&:where([data-theme='science-lab-dark'], [data-theme='science-lab-dark'] *));
+
+body {
+  min-height: 100dvh;
+  background: var(--color-base-100);
+  color: var(--color-base-content);
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  button,
+  [role='button'],
+  a[href],
+  label:has(input),
+  select,
+  summary {
+    cursor: pointer;
+  }
+
+  :disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  /* Motion: short and soft (150 ms, ease-out); prefers-reduced-motion below turns it off. */
+  :where(a, button, summary, select, input, textarea, [role='button']) {
+    transition-property: color, background-color, border-color, box-shadow, opacity;
+    transition-duration: 150ms;
+    transition-timing-function: ease-out;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
