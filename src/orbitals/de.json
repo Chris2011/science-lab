@@ -1,0 +1,94 @@
+{
+  "orbitals": {
+    "explain": {
+      "simple": "Ein Elektron kreist nicht um den Kern wie ein Planet. Es ist eher wie eine Wolke: Man kann nur sagen, wo man es wahrscheinlich findet. Jeder Punkt im Bild ist einmal Nachsehen. Wo die Punkte dicht sind, ist das Elektron oft. So eine Wolke heißt Orbital, und in jedes passen zwei Elektronen.",
+      "school": "Ein Orbital beschreibt, wo sich ein Elektron wahrscheinlich aufhält. Die Schale (1, 2, 3 …) bestimmt Größe und Energie, der Buchstabe s, p, d oder f die Form. Schale n hat n² Orbitale, also Platz für 2n² Elektronen. Atome füllen zuerst das Orbital mit der niedrigsten Energie. Daher kommen die Spalten des Periodensystems: Elemente untereinander haben die gleichen äußeren Orbitale gefüllt.",
+      "advanced": "Die Bilder zeigen ψ² der exakten Lösungen der Schrödinger-Gleichung für Wasserstoff in reeller Form. Die Quantenzahlen sind n, l (s, p, d, f = 0 bis 3) und m; die reellen Formen sind Kombinationen aus +m und −m. In Atomen mit mehr Elektronen schirmen die inneren den Kern ab, deshalb liegt s unter p und p unter d; die Orbitale behalten ihre Form, schrumpfen aber. Die Füllreihenfolge n + l ist eine Faustregel: Sobald 3d besetzt ist, liegt es unter 4s, und Ionen der Übergangsmetalle verlieren zuerst ihre 4s-Elektronen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Was zeigt die Punktwolke?",
+        "a": "Wo man das Elektron wahrscheinlich findet",
+        "b": "Viele Elektronen gleichzeitig",
+        "c": "Die Bahn, auf der das Elektron fliegt",
+        "why": "Es ist ein einziges Elektron, nach dem immer wieder gesehen wurde. Eine Bahn, der man folgen könnte, hat es nicht."
+      },
+      "q2": {
+        "ask": "Drei Elektronen kommen in die drei p-Orbitale. Wie verteilen sie sich?",
+        "a": "Eines in jedes Orbital",
+        "b": "Zwei ins erste, eines ins zweite",
+        "c": "Alle drei in eines",
+        "why": "Elektronen stoßen sich ab, deshalb nimmt jedes zuerst ein freies Orbital gleicher Energie. Sieh dir Stickstoff an."
+      },
+      "q3": {
+        "ask": "Warum reagieren Natrium und Kalium so ähnlich?",
+        "a": "Beide haben ein einzelnes Elektron im äußersten s-Orbital",
+        "b": "Beide haben gleich viele Elektronen",
+        "c": "Beide sind gleich schwer",
+        "why": "Natrium endet mit 3s¹, Kalium mit 4s¹. Die äußeren Elektronen entscheiden, wie ein Atom reagiert."
+      }
+    },
+    "choose": "Was möchtest du sehen?",
+    "view": { "shape": "Orbital ansehen", "fill": "Atom füllen" },
+    "scene": "Punktwolke: Wo ist das Elektron im Orbital {name}",
+    "shell": "Schale",
+    "type": "Form",
+    "shape": "Richtung",
+    "cut": "Aufschneiden",
+    "fact": {
+      "radius": "90 % der Punkte liegen innerhalb von (Wasserstoff)",
+      "round": "Leere Schalen im Inneren",
+      "through": "Leere Flächen durch den Kern"
+    },
+    "sign": { "plus": "Welle positiv", "minus": "Welle negativ" },
+    "about": {
+      "s": {
+        "simple": "Eine Kugel. Je größer die Schale, desto größer die Kugel. Schneide Schale 2 oder 3 auf: Innen sind leere Lücken, wie bei den Schichten einer Zwiebel.",
+        "school": "s-Orbitale sind rund. Ab Schale 2 haben sie innen leere Schalen, in denen das Elektron nie zu finden ist. Dort wechselt das Vorzeichen der Welle, deshalb wechselt die Farbe.",
+        "advanced": "l = 0, kein Drehimpuls. Nur s-Orbitale haben direkt am Kern eine Dichte, wichtig für den Elektroneneinfang und für Verschiebungen in Mößbauer-Spektren. Sie haben n − 1 radiale Knoten."
+      },
+      "p": {
+        "simple": "Zwei Hälften wie eine Hantel, dazwischen nichts. Es gibt drei davon: längs, quer und aufrecht.",
+        "school": "Zwischen den beiden Hälften liegt eine Ebene, in der das Elektron nie zu finden ist. Die drei p-Orbitale zeigen entlang der drei Achsen. Es gibt sie ab Schale 2.",
+        "advanced": "l = 1, eine Knotenebene. Überlappen p-Orbitale frontal, entstehen σ-Bindungen, seitlich π-Bindungen. Die Vorzeichen entscheiden: Gleiche stärken die Bindung, verschiedene schwächen sie."
+      },
+      "d": {
+        "simple": "Meist vier Blätter wie ein Kleeblatt. Eines sieht anders aus: eine Hantel mit Ring. Metalle wie Eisen und Kupfer verdanken diesen Orbitalen viel.",
+        "school": "Es gibt fünf d-Orbitale, ab Schale 3. Sie füllen sich in der Mitte des Periodensystems, bei den Übergangsmetallen. Viele bunte Salze haben ihre Farbe von ihnen.",
+        "advanced": "l = 2, zwei Winkelknoten. In einem Komplex spalten die Liganden die fünf Energien auf, im Oktaeder in t₂g (xy, xz, yz) und e_g (z², x²−y²). Licht, das ein Elektron dazwischen anhebt, ergibt die Farbe. z² sieht nur anders aus: Es ist eine Kombination aus zwei Kleeblättern."
+      },
+      "f": {
+        "simple": "Die kompliziertesten Formen: bis zu acht Blätter. Man braucht sie für die zwei Reihen ganz unten im Periodensystem.",
+        "school": "Es gibt sieben f-Orbitale, ab Schale 4. Sie füllen sich bei den Lanthanoiden, etwa Neodym in starken Magneten, und bei den Actinoiden, etwa Uran.",
+        "advanced": "l = 3, drei Winkelknoten. 4f-Elektronen sitzen tief im Atom und beteiligen sich kaum an Bindungen. Deshalb ähneln sich die Lanthanoide und haben scharfe Emissionslinien, genutzt in Lasern und Bildschirmen."
+      }
+    },
+    "electrons": "Elektronen",
+    "energy": "Die Energie wächst von unten nach oben. Jeder Kasten ist ein Orbital, jeder Pfeil ein Elektron.",
+    "showShape": "Form von {name} zeigen",
+    "electronsIn": "{name}: {count} Elektronen",
+    "toElement": "{name} im Periodensystem",
+    "fill": {
+      "s": {
+        "simple": "Das neueste Elektron sitzt in einem runden s-Orbital. Dort ist Platz für zwei.",
+        "school": "Das neueste Elektron kam in ein s-Orbital. Solche Elemente stehen in den ersten beiden Spalten des Periodensystems, dazu Helium. Ab 19 wird 4s vor 3d gefüllt.",
+        "advanced": "s-Elektronen kommen dem Kern am nächsten und werden am wenigsten abgeschirmt, deshalb hat s die niedrigste Energie seiner Schale. Zink schließt 4s² 3d¹⁰ ab und zählt darum oft nicht zu den Übergangsmetallen."
+      },
+      "p": {
+        "simple": "Das neueste Elektron sitzt in einem p-Orbital. Davon gibt es drei, und jedes bekommt erst einmal ein Elektron.",
+        "school": "Das neueste Elektron kam in ein p-Orbital: rechter Teil des Periodensystems. Dort sind sechs Plätze. Sind alle besetzt, ist das Element ein Edelgas und reagiert kaum.",
+        "advanced": "Hundsche Regel: Gleiche Spins in getrennten Orbitalen senken die Energie. Halb gefülltes p³ ist besonders stabil; deshalb gibt Sauerstoff sein erstes Elektron leichter ab als Stickstoff."
+      },
+      "d": {
+        "simple": "Das neueste Elektron sitzt in einem d-Orbital, eine Schale weiter innen. Das sind die Metalle in der Mitte der Tafel.",
+        "school": "Das neueste Elektron kam in die 3d-Orbitale, obwohl 4s schon Elektronen hat. Ungepaarte Elektronen, als einzelne Pfeile gezeichnet, machen Atome magnetisch. Sieh dir Eisen an.",
+        "advanced": "3d und 4s liegen dicht beieinander, daher die vielen Oxidationsstufen. Der Magnetismus von Eisen, Cobalt und Nickel kommt von ungepaarten 3d-Elektronen, die sich durch Austauschwechselwirkung im ganzen Kristall ausrichten."
+      },
+      "moved": {
+        "simple": "Eine Überraschung: Ein Elektron ist von 4s nach 3d gewandert. So ist es für dieses Atom günstiger.",
+        "school": "Nach der Regel müsste 4s hier zwei Elektronen haben. Eines davon sitzt stattdessen in 3d, das damit genau halb voll (Chrom) oder ganz voll (Kupfer) ist.",
+        "advanced": "Chrom ist 3d⁵ 4s¹, Kupfer 3d¹⁰ 4s¹. Der Gewinn an Austauschenergie und das sinkende 3d-Niveau überwiegen den Energieunterschied zu 4s. Schwerere Elemente haben mehr solcher Ausnahmen, etwa Palladium mit 4d¹⁰ 5s⁰."
+      }
+    }
+  }
+}

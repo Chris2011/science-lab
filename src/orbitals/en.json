@@ -1,0 +1,94 @@
+{
+  "orbitals": {
+    "explain": {
+      "simple": "An electron does not circle the nucleus like a planet. It is more like a cloud: you can only say where you will probably find it. Every dot in the picture is one time someone looked. Where the dots are dense, the electron is often. Such a cloud is called an orbital, and each one has room for two electrons.",
+      "school": "An orbital describes where an electron is likely to be. The shell (1, 2, 3 …) decides about size and energy, the letter s, p, d or f about the shape. Shell n has n² orbitals, so it holds 2n² electrons. Atoms fill the orbital with the lowest energy first. The columns of the periodic table come from this: elements below each other have the same outer orbitals filled.",
+      "advanced": "The pictures show ψ² of the exact solutions of the Schrödinger equation for hydrogen, in real form. The quantum numbers are n, l (s, p, d, f = 0 to 3) and m; the real shapes are combinations of +m and −m. In atoms with more electrons the inner ones shield the nucleus, so s lies below p and p below d; the orbitals keep their shape but shrink. The filling order n + l is a rule of thumb: once 3d is occupied it lies below 4s, and ions of transition metals lose their 4s electrons first."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What does the cloud of dots show?",
+        "a": "Where the electron is likely to be found",
+        "b": "Many electrons at the same time",
+        "c": "The track on which the electron flies",
+        "why": "It is a single electron, looked for again and again. It has no track that could be followed."
+      },
+      "q2": {
+        "ask": "Three electrons go into the three p orbitals. How do they spread?",
+        "a": "One into each orbital",
+        "b": "Two into the first, one into the second",
+        "c": "All three into one",
+        "why": "Electrons repel each other, so each takes a free orbital of the same energy first. Look at nitrogen."
+      },
+      "q3": {
+        "ask": "Why do sodium and potassium react so similarly?",
+        "a": "Both have a single electron in their outermost s orbital",
+        "b": "Both have the same number of electrons",
+        "c": "Both are equally heavy",
+        "why": "Sodium ends with 3s¹, potassium with 4s¹. The outer electrons decide how an atom reacts."
+      }
+    },
+    "choose": "What do you want to see?",
+    "view": { "shape": "Look at an orbital", "fill": "Fill an atom" },
+    "scene": "Cloud of dots showing where the electron is in the orbital {name}",
+    "shell": "Shell",
+    "type": "Shape",
+    "shape": "Direction",
+    "cut": "Cut it open",
+    "fact": {
+      "radius": "90 % of the dots lie within (hydrogen)",
+      "round": "Empty shells inside",
+      "through": "Empty surfaces through the nucleus"
+    },
+    "sign": { "plus": "Wave positive", "minus": "Wave negative" },
+    "about": {
+      "s": {
+        "simple": "A ball. The bigger the shell, the bigger the ball. Cut open shell 2 or 3: inside there are empty gaps, like the layers of an onion.",
+        "school": "s orbitals are round. From shell 2 on they have empty shells inside, where the electron is never found. The sign of the wave changes there, which is why the colour changes.",
+        "advanced": "l = 0, no angular momentum. Only s orbitals have a density at the nucleus itself, which matters for electron capture and for the shifts in Mössbauer spectra. They have n − 1 radial nodes."
+      },
+      "p": {
+        "simple": "Two halves like a dumbbell, with nothing between them. There are three of them: along, across and upright.",
+        "school": "Between the two halves lies a plane where the electron is never found. The three p orbitals point along the three axes. They exist from shell 2 on.",
+        "advanced": "l = 1, one nodal plane. Head-on overlap of p orbitals gives σ bonds, sideways overlap π bonds. The signs decide: equal signs strengthen the bond, opposite ones weaken it."
+      },
+      "d": {
+        "simple": "Mostly four leaves like a clover. One looks different: a dumbbell with a ring. Metals such as iron and copper owe much to these orbitals.",
+        "school": "There are five d orbitals, from shell 3 on. They fill up in the middle of the periodic table, in the transition metals. Many colourful salts get their colour from them.",
+        "advanced": "l = 2, two angular nodes. In a complex the ligands split the five energies, in an octahedron into t₂g (xy, xz, yz) and e_g (z², x²−y²). Light that lifts an electron between them gives the colour. z² only looks different: it is a combination of two clover shapes."
+      },
+      "f": {
+        "simple": "The most complicated shapes: up to eight leaves. You need them for the two rows at the bottom of the periodic table.",
+        "school": "There are seven f orbitals, from shell 4 on. They fill up in the lanthanides, such as neodymium in strong magnets, and in the actinides, such as uranium.",
+        "advanced": "l = 3, three angular nodes. 4f electrons sit deep inside the atom and hardly take part in bonds. That is why the lanthanides resemble each other and have sharp emission lines, used in lasers and screens."
+      }
+    },
+    "electrons": "Electrons",
+    "energy": "Energy grows from bottom to top. Every box is an orbital, every arrow an electron.",
+    "showShape": "Show the shape of {name}",
+    "electronsIn": "{name}: {count} electrons",
+    "toElement": "{name} in the periodic table",
+    "fill": {
+      "s": {
+        "simple": "The newest electron sits in a round s orbital. It has room for two.",
+        "school": "The newest electron went into an s orbital. Elements like this stand in the first two columns of the periodic table, together with helium. From 19 on, 4s is filled before 3d.",
+        "advanced": "s electrons come closest to the nucleus and are shielded least, so s has the lowest energy in its shell. Zinc completes 4s² 3d¹⁰ and is therefore often not counted as a transition metal."
+      },
+      "p": {
+        "simple": "The newest electron sits in a p orbital. There are three of them, and each first gets one electron.",
+        "school": "The newest electron went into a p orbital: right part of the periodic table. Six places are there. When all are taken, the element is a noble gas and hardly reacts.",
+        "advanced": "Hund's rule: equal spins in separate orbitals lower the energy. Half-filled p³ is especially stable; that is why oxygen gives up its first electron more easily than nitrogen."
+      },
+      "d": {
+        "simple": "The newest electron sits in a d orbital, one shell further in. These are the metals in the middle of the table.",
+        "school": "The newest electron went into the 3d orbitals, although 4s already has electrons. Unpaired electrons, drawn as single arrows, make atoms magnetic. Look at iron.",
+        "advanced": "3d and 4s lie close together, hence the many oxidation states. The magnetism of iron, cobalt and nickel comes from unpaired 3d electrons that line up across the whole crystal through exchange interaction."
+      },
+      "moved": {
+        "simple": "A surprise: one electron has moved from 4s to 3d. This atom likes it better that way.",
+        "school": "By the rule, 4s should have two electrons here. One of them sits in 3d instead, which is then exactly half full (chromium) or full (copper).",
+        "advanced": "Chromium is 3d⁵ 4s¹, copper 3d¹⁰ 4s¹. The gain in exchange energy and the falling 3d level outweigh the energy difference to 4s. Heavier elements have more such exceptions, for example palladium with 4d¹⁰ 5s⁰."
+      }
+    }
+  }
+}
