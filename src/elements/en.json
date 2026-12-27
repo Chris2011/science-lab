@@ -1,0 +1,85 @@
+{
+  "elements": {
+    "explain": {
+      "simple": "Everything you can touch is made of tiny building blocks: atoms. There are 118 kinds, the elements. The table sorts them by weight and by family: elements standing one above the other behave alike. Lithium, sodium and potassium in the first column all react wildly with water.",
+      "school": "The atomic number counts the protons in the nucleus and orders the table. Each row starts a new electron shell. Elements in the same column have the same number of outer electrons, and those decide how an element reacts. That is why properties repeat from row to row.",
+      "advanced": "The blocks of the table mirror the filling of the orbitals: two columns for s, six for p, ten for d and fourteen for f. From left to right the effective nuclear charge rises, so atoms shrink while ionisation energy and electronegativity grow. Exceptions such as chromium and copper show how close 4s and 3d lie in energy. For the heaviest elements, relativistic effects shift the trends: they explain liquid mercury and the colour of gold."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What does the atomic number tell you?",
+        "a": "How many protons are in the nucleus",
+        "b": "How many atoms fit into one gram",
+        "c": "The year the element was found",
+        "why": "Change the number of protons and you have a different element."
+      },
+      "q2": {
+        "ask": "Why do sodium and potassium behave alike?",
+        "a": "Both have one electron on the outer shell",
+        "b": "They weigh the same",
+        "c": "They stand next to each other in one row",
+        "why": "The outer electrons take part in reactions, and elements in one column have equally many of them."
+      },
+      "q3": {
+        "ask": "Which elements are liquid at room temperature (20 °C)?",
+        "a": "Mercury and bromine",
+        "b": "Iron and gold",
+        "c": "Oxygen and nitrogen",
+        "why": "Set the colouring to state and the slider to 20 °C: exactly two tiles turn blue."
+      }
+    },
+    "mode": { "label": "Display", "flat": "Table", "blocks": "3D blocks" },
+    "view": {
+      "label": "Colour shows",
+      "category": "Element family",
+      "matter": "State (solid, liquid, gas)",
+      "electronegativity": "Pull on electrons",
+      "radius": "Size of the atom",
+      "ionization": "Energy to remove an electron",
+      "melts": "Melting point",
+      "density": "Density"
+    },
+    "category": {
+      "nonmetal": "Nonmetal",
+      "noble": "Noble gas",
+      "halogen": "Halogen",
+      "alkali": "Alkali metal",
+      "alkaline": "Alkaline earth metal",
+      "metalloid": "Metalloid",
+      "postTransition": "Other metal",
+      "transition": "Transition metal",
+      "lanthanide": "Lanthanide",
+      "actinide": "Actinide"
+    },
+    "matter": { "solid": "Solid", "liquid": "Liquid", "gas": "Gas", "unknown": "Not known" },
+    "temperature": "Temperature",
+    "low": "Low",
+    "high": "High",
+    "scene3d": "The periodic table as blocks. The taller the block, the higher the value.",
+    "back": "Back to the table",
+    "previous": "Previous: {name}",
+    "next": "Next: {name}",
+    "atomScene": "Model of a {name} atom: {protons} protons and {neutrons} neutrons in the nucleus, electrons per shell from the inside: {shells}.",
+    "notFound": "There is no element with the symbol {symbol}.",
+    "fact": {
+      "number": "Atomic number",
+      "mass": "Mass",
+      "neutrons": "Neutrons (usual atom)",
+      "shells": "Electrons per shell",
+      "config": "Electron configuration",
+      "melts": "Melts at",
+      "boils": "Boils at",
+      "density": "Density",
+      "electronegativity": "Electronegativity (Pauling)",
+      "radius": "Radius (van der Waals)",
+      "ionization": "First ionisation energy",
+      "discovered": "Discovered",
+      "ancient": "Known since ancient times"
+    },
+    "atom": {
+      "simple": "In the middle sits the nucleus. Around it move {electrons} electrons. An atom is almost completely empty: if the nucleus were a pea in the middle of a stadium, the electrons would be up in the stands.",
+      "school": "The nucleus holds {electrons} protons, so the neutral atom has {electrons} electrons, sorted into shells. The model draws the nucleus thousands of times too big; at true scale you would not see it.",
+      "advanced": "Shells are a simplification: electrons have no orbits, only orbitals, regions with a probability of finding them. The configuration tells which orbitals are occupied. The rings show how many electrons share a principal quantum number."
+    }
+  }
+}

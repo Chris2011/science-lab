@@ -1,0 +1,85 @@
+{
+  "elements": {
+    "explain": {
+      "simple": "Alles, was du anfassen kannst, besteht aus winzigen Bausteinen: Atomen. Es gibt 118 Sorten, die Elemente. Die Tabelle ordnet sie nach Gewicht und nach Familien: Was übereinander steht, verhält sich ähnlich. Lithium, Natrium und Kalium in der ersten Spalte reagieren alle heftig mit Wasser.",
+      "school": "Die Ordnungszahl zählt die Protonen im Kern und legt die Reihenfolge fest. Mit jeder Zeile beginnt eine neue Elektronenschale. Elemente einer Spalte haben gleich viele Außenelektronen, und die bestimmen, wie ein Element reagiert. Deshalb wiederholen sich die Eigenschaften von Zeile zu Zeile.",
+      "advanced": "Die Blöcke der Tabelle spiegeln die Besetzung der Orbitale: zwei Spalten für s, sechs für p, zehn für d und vierzehn für f. Von links nach rechts steigt die effektive Kernladung, deshalb schrumpfen die Atome, während Ionisierungsenergie und Elektronegativität wachsen. Ausnahmen wie Chrom und Kupfer zeigen, wie dicht 4s und 3d energetisch beieinander liegen. Bei den schwersten Elementen verschieben relativistische Effekte die Trends: Sie erklären das flüssige Quecksilber und die Farbe von Gold."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Was sagt dir die Ordnungszahl?",
+        "a": "Wie viele Protonen im Kern sind",
+        "b": "Wie viele Atome in ein Gramm passen",
+        "c": "In welchem Jahr das Element gefunden wurde",
+        "why": "Änderst du die Zahl der Protonen, hast du ein anderes Element."
+      },
+      "q2": {
+        "ask": "Warum verhalten sich Natrium und Kalium ähnlich?",
+        "a": "Beide haben ein Elektron auf der äußeren Schale",
+        "b": "Sie sind gleich schwer",
+        "c": "Sie stehen in einer Zeile nebeneinander",
+        "why": "An Reaktionen nehmen die Außenelektronen teil, und in einer Spalte sind es gleich viele."
+      },
+      "q3": {
+        "ask": "Welche Elemente sind bei Raumtemperatur (20 °C) flüssig?",
+        "a": "Quecksilber und Brom",
+        "b": "Eisen und Gold",
+        "c": "Sauerstoff und Stickstoff",
+        "why": "Stell die Farbe auf Zustand und den Regler auf 20 °C: Genau zwei Felder werden blau."
+      }
+    },
+    "mode": { "label": "Darstellung", "flat": "Tabelle", "blocks": "3D-Blöcke" },
+    "view": {
+      "label": "Farbe zeigt",
+      "category": "Elementfamilie",
+      "matter": "Zustand (fest, flüssig, gasförmig)",
+      "electronegativity": "Zug an Elektronen",
+      "radius": "Größe des Atoms",
+      "ionization": "Energie, um ein Elektron zu lösen",
+      "melts": "Schmelzpunkt",
+      "density": "Dichte"
+    },
+    "category": {
+      "nonmetal": "Nichtmetall",
+      "noble": "Edelgas",
+      "halogen": "Halogen",
+      "alkali": "Alkalimetall",
+      "alkaline": "Erdalkalimetall",
+      "metalloid": "Halbmetall",
+      "postTransition": "Anderes Metall",
+      "transition": "Übergangsmetall",
+      "lanthanide": "Lanthanoid",
+      "actinide": "Actinoid"
+    },
+    "matter": { "solid": "Fest", "liquid": "Flüssig", "gas": "Gasförmig", "unknown": "Nicht bekannt" },
+    "temperature": "Temperatur",
+    "low": "Niedrig",
+    "high": "Hoch",
+    "scene3d": "Das Periodensystem als Blöcke. Je höher der Block, desto größer der Wert.",
+    "back": "Zurück zur Tabelle",
+    "previous": "Vorheriges: {name}",
+    "next": "Nächstes: {name}",
+    "atomScene": "Modell eines Atoms von {name}: {protons} Protonen und {neutrons} Neutronen im Kern, Elektronen je Schale von innen: {shells}.",
+    "notFound": "Es gibt kein Element mit dem Symbol {symbol}.",
+    "fact": {
+      "number": "Ordnungszahl",
+      "mass": "Masse",
+      "neutrons": "Neutronen (übliches Atom)",
+      "shells": "Elektronen je Schale",
+      "config": "Elektronenkonfiguration",
+      "melts": "Schmilzt bei",
+      "boils": "Siedet bei",
+      "density": "Dichte",
+      "electronegativity": "Elektronegativität (Pauling)",
+      "radius": "Radius (Van der Waals)",
+      "ionization": "Erste Ionisierungsenergie",
+      "discovered": "Entdeckt",
+      "ancient": "Seit dem Altertum bekannt"
+    },
+    "atom": {
+      "simple": "In der Mitte sitzt der Kern. Um ihn herum bewegen sich {electrons} Elektronen. Ein Atom ist fast völlig leer: Wäre der Kern eine Erbse in der Mitte eines Stadions, wären die Elektronen oben auf den Rängen.",
+      "school": "Der Kern enthält {electrons} Protonen, deshalb hat das neutrale Atom {electrons} Elektronen, verteilt auf Schalen. Das Modell zeichnet den Kern tausendfach zu groß; im echten Maßstab wäre er nicht zu sehen.",
+      "advanced": "Schalen sind eine Vereinfachung: Elektronen haben keine Bahnen, nur Orbitale, also Bereiche mit einer Aufenthaltswahrscheinlichkeit. Die Konfiguration sagt, welche Orbitale besetzt sind. Die Ringe zeigen, wie viele Elektronen dieselbe Hauptquantenzahl haben."
+    }
+  }
+}
