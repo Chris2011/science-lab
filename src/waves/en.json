@@ -1,0 +1,40 @@
+{
+  "waves": {
+    "explain": {
+      "simple": "In a wave the water does not travel along, it only goes up and down. What travels is the motion. Where two crests meet, the water rises twice as high. Where a crest meets a trough, it stays calm. Sound and light behave the same way.",
+      "school": "Frequency tells how often something swings per second, wavelength how far it is from crest to crest. Speed = wavelength × frequency. The water sets the speed, so a higher frequency gives shorter waves. The calm lines come from interference: there the paths from both sources differ by half a wavelength.",
+      "advanced": "The surface is the superposition of two circular waves whose amplitude falls with 1/√r, because the energy spreads over a growing circle. Extinction occurs where the path difference is (n + ½)λ, on hyperbolas with the sources as foci. Real water waves have dispersion: their speed depends on the wavelength, which is left out here. The same pattern with single electrons in the double slit led to quantum mechanics."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A cork floats on the water and a wave comes. What does the cork do?",
+        "a": "It bobs up and down and stays about where it is",
+        "b": "It travels with the wave to the shore",
+        "c": "It sinks",
+        "why": "A wave carries energy, not material."
+      },
+      "q2": {
+        "ask": "You raise the frequency. What happens to the wavelength?",
+        "a": "It gets shorter",
+        "b": "It gets longer",
+        "c": "It stays the same",
+        "why": "The speed is set by the water. More waves per second then have to share the same distance."
+      },
+      "q3": {
+        "ask": "How do noise-cancelling headphones work?",
+        "a": "They add a second sound wave that cancels the first",
+        "b": "They are thicker",
+        "c": "They make the music louder",
+        "why": "Crest meets trough: it is the same as the calm lines on the water."
+      }
+    },
+    "scene": "Water surface with circular waves from one or two sources.",
+    "frequency": "Frequency (how fast you dip)",
+    "both": "Second finger",
+    "distance": "Distance between the fingers",
+    "opposite": "Dip in turns instead of together",
+    "result": "Wavelength {wavelength} m, speed {speed} m/s",
+    "lookBoth": "Look for the calm lines between the fingers. How many are there if you pull the fingers apart?",
+    "lookOne": "One finger makes even circles. Add the second one."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "waves": {
+    "explain": {
+      "simple": "In einer Welle wandert das Wasser nicht mit, es geht nur auf und ab. Was wandert, ist die Bewegung. Wo sich zwei Berge treffen, steigt das Wasser doppelt so hoch. Wo ein Berg auf ein Tal trifft, bleibt es ruhig. Schall und Licht verhalten sich genauso.",
+      "school": "Die Frequenz sagt, wie oft etwas pro Sekunde schwingt, die Wellenlänge, wie weit es von Berg zu Berg ist. Geschwindigkeit = Wellenlänge × Frequenz. Das Tempo gibt das Wasser vor, deshalb macht eine höhere Frequenz die Wellen kürzer. Die ruhigen Linien entstehen durch Interferenz: Dort unterscheiden sich die Wege von beiden Quellen um eine halbe Wellenlänge.",
+      "advanced": "Die Oberfläche ist die Überlagerung zweier Kreiswellen, deren Amplitude mit 1/√r abfällt, weil sich die Energie auf einen wachsenden Kreis verteilt. Auslöschung gibt es, wo der Gangunterschied (n + ½)λ beträgt, auf Hyperbeln mit den Quellen als Brennpunkten. Echte Wasserwellen zeigen Dispersion: Ihr Tempo hängt von der Wellenlänge ab, das fehlt hier. Dasselbe Muster mit einzelnen Elektronen am Doppelspalt führte zur Quantenmechanik."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ein Korken schwimmt auf dem Wasser, und eine Welle kommt. Was macht der Korken?",
+        "a": "Er schaukelt auf und ab und bleibt ungefähr am Ort",
+        "b": "Er reist mit der Welle ans Ufer",
+        "c": "Er geht unter",
+        "why": "Eine Welle trägt Energie weiter, kein Material."
+      },
+      "q2": {
+        "ask": "Du erhöhst die Frequenz. Was passiert mit der Wellenlänge?",
+        "a": "Sie wird kürzer",
+        "b": "Sie wird länger",
+        "c": "Sie bleibt gleich",
+        "why": "Das Tempo gibt das Wasser vor. Mehr Wellen pro Sekunde müssen sich dann dieselbe Strecke teilen."
+      },
+      "q3": {
+        "ask": "Wie funktionieren Kopfhörer, die Lärm unterdrücken?",
+        "a": "Sie fügen eine zweite Schallwelle hinzu, die die erste auslöscht",
+        "b": "Sie sind dicker",
+        "c": "Sie machen die Musik lauter",
+        "why": "Berg trifft Tal: Das ist dasselbe wie die ruhigen Linien auf dem Wasser."
+      }
+    },
+    "scene": "Wasseroberfläche mit Kreiswellen aus einer oder zwei Quellen.",
+    "frequency": "Frequenz (wie schnell du tippst)",
+    "both": "Zweiter Finger",
+    "distance": "Abstand der Finger",
+    "opposite": "Abwechselnd statt gleichzeitig eintauchen",
+    "result": "Wellenlänge {wavelength} m, Tempo {speed} m/s",
+    "lookBoth": "Such die ruhigen Linien zwischen den Fingern. Wie viele sind es, wenn du die Finger auseinanderziehst?",
+    "lookOne": "Ein Finger macht gleichmäßige Kreise. Nimm den zweiten dazu."
+  }
+}
