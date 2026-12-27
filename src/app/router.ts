@@ -7,4 +7,5 @@ export const router = createRouter({
     { path: '/', name: 'home', component: () => import('@/home/HomePage.vue') },
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('@/home/NotFoundPage.vue') },
   ],
+  scrollBehavior: (to, from, saved) => saved ?? (to.hash ? { el: to.hash } : to.path === from.path ? {} : { top: 0 }),
 });
