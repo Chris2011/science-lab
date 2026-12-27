@@ -1,9 +1,47 @@
 {
   "home": {
     "title": "Science Lab",
-    "lead": "Learn physics, chemistry and biology by looking inside things: zoom from everyday substances down to atoms, at every level.",
+    "headline": "What is inside water?",
+    "lead": "Zoom in: from the glass to the molecule, to the atom, to the smallest thing we know.",
+    "more": "Look inside other things",
     "darkTheme": "Dark theme",
     "lightTheme": "Light theme"
+  },
+  "nav": { "label": "Subjects", "language": "Language", "skip": "Skip to the content" },
+  "level": { "label": "How deep should the explanations go?", "simple": "Simple", "school": "School", "advanced": "Advanced" },
+  "subjects": { "chemistry": "Chemistry", "biology": "Biology", "physics": "Physics" },
+  "topics": {
+    "why": "What is going on?",
+    "substances": {
+      "title": "Look inside things",
+      "lead": "Pick something from everyday life and zoom in until you reach its atoms, and then further."
+    },
+    "elements": {
+      "title": "Periodic table",
+      "lead": "All 118 building blocks of the world. Pick one to see its atom, or compare them in 3D."
+    },
+    "reactions": { "title": "Chemical reactions", "lead": "Atoms never vanish, they only change partners. Make both sides match." },
+    "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
+    "dna": {
+      "title": "DNA",
+      "lead": "The building plan of life, written with four letters. Change it and watch what the cell makes of it."
+    },
+    "evolution": { "title": "Evolution", "lead": "Let beetles live in a world with birds and watch their colour change over generations." },
+    "motion": { "title": "Throwing and falling", "lead": "Throw a ball on Earth, the Moon or Jupiter and compare the paths." },
+    "waves": { "title": "Waves", "lead": "Dip two fingers into water and see how waves add up and cancel out." },
+    "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." }
+  },
+  "quiz": {
+    "title": "Check yourself",
+    "right": "Correct.",
+    "wrong": "Not quite. Try another answer.",
+    "next": "Next question",
+    "again": "Start again"
+  },
+  "scene": {
+    "failed": "This device cannot show the 3D view. The explanations and controls still work.",
+    "pause": "Pause the movement",
+    "play": "Start the movement"
   },
   "notFound": {
     "title": "Page not found",
