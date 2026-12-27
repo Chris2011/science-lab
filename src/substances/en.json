@@ -35,11 +35,7 @@
     "scene": "{name}, stage: {stage}",
     "hint": "Scroll, pinch or click to look inside",
     "temperature": "Temperature",
-    "matter": {
-      "solid": "Solid",
-      "liquid": "Liquid",
-      "gas": "Gas"
-    },
+    "matter": { "solid": "Solid", "liquid": "Liquid", "gas": "Gas" },
     "decomposes": "Above {celsius} °C it turns into other substances, so the thermometer ends here.",
     "touching": "Show atoms at full size",
     "openAtom": "Click an atom to open it, or choose one:",
@@ -48,9 +44,7 @@
     "restart": "Back to the start"
   },
   "stage": {
-    "thing": {
-      "name": "What you see"
-    },
+    "thing": { "name": "What you see" },
     "particles": {
       "molecule": {
         "name": "Many molecules",
@@ -120,6 +114,128 @@
       "simple": "Even a proton has parts: three quarks. As far as we know today they cannot be taken apart. Here the journey ends.",
       "school": "A proton consists of two up quarks and one down quark, a neutron of one up and two down. Up carries the charge +2/3, down −1/3; together that makes +1. The coils stand for the strong force.",
       "advanced": "The three valence quarks make up only about 1 % of the proton's mass. The rest is the energy of the gluon field and of the quarks' motion. Because of confinement, single quarks are never observed."
+    }
+  },
+  "substance": {
+    "water": {
+      "name": "Water",
+      "simple": "You drink it, you swim in it, and more than half of you is water.",
+      "school": "Water sticks to itself: its molecules have a positive and a negative side and attract each other. That is why drops are round and insects can walk on ponds.",
+      "advanced": "Hydrogen bonds give water its high boiling point, its large heat capacity and its greatest density at 4 °C. That is why ice floats and lakes do not freeze from the bottom."
+    },
+    "salt": {
+      "name": "Table salt",
+      "simple": "Look at salt closely: the grains are tiny cubes. That comes from the way its atoms are stacked.",
+      "school": "Salt is sodium chloride: a metal that reacts violently with water and a poisonous gas together make something you put on chips. In a compound, elements lose their old properties.",
+      "advanced": "Salt dissolves because water molecules surround the ions and make up for the lattice energy. The heat of solution is only about +4 kJ/mol, so the drive comes from the entropy."
+    },
+    "sugar": {
+      "name": "Table sugar",
+      "simple": "Sweet, white and made by plants from air, water and sunlight.",
+      "school": "Table sugar (sucrose) is made of two halves, glucose and fructose. Your body splits it before it uses it. In the pan it turns to caramel before it really melts.",
+      "advanced": "Sucrose is a disaccharide with an α,β-1,2-glycosidic bond. Both anomeric centres are tied up, so it is not a reducing sugar and does not mutarotate."
+    },
+    "glucose": {
+      "name": "Glucose",
+      "simple": "The fuel of your body. Your brain alone burns about a hundred grams of it a day.",
+      "school": "Plants make glucose in photosynthesis. Your cells turn it back into carbon dioxide and water and use the energy. Long chains of it are starch and cellulose.",
+      "advanced": "In water, glucose is almost entirely a ring (pyranose), with about 64 % in the β form. Burning it completely releases about 2,800 kJ/mol; a cell stores around 30 molecules of ATP from it."
+    },
+    "vinegar": {
+      "name": "Acetic acid",
+      "simple": "It makes vinegar sour. Vinegar is mostly water with a little of this.",
+      "school": "Acids give away hydrogen ions (H⁺). Acetic acid does so only partly, it is a weak acid. With limescale it bubbles, because carbon dioxide forms.",
+      "advanced": "With pKa 4.76, less than 1 % of the molecules are dissociated in vinegar. The pure acid freezes at 17 °C (glacial acetic acid) and forms dimers through two hydrogen bonds."
+    },
+    "alcohol": {
+      "name": "Alcohol (ethanol)",
+      "simple": "Yeast makes it from sugar. It kills germs, and it is a poison for people too.",
+      "school": "One end of the molecule likes water, the other likes grease. That is why ethanol dissolves many things and mixes with water in any proportion.",
+      "advanced": "The OH group forms hydrogen bonds, so ethanol boils at 78 °C, while propane with a similar mass boils at −42 °C. With water it forms an azeotrope at about 95.6 % by mass."
+    },
+    "caffeine": {
+      "name": "Caffeine",
+      "simple": "It is in coffee, tea and cola and keeps you awake. Plants make it to keep insects away.",
+      "school": "During the day a substance collects in the brain that makes you tired: adenosine. Caffeine fits the same docking sites and blocks them, so the tiredness is not noticed.",
+      "advanced": "Caffeine is 1,3,7-trimethylxanthine, an antagonist at adenosine A1 and A2A receptors. Its half-life in adults is about 3 to 6 hours. At normal pressure it sublimes at 178 °C."
+    },
+    "aspirin": {
+      "name": "Aspirin",
+      "simple": "A tablet against pain and fever. The idea came from the bark of the willow tree.",
+      "school": "Aspirin is acetylsalicylic acid. It blocks an enzyme that makes the messengers for pain and inflammation. It also makes blood clot less.",
+      "advanced": "It acetylates a serine in the enzyme cyclooxygenase irreversibly. Platelets have no nucleus and cannot replace the enzyme, so the effect lasts for their lifetime of about 8 to 10 days."
+    },
+    "oxygen": {
+      "name": "Oxygen",
+      "simple": "A fifth of the air. Without it no fire burns, and you could not live for more than minutes.",
+      "school": "Oxygen in the air always comes in pairs, O₂, held by a double bond. Plants and algae release it; when something burns or breathes, it is used up.",
+      "advanced": "O₂ has two unpaired electrons and is a triplet in its ground state. That makes it paramagnetic and explains why it reacts slowly at room temperature although it is a strong oxidant."
+    },
+    "nitrogen": {
+      "name": "Nitrogen",
+      "simple": "Most of the air is nitrogen. You breathe it in and out again unchanged.",
+      "school": "A triple bond holds the two atoms together, one of the strongest there is. That is why nitrogen hardly reacts. Some bacteria can split it and feed plants that way.",
+      "advanced": "The bond energy is 945 kJ/mol. The Haber-Bosch process breaks the bond on iron catalysts at 400–500 °C and high pressure and feeds roughly half of humanity through fertiliser."
+    },
+    "carbonDioxide": {
+      "name": "Carbon dioxide",
+      "simple": "You breathe it out, plants take it in, and it makes the bubbles in lemonade.",
+      "school": "Carbon dioxide forms whenever something with carbon burns. In the air it holds back heat. As dry ice it goes straight from solid to gas at −78 °C.",
+      "advanced": "The straight molecule has no dipole moment, but its bending vibration changes the dipole and absorbs infrared light at 15 µm. That is the basis of its greenhouse effect."
+    },
+    "ozone": {
+      "name": "Ozone",
+      "simple": "High up it protects you from sunburn. Down here it is a poisonous gas.",
+      "school": "Ozone is oxygen with three atoms instead of two. In the ozone layer, 15 to 35 km up, it absorbs ultraviolet light. Near the ground it forms from exhaust gases in the sun.",
+      "advanced": "O₃ is bent (117°) with two equal bonds of order 1.5; the drawing shows one of the two resonance forms. It absorbs between 200 and 310 nm in the Hartley band."
+    },
+    "methane": {
+      "name": "Methane",
+      "simple": "The gas in many heaters and stoves. Cows burp it too.",
+      "school": "Natural gas is mostly methane. One carbon atom holds four hydrogen atoms, evenly spread in space. When it burns, carbon dioxide and water form.",
+      "advanced": "The tetrahedron with 109.5° is the textbook case of sp³ hybridisation. Over 100 years methane warms the climate about 28 times as much as the same mass of CO₂."
+    },
+    "propane": {
+      "name": "Propane",
+      "simple": "The gas in the camping cooker. In the bottle it is liquid, outside it becomes a gas.",
+      "school": "Three carbon atoms in a row, hydrogen all around. Under a few bar of pressure propane becomes liquid at room temperature, so a lot of it fits into a bottle.",
+      "advanced": "Propane is an alkane with a vapour pressure of about 8.4 bar at 20 °C. As the refrigerant R290 it has a very small greenhouse effect and serves in modern heat pumps."
+    },
+    "ammonia": {
+      "name": "Ammonia",
+      "simple": "It smells very sharp. Most of the fertiliser in the world is made from it.",
+      "school": "The molecule looks like a flat pyramid. In water ammonia takes up hydrogen ions: it is a base, the opposite of an acid.",
+      "advanced": "The lone pair squeezes the angle to 107°. The pyramid flips over about 24 billion times a second by tunnelling; the first maser worked on this transition."
+    },
+    "iron": {
+      "name": "Iron",
+      "simple": "Bridges, cars, nails: we use more iron than all other metals together. When it gets wet, it rusts.",
+      "school": "With a little carbon, iron becomes steel. Iron is magnetic because the tiny magnets of its atoms line up. The Earth's core is mostly iron.",
+      "advanced": "At 912 °C iron changes from body-centred (ferrite) to face-centred cubic (austenite), which dissolves far more carbon. Hardening steel relies on this. The Curie temperature is 770 °C."
+    },
+    "copper": {
+      "name": "Copper",
+      "simple": "The reddish metal in every electric cable. Old copper roofs turn green.",
+      "school": "Copper conducts electricity better than any other metal except silver. In rain and air it forms a green layer, the patina, that protects the metal below.",
+      "advanced": "The reddish colour comes from electrons moving from the filled 3d band into the 4s band, which absorbs light above about 2.1 eV. Copper conducts 58 million siemens per metre."
+    },
+    "gold": {
+      "name": "Gold",
+      "simple": "Gold never rusts. A piece the size of a sugar cube can be hammered out to cover the floor of a whole room.",
+      "school": "Gold is noble: it hardly reacts with anything, so it is found as pure metal in nature. All gold on Earth was made in space, when stars collided or exploded.",
+      "advanced": "Relativistic contraction of the 6s orbital brings 5d and 6s closer together, so gold absorbs blue light and looks yellow. Without relativity it would look like silver."
+    },
+    "diamond": {
+      "name": "Diamond",
+      "simple": "The hardest natural mineral, and yet it is only carbon, like the lead of a pencil.",
+      "school": "Diamonds form more than 140 km deep in the Earth under huge pressure. Every atom is firmly bonded to four others, which makes them so hard.",
+      "advanced": "Diamond conducts heat about five times better than copper, through lattice vibrations instead of electrons. It is metastable: without air it turns into graphite above about 1,700 °C."
+    },
+    "graphite": {
+      "name": "Graphite",
+      "simple": "Pencil lead is not lead at all. When you write, thin layers of graphite rub off onto the paper.",
+      "school": "Within a layer the atoms hold on tightly, but the layers hold each other only weakly. That is why graphite is soft and slippery. It also conducts electricity.",
+      "advanced": "A single layer is graphene, one atom thick and stronger than steel. At normal pressure graphite does not melt; it sublimes at around 3,640 °C."
     }
   }
 }

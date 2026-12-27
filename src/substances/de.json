@@ -35,11 +35,7 @@
     "scene": "{name}, Stufe: {stage}",
     "hint": "Scrolle, zoome mit zwei Fingern oder klicke, um hineinzuschauen",
     "temperature": "Temperatur",
-    "matter": {
-      "solid": "Fest",
-      "liquid": "Flüssig",
-      "gas": "Gasförmig"
-    },
+    "matter": { "solid": "Fest", "liquid": "Flüssig", "gas": "Gasförmig" },
     "decomposes": "Über {celsius} °C wird daraus etwas anderes, deshalb endet das Thermometer hier.",
     "touching": "Atome in voller Größe zeigen",
     "openAtom": "Klicke auf ein Atom, um es zu öffnen, oder wähle eins:",
@@ -48,9 +44,7 @@
     "restart": "Zurück zum Anfang"
   },
   "stage": {
-    "thing": {
-      "name": "Was du siehst"
-    },
+    "thing": { "name": "Was du siehst" },
     "particles": {
       "molecule": {
         "name": "Viele Moleküle",
@@ -120,6 +114,128 @@
       "simple": "Selbst ein Proton hat Teile: drei Quarks. Nach allem, was wir heute wissen, lassen sie sich nicht weiter zerlegen. Hier endet die Reise.",
       "school": "Ein Proton besteht aus zwei Up-Quarks und einem Down-Quark, ein Neutron aus einem Up und zwei Down. Up trägt die Ladung +2/3, Down −1/3, zusammen ergibt das +1. Die Spiralen stehen für die starke Kraft.",
       "advanced": "Die drei Valenzquarks machen nur etwa 1 % der Protonenmasse aus. Der Rest ist die Energie des Gluonenfelds und der Bewegung der Quarks. Wegen des Confinements beobachtet man nie einzelne Quarks."
+    }
+  },
+  "substance": {
+    "water": {
+      "name": "Wasser",
+      "simple": "Du trinkst es, du schwimmst darin, und mehr als die Hälfte von dir ist Wasser.",
+      "school": "Wasser haftet an sich selbst: Seine Moleküle haben eine positive und eine negative Seite und ziehen sich an. Deshalb sind Tropfen rund, und Insekten können auf Teichen laufen.",
+      "advanced": "Wasserstoffbrücken geben Wasser den hohen Siedepunkt, die große Wärmekapazität und die größte Dichte bei 4 °C. Deshalb schwimmt Eis, und Seen frieren nicht von unten zu."
+    },
+    "salt": {
+      "name": "Kochsalz",
+      "simple": "Schau dir Salz genau an: Die Körner sind winzige Würfel. Das kommt davon, wie seine Atome gestapelt sind.",
+      "school": "Salz ist Natriumchlorid: Ein Metall, das mit Wasser heftig reagiert, und ein giftiges Gas ergeben zusammen etwas, das du auf Pommes streust. In einer Verbindung verlieren Elemente ihre alten Eigenschaften.",
+      "advanced": "Salz löst sich, weil Wassermoleküle die Ionen umhüllen und die Gitterenergie ausgleichen. Die Lösungswärme beträgt nur etwa +4 kJ/mol, der Antrieb kommt also von der Entropie."
+    },
+    "sugar": {
+      "name": "Haushaltszucker",
+      "simple": "Süß, weiß und von Pflanzen aus Luft, Wasser und Sonnenlicht gemacht.",
+      "school": "Haushaltszucker (Saccharose) besteht aus zwei Hälften, Glucose und Fructose. Dein Körper spaltet ihn, bevor er ihn nutzt. In der Pfanne wird er zu Karamell, bevor er richtig schmilzt.",
+      "advanced": "Saccharose ist ein Disaccharid mit α,β-1,2-glycosidischer Bindung. Beide anomeren Zentren sind gebunden, deshalb ist sie kein reduzierender Zucker und zeigt keine Mutarotation."
+    },
+    "glucose": {
+      "name": "Traubenzucker",
+      "simple": "Der Treibstoff deines Körpers. Allein dein Gehirn verbrennt davon etwa hundert Gramm am Tag.",
+      "school": "Pflanzen bauen Glucose in der Photosynthese auf. Deine Zellen machen daraus wieder Kohlendioxid und Wasser und nutzen die Energie. Lange Ketten davon sind Stärke und Cellulose.",
+      "advanced": "In Wasser liegt Glucose fast nur als Ring (Pyranose) vor, zu etwa 64 % in der β-Form. Vollständige Verbrennung liefert etwa 2.800 kJ/mol, eine Zelle gewinnt daraus rund 30 Moleküle ATP."
+    },
+    "vinegar": {
+      "name": "Essigsäure",
+      "simple": "Sie macht Essig sauer. Essig ist vor allem Wasser mit ein wenig davon.",
+      "school": "Säuren geben Wasserstoff-Ionen (H⁺) ab. Essigsäure tut das nur teilweise, sie ist eine schwache Säure. Mit Kalk sprudelt sie, weil Kohlendioxid entsteht.",
+      "advanced": "Bei einem pKs von 4,76 ist in Essig weniger als 1 % der Moleküle dissoziiert. Die reine Säure erstarrt bei 17 °C (Eisessig) und bildet Dimere über zwei Wasserstoffbrücken."
+    },
+    "alcohol": {
+      "name": "Alkohol (Ethanol)",
+      "simple": "Hefe macht ihn aus Zucker. Er tötet Keime und ist auch für Menschen ein Gift.",
+      "school": "Das eine Ende des Moleküls mag Wasser, das andere Fett. Deshalb löst Ethanol viele Stoffe und mischt sich mit Wasser in jedem Verhältnis.",
+      "advanced": "Die OH-Gruppe bildet Wasserstoffbrücken, deshalb siedet Ethanol bei 78 °C, das ähnlich schwere Propan dagegen bei −42 °C. Mit Wasser bildet es ein Azeotrop bei etwa 95,6 Massenprozent."
+    },
+    "caffeine": {
+      "name": "Koffein",
+      "simple": "Es steckt in Kaffee, Tee und Cola und hält dich wach. Pflanzen bilden es, um Insekten fernzuhalten.",
+      "school": "Im Lauf des Tages sammelt sich im Gehirn ein Stoff, der müde macht: Adenosin. Koffein passt an dieselben Andockstellen und blockiert sie, die Müdigkeit wird nicht bemerkt.",
+      "advanced": "Koffein ist 1,3,7-Trimethylxanthin, ein Antagonist an den Adenosinrezeptoren A1 und A2A. Die Halbwertszeit beträgt bei Erwachsenen etwa 3 bis 6 Stunden. Bei Normaldruck sublimiert es bei 178 °C."
+    },
+    "aspirin": {
+      "name": "Aspirin",
+      "simple": "Eine Tablette gegen Schmerzen und Fieber. Die Idee stammt von der Rinde der Weide.",
+      "school": "Aspirin ist Acetylsalicylsäure. Es blockiert ein Enzym, das Botenstoffe für Schmerz und Entzündung herstellt. Außerdem gerinnt das Blut schwächer.",
+      "advanced": "Es acetyliert irreversibel ein Serin im Enzym Cyclooxygenase. Blutplättchen haben keinen Kern und können das Enzym nicht nachbauen, deshalb hält die Wirkung ihre Lebensdauer lang an, etwa 8 bis 10 Tage."
+    },
+    "oxygen": {
+      "name": "Sauerstoff",
+      "simple": "Ein Fünftel der Luft. Ohne ihn brennt kein Feuer, und du könntest nur wenige Minuten leben.",
+      "school": "Sauerstoff kommt in der Luft immer zu zweit vor, als O₂ mit einer Doppelbindung. Pflanzen und Algen geben ihn ab, beim Verbrennen und Atmen wird er verbraucht.",
+      "advanced": "O₂ hat zwei ungepaarte Elektronen und ist im Grundzustand ein Triplett. Deshalb ist er paramagnetisch und reagiert bei Raumtemperatur langsam, obwohl er ein starkes Oxidationsmittel ist."
+    },
+    "nitrogen": {
+      "name": "Stickstoff",
+      "simple": "Der größte Teil der Luft ist Stickstoff. Du atmest ihn ein und unverändert wieder aus.",
+      "school": "Eine Dreifachbindung hält die beiden Atome zusammen, eine der stärksten überhaupt. Deshalb reagiert Stickstoff kaum. Manche Bakterien können ihn spalten und düngen so Pflanzen.",
+      "advanced": "Die Bindungsenergie beträgt 945 kJ/mol. Das Haber-Bosch-Verfahren bricht die Bindung an Eisenkatalysatoren bei 400–500 °C und hohem Druck und ernährt über Dünger rund die halbe Menschheit."
+    },
+    "carbonDioxide": {
+      "name": "Kohlendioxid",
+      "simple": "Du atmest es aus, Pflanzen nehmen es auf, und es macht die Blasen in der Limonade.",
+      "school": "Kohlendioxid entsteht immer, wenn etwas mit Kohlenstoff verbrennt. In der Luft hält es Wärme zurück. Als Trockeneis wird es bei −78 °C direkt vom Feststoff zum Gas.",
+      "advanced": "Das gestreckte Molekül hat kein Dipolmoment, aber seine Biegeschwingung ändert den Dipol und absorbiert Infrarotlicht bei 15 µm. Darauf beruht seine Treibhauswirkung."
+    },
+    "ozone": {
+      "name": "Ozon",
+      "simple": "Hoch oben schützt es dich vor Sonnenbrand. Hier unten ist es ein giftiges Gas.",
+      "school": "Ozon ist Sauerstoff mit drei statt zwei Atomen. In der Ozonschicht in 15 bis 35 km Höhe schluckt es ultraviolettes Licht. Am Boden entsteht es aus Abgasen in der Sonne.",
+      "advanced": "O₃ ist gewinkelt (117°) und hat zwei gleiche Bindungen der Ordnung 1,5; die Zeichnung zeigt eine der beiden Grenzstrukturen. Es absorbiert zwischen 200 und 310 nm in der Hartley-Bande."
+    },
+    "methane": {
+      "name": "Methan",
+      "simple": "Das Gas in vielen Heizungen und Herden. Auch Kühe rülpsen es.",
+      "school": "Erdgas ist vor allem Methan. Ein Kohlenstoffatom hält vier Wasserstoffatome, gleichmäßig im Raum verteilt. Beim Verbrennen entstehen Kohlendioxid und Wasser.",
+      "advanced": "Der Tetraeder mit 109,5° ist das Schulbeispiel der sp³-Hybridisierung. Über 100 Jahre erwärmt Methan das Klima etwa 28-mal so stark wie die gleiche Masse CO₂."
+    },
+    "propane": {
+      "name": "Propan",
+      "simple": "Das Gas im Campingkocher. In der Flasche ist es flüssig, draußen wird es zum Gas.",
+      "school": "Drei Kohlenstoffatome in einer Reihe, rundherum Wasserstoff. Unter ein paar Bar Druck wird Propan schon bei Raumtemperatur flüssig, so passt viel davon in eine Flasche.",
+      "advanced": "Propan ist ein Alkan mit einem Dampfdruck von etwa 8,4 bar bei 20 °C. Als Kältemittel R290 hat es eine sehr kleine Treibhauswirkung und steckt in modernen Wärmepumpen."
+    },
+    "ammonia": {
+      "name": "Ammoniak",
+      "simple": "Es riecht sehr stechend. Der meiste Dünger der Welt wird daraus gemacht.",
+      "school": "Das Molekül sieht aus wie eine flache Pyramide. In Wasser nimmt Ammoniak Wasserstoff-Ionen auf: Es ist eine Base, das Gegenteil einer Säure.",
+      "advanced": "Das freie Elektronenpaar drückt den Winkel auf 107°. Die Pyramide klappt durch Tunneln etwa 24 Milliarden Mal pro Sekunde um; der erste Maser arbeitete mit diesem Übergang."
+    },
+    "iron": {
+      "name": "Eisen",
+      "simple": "Brücken, Autos, Nägel: Wir nutzen mehr Eisen als alle anderen Metalle zusammen. Wird es nass, rostet es.",
+      "school": "Mit etwas Kohlenstoff wird Eisen zu Stahl. Eisen ist magnetisch, weil sich die winzigen Magnete seiner Atome ausrichten. Der Erdkern besteht vor allem aus Eisen.",
+      "advanced": "Bei 912 °C wechselt Eisen von kubisch raumzentriert (Ferrit) zu kubisch flächenzentriert (Austenit), das viel mehr Kohlenstoff löst. Darauf beruht das Härten von Stahl. Die Curie-Temperatur liegt bei 770 °C."
+    },
+    "copper": {
+      "name": "Kupfer",
+      "simple": "Das rötliche Metall in jedem Stromkabel. Alte Kupferdächer werden grün.",
+      "school": "Kupfer leitet Strom besser als jedes andere Metall außer Silber. In Regen und Luft bildet es eine grüne Schicht, die Patina, die das Metall darunter schützt.",
+      "advanced": "Die rötliche Farbe kommt von Elektronen, die aus dem gefüllten 3d-Band ins 4s-Band wechseln und Licht oberhalb von etwa 2,1 eV absorbieren. Kupfer leitet mit 58 Millionen Siemens pro Meter."
+    },
+    "gold": {
+      "name": "Gold",
+      "simple": "Gold rostet nie. Ein Stück, so groß wie ein Zuckerwürfel, lässt sich so dünn hämmern, dass es den Boden eines ganzen Zimmers bedeckt.",
+      "school": "Gold ist edel: Es reagiert mit fast nichts, deshalb findet man es in der Natur als reines Metall. Alles Gold der Erde entstand im All, als Sterne zusammenstießen oder explodierten.",
+      "advanced": "Die relativistische Kontraktion des 6s-Orbitals bringt 5d und 6s näher zusammen, deshalb absorbiert Gold blaues Licht und wirkt gelb. Ohne Relativität sähe es aus wie Silber."
+    },
+    "diamond": {
+      "name": "Diamant",
+      "simple": "Das härteste Mineral der Natur, und doch nur Kohlenstoff, wie die Mine eines Bleistifts.",
+      "school": "Diamanten entstehen mehr als 140 km tief in der Erde unter riesigem Druck. Jedes Atom ist fest mit vier anderen verbunden, das macht sie so hart.",
+      "advanced": "Diamant leitet Wärme etwa fünfmal besser als Kupfer, durch Gitterschwingungen statt Elektronen. Er ist metastabil: Ohne Luft wird er oberhalb von etwa 1.700 °C zu Graphit."
+    },
+    "graphite": {
+      "name": "Graphit",
+      "simple": "In der Bleistiftmine ist gar kein Blei. Beim Schreiben reiben sich dünne Schichten Graphit auf das Papier ab.",
+      "school": "Innerhalb einer Schicht halten die Atome fest zusammen, die Schichten untereinander nur schwach. Deshalb ist Graphit weich und glitschig. Er leitet auch Strom.",
+      "advanced": "Eine einzelne Schicht heißt Graphen, ist ein Atom dick und fester als Stahl. Bei Normaldruck schmilzt Graphit nicht, er sublimiert bei rund 3.640 °C."
     }
   }
 }
