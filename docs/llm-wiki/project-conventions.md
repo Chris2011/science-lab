@@ -20,6 +20,7 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/`, `src/acids/` | Chemistry |
 | `src/cell/`, `src/leaf/`, `src/blood/`, `src/body/`, `src/dna/`, `src/evolution/` | Biology |
 | `src/motion/`, `src/planets/`, `src/waves/`, `src/light/`, `src/energy/`, `src/circuit/` | Physics |
+| `src/paths/` | Paths through several subjects, listed in `PATHS` in `src/topics/topics.ts`; their stations reuse the models of the topics |
 | `src/shared/` | Generic code only: `errors.ts` and the folders below |
 | `src/shared/ui/` | The `Sl*` UI library, imported from `@/shared/ui` |
 | `src/shared/scene/` | 3D scenes: `SceneView` runs a `SceneSetup` function ([ADR-007](../adr/007-three-scenes.md)); `ZoomView` and `zoomLayers.ts` for a zoom through stages, `stagedZoom.ts` when each stage is one fixed model |

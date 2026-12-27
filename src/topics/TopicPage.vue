@@ -1,14 +1,18 @@
 <script setup lang="ts">
+import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
+import { SlButton } from '@/shared/ui';
 import LevelText from './LevelText.vue';
 import TopicQuiz from './TopicQuiz.vue';
+import { PATHS } from './topics';
 
 /**
- * The frame of every topic: title, the thing to play with (default slot), the explanation and three questions.
+ * The frame of every topic: title, the thing to play with (default slot), the explanation, the paths through it and three questions.
  * The feature registers its texts below `<topic>`: `explain.<level>` and `quiz`.
  */
 const { topic } = defineProps<{ topic: string }>();
 const { t } = useI18n();
+const paths = computed(() => PATHS.filter(({ topics }) => topics.includes(topic)));
 </script>
 
 <template>
@@ -21,6 +25,10 @@ const { t } = useI18n();
     <section class="flex flex-col gap-3">
       <h2 class="text-2xl font-bold">{{ t('topics.why') }}</h2>
       <LevelText class="text-lg" :text="`${topic}.explain`" />
+      <p v-for="{ id, path } in paths" :key="id">
+        {{ t('topics.onPath') }}
+        <SlButton variant="bare" class="inline font-bold underline" :to="path">{{ t(`topics.${id}.title`) }}</SlButton>
+      </p>
     </section>
     <TopicQuiz :topic="topic" />
   </article>

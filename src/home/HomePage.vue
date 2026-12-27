@@ -5,6 +5,7 @@ import { findSubstance } from '@/substances/substances';
 import { registerSubstanceTexts } from '@/substances/substanceTexts';
 import ZoomViewer from '@/substances/ZoomViewer.vue';
 import { SUBJECTS } from '@/topics/topics';
+import PathList from './PathList.vue';
 import SubjectTopics from './SubjectTopics.vue';
 
 registerSubstanceTexts();
@@ -20,6 +21,7 @@ const water = findSubstance('water')!;
       <ZoomViewer :substance="water" />
       <SlButton to="/chemistry/inside" variant="primary" class="self-start">{{ t('home.more') }}</SlButton>
     </section>
+    <PathList />
     <SubjectTopics v-for="subject in SUBJECTS" :key="subject" :subject="subject" />
   </div>
 </template>

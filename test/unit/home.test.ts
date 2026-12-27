@@ -5,7 +5,7 @@ import App from '@/app/App.vue';
 import { router } from '@/app/router';
 import { useSettings } from '@/settings/settings';
 import { i18n } from '@/shared/i18n/i18n';
-import { TOPICS } from '@/topics/topics';
+import { PATHS, TOPICS } from '@/topics/topics';
 
 /** The whole app through what the user sees. happy-dom has no WebGL, so this also covers devices without 3D. */
 async function open(path: string) {
@@ -23,10 +23,10 @@ describe('app', () => {
     const { app } = await open('/');
     expect(app.get('h1').text()).toBe('What is inside water?');
     const links = app.findAll('main a').map((link) => link.attributes('href'));
-    expect(links).toEqual(expect.arrayContaining(TOPICS.map((topic) => topic.path)));
+    expect(links).toEqual(expect.arrayContaining([...TOPICS, ...PATHS].map((topic) => topic.path)));
   });
 
-  it.each(TOPICS)('opens $path with title, explanation and quiz, without missing texts', async ({ id, path }) => {
+  it.each([...TOPICS, ...PATHS])('opens $path with title, explanation and quiz, without missing texts', async ({ id, path }) => {
     const { app } = await open(path);
     expect(app.get('h1').text()).toBe(i18n.global.t(`topics.${id}.title`));
     expect(app.text()).toContain('Check yourself');
@@ -80,6 +80,23 @@ describe('app', () => {
     localStorage.setItem('quiz', stored);
     const { app } = await open('/');
     expect(app.get('#physics').text()).not.toContain('Quiz:');
+  });
+
+  it('leads along a path and back from its topics', async () => {
+    const { app } = await open('/paths/sun-to-muscle');
+    const press = (text: string) =>
+      app
+        .findAll('button')
+        .find((button) => button.text() === text)!
+        .trigger('click');
+    expect(app.text()).toContain('Of 1,000 J of sunlight, 1,000 J are still usable');
+    for (let i = 0; i < 5; i++) {
+      await press('Next station');
+    }
+    expect(app.text()).toContain('Of 1,000 J of sunlight, 9 J are still usable');
+    expect(app.findAll('main a').map((link) => link.attributes('href'))).toContain('/physics/energy');
+    const topic = await open('/physics/energy');
+    expect(topic.app.get('a[href="/paths/sun-to-muscle"]').text()).toBe('From sunlight to muscle');
   });
 
   it('says so when an element or substance does not exist', async () => {
