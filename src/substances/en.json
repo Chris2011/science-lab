@@ -1,0 +1,125 @@
+{
+  "substances": {
+    "explain": {
+      "simple": "If you could cut water into smaller and smaller drops, you would end up with one last piece that still is water: a water molecule. Cut that too, and you have atoms, and no water any more. Everything around you is built this way, only with other atoms.",
+      "school": "Atoms join in three ways. In molecules such as water they share electrons. In salts, atoms give electrons away and become charged ions that attract each other. In metals the outer electrons belong to all atoms together. The kind of bond decides whether something melts easily, conducts electricity or is hard.",
+      "advanced": "Bond type follows from the difference in electronegativity and the number of valence electrons, with smooth transitions between covalent, polar and ionic. Bulk properties come from the interactions between the particles: van der Waals forces and hydrogen bonds hold molecular solids together with a few kJ/mol, covalent networks and ionic lattices with several hundred. That is why sugar melts in a pan and diamond does not."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What is the smallest piece of water that still is water?",
+        "a": "A water molecule",
+        "b": "A hydrogen atom",
+        "c": "A drop",
+        "why": "Split the molecule and only hydrogen and oxygen are left, both gases."
+      },
+      "q2": {
+        "ask": "Diamond and pencil lead are both pure carbon. Why are they so different?",
+        "a": "The atoms are connected in a different pattern",
+        "b": "Diamond has heavier atoms",
+        "c": "Diamond contains glass",
+        "why": "In diamond every atom holds on to four others; in graphite flat sheets slide over each other."
+      },
+      "q3": {
+        "ask": "What happens to the molecules when water boils?",
+        "a": "They stay whole and fly apart from each other",
+        "b": "They break into hydrogen and oxygen",
+        "c": "They grow bigger",
+        "why": "Steam is still water. Open water, choose many molecules and turn the temperature above 100 °C."
+      }
+    },
+    "search": "Search a substance or formula",
+    "nothing": "Nothing found for “{search}”",
+    "back": "All substances",
+    "ruler": "Zoom stages",
+    "scene": "{name}, stage: {stage}",
+    "hint": "Scroll, pinch or click to look inside",
+    "temperature": "Temperature",
+    "matter": {
+      "solid": "Solid",
+      "liquid": "Liquid",
+      "gas": "Gas"
+    },
+    "decomposes": "Above {celsius} °C it turns into other substances, so the thermometer ends here.",
+    "touching": "Show atoms at full size",
+    "openAtom": "Click an atom to open it, or choose one:",
+    "inTable": "{element} in the periodic table",
+    "deeper": "Zoom in",
+    "restart": "Back to the start"
+  },
+  "stage": {
+    "thing": {
+      "name": "What you see"
+    },
+    "particles": {
+      "molecule": {
+        "name": "Many molecules",
+        "simple": "{name} is made of countless tiny pieces that all look the same: molecules. They never stand still. Make it warmer and they move faster.",
+        "school": "Each of these particles is one molecule. In a solid they tremble in place, in a liquid they slide past each other, in a gas they fly freely. Melting and boiling separate the molecules from each other; the molecules stay whole.",
+        "advanced": "Only weak forces act between the molecules: van der Waals forces, and hydrogen bonds where H sits on N or O. Temperature is a measure of the mean kinetic energy. The arrangement is simplified to a cubic grid; real molecular crystals pack according to shape and polarity."
+      },
+      "ionic": {
+        "name": "The crystal",
+        "simple": "There are no single salt molecules. Two kinds of particles take turns, always side by side, in all directions. That is why salt grains are little cubes.",
+        "school": "The lattice consists of positive sodium ions and negative chloride ions. Each ion is surrounded by six of the other kind. The attraction works in all directions, so melting takes 801 °C.",
+        "advanced": "The sodium chloride structure is two interpenetrating face-centred cubic lattices with coordination number 6:6. The lattice energy is about 787 kJ/mol. In the melt the ions can move, so it conducts electricity; the solid does not."
+      },
+      "metal": {
+        "name": "The crystal",
+        "simple": "In a metal the atoms are stacked like oranges at a market. That makes metals heavy, and the layers can slide, so you can bend them.",
+        "school": "The atoms sit in a regular lattice. Their outer electrons belong to all of them together. When you hammer the metal, layers slip without the bond breaking: metals can be shaped.",
+        "advanced": "Metals crystallise mostly in close packings (gold and copper: face-centred cubic) or body-centred cubic (iron at room temperature). Plastic deformation runs through dislocations moving along slip planes, which close-packed structures have many of."
+      },
+      "network": {
+        "name": "The crystal",
+        "simple": "Here every atom holds on to its neighbours. There are no separate pieces: the whole crystal is like one giant molecule.",
+        "school": "Carbon atoms form a network of strong bonds. In diamond it runs in all directions, in graphite only within flat layers. The layers rub off easily, and that is how a pencil writes.",
+        "advanced": "Diamond is sp³ hybridised with a C–C distance of 154 pm, graphite sp² with 142 pm within the layer and 335 pm between layers. The delocalised π electrons make graphite conduct along its layers. At normal pressure graphite is the more stable form."
+      }
+    },
+    "unit": {
+      "molecule": {
+        "name": "One molecule",
+        "simple": "This is one single piece of {name}. The balls are atoms, the sticks show which atoms hold on to each other.",
+        "school": "The sticks stand for bonds: pairs of electrons that two atoms share. Two sticks mean a double bond. The atoms have room to keep apart, which gives the molecule its shape.",
+        "advanced": "The geometry follows the repulsion of electron pairs (VSEPR), including lone pairs that are not drawn. The structure shown is computed, not measured. The full-size view uses the van der Waals radii, close to what other molecules “feel”."
+      },
+      "ionic": {
+        "name": "One cell of the crystal",
+        "simple": "This little cube repeats itself again and again and builds the whole grain of salt. A single grain contains far more of them than there are people on Earth.",
+        "school": "The unit cell is the smallest building block of the lattice. Atoms on faces and corners are shared with the neighbouring cells, so counting them properly gives equal numbers of sodium and chlorine: NaCl.",
+        "advanced": "The cell with edge 564 pm holds four formula units: 8 corners × 1/8 + 6 faces × 1/2 = 4 Cl⁻, and 12 edges × 1/4 + 1 = 4 Na⁺. The sticks only mark neighbours; the bond itself has no direction."
+      },
+      "metal": {
+        "name": "One cell of the crystal",
+        "simple": "This cube repeats itself through the whole metal. The small yellow dots are electrons. They wander around freely, and that is why metal conducts electricity.",
+        "school": "The unit cell repeats in all directions. The freely moving electrons hold the positive atomic cores together, carry electric current and heat, and make the surface shine.",
+        "advanced": "The free electron gas is a rough picture; the band model says it better: the conduction band is only partly filled, so electrons can take up energy at once. Scattering at lattice vibrations explains why resistance rises with temperature."
+      },
+      "network": {
+        "name": "A piece of the crystal",
+        "simple": "Look how many neighbours each atom holds on to: four in diamond, three in graphite. That decides whether it scratches glass or draws on paper.",
+        "school": "Carbon has four outer electrons. In diamond all four are used for bonds. In graphite only three are, the fourth moves freely within the layer: graphite conducts electricity.",
+        "advanced": "In diamond the bond angle is 109.5° (tetrahedron), in graphite 120°. The band gap of diamond is about 5.5 eV, so it is transparent and insulates; graphite is a semimetal."
+      }
+    },
+    "atom": {
+      "name": "One atom",
+      "simple": "An atom of {element}. In the middle is the nucleus, around it move the electrons. In between: nothing at all.",
+      "school": "{element} has {protons} protons in the nucleus. The electrons sit on shells, and the outermost shell decides which partners the atom looks for. In salts the atoms have given away or taken an electron.",
+      "advanced": "The rings show occupation numbers, not orbits. The electron density is spread over orbitals, and in a bond the outer ones overlap. The nucleus is drawn thousands of times too big."
+    },
+    "nucleus": {
+      "name": "The nucleus",
+      "simple": "Red protons and grey neutrons, packed tightly. Almost all of the weight of an atom sits here.",
+      "school": "{protons} protons make it {element}. The {neutrons} neutrons keep the protons, which repel each other, together. Atoms with a different number of neutrons are called isotopes.",
+      "advanced": "The residual strong force has a range of about 1–2 fm and binds the nucleons with up to 8.8 MeV each, most strongly around iron and nickel. The neutron number shown is rounded from the average atomic mass."
+    },
+    "proton": {
+      "name": "In a proton",
+      "simple": "Even a proton has parts: three quarks. As far as we know today they cannot be taken apart. Here the journey ends.",
+      "school": "A proton consists of two up quarks and one down quark, a neutron of one up and two down. Up carries the charge +2/3, down −1/3; together that makes +1. The coils stand for the strong force.",
+      "advanced": "The three valence quarks make up only about 1 % of the proton's mass. The rest is the energy of the gluon field and of the quarks' motion. Because of confinement, single quarks are never observed."
+    }
+  }
+}

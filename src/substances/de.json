@@ -1,0 +1,125 @@
+{
+  "substances": {
+    "explain": {
+      "simple": "Könntest du Wasser in immer kleinere Tropfen teilen, bliebe am Ende ein letztes Stück, das noch Wasser ist: ein Wassermolekül. Teilst du auch das, hast du Atome und kein Wasser mehr. Alles um dich herum ist so gebaut, nur mit anderen Atomen.",
+      "school": "Atome verbinden sich auf drei Arten. In Molekülen wie Wasser teilen sie sich Elektronen. In Salzen geben Atome Elektronen ab und werden zu geladenen Ionen, die sich anziehen. In Metallen gehören die äußeren Elektronen allen Atomen gemeinsam. Die Art der Bindung entscheidet, ob etwas leicht schmilzt, Strom leitet oder hart ist.",
+      "advanced": "Die Bindungsart folgt aus der Differenz der Elektronegativität und der Zahl der Valenzelektronen, mit fließenden Übergängen zwischen kovalent, polar und ionisch. Die Stoffeigenschaften entstehen aus den Wechselwirkungen zwischen den Teilchen: Van-der-Waals-Kräfte und Wasserstoffbrücken halten Molekülfestkörper mit wenigen kJ/mol zusammen, kovalente Netze und Ionengitter mit mehreren hundert. Deshalb schmilzt Zucker in der Pfanne und Diamant nicht."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Was ist das kleinste Stück Wasser, das noch Wasser ist?",
+        "a": "Ein Wassermolekül",
+        "b": "Ein Wasserstoffatom",
+        "c": "Ein Tropfen",
+        "why": "Teilst du das Molekül, bleiben nur Wasserstoff und Sauerstoff übrig, beides Gase."
+      },
+      "q2": {
+        "ask": "Diamant und Bleistiftmine sind beide reiner Kohlenstoff. Warum sind sie so verschieden?",
+        "a": "Die Atome sind anders miteinander verbunden",
+        "b": "Diamant hat schwerere Atome",
+        "c": "Diamant enthält Glas",
+        "why": "Im Diamant hält jedes Atom vier andere fest, im Graphit gleiten flache Schichten übereinander."
+      },
+      "q3": {
+        "ask": "Was passiert mit den Molekülen, wenn Wasser kocht?",
+        "a": "Sie bleiben ganz und fliegen auseinander",
+        "b": "Sie zerfallen in Wasserstoff und Sauerstoff",
+        "c": "Sie werden größer",
+        "why": "Dampf ist immer noch Wasser. Öffne Wasser, geh zu den vielen Molekülen und stell die Temperatur über 100 °C."
+      }
+    },
+    "search": "Stoff oder Formel suchen",
+    "nothing": "Nichts gefunden zu „{search}“",
+    "back": "Alle Stoffe",
+    "ruler": "Zoomstufen",
+    "scene": "{name}, Stufe: {stage}",
+    "hint": "Scrolle, zoome mit zwei Fingern oder klicke, um hineinzuschauen",
+    "temperature": "Temperatur",
+    "matter": {
+      "solid": "Fest",
+      "liquid": "Flüssig",
+      "gas": "Gasförmig"
+    },
+    "decomposes": "Über {celsius} °C wird daraus etwas anderes, deshalb endet das Thermometer hier.",
+    "touching": "Atome in voller Größe zeigen",
+    "openAtom": "Klicke auf ein Atom, um es zu öffnen, oder wähle eins:",
+    "inTable": "{element} im Periodensystem",
+    "deeper": "Hineinzoomen",
+    "restart": "Zurück zum Anfang"
+  },
+  "stage": {
+    "thing": {
+      "name": "Was du siehst"
+    },
+    "particles": {
+      "molecule": {
+        "name": "Viele Moleküle",
+        "simple": "{name} besteht aus unzähligen winzigen Teilchen, die alle gleich aussehen: Molekülen. Sie stehen nie still. Mach es wärmer, und sie werden schneller.",
+        "school": "Jedes dieser Teilchen ist ein Molekül. Im Feststoff zittern sie auf der Stelle, in der Flüssigkeit gleiten sie aneinander vorbei, im Gas fliegen sie frei. Beim Schmelzen und Sieden trennen sich die Moleküle voneinander, sie selbst bleiben ganz.",
+        "advanced": "Zwischen den Molekülen wirken nur schwache Kräfte: Van-der-Waals-Kräfte, dazu Wasserstoffbrücken, wo H an N oder O sitzt. Die Temperatur ist ein Maß für die mittlere Bewegungsenergie. Die Anordnung ist auf ein Würfelgitter vereinfacht, echte Molekülkristalle packen sich nach Form und Polarität."
+      },
+      "ionic": {
+        "name": "Der Kristall",
+        "simple": "Einzelne Salzmoleküle gibt es nicht. Zwei Sorten Teilchen wechseln sich ab, immer nebeneinander, in alle Richtungen. Deshalb sind Salzkörner kleine Würfel.",
+        "school": "Das Gitter besteht aus positiven Natrium-Ionen und negativen Chlorid-Ionen. Jedes Ion ist von sechs der anderen Sorte umgeben. Die Anziehung wirkt in alle Richtungen, deshalb schmilzt Salz erst bei 801 °C.",
+        "advanced": "Die Natriumchlorid-Struktur besteht aus zwei ineinandergestellten kubisch flächenzentrierten Gittern mit der Koordinationszahl 6:6. Die Gitterenergie beträgt etwa 787 kJ/mol. In der Schmelze sind die Ionen beweglich, sie leitet Strom, der Feststoff nicht."
+      },
+      "metal": {
+        "name": "Der Kristall",
+        "simple": "Im Metall sind die Atome gestapelt wie Orangen auf dem Markt. Das macht Metalle schwer, und die Lagen können rutschen, deshalb kannst du sie biegen.",
+        "school": "Die Atome sitzen in einem regelmäßigen Gitter. Ihre äußeren Elektronen gehören allen gemeinsam. Beim Hämmern verschieben sich Lagen, ohne dass die Bindung reißt: Metalle lassen sich formen.",
+        "advanced": "Metalle kristallisieren meist in dichten Packungen (Gold und Kupfer: kubisch flächenzentriert) oder kubisch raumzentriert (Eisen bei Raumtemperatur). Plastische Verformung läuft über Versetzungen, die auf Gleitebenen wandern; dicht gepackte Strukturen haben viele davon."
+      },
+      "network": {
+        "name": "Der Kristall",
+        "simple": "Hier hält jedes Atom seine Nachbarn fest. Einzelne Stücke gibt es nicht: Der ganze Kristall ist wie ein einziges Riesenmolekül.",
+        "school": "Kohlenstoffatome bilden ein Netz aus starken Bindungen. Im Diamant geht es in alle Richtungen, im Graphit nur innerhalb flacher Schichten. Die Schichten reiben sich leicht ab, und so schreibt ein Bleistift.",
+        "advanced": "Diamant ist sp³-hybridisiert mit einem C–C-Abstand von 154 pm, Graphit sp² mit 142 pm in der Schicht und 335 pm zwischen den Schichten. Die delokalisierten π-Elektronen lassen Graphit entlang der Schichten leiten. Bei Normaldruck ist Graphit die stabilere Form."
+      }
+    },
+    "unit": {
+      "molecule": {
+        "name": "Ein Molekül",
+        "simple": "Das ist ein einziges Teilchen {name}. Die Kugeln sind Atome, die Stäbe zeigen, welche Atome sich festhalten.",
+        "school": "Die Stäbe stehen für Bindungen: Elektronenpaare, die sich zwei Atome teilen. Zwei Stäbe bedeuten eine Doppelbindung. Die Atome halten möglichst viel Abstand, das gibt dem Molekül seine Form.",
+        "advanced": "Die Geometrie folgt der Abstoßung der Elektronenpaare (VSEPR), auch der freien Paare, die nicht gezeichnet sind. Die gezeigte Struktur ist berechnet, nicht gemessen. Die Ansicht in voller Größe nutzt die Van-der-Waals-Radien, also etwa das, was andere Moleküle „spüren“."
+      },
+      "ionic": {
+        "name": "Eine Zelle des Kristalls",
+        "simple": "Dieser kleine Würfel wiederholt sich immer wieder und baut das ganze Salzkorn auf. In einem einzigen Korn stecken weit mehr davon, als Menschen auf der Erde leben.",
+        "school": "Die Elementarzelle ist der kleinste Baustein des Gitters. Atome auf Flächen und Ecken teilt sie sich mit den Nachbarzellen. Richtig gezählt ergibt das gleich viel Natrium und Chlor: NaCl.",
+        "advanced": "Die Zelle mit 564 pm Kantenlänge enthält vier Formeleinheiten: 8 Ecken × 1/8 + 6 Flächen × 1/2 = 4 Cl⁻ und 12 Kanten × 1/4 + 1 = 4 Na⁺. Die Stäbe markieren nur Nachbarn, die Bindung selbst hat keine Richtung."
+      },
+      "metal": {
+        "name": "Eine Zelle des Kristalls",
+        "simple": "Dieser Würfel wiederholt sich im ganzen Metall. Die kleinen gelben Punkte sind Elektronen. Sie wandern frei herum, und deshalb leitet Metall Strom.",
+        "school": "Die Elementarzelle wiederholt sich in alle Richtungen. Die frei beweglichen Elektronen halten die positiven Atomrümpfe zusammen, tragen Strom und Wärme und lassen die Oberfläche glänzen.",
+        "advanced": "Das freie Elektronengas ist ein grobes Bild, genauer ist das Bändermodell: Das Leitungsband ist nur teilweise gefüllt, Elektronen können also sofort Energie aufnehmen. Die Streuung an Gitterschwingungen erklärt, warum der Widerstand mit der Temperatur steigt."
+      },
+      "network": {
+        "name": "Ein Stück vom Kristall",
+        "simple": "Schau, wie viele Nachbarn jedes Atom festhält: im Diamant vier, im Graphit drei. Das entscheidet, ob es Glas ritzt oder auf Papier schreibt.",
+        "school": "Kohlenstoff hat vier Außenelektronen. Im Diamant stecken alle vier in Bindungen. Im Graphit sind es nur drei, das vierte bewegt sich frei in der Schicht: Graphit leitet Strom.",
+        "advanced": "Im Diamant beträgt der Bindungswinkel 109,5° (Tetraeder), im Graphit 120°. Die Bandlücke von Diamant liegt bei etwa 5,5 eV, deshalb ist er durchsichtig und isoliert; Graphit ist ein Halbmetall."
+      }
+    },
+    "atom": {
+      "name": "Ein Atom",
+      "simple": "Ein Atom: {element}. In der Mitte ist der Kern, um ihn bewegen sich die Elektronen. Dazwischen ist: gar nichts.",
+      "school": "{element} hat {protons} Protonen im Kern. Die Elektronen sitzen auf Schalen, und die äußerste entscheidet, welche Partner das Atom sucht. In Salzen haben die Atome ein Elektron abgegeben oder aufgenommen.",
+      "advanced": "Die Ringe zeigen Besetzungszahlen, keine Bahnen. Die Elektronendichte verteilt sich auf Orbitale, und in einer Bindung überlappen die äußeren. Der Kern ist tausendfach zu groß gezeichnet."
+    },
+    "nucleus": {
+      "name": "Der Atomkern",
+      "simple": "Rote Protonen und graue Neutronen, dicht gepackt. Fast das ganze Gewicht eines Atoms steckt hier.",
+      "school": "{protons} Protonen machen es zu {element}. Die {neutrons} Neutronen halten die Protonen zusammen, die sich gegenseitig abstoßen. Atome mit anderer Neutronenzahl heißen Isotope.",
+      "advanced": "Die Kernkraft reicht nur etwa 1–2 fm weit und bindet die Nukleonen mit bis zu 8,8 MeV je Teilchen, am stärksten rund um Eisen und Nickel. Die gezeigte Neutronenzahl ist aus der mittleren Atommasse gerundet."
+    },
+    "proton": {
+      "name": "Im Proton",
+      "simple": "Selbst ein Proton hat Teile: drei Quarks. Nach allem, was wir heute wissen, lassen sie sich nicht weiter zerlegen. Hier endet die Reise.",
+      "school": "Ein Proton besteht aus zwei Up-Quarks und einem Down-Quark, ein Neutron aus einem Up und zwei Down. Up trägt die Ladung +2/3, Down −1/3, zusammen ergibt das +1. Die Spiralen stehen für die starke Kraft.",
+      "advanced": "Die drei Valenzquarks machen nur etwa 1 % der Protonenmasse aus. Der Rest ist die Energie des Gluonenfelds und der Bewegung der Quarks. Wegen des Confinements beobachtet man nie einzelne Quarks."
+    }
+  }
+}
