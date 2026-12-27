@@ -1,7 +1,7 @@
 ---
 title: UI and styling
 sources: [docs/adr/002-own-ui-library.md, src/app/styles.css, src/shared/ui/index.ts, test/unit/uiLibrary.test.ts]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # UI and styling
@@ -15,6 +15,8 @@ Tailwind CSS 4 with **daisyUI 5** (CSS only) and the own library `src/shared/ui/
 | `SlButton` | the base button: `variant` default, primary, success, error, ghost, outline, bare; `size` xs–lg; `to` router link, `href` link |
 | `SlIconButton` | icon-only button; `label` required (name + tooltip) |
 | `SlInput`, `SlTextarea`, `SlSelect`, `SlToggle` | form controls, all `v-model` |
+| `SlRange` | slider with visible label and value text |
+| `SlChoice` | one of a few options side by side (radio buttons) |
 | `SlDialog` | modal on native `<dialog>`, `v-model:open` |
 | `SlCard`, `SlAlert`, `SlBadge` | surface; message box (`role` alert for errors, status otherwise); status label |
 | `SlEmpty` | empty state: icon, title, one sentence, optional action |
@@ -33,6 +35,7 @@ Tailwind CSS 4 with **daisyUI 5** (CSS only) and the own library `src/shared/ui/
 ## Colours and themes
 
 - Themes `science-lab-light` and `science-lab-dark` in `src/app/styles.css`; `data-theme` on `<html>` is set by `src/settings/settings.ts`. `dark:` follows the chosen theme.
+- Each subject has a pigment: `bg-chemistry`, `bg-biology`, `bg-physics`. An area with one gets `data-theme="science-lab-dark"`, so everything on it stays readable in both themes. `glow` is for things that shine on it.
 - Use theme names only: `bg-base-100/200/300`, `text-base-content`, `text-primary`, `text-error` … Never hex or Tailwind palette colours in components. Muted text is `opacity-70`.
 - Motion: short and soft, 150–250 ms ease-out; `prefers-reduced-motion` switches it off (`src/app/styles.css`).
 

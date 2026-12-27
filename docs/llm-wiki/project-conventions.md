@@ -1,7 +1,7 @@
 ---
 title: Project conventions
 sources: [AGENTS.md, MASTERPLAN.md, docs/adr/001-package-by-feature.md, src/app/startApp.ts, test/unit/boundaries.test.ts]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Project conventions
@@ -14,10 +14,15 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | --- | --- |
 | `src/app/` | Bootstrap and `styles.css`; `src/app/startApp.ts` only wires (no logic) |
 | `src/app/router.ts` | The routes; each page lives in its feature folder and loads on demand |
-| `src/home/` | The start page – an example feature folder |
-| `src/settings/` | App settings (theme) |
+| `src/home/` | The start page |
+| `src/settings/` | App settings (level, language, theme) |
+| `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz` |
+| `src/elements/`, `src/molecules/`, `src/substances/`, `src/reactions/` | Chemistry |
+| `src/cell/`, `src/dna/`, `src/evolution/` | Biology |
+| `src/motion/`, `src/waves/`, `src/circuit/` | Physics |
 | `src/shared/` | Generic code only: `errors.ts` and the folders below |
 | `src/shared/ui/` | The `Sl*` UI library, imported from `@/shared/ui` |
+| `src/shared/scene/` | 3D scenes: `SceneView` runs a `SceneSetup` function ([ADR-007](../adr/007-three-scenes.md)) |
 | `src/shared/i18n/` | vue-i18n setup and the core texts (`en.json`, `de.json`) |
 | `src-tauri/` | The app shell for desktop and mobile (Rust, Tauri 2, [ADR-005](../adr/005-apps-with-tauri.md)); no app logic here |
 | `Dockerfile`, `docker/`, `compose.yaml` | The production image: build + nginx ([ADR-006](../adr/006-docker.md)) |
@@ -39,9 +44,16 @@ Rules:
 
 ## Texts
 
-- English first. Every visible text is a key in `src/shared/i18n/en.json`; German sits next to it in `de.json`. `test/unit/translations.test.ts` fails on missing or extra keys.
+- English first. Every visible text is a key in an `en.json`; German sits next to it in `de.json`. Core texts are in `src/shared/i18n/`, a feature keeps its own in its folder and calls `registerTexts` so they load with its page. `test/unit/translations.test.ts` fails on missing or extra keys.
 - vue-i18n reads `@` as a linked message: a literal `@` in a text crashes the render. Write `{'@'}`. The same holds for `{`, `}`, `|` and `$`.
 - Own words only: no texts, names, logos or icons of other products.
+
+## A new topic
+
+1. Folder in `src/` with the logic as a pure `.ts` file, the page, `en.json` and `de.json`.
+2. Entry in `src/topics/topics.ts`, route in `src/app/router.ts`.
+3. Texts for all three levels and a quiz; in the quiz texts option `a` is always the right one, the app shuffles.
+4. A unit test for the logic.
 
 ## Hooks and checks
 
