@@ -5,6 +5,8 @@ export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     { path: '/', name: 'home', component: () => import('@/home/HomePage.vue') },
+    { path: '/chemistry/inside', name: 'substances', component: () => import('@/substances/SubstancesPage.vue') },
+    { path: '/chemistry/inside/:id', name: 'substance', component: () => import('@/substances/SubstancePage.vue'), props: true },
     { path: '/chemistry/elements', name: 'elements', component: () => import('@/elements/ElementsPage.vue') },
     { path: '/chemistry/elements/:symbol', name: 'element', component: () => import('@/elements/ElementPage.vue'), props: true },
     { path: '/chemistry/reactions', name: 'reactions', component: () => import('@/reactions/ReactionsPage.vue') },
