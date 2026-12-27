@@ -1,0 +1,127 @@
+{
+  "acids": {
+    "explain": {
+      "simple": "Sour things such as lemons contain acid. Soap and drain cleaner are the opposite: bases. The pH tells how strong. In the middle, at 7, is pure water. Mix both in the right amount and they cancel each other out: water and salt are left. Strong acids and strong bases both burn the skin, so never taste or touch them, and never pour cleaners together.",
+      "school": "Acids give protons (H⁺) to water, which makes H₃O⁺. Bases take protons, which makes OH⁻. The pH counts powers of ten: each step means ten times more or fewer H₃O⁺. In a neutralisation H₃O⁺ + OH⁻ → 2 H₂O, and heat is released. Strong acids such as hydrochloric acid give away all protons, weak ones such as acetic acid only a few.",
+      "advanced": "pH = −lg a(H₃O⁺). At 25 °C c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴, so pH + pOH = 14. For a weak acid pH = pKa + lg(c(A⁻)/c(HA)) (Henderson–Hasselbalch). The curve here solves the charge balance exactly, with concentrations in place of activities and pKa 4.756 for acetic acid. The pH of the everyday liquids is rounded to whole numbers; real ones vary."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Lemon juice has pH 2, tomato juice pH 4. How much more H₃O⁺ is in lemon juice?",
+        "a": "100 times as much",
+        "b": "Twice as much",
+        "c": "20 times as much",
+        "why": "Every step of the pH is a factor of ten. Two steps make 10 × 10."
+      },
+      "q2": {
+        "ask": "What is left when hydrochloric acid and sodium hydroxide cancel each other exactly?",
+        "a": "Salt water",
+        "b": "Pure water",
+        "c": "A weaker acid",
+        "why": "H₃O⁺ and OH⁻ become water. Na⁺ and Cl⁻ stay behind: dissolved table salt."
+      },
+      "q3": {
+        "ask": "You add a little base to blood. Why does its pH hardly change?",
+        "a": "It contains a buffer that catches the base",
+        "b": "It is too thick",
+        "c": "Blood is a strong acid",
+        "why": "Carbonic acid and hydrogen carbonate keep blood at 7.35 to 7.45. In the experiment with acetic acid you see such a flat stretch."
+      }
+    },
+    "choose": "What do you want to do?",
+    "view": { "scale": "The pH scale", "mix": "Neutralise an acid" },
+    "scene": "Beaker with a liquid of pH {ph}: {kind}",
+    "ph": "pH",
+    "samples": "Everyday liquids",
+    "balls": "The balls only show which kind is more. In reality each step of the pH is a factor of ten.",
+    "ion": { "proton": "H₃O⁺", "hydroxide": "OH⁻" },
+    "times": {
+      "more": "{times} times as many H₃O⁺ as in pure water.",
+      "less": "Only one {times}th as many H₃O⁺ as in pure water, but as many times more OH⁻."
+    },
+    "indicator": {
+      "label": "Indicator",
+      "litmus": "Litmus",
+      "methylOrange": "Methyl orange",
+      "phenolphthalein": "Phenolphthalein"
+    },
+    "sample": {
+      "gastric": "Stomach acid",
+      "lemon": "Lemon juice",
+      "orange": "Orange juice",
+      "tomato": "Tomato juice",
+      "coffee": "Black coffee",
+      "urine": "Urine",
+      "water": "Pure water",
+      "sea": "Sea water",
+      "bakingSoda": "Baking soda",
+      "magnesia": "Milk of magnesia",
+      "ammonia": "Ammonia solution",
+      "soap": "Soapy water",
+      "bleach": "Bleach"
+    },
+    "kind": {
+      "acid": {
+        "name": "Acidic",
+        "simple": "There are more red balls than blue ones. A weak acid tastes sour. A strong one eats away metal and limescale.",
+        "school": "More H₃O⁺ than OH⁻. Acids react with base metals to hydrogen and with limescale to carbon dioxide. That is why vinegar cleans the kettle.",
+        "advanced": "By Brønsted an acid is a proton donor. The free proton does not exist in water; H₃O⁺ is itself a simplification for larger clusters such as H₉O₄⁺. The proton hops along the hydrogen bonds (Grotthuss mechanism), which makes acids conduct so well."
+      },
+      "neutral": {
+        "name": "Neutral",
+        "simple": "As many red balls as blue ones: like pure water.",
+        "school": "Even in pure water a few molecules swap a proton: 2 H₂O ⇌ H₃O⁺ + OH⁻. That is only about one molecule in 550 million.",
+        "advanced": "Neutral means c(H₃O⁺) = c(OH⁻), not pH 7: the autoprotolysis takes up heat, so at 60 °C the neutral point lies near pH 6.5. Water in air falls to about 5.6 because it takes up CO₂."
+      },
+      "base": {
+        "name": "Basic",
+        "simple": "Now there are more blue balls. Bases feel slippery, like soap, because they turn the fat of the skin into soap. Strong ones are very dangerous for the eyes.",
+        "school": "More OH⁻ than H₃O⁺. Basic solutions are also called alkaline. They split fats: that is how drain cleaner works and how soap is made.",
+        "advanced": "Bases are proton acceptors: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, pKb 4.75. By Lewis every electron pair donor is a base, even without protons involved."
+      }
+    },
+    "mix": {
+      "acid": "Which acid is in the beaker?",
+      "hydrochloric": "Hydrochloric acid (strong)",
+      "acetic": "Acetic acid (weak)",
+      "base": "Sodium hydroxide added",
+      "drops": "+ 2 drops",
+      "splash": "+ 5 ml",
+      "again": "Start again",
+      "scene": "Beaker with acid and {base} ml of base, pH {ph}",
+      "curve": "Curve of the pH: {ph} after {base} ml of base",
+      "range": "Indicator changes colour",
+      "setup": "In the beaker: {acid} ml of acid. Acid and base both have 0.1 mol per litre.",
+      "start": {
+        "name": "Still acidic",
+        "simple": "Add base. For a long time little happens, and then suddenly a lot. Go in small steps near 20 ml!",
+        "school": "Every OH⁻ catches an H₃O⁺. Because the pH counts powers of ten, it hardly moves at first: with half of the acid gone it has only risen by about 0.5.",
+        "advanced": "Before the equivalence point c(H₃O⁺) is simply the acid left over, divided by the growing volume. The curve is flat because the logarithm of a big number hardly changes."
+      },
+      "buffer": {
+        "name": "A buffer",
+        "simple": "The pH rises only slowly here. The vinegar still holds back protons and replaces what the base takes away.",
+        "school": "Acetic acid and acetate are now in the beaker together. Such a mixture catches both acid and base: a buffer. Your blood uses the same trick.",
+        "advanced": "At 10 ml, half of the acid is converted and pH = pKa = 4.76. There the buffer capacity is greatest; it is usable to about one pH unit on either side."
+      },
+      "strongEnd": {
+        "name": "Exactly neutral",
+        "simple": "Done: no acid and no base left, only salt water. A single drop more, and the colour changes.",
+        "school": "The equivalence point: as much base as acid. If you know the amount of base, you know how much acid was there. That is called titration.",
+        "advanced": "Around the equivalence point 0.1 ml changes the pH by more than three units, so almost any indicator will do, although phenolphthalein only changes at 8.4 to 10."
+      },
+      "weakEnd": {
+        "name": "Used up, but not neutral",
+        "simple": "The acid is used up, but the pH is above 7. What is left of the vinegar is itself a weak base.",
+        "school": "Acetate takes some protons from water, so OH⁻ remains: pH 8.7. You need an indicator that changes there, such as phenolphthalein. Methyl orange would change far too early.",
+        "advanced": "pH ≈ 7 + (pKa + lg c)/2 with c = 0.05 mol/l of acetate. The jump is smaller than with a strong acid; for very weak acids (pKa above about 9) no usable jump is left."
+      },
+      "over": {
+        "name": "Too much base",
+        "simple": "Now there is more base than acid. The pH rises only slowly again.",
+        "school": "From here on only the extra base counts. That is why the curves of both acids are the same after 20 ml.",
+        "advanced": "The curve approaches pH 13, the value of the base itself, without reaching it, because the acid's volume dilutes it. The strength of the acid no longer matters."
+      }
+    }
+  }
+}

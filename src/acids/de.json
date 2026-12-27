@@ -1,0 +1,127 @@
+{
+  "acids": {
+    "explain": {
+      "simple": "Saures wie Zitronen enthält Säure. Seife und Abflussreiniger sind das Gegenteil: Basen. Der pH-Wert sagt, wie stark. In der Mitte, bei 7, liegt reines Wasser. Mischt man beide in der richtigen Menge, heben sie sich auf: Wasser und Salz bleiben übrig. Starke Säuren und starke Basen verätzen beide die Haut, also nie probieren oder anfassen und nie Putzmittel zusammenschütten.",
+      "school": "Säuren geben Protonen (H⁺) an Wasser ab, dabei entsteht H₃O⁺. Basen nehmen Protonen auf, dabei entsteht OH⁻. Der pH-Wert zählt Zehnerpotenzen: Jeder Schritt heißt zehnmal mehr oder weniger H₃O⁺. Bei der Neutralisation gilt H₃O⁺ + OH⁻ → 2 H₂O, und Wärme wird frei. Starke Säuren wie Salzsäure geben alle Protonen ab, schwache wie Essigsäure nur wenige.",
+      "advanced": "pH = −lg a(H₃O⁺). Bei 25 °C ist c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴, also pH + pOH = 14. Für eine schwache Säure gilt pH = pKs + lg(c(A⁻)/c(HA)) (Henderson-Hasselbalch). Die Kurve hier löst die Ladungsbilanz exakt, mit Konzentrationen statt Aktivitäten und pKs 4,756 für Essigsäure. Die pH-Werte der Alltagsflüssigkeiten sind auf ganze Zahlen gerundet; echte schwanken."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Zitronensaft hat pH 2, Tomatensaft pH 4. Wie viel mehr H₃O⁺ ist im Zitronensaft?",
+        "a": "100-mal so viel",
+        "b": "Doppelt so viel",
+        "c": "20-mal so viel",
+        "why": "Jeder Schritt im pH ist ein Faktor zehn. Zwei Schritte sind 10 × 10."
+      },
+      "q2": {
+        "ask": "Was bleibt, wenn sich Salzsäure und Natronlauge genau aufheben?",
+        "a": "Salzwasser",
+        "b": "Reines Wasser",
+        "c": "Eine schwächere Säure",
+        "why": "Aus H₃O⁺ und OH⁻ wird Wasser. Na⁺ und Cl⁻ bleiben zurück: gelöstes Kochsalz."
+      },
+      "q3": {
+        "ask": "Du gibst etwas Base zu Blut. Warum ändert sich der pH-Wert kaum?",
+        "a": "Es enthält einen Puffer, der die Base abfängt",
+        "b": "Es ist zu dickflüssig",
+        "c": "Blut ist eine starke Säure",
+        "why": "Kohlensäure und Hydrogencarbonat halten Blut bei 7,35 bis 7,45. Im Versuch mit Essigsäure siehst du so ein flaches Stück."
+      }
+    },
+    "choose": "Was möchtest du tun?",
+    "view": { "scale": "Die pH-Skala", "mix": "Säure neutralisieren" },
+    "scene": "Becherglas mit einer Flüssigkeit, pH {ph}: {kind}",
+    "ph": "pH-Wert",
+    "samples": "Flüssigkeiten aus dem Alltag",
+    "balls": "Die Kugeln zeigen nur, wovon mehr da ist. In Wirklichkeit ist jeder pH-Schritt ein Faktor zehn.",
+    "ion": { "proton": "H₃O⁺", "hydroxide": "OH⁻" },
+    "times": {
+      "more": "{times}-mal so viele H₃O⁺ wie in reinem Wasser.",
+      "less": "Nur ein {times}stel der H₃O⁺ von reinem Wasser, dafür ebenso viel mal mehr OH⁻."
+    },
+    "indicator": {
+      "label": "Indikator",
+      "litmus": "Lackmus",
+      "methylOrange": "Methylorange",
+      "phenolphthalein": "Phenolphthalein"
+    },
+    "sample": {
+      "gastric": "Magensäure",
+      "lemon": "Zitronensaft",
+      "orange": "Orangensaft",
+      "tomato": "Tomatensaft",
+      "coffee": "Schwarzer Kaffee",
+      "urine": "Urin",
+      "water": "Reines Wasser",
+      "sea": "Meerwasser",
+      "bakingSoda": "Natron",
+      "magnesia": "Magnesiamilch",
+      "ammonia": "Ammoniaklösung",
+      "soap": "Seifenlauge",
+      "bleach": "Bleichmittel"
+    },
+    "kind": {
+      "acid": {
+        "name": "Sauer",
+        "simple": "Es gibt mehr rote Kugeln als blaue. Eine schwache Säure schmeckt sauer. Eine starke frisst Metall und Kalk an.",
+        "school": "Mehr H₃O⁺ als OH⁻. Säuren reagieren mit unedlen Metallen zu Wasserstoff und mit Kalk zu Kohlendioxid. Darum reinigt Essig den Wasserkocher.",
+        "advanced": "Nach Brønsted ist eine Säure ein Protonendonator. Das freie Proton gibt es in Wasser nicht; auch H₃O⁺ ist eine Vereinfachung für größere Cluster wie H₉O₄⁺. Das Proton hüpft entlang der Wasserstoffbrücken (Grotthuß-Mechanismus), darum leiten Säuren so gut."
+      },
+      "neutral": {
+        "name": "Neutral",
+        "simple": "Genauso viele rote wie blaue Kugeln: wie reines Wasser.",
+        "school": "Auch in reinem Wasser tauschen einige Moleküle ein Proton: 2 H₂O ⇌ H₃O⁺ + OH⁻. Das ist nur etwa eines von 550 Millionen Molekülen.",
+        "advanced": "Neutral heißt c(H₃O⁺) = c(OH⁻), nicht pH 7: Die Autoprotolyse nimmt Wärme auf, bei 60 °C liegt der Neutralpunkt daher nahe pH 6,5. Wasser an der Luft sinkt auf etwa 5,6, weil es CO₂ aufnimmt."
+      },
+      "base": {
+        "name": "Basisch",
+        "simple": "Jetzt gibt es mehr blaue Kugeln. Basen fühlen sich glitschig an wie Seife, weil sie das Fett der Haut in Seife verwandeln. Starke sind sehr gefährlich für die Augen.",
+        "school": "Mehr OH⁻ als H₃O⁺. Basische Lösungen heißen auch alkalisch. Sie spalten Fette: So wirkt Abflussreiniger, und so entsteht Seife.",
+        "advanced": "Basen sind Protonenakzeptoren: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, pKb 4,75. Nach Lewis ist jeder Elektronenpaardonator eine Base, auch ohne Beteiligung von Protonen."
+      }
+    },
+    "mix": {
+      "acid": "Welche Säure ist im Becherglas?",
+      "hydrochloric": "Salzsäure (stark)",
+      "acetic": "Essigsäure (schwach)",
+      "base": "Zugegebene Natronlauge",
+      "drops": "+ 2 Tropfen",
+      "splash": "+ 5 ml",
+      "again": "Neu beginnen",
+      "scene": "Becherglas mit Säure und {base} ml Lauge, pH {ph}",
+      "curve": "Kurve des pH-Werts: {ph} nach {base} ml Lauge",
+      "range": "Indikator wechselt die Farbe",
+      "setup": "Im Becherglas: {acid} ml Säure. Säure und Lauge haben beide 0,1 mol pro Liter.",
+      "start": {
+        "name": "Noch sauer",
+        "simple": "Gib Lauge dazu. Lange passiert wenig und dann plötzlich viel. Geh nahe bei 20 ml in kleinen Schritten vor!",
+        "school": "Jedes OH⁻ fängt ein H₃O⁺. Weil der pH-Wert Zehnerpotenzen zählt, bewegt er sich zuerst kaum: Ist die halbe Säure weg, ist er erst um etwa 0,5 gestiegen.",
+        "advanced": "Vor dem Äquivalenzpunkt ist c(H₃O⁺) einfach die übrige Säure, geteilt durch das wachsende Volumen. Die Kurve ist flach, weil sich der Logarithmus einer großen Zahl kaum ändert."
+      },
+      "buffer": {
+        "name": "Ein Puffer",
+        "simple": "Hier steigt der pH-Wert nur langsam. Der Essig hält noch Protonen zurück und ersetzt, was die Lauge wegnimmt.",
+        "school": "Essigsäure und Acetat sind jetzt zusammen im Becherglas. So eine Mischung fängt Säure und Base ab: ein Puffer. Dein Blut nutzt denselben Trick.",
+        "advanced": "Bei 10 ml ist die Hälfte der Säure umgesetzt, und pH = pKs = 4,76. Dort ist die Pufferkapazität am größten; brauchbar ist der Puffer etwa eine pH-Einheit nach beiden Seiten."
+      },
+      "strongEnd": {
+        "name": "Genau neutral",
+        "simple": "Geschafft: keine Säure und keine Lauge mehr, nur Salzwasser. Ein einziger Tropfen mehr, und die Farbe schlägt um.",
+        "school": "Der Äquivalenzpunkt: gleich viel Base wie Säure. Kennt man die Menge der Lauge, weiß man, wie viel Säure da war. Das heißt Titration.",
+        "advanced": "Um den Äquivalenzpunkt ändern 0,1 ml den pH-Wert um mehr als drei Einheiten, daher passt fast jeder Indikator, obwohl Phenolphthalein erst bei 8,4 bis 10 umschlägt."
+      },
+      "weakEnd": {
+        "name": "Verbraucht, aber nicht neutral",
+        "simple": "Die Säure ist verbraucht, aber der pH-Wert liegt über 7. Was vom Essig übrig ist, ist selbst eine schwache Base.",
+        "school": "Acetat nimmt dem Wasser einige Protonen ab, OH⁻ bleibt zurück: pH 8,7. Man braucht einen Indikator, der dort umschlägt, etwa Phenolphthalein. Methylorange würde viel zu früh wechseln.",
+        "advanced": "pH ≈ 7 + (pKs + lg c)/2 mit c = 0,05 mol/l Acetat. Der Sprung ist kleiner als bei einer starken Säure; bei sehr schwachen Säuren (pKs über etwa 9) bleibt kein brauchbarer Sprung."
+      },
+      "over": {
+        "name": "Zu viel Lauge",
+        "simple": "Jetzt ist mehr Lauge als Säure da. Der pH-Wert steigt wieder nur langsam.",
+        "school": "Ab hier zählt nur noch die überschüssige Lauge. Darum sind die Kurven beider Säuren nach 20 ml gleich.",
+        "advanced": "Die Kurve nähert sich pH 13, dem Wert der Lauge selbst, erreicht ihn aber nicht, weil das Volumen der Säure sie verdünnt. Die Stärke der Säure spielt keine Rolle mehr."
+      }
+    }
+  }
+}
