@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Corrected in the topics: 18 places after a check against sources, among them litres of blood, the pH in the stomach, gravity on Jupiter and the number of moons.
 - A third path: the iron in your blood, from the inside of a star through its explosion, the Earth and a plant, and how much of you comes from stars.
 - Corrected in the paths: which muscle the lengths belong to, and that part of the sunlight is reflected.
 - A second path: the way of a breath from the air into the cell and out again, and how much air you need in a day.

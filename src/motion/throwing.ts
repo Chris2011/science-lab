@@ -3,7 +3,7 @@ export const WORLDS = {
   earth: { gravity: 9.81, air: 1.2 },
   moon: { gravity: 1.62, air: 0 },
   mars: { gravity: 3.71, air: 0.02 },
-  jupiter: { gravity: 24.8, air: 0.16 },
+  jupiter: { gravity: 23.1, air: 0.16 },
 } as const;
 export type WorldId = keyof typeof WORLDS;
 

@@ -3,7 +3,7 @@
     "explain": {
       "simple": "Tiny electrons sit everywhere in a wire. The battery pushes them round in a circle. Where they have to squeeze through the thin wire of the lamp, it glows. They are not used up: just as many come back as left. If the circle is broken, everything stops at once.",
       "school": "Voltage is the push, current the amount flowing per second, resistance the obstacle. Current = voltage / resistance. In series the same current flows through both lamps and they share the voltage. In parallel each lamp gets the full voltage, as with the sockets at home.",
-      "advanced": "Kirchhoff's rules hold: at a node the currents add up to zero, around a loop the voltages do. Electrons really drift at less than a millimetre per second; the electric field spreads at nearly the speed of light, which is why the lamp comes on at once. The model has an ideal battery and constant resistance; a real filament has about ten times more resistance hot than cold."
+      "advanced": "Kirchhoff's rules hold: at a node the currents add up to zero, around a loop the voltages do. Electrons really drift at less than a millimetre per second; the electric field spreads at nearly the speed of light, which is why the lamp comes on at once. The model has an ideal battery and constant resistance; a real filament has ten to fifteen times as much resistance hot as cold."
     },
     "quiz": {
       "q1": {

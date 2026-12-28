@@ -88,7 +88,7 @@
     "day": 9.9,
     "tilt": 3.1,
     "temperature": -110,
-    "moons": 95,
+    "moons": 115,
     "orbit": {
       "axis": 5.202887,
       "eccentricity": 0.04838624,
@@ -108,7 +108,7 @@
     "day": 10.7,
     "tilt": 26.7,
     "temperature": -140,
-    "moons": 274,
+    "moons": 293,
     "orbit": {
       "axis": 9.53667594,
       "eccentricity": 0.05386179,
@@ -128,7 +128,7 @@
     "day": 17.2,
     "tilt": 97.8,
     "temperature": -195,
-    "moons": 28,
+    "moons": 29,
     "orbit": {
       "axis": 19.18916464,
       "eccentricity": 0.04725744,
