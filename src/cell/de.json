@@ -1,7 +1,7 @@
 {
   "cell": {
     "explain": {
-      "simple": "Eine Zelle ist wie eine winzige Stadt: Es gibt ein Rathaus mit den Plänen, Kraftwerke, Fabriken, eine Post und eine Müllabfuhr. Du bestehst aus rund 30 Billionen solcher Städte. Sie sind so klein, dass etwa zehn nebeneinander in die Dicke eines Blatts Papier passen.",
+      "simple": "Eine Zelle ist wie eine winzige Stadt: Es gibt ein Rathaus mit den Plänen, Kraftwerke, Fabriken, eine Post und eine Müllabfuhr. Du bestehst aus rund 30 Billionen solcher Städte. Sie sind so klein, dass bis zu zehn nebeneinander in die Dicke eines Blatts Papier passen.",
       "school": "Alle Lebewesen bestehen aus Zellen, und jede Zelle stammt von einer anderen ab. Tiere, Pflanzen und Pilze haben einen Zellkern und weitere Räume mit eigener Membran. Bakterien kommen ohne aus: Ihre DNA liegt frei in der Zelle.",
       "advanced": "Getrennte Räume erlauben Reaktionen nebeneinander, die sich sonst stören würden, und machen Gefälle möglich, etwa das Protonengefälle, das die ATP-Synthase antreibt. Mitochondrien und Chloroplasten haben eigene ringförmige DNA, Ribosomen vom 70S-Typ und eine Doppelmembran: ein starker Hinweis, dass sie von Bakterien abstammen, die vor langer Zeit aufgenommen wurden (Endosymbiose). Die Größen im Modell sind nicht maßstäblich."
     },
@@ -41,7 +41,7 @@
       "plant": {
         "simple": "Aus solchen Zellen bestehen Blätter, Holz und Äpfel.",
         "school": "Typische Größe: 10 bis 100 µm. Wand und Vakuole drücken gegeneinander und halten die Pflanze aufrecht.",
-        "advanced": "Der Turgordruck erreicht 5 bis 10 bar. Nachbarzellen sind durch die Wand über Plasmodesmen verbunden, die hier nicht gezeichnet sind."
+        "advanced": "Der Turgordruck beträgt oft 5 bis 10 bar, in manchen Blattzellen bis zu 20. Nachbarzellen sind durch die Wand über Plasmodesmen verbunden, die hier nicht gezeichnet sind."
       },
       "bacterium": {
         "simple": "Bakterien leben überall, auch in deinem Bauch, wo sie dir helfen.",
@@ -55,7 +55,7 @@
       "name": "Zellmembran",
       "simple": "Die dünne Haut der Zelle. Sie entscheidet, wer hereindarf und wer draußen bleibt.",
       "school": "Eine Doppelschicht aus fettähnlichen Molekülen, in der Proteine stecken. Die Proteine sind Tore und Pumpen für bestimmte Stoffe.",
-      "advanced": "Eine etwa 7 nm dicke Phospholipid-Doppelschicht. Gase treten frei hindurch, Ionen nur über Kanäle und Pumpen; allein die Na⁺/K⁺-Pumpe verbraucht in Ruhe einen großen Teil des ATP."
+      "advanced": "Eine Phospholipid-Doppelschicht, mit ihren Proteinen 5 bis 10 nm dick. Gase treten frei hindurch, Ionen nur über Kanäle und Pumpen; allein die Na⁺/K⁺-Pumpe verbraucht in Ruhe einen großen Teil des ATP."
     },
     "wall": {
       "name": "Zellwand",
@@ -103,7 +103,7 @@
       "name": "Vakuole",
       "simple": "Ein großer Wassertank. Ist er leer, lässt die Pflanze die Blätter hängen.",
       "school": "Sie speichert Wasser, Zucker, Farbstoffe und Abfall. Ihr Druck gegen die Zellwand hält Blätter und Stängel straff.",
-      "advanced": "Kann mehr als 80 % des Volumens einnehmen. Protonenpumpen in ihrer Membran (Tonoplast) machen sie sauer; in ihr sind die Farbstoffe vieler Blüten gelöst."
+      "advanced": "Kann bis zu 80 % des Volumens einnehmen. Protonenpumpen in ihrer Membran (Tonoplast) machen sie sauer; in ihr sind die Farbstoffe vieler Blüten gelöst."
     },
     "lysosome": {
       "name": "Lysosomen",
@@ -121,7 +121,7 @@
       "name": "Geißel",
       "simple": "Ein Propeller. Damit schwimmt das Bakterium.",
       "school": "Der Faden schlägt nicht wie ein Schwanz, er dreht sich. Ein winziger Motor in der Zellmembran treibt ihn an.",
-      "advanced": "Der Motor wird vom Protonenfluss angetrieben und schafft mehrere hundert Umdrehungen pro Sekunde. Durch Richtungswechsel taumelt die Zelle und steuert so entlang chemischer Gefälle."
+      "advanced": "Der Motor wird vom Protonenfluss angetrieben. Allein schafft er mehrere hundert Umdrehungen pro Sekunde, mit dem langen Faden ist er langsamer. Durch Richtungswechsel taumelt die Zelle und steuert so entlang chemischer Gefälle."
     }
   }
 }

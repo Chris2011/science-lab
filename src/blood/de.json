@@ -2,7 +2,7 @@
   "blood": {
     "explain": {
       "simple": "Blut ist der Lieferdienst deines Körpers. Es bringt Sauerstoff und Nahrung zu jeder Zelle und nimmt Abfall mit. Rote Zellen tragen den Sauerstoff, weiße bekämpfen Keime, und Blutplättchen schließen Wunden. Alle schwimmen in einer gelblichen Flüssigkeit, dem Plasma. Das Herz treibt sie im Kreis, etwa einmal pro Minute.",
-      "school": "Ein Erwachsener hat etwa 5 bis 6 Liter Blut. Etwas mehr als die Hälfte ist Plasma: Wasser mit Eiweißen, Salzen und Zucker. Fast alle Zellen darin sind rote. In der Lunge nimmt Hämoglobin Sauerstoff auf, im Gewebe gibt es ihn ab. Kohlendioxid reist meist als Hydrogencarbonat gelöst im Plasma zurück.",
+      "school": "Ein Erwachsener hat etwa 4 bis 6 Liter Blut. Etwas mehr als die Hälfte ist Plasma: Wasser mit Eiweißen, Salzen und Zucker. Fast alle Zellen darin sind rote. In der Lunge nimmt Hämoglobin Sauerstoff auf, im Gewebe gibt es ihn ab. Kohlendioxid reist meist als Hydrogencarbonat gelöst im Plasma zurück.",
       "advanced": "Hämoglobin bindet Sauerstoff kooperativ: Ist ein Häm beladen, wechselt das Tetramer vom T- in den R-Zustand, und die anderen binden leichter. Daraus folgt die S-förmige Kurve mit halber Sättigung bei etwa 27 mmHg. Niedriger pH-Wert, mehr CO₂, Wärme und 2,3-BPG verschieben sie nach rechts, arbeitende Muskeln bekommen so mehr Sauerstoff (Bohr-Effekt). Das Eiweißmodell ist die gemessene Struktur 2DN1 aus der Protein Data Bank; die Formänderung ist hier nicht dargestellt."
     },
     "quiz": {

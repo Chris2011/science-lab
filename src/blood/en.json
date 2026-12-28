@@ -2,7 +2,7 @@
   "blood": {
     "explain": {
       "simple": "Blood is the delivery service of your body. It brings oxygen and food to every cell and takes waste away. Red cells carry the oxygen, white cells fight germs, and platelets close wounds. All of them swim in a yellowish liquid, the plasma. The heart drives them round, about once a minute.",
-      "school": "An adult has about 5 to 6 litres of blood. A little more than half is plasma: water with proteins, salts and sugar. Almost all cells in it are red cells. In the lungs haemoglobin takes up oxygen, in the tissues it lets go of it. Carbon dioxide mostly travels back dissolved in the plasma as hydrogen carbonate.",
+      "school": "An adult has about 4 to 6 litres of blood. A little more than half is plasma: water with proteins, salts and sugar. Almost all cells in it are red cells. In the lungs haemoglobin takes up oxygen, in the tissues it lets go of it. Carbon dioxide mostly travels back dissolved in the plasma as hydrogen carbonate.",
       "advanced": "Haemoglobin binds oxygen cooperatively: once one haem is loaded, the tetramer changes from the T to the R state and the others bind more easily. This gives the S-shaped curve with half saturation at about 27 mmHg. Lower pH, more CO₂, warmth and 2,3-BPG shift it to the right, so working muscle gets more oxygen (Bohr effect). The protein model is the measured structure 2DN1 from the Protein Data Bank; the shape change is not shown here."
     },
     "quiz": {

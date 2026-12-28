@@ -73,7 +73,7 @@
     "stomach": {
       "name": "Magen",
       "simple": "Er knetet das Essen durch und mischt es mit Säure. Die Säure tötet Keime und hilft, Eiweiß zu zerlegen. Schleim schützt den Magen vor sich selbst.",
-      "school": "Magensaft enthält Salzsäure mit einem pH-Wert von etwa 1. Das Enzym Pepsin beginnt Eiweiße zu spalten und arbeitet nur in so saurer Umgebung. Ins Blut gelangt hier noch kaum etwas, das passiert im Darm.",
+      "school": "Magensaft enthält Salzsäure mit einem pH-Wert von 1,5 bis 3,5. Das Enzym Pepsin beginnt Eiweiße zu spalten und arbeitet nur in so saurer Umgebung. Ins Blut gelangt hier noch kaum etwas, das passiert im Darm.",
       "advanced": "Belegzellen pumpen H⁺ mit einer H⁺/K⁺-ATPase hinaus, gegen ein Gefälle von etwa einer Million zu eins; Protonenpumpenhemmer blockieren sie. Pepsinogen aktiviert sich bei niedrigem pH selbst. Das Bakterium Helicobacter pylori überlebt, indem es aus Harnstoff Ammoniak macht."
     },
     "intestine": {
@@ -97,7 +97,7 @@
     "skin": {
       "name": "Haut",
       "simple": "Dein größtes Organ. Sie hält Keime draußen und Wasser drinnen, spürt Berührung und Wärme und kühlt dich mit Schweiß.",
-      "school": "Drei Schichten: Oberhaut, Lederhaut und Unterhaut. Die Oberhaut erneuert sich in etwa einem Monat. Mit Sonnenlicht bildet die Haut Vitamin D, zu viel UV schädigt aber die DNA ihrer Zellen.",
+      "school": "Drei Schichten: Oberhaut, Lederhaut und Unterhaut. Die Oberhaut erneuert sich in etwa sieben Wochen. Mit Sonnenlicht bildet die Haut Vitamin D, zu viel UV schädigt aber die DNA ihrer Zellen.",
       "advanced": "Die Durchblutung der Haut dient mehr dem Wärmehaushalt als dem eigenen Bedarf: Gefäße der Lederhaut tragen Wärme an die Oberfläche, und verdunstender Schweiß nimmt etwa 2,4 kJ pro Gramm mit. Bei Kälte schließen sich Kurzschlüsse zwischen Arteriolen und Venolen (Anastomosen)."
     }
   }

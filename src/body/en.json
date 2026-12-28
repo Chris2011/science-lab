@@ -73,7 +73,7 @@
     "stomach": {
       "name": "Stomach",
       "simple": "It kneads the food and mixes it with acid. The acid kills germs and helps to break down protein. Mucus protects the stomach from itself.",
-      "school": "Gastric juice contains hydrochloric acid at a pH of about 1. The enzyme pepsin starts to split proteins and works only in such acid. Hardly anything enters the blood here yet; that happens in the intestine.",
+      "school": "Gastric juice contains hydrochloric acid at a pH of 1.5 to 3.5. The enzyme pepsin starts to split proteins and works only in such acid. Hardly anything enters the blood here yet; that happens in the intestine.",
       "advanced": "Parietal cells pump H⁺ out with an H⁺/K⁺-ATPase, against a gradient of about a million to one; proton pump inhibitors block it. Pepsinogen activates itself at low pH. The bacterium Helicobacter pylori survives by making ammonia from urea."
     },
     "intestine": {
@@ -97,7 +97,7 @@
     "skin": {
       "name": "Skin",
       "simple": "Your largest organ. It keeps germs out and water in, feels touch and warmth and cools you with sweat.",
-      "school": "Three layers: epidermis, dermis and subcutis. The epidermis renews itself in about a month. With sunlight the skin makes vitamin D, but too much UV damages the DNA of its cells.",
+      "school": "Three layers: epidermis, dermis and subcutis. The epidermis renews itself in about seven weeks. With sunlight the skin makes vitamin D, but too much UV damages the DNA of its cells.",
       "advanced": "Blood flow in the skin serves heat balance rather than its own needs: vessels in the dermis carry heat to the surface, and evaporating sweat takes away about 2.4 kJ per gram. In the cold, short cuts between arterioles and venules (anastomoses) close."
     }
   }

@@ -1,7 +1,7 @@
 {
   "cell": {
     "explain": {
-      "simple": "A cell is like a tiny town: there is a town hall with the plans, power stations, factories, a post office and a waste service. You consist of about 30 trillion such towns. They are so small that around ten fit side by side into the thickness of a sheet of paper.",
+      "simple": "A cell is like a tiny town: there is a town hall with the plans, power stations, factories, a post office and a waste service. You consist of about 30 trillion such towns. They are so small that up to ten fit side by side into the thickness of a sheet of paper.",
       "school": "All living things consist of cells, and every cell comes from another cell. Animals, plants and fungi have a nucleus and other compartments with their own membranes. Bacteria do without: their DNA lies free inside the cell.",
       "advanced": "Compartments allow reactions that would disturb each other to run side by side and make gradients possible, such as the proton gradient that drives ATP synthase. Mitochondria and chloroplasts have their own ring-shaped DNA, 70S-type ribosomes and a double membrane: strong evidence that they descend from bacteria taken up long ago (endosymbiosis). Sizes in the model are not to scale."
     },
@@ -41,7 +41,7 @@
       "plant": {
         "simple": "Leaves, wood and apples are built from cells like this one.",
         "school": "Typical size: 10 to 100 µm. Wall and vacuole press against each other and keep the plant upright.",
-        "advanced": "The turgor pressure reaches 5 to 10 bar. Neighbouring cells are connected through the wall by plasmodesmata, which are not drawn here."
+        "advanced": "The turgor pressure is often 5 to 10 bar, in some leaf cells up to 20. Neighbouring cells are connected through the wall by plasmodesmata, which are not drawn here."
       },
       "bacterium": {
         "simple": "Bacteria live everywhere, also in your belly, where they help you.",
@@ -55,7 +55,7 @@
       "name": "Cell membrane",
       "simple": "The thin skin of the cell. It decides who may come in and who must stay out.",
       "school": "A double layer of fat-like molecules with proteins in it. The proteins are gates and pumps for certain substances.",
-      "advanced": "A phospholipid bilayer about 7 nm thick. Gases pass freely, ions only through channels and pumps; the Na⁺/K⁺ pump alone uses a large part of the ATP at rest."
+      "advanced": "A phospholipid bilayer 5 to 10 nm thick with its proteins. Gases pass freely, ions only through channels and pumps; the Na⁺/K⁺ pump alone uses a large part of the ATP at rest."
     },
     "wall": {
       "name": "Cell wall",
@@ -103,7 +103,7 @@
       "name": "Vacuole",
       "simple": "A big water tank. When it is empty, the plant droops.",
       "school": "It stores water, sugar, colours and waste. Its pressure against the cell wall keeps leaves and stems firm.",
-      "advanced": "Can take up more than 80 % of the volume. Proton pumps in its membrane (tonoplast) make it acidic; the pigments of many flowers are dissolved in it."
+      "advanced": "Can take up as much as 80 % of the volume. Proton pumps in its membrane (tonoplast) make it acidic; the pigments of many flowers are dissolved in it."
     },
     "lysosome": {
       "name": "Lysosomes",
@@ -121,7 +121,7 @@
       "name": "Flagellum",
       "simple": "A propeller. With it the bacterium swims.",
       "school": "The thread does not beat like a tail, it rotates. A tiny motor in the cell membrane drives it.",
-      "advanced": "The motor is driven by the flow of protons and reaches several hundred turns per second. By changing direction the cell tumbles and thus steers along chemical gradients."
+      "advanced": "The motor is driven by the flow of protons. Alone it reaches several hundred turns per second, with the long thread attached it is slower. By changing direction the cell tumbles and thus steers along chemical gradients."
     }
   }
 }
