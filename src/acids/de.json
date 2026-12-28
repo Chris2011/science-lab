@@ -108,7 +108,7 @@
         "name": "Genau neutral",
         "simple": "Geschafft: keine Säure und keine Lauge mehr, nur Salzwasser. Ein einziger Tropfen mehr, und die Farbe schlägt um.",
         "school": "Der Äquivalenzpunkt: gleich viel Base wie Säure. Kennt man die Menge der Lauge, weiß man, wie viel Säure da war. Das heißt Titration.",
-        "advanced": "Um den Äquivalenzpunkt ändern 0,1 ml den pH-Wert um mehr als drei Einheiten, daher passt fast jeder Indikator, obwohl Phenolphthalein erst bei 8,4 bis 10 umschlägt."
+        "advanced": "Um den Äquivalenzpunkt ändern 0,1 ml den pH-Wert um mehr als drei Einheiten, daher passt fast jeder Indikator, obwohl Phenolphthalein erst bei 8,3 bis 10 umschlägt."
       },
       "weakEnd": {
         "name": "Verbraucht, aber nicht neutral",

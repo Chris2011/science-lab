@@ -50,7 +50,7 @@ export const CLEAR = '#cfe4f5';
 export const INDICATORS: Record<IndicatorId, Indicator> = {
   litmus: { from: 4.6, to: 8, acid: '#e8434f', base: '#4563e8' },
   methylOrange: { from: 3, to: 4.2, acid: '#ee4438', base: '#ffc93a' },
-  phenolphthalein: { from: 8.4, to: 10, acid: CLEAR, base: '#f04cb0' },
+  phenolphthalein: { from: 8.3, to: 10, acid: CLEAR, base: '#f04cb0' },
 };
 
 /** 0: the colour in acid, 1: the colour in base. */

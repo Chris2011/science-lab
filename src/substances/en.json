@@ -153,7 +153,7 @@
       "name": "Caffeine",
       "simple": "It is in coffee, tea and cola and keeps you awake. Plants make it to keep insects away.",
       "school": "During the day a substance collects in the brain that makes you tired: adenosine. Caffeine fits the same docking sites and blocks them, so the tiredness is not noticed.",
-      "advanced": "Caffeine is 1,3,7-trimethylxanthine, an antagonist at adenosine A1 and A2A receptors. Its half-life in adults is about 3 to 6 hours. At normal pressure it sublimes at 178 °C."
+      "advanced": "Caffeine is 1,3,7-trimethylxanthine, an antagonist at adenosine A1 and A2A receptors. Its half-life in adults is about 3 to 7 hours. At normal pressure it sublimes at 178 °C."
     },
     "aspirin": {
       "name": "Aspirin",
@@ -189,7 +189,7 @@
       "name": "Methane",
       "simple": "The gas in many heaters and stoves. Cows burp it too.",
       "school": "Natural gas is mostly methane. One carbon atom holds four hydrogen atoms, evenly spread in space. When it burns, carbon dioxide and water form.",
-      "advanced": "The tetrahedron with 109.5° is the textbook case of sp³ hybridisation. Over 100 years methane warms the climate about 28 times as much as the same mass of CO₂."
+      "advanced": "The tetrahedron with 109.5° is the textbook case of sp³ hybridisation. Over 100 years methane warms the climate 27 to 30 times as much as the same mass of CO₂."
     },
     "propane": {
       "name": "Propane",
@@ -224,7 +224,7 @@
     "diamond": {
       "name": "Diamond",
       "simple": "The hardest natural mineral, and yet it is only carbon, like the lead of a pencil.",
-      "school": "Diamonds form more than 140 km deep in the Earth under huge pressure. Every atom is firmly bonded to four others, which makes them so hard.",
+      "school": "Most diamonds form 150 to 250 km deep in the Earth under huge pressure. Every atom is firmly bonded to four others, which makes them so hard.",
       "advanced": "Diamond conducts heat about five times better than copper, through lattice vibrations instead of electrons. It is metastable: without air it turns into graphite above about 1,700 °C."
     },
     "graphite": {

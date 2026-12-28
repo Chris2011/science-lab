@@ -1,7 +1,7 @@
 {
   "elements": {
     "explain": {
-      "simple": "Everything you can touch is made of tiny building blocks: atoms. There are 118 kinds, the elements. The table sorts them by weight and by family: elements standing one above the other behave alike. Lithium, sodium and potassium in the first column all react wildly with water.",
+      "simple": "Everything you can touch is made of tiny building blocks: atoms. There are 118 kinds, the elements. The table sorts them by the number of protons in the nucleus and by family: elements standing one above the other behave alike. Lithium, sodium and potassium in the first column all react wildly with water.",
       "school": "The atomic number counts the protons in the nucleus and orders the table. Each row starts a new electron shell. Elements in the same column have the same number of outer electrons, and those decide how an element reacts. That is why properties repeat from row to row.",
       "advanced": "The blocks of the table mirror the filling of the orbitals: two columns for s, six for p, ten for d and fourteen for f. From left to right the effective nuclear charge rises, so atoms shrink while ionisation energy and electronegativity grow. Exceptions such as chromium and copper show how close 4s and 3d lie in energy. For the heaviest elements, relativistic effects shift the trends: they explain liquid mercury and the colour of gold."
     },

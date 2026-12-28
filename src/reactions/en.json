@@ -49,7 +49,7 @@
       "name": "Water forms",
       "simple": "Hydrogen burns with a bang and becomes water. Rockets fly on this reaction.",
       "school": "This is the oxyhydrogen reaction. Fuel cells let it run slowly and get electricity from it.",
-      "advanced": "ΔH = −286 kJ per mole of liquid water. The mixture explodes between about 4 and 77 % hydrogen in air."
+      "advanced": "ΔH = −286 kJ per mole of liquid water. Mixed with air it can be ignited at about 4 to 75 % hydrogen."
     },
     "methane": {
       "name": "Natural gas burns",

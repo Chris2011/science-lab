@@ -30,7 +30,7 @@ describe('acids and bases', () => {
 
   it('changes the colour of an indicator within its range', () => {
     const { phenolphthalein } = INDICATORS;
-    expect([7, 9.2, 12].map((ph) => shareOf(phenolphthalein, ph))).toEqual([0, expect.closeTo(0.5, 5), 1]);
+    expect([7, 9.15, 12].map((ph) => shareOf(phenolphthalein, ph))).toEqual([0, expect.closeTo(0.5, 5), 1]);
   });
 
   it('counts tenfold per step and draws both ions evenly in pure water', () => {

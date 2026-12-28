@@ -1,7 +1,7 @@
 {
   "elements": {
     "explain": {
-      "simple": "Alles, was du anfassen kannst, besteht aus winzigen Bausteinen: Atomen. Es gibt 118 Sorten, die Elemente. Die Tabelle ordnet sie nach Gewicht und nach Familien: Was übereinander steht, verhält sich ähnlich. Lithium, Natrium und Kalium in der ersten Spalte reagieren alle heftig mit Wasser.",
+      "simple": "Alles, was du anfassen kannst, besteht aus winzigen Bausteinen: Atomen. Es gibt 118 Sorten, die Elemente. Die Tabelle ordnet sie nach der Zahl der Protonen im Kern und nach Familien: Was übereinander steht, verhält sich ähnlich. Lithium, Natrium und Kalium in der ersten Spalte reagieren alle heftig mit Wasser.",
       "school": "Die Ordnungszahl zählt die Protonen im Kern und legt die Reihenfolge fest. Mit jeder Zeile beginnt eine neue Elektronenschale. Elemente einer Spalte haben gleich viele Außenelektronen, und die bestimmen, wie ein Element reagiert. Deshalb wiederholen sich die Eigenschaften von Zeile zu Zeile.",
       "advanced": "Die Blöcke der Tabelle spiegeln die Besetzung der Orbitale: zwei Spalten für s, sechs für p, zehn für d und vierzehn für f. Von links nach rechts steigt die effektive Kernladung, deshalb schrumpfen die Atome, während Ionisierungsenergie und Elektronegativität wachsen. Ausnahmen wie Chrom und Kupfer zeigen, wie dicht 4s und 3d energetisch beieinander liegen. Bei den schwersten Elementen verschieben relativistische Effekte die Trends: Sie erklären das flüssige Quecksilber und die Farbe von Gold."
     },

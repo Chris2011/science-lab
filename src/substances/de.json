@@ -153,7 +153,7 @@
       "name": "Koffein",
       "simple": "Es steckt in Kaffee, Tee und Cola und hält dich wach. Pflanzen bilden es, um Insekten fernzuhalten.",
       "school": "Im Lauf des Tages sammelt sich im Gehirn ein Stoff, der müde macht: Adenosin. Koffein passt an dieselben Andockstellen und blockiert sie, die Müdigkeit wird nicht bemerkt.",
-      "advanced": "Koffein ist 1,3,7-Trimethylxanthin, ein Antagonist an den Adenosinrezeptoren A1 und A2A. Die Halbwertszeit beträgt bei Erwachsenen etwa 3 bis 6 Stunden. Bei Normaldruck sublimiert es bei 178 °C."
+      "advanced": "Koffein ist 1,3,7-Trimethylxanthin, ein Antagonist an den Adenosinrezeptoren A1 und A2A. Die Halbwertszeit beträgt bei Erwachsenen etwa 3 bis 7 Stunden. Bei Normaldruck sublimiert es bei 178 °C."
     },
     "aspirin": {
       "name": "Aspirin",
@@ -189,7 +189,7 @@
       "name": "Methan",
       "simple": "Das Gas in vielen Heizungen und Herden. Auch Kühe rülpsen es.",
       "school": "Erdgas ist vor allem Methan. Ein Kohlenstoffatom hält vier Wasserstoffatome, gleichmäßig im Raum verteilt. Beim Verbrennen entstehen Kohlendioxid und Wasser.",
-      "advanced": "Der Tetraeder mit 109,5° ist das Schulbeispiel der sp³-Hybridisierung. Über 100 Jahre erwärmt Methan das Klima etwa 28-mal so stark wie die gleiche Masse CO₂."
+      "advanced": "Der Tetraeder mit 109,5° ist das Schulbeispiel der sp³-Hybridisierung. Über 100 Jahre erwärmt Methan das Klima 27- bis 30-mal so stark wie die gleiche Masse CO₂."
     },
     "propane": {
       "name": "Propan",
@@ -224,7 +224,7 @@
     "diamond": {
       "name": "Diamant",
       "simple": "Das härteste Mineral der Natur, und doch nur Kohlenstoff, wie die Mine eines Bleistifts.",
-      "school": "Diamanten entstehen mehr als 140 km tief in der Erde unter riesigem Druck. Jedes Atom ist fest mit vier anderen verbunden, das macht sie so hart.",
+      "school": "Die meisten Diamanten entstehen 150 bis 250 km tief in der Erde unter riesigem Druck. Jedes Atom ist fest mit vier anderen verbunden, das macht sie so hart.",
       "advanced": "Diamant leitet Wärme etwa fünfmal besser als Kupfer, durch Gitterschwingungen statt Elektronen. Er ist metastabil: Ohne Luft wird er oberhalb von etwa 1.700 °C zu Graphit."
     },
     "graphite": {

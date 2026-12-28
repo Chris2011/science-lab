@@ -108,7 +108,7 @@
         "name": "Exactly neutral",
         "simple": "Done: no acid and no base left, only salt water. A single drop more, and the colour changes.",
         "school": "The equivalence point: as much base as acid. If you know the amount of base, you know how much acid was there. That is called titration.",
-        "advanced": "Around the equivalence point 0.1 ml changes the pH by more than three units, so almost any indicator will do, although phenolphthalein only changes at 8.4 to 10."
+        "advanced": "Around the equivalence point 0.1 ml changes the pH by more than three units, so almost any indicator will do, although phenolphthalein only changes at 8.3 to 10."
       },
       "weakEnd": {
         "name": "Used up, but not neutral",
