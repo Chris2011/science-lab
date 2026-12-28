@@ -1,0 +1,7 @@
+{
+  "gramsPerKilogram": { "youngStar": 1.27, "ironCore": 1000, "earth": 320, "crust": 56, "dryLeaf": 0.1 },
+  "supernova": { "ironSolarMasses": 0.1, "thrownOutSolarMasses": 23 },
+  "haemoglobin": { "gramsPerLitreOfBlood": 150, "gramsPerMole": 64458, "ironAtoms": 4 },
+  "bloodKilogramsPerLitre": 1.06,
+  "body": { "ironGramsPerKilogram": 0.05, "hydrogenShare": 0.095 }
+}
