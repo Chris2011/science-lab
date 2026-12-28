@@ -4,7 +4,7 @@ import { plastic, textLabel } from '@/shared/scene/parts';
 import type { StageModel } from '@/shared/scene/stagedZoom';
 import type { NameOf } from './parts';
 
-/** Scene units per µm; the lengths are real, the distances between the threads are widened. */
+/** Scene units per µm; the lengths are those of frog muscle, the distances between the threads are widened. */
 const SCALE = 2.1;
 const THICK = 1.6 * SCALE;
 const THIN = SCALE;

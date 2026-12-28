@@ -82,7 +82,7 @@
         "name": "Die Zelle verbrennt ihre Nahrung",
         "simple": "Jetzt ist der Sauerstoff da. In den kleinen Kraftwerken der Zelle, den Mitochondrien, hilft er, Zucker ohne Flamme zu verbrennen. Das gibt dir Energie und hält dich warm. Übrig bleiben Kohlendioxid und Wasser.",
         "school": "Zellatmung: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Die Energie geht in ATP und Wärme. Der eingeatmete Sauerstoff landet im Wasser, nicht im Kohlendioxid.",
-        "advanced": "O₂ nimmt am Ende die Elektronen auf: O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. Die Kette davor pumpt Protonen durch die innere Membran, und die ATP-Synthase nutzt ihren Rückweg. Der Sauerstoff im CO₂ stammt aus der Nahrung und aus Wasser. Ohne O₂ steht die Kette in Sekunden still."
+        "advanced": "O₂ nimmt am Ende die Elektronen auf: O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. Die Kette davor pumpt Protonen durch die innere Membran, und die ATP-Synthase nutzt ihren Rückweg. Der Sauerstoff im CO₂ stammt aus der Nahrung und aus Wasser. Ohne O₂ steht die Kette still."
       },
       "acid": {
         "short": "Säure",

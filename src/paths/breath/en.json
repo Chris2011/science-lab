@@ -82,7 +82,7 @@
         "name": "The cell burns its food",
         "simple": "Now the oxygen is there. In the small power stations of the cell, the mitochondria, it helps to burn sugar without a flame. That gives you energy and keeps you warm. Carbon dioxide and water are left.",
         "school": "Cell respiration: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. The energy goes into ATP and heat. The oxygen you breathe in ends up in water, not in the carbon dioxide.",
-        "advanced": "O₂ is the last acceptor of the electrons: O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. The chain before it pumps protons through the inner membrane, and ATP synthase uses their way back. The oxygen of the CO₂ comes from the food and from water. Without O₂ the chain stops within seconds."
+        "advanced": "O₂ is the last acceptor of the electrons: O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O. The chain before it pumps protons through the inner membrane, and ATP synthase uses their way back. The oxygen of the CO₂ comes from the food and from water. Without O₂ the chain stops."
       },
       "acid": {
         "short": "Acid",

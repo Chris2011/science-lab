@@ -71,15 +71,15 @@
         "short": "Muscle",
         "name": "The muscle pulls",
         "simple": "In the muscle lie thick and thin threads. The thick ones have little heads that grab the thin ones and pull. So the muscle gets shorter.",
-        "school": "The cell burns the sugar step by step and charges ATP with the energy. Each myosin head uses one ATP per pull. The threads do not get shorter, they slide into each other. One such unit is about two thousandths of a millimetre long.",
-        "advanced": "Oxidation of one glucose yields about 30 ATP. The lengths here are real (myosin 1.6 µm, actin 1.0 µm, sarcomere 2.5 to 2.1 µm), the distances are widened, and the heads are drawn fewer and slower. Unlike in the picture, the lattice widens a little when it shortens, as the volume stays the same."
+        "school": "The cell burns the sugar step by step and charges ATP with the energy. Each myosin head uses one ATP per pull. The threads do not get shorter, they slide into each other. One such unit is two to three thousandths of a millimetre long.",
+        "advanced": "Oxidation of one glucose yields about 30 ATP. The lengths here are those of frog muscle (myosin 1.6 µm, actin 1.0 µm, sarcomere 2.5 to 2.1 µm); human actin is about 1.3 µm long and the sarcomere longer too. The distances are widened, and the heads are drawn fewer and slower. Unlike in the picture, the lattice widens a little when it shortens, as the volume stays the same."
       },
       "climbing": {
         "short": "Climbing",
         "name": "You climb",
         "simple": "The leg stretches and lifts you up. Only a fifth of the energy becomes height. The rest is heat, so you get warm and sweat. And you breathe out what the leaf needs: the circle closes.",
         "school": "Height energy is m·g·h. Of 1000 J of sunlight about 9 J have arrived here. The carbon dioxide you breathe out holds the carbon of the sugar, and plants build new sugar from it.",
-        "advanced": "The efficiency of about 20 % is the product of two steps: food to ATP, and ATP to work. When you walk down again, the height energy also becomes heat in the muscles, which brake. In the end all of the sunlight leaves the Earth as infrared radiation."
+        "advanced": "The efficiency of about 20 % is the product of two steps: food to ATP, and ATP to work. When you walk down again, the height energy also becomes heat in the muscles, which brake. In the end all the light that the Earth took in leaves it as infrared radiation; about 30 % is reflected before that."
       }
     },
     "climb": {

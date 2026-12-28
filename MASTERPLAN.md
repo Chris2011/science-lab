@@ -50,6 +50,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-28: Figures in the texts of both paths checked against sources, listed in CONTRIBUTING.md.
 - 2026-12-27: Second path: seven stations of a breath, with the pressure of oxygen and carbon dioxide at each. What both paths share is in `src/paths/PathView.vue`.
 - 2026-12-27: First path through the subjects: six stations from the sun to climbing stairs, with the energy that is left at each.
 - 2026-12-27: Quiz progress, kept in the browser and shown on the start page. Phase 2 is done.

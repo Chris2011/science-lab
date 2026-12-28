@@ -71,15 +71,15 @@
         "short": "Muskel",
         "name": "Der Muskel zieht",
         "simple": "Im Muskel liegen dicke und dünne Fäden. Die dicken haben kleine Köpfe, die die dünnen greifen und ziehen. So wird der Muskel kürzer.",
-        "school": "Die Zelle verbrennt den Zucker Schritt für Schritt und lädt mit der Energie ATP auf. Jeder Myosinkopf braucht pro Zug ein ATP. Die Fäden werden nicht kürzer, sie gleiten ineinander. So eine Einheit ist etwa zwei Tausendstel Millimeter lang.",
-        "advanced": "Die Oxidation einer Glucose liefert etwa 30 ATP. Die Längen sind hier echt (Myosin 1,6 µm, Aktin 1,0 µm, Sarkomer 2,5 bis 2,1 µm), die Abstände sind vergrößert, und es sind weniger und langsamere Köpfe. Anders als im Bild wird das Gitter beim Verkürzen etwas weiter, weil das Volumen gleich bleibt."
+        "school": "Die Zelle verbrennt den Zucker Schritt für Schritt und lädt mit der Energie ATP auf. Jeder Myosinkopf braucht pro Zug ein ATP. Die Fäden werden nicht kürzer, sie gleiten ineinander. So eine Einheit ist zwei bis drei Tausendstel Millimeter lang.",
+        "advanced": "Die Oxidation einer Glucose liefert etwa 30 ATP. Die Längen sind hier die vom Froschmuskel (Myosin 1,6 µm, Aktin 1,0 µm, Sarkomer 2,5 bis 2,1 µm); beim Menschen ist Aktin etwa 1,3 µm lang und auch das Sarkomer länger. Die Abstände sind vergrößert, und es sind weniger und langsamere Köpfe. Anders als im Bild wird das Gitter beim Verkürzen etwas weiter, weil das Volumen gleich bleibt."
       },
       "climbing": {
         "short": "Steigen",
         "name": "Du steigst",
         "simple": "Das Bein streckt sich und hebt dich hoch. Nur ein Fünftel der Energie wird Höhe. Der Rest ist Wärme, darum schwitzt du. Und du atmest aus, was das Blatt braucht: Der Kreis schließt sich.",
         "school": "Höhenenergie ist m·g·h. Von 1000 J Sonnenlicht sind hier etwa 9 J angekommen. Im ausgeatmeten Kohlendioxid steckt der Kohlenstoff des Zuckers, und Pflanzen bauen daraus neuen.",
-        "advanced": "Der Wirkungsgrad von etwa 20 % ist das Produkt zweier Schritte: Nahrung zu ATP und ATP zu Arbeit. Gehst du wieder hinunter, wird auch die Höhenenergie zu Wärme, in den bremsenden Muskeln. Am Ende verlässt das ganze Sonnenlicht die Erde als Infrarotstrahlung."
+        "advanced": "Der Wirkungsgrad von etwa 20 % ist das Produkt zweier Schritte: Nahrung zu ATP und ATP zu Arbeit. Gehst du wieder hinunter, wird auch die Höhenenergie zu Wärme, in den bremsenden Muskeln. Am Ende verlässt alles Licht, das die Erde aufgenommen hat, sie als Infrarotstrahlung; etwa 30 % werden schon vorher zurückgeworfen."
       }
     },
     "climb": {

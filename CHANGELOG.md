@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Corrected in the paths: which muscle the lengths belong to, and that part of the sunlight is reflected.
 - A second path: the way of a breath from the air into the cell and out again, and how much air you need in a day.
 - A path through the subjects: from sunlight through leaf, sugar and blood to the muscle, and how much sun is in your stairs.
 - Quiz progress: solved questions are kept in the browser and shown on the start page.
