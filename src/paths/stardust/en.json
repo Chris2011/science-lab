@@ -1,0 +1,117 @@
+{
+  "stardust": {
+    "explain": {
+      "simple": "Your blood is red because of iron. No one on Earth ever made that iron. It was made in stars that exploded long before the Sun was born. Their dust became the Earth, plants took the iron out of the soil, and with your food it came into you.",
+      "school": "Right after the Big Bang there was almost only hydrogen and helium. Stars built the heavier elements from them by nuclear fusion, and exploding stars spread them. Chemistry only rearranges atoms and never changes the element. So an iron atom in your blood is the same one that once left a star.",
+      "advanced": "The bar shows the iron in one kilogram of what you see: gas like that of the Sun, the core before the collapse, what the explosion throws out (0.1 of about 23 solar masses), the whole Earth, the continental crust, dry leaves and blood. All of these are rounded, and leaves and explosions vary a lot. About half of our iron or more comes from another kind of supernova, type Ia: a white dwarf that burns up completely. Studies give between a third and four fifths."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Where was the iron in your blood made?",
+        "a": "In stars, before the Earth existed",
+        "b": "In the core of the Earth",
+        "c": "In your bone marrow",
+        "why": "The Earth and your body can only pass atoms on. New elements such as iron need the heat of stars and their explosions."
+      },
+      "q2": {
+        "ask": "Why does a star's core collapse once it is made of iron?",
+        "a": "Fusing iron gives no more energy",
+        "b": "Iron is too cold to burn",
+        "c": "The iron rusts",
+        "why": "Up to iron, fusion releases energy that holds the star up. Beyond it, fusion costs energy. Without that support, gravity wins."
+      },
+      "q3": {
+        "ask": "Where is most of the Earth's iron?",
+        "a": "In the core",
+        "b": "In the sea",
+        "c": "In the mountains",
+        "why": "When the Earth was molten, the heavy iron sank to the middle. The core is about 85 % iron, the crust only about 6 %."
+      }
+    },
+    "iron": {
+      "star": "Iron in 1 kg of the young star: about {grams} g",
+      "onion": "Iron in 1 kg of the innermost core: nearly {grams} g",
+      "supernova": "Iron in 1 kg of the cloud: about {grams} g",
+      "earth": "Iron in 1 kg of the Earth: about {grams} g",
+      "rust": "Iron in 1 kg of the Earth's crust: about {grams} g",
+      "plant": "Iron in 1 kg of dry leaves: about {grams} g",
+      "blood": "Iron in 1 kg of blood: about {grams} g"
+    },
+    "part": {
+      "hydrogen": "Hydrogen",
+      "helium": "Helium",
+      "carbon": "Carbon",
+      "oxygen": "Oxygen",
+      "silicon": "Silicon",
+      "iron": "Iron",
+      "neutronStar": "Neutron star",
+      "core": "Core",
+      "mantle": "Mantle",
+      "crust": "Crust",
+      "sea": "Sea",
+      "rust": "Rust",
+      "root": "Root",
+      "leaf": "Leaf"
+    },
+    "station": {
+      "star": {
+        "short": "Star",
+        "name": "A star makes helium",
+        "simple": "A star is a huge ball of hot gas, mostly hydrogen. In its middle it is so hot that four hydrogen nuclei join to become one helium nucleus. That makes the star shine.",
+        "school": "Nuclei repel each other because they are all positive. Only at millions of degrees are they fast enough to touch: nuclear fusion. A heavy star shines brightly and uses its hydrogen up quickly: one with 25 times the mass of the Sun in about 7 million years. The Sun has enough for billions.",
+        "advanced": "Four protons weigh 0.7 % more than one ⁴He nucleus; the difference becomes energy (E = mc²). Heavy stars fuse in the CNO cycle, with carbon as a catalyst, at about 60 million K. The little iron at this station comes from even older stars."
+      },
+      "onion": {
+        "short": "Onion",
+        "name": "Fusion goes on until iron",
+        "simple": "When the hydrogen in the middle runs out, the star gets even hotter and makes heavier and heavier elements: carbon, oxygen, silicon. In the end the star has layers like an onion. In the middle there is iron, and there it stops.",
+        "school": "Each new fuel needs more heat and lasts a shorter time. In a star of 25 solar masses helium lasts 500,000 years, carbon 600 years and silicon one single day. Fusing iron gives no more energy. So nothing pushes against gravity in the core any more.",
+        "advanced": "Silicon burns at about 4 billion K. Mostly ⁵⁶Ni is formed, close to the maximum of binding energy per nucleon (⁶²Ni 8.795 MeV, ⁵⁶Fe 8.790 MeV). In the core it turns into iron. The picture leaves out neon and other elements, and it draws the layers evenly thick; really the core is tiny compared with the star."
+      },
+      "supernova": {
+        "short": "Explosion",
+        "name": "The star explodes",
+        "simple": "Now the core falls in, in less than a second. The rest of the star is hurled out in a gigantic explosion, a supernova. That scatters the new elements into space.",
+        "school": "If the core grows heavier than about 1.4 Suns, it can no longer hold itself up. It collapses into a ball less than 20 km wide, a neutron star. The falling layers bounce back and fly apart. Their dust and gas mix with other clouds, and new stars and planets form from them.",
+        "advanced": "The iron core itself stays behind in the neutron star. The iron that gets out is made in the shock wave, as ⁵⁶Ni. It decays to ⁵⁶Co (half-life 6 days) and that to ⁵⁶Fe (77 days); this decay makes the supernova glow for months. About 99 % of the energy leaves as neutrinos. Very heavy stars can become black holes instead."
+      },
+      "earth": {
+        "short": "Earth",
+        "name": "The Earth forms, the iron sinks",
+        "simple": "About 4.5 billion years ago the Sun and the planets formed from such a cloud. The young Earth was hot and molten. The heavy iron sank to the middle. It is still there today, as the core of the Earth.",
+        "school": "Dust became lumps, lumps became planets. Impacts and radioactive decay heated the Earth until it melted. Iron is denser than rock, so it sank. About a third of the Earth's mass is iron, most of it in the core. Its outer part is liquid, and its currents make the magnetic field.",
+        "advanced": "The core has a radius of 3485 km, drawn to scale here, and is about 85 % iron with nickel and lighter elements. The ratio of hafnium to tungsten dates its formation: about 30 million years after the start of the solar system, up to 100 million in other models. Sinking iron itself released a lot of heat."
+      },
+      "rust": {
+        "short": "Rust",
+        "name": "The sea rusts",
+        "simple": "Some iron stayed in the rock on the outside. Water washed it into the sea. When tiny living things began to make oxygen, the iron rusted and sank to the bottom. Red layers formed. Today people dig iron ore out of them.",
+        "school": "Without oxygen, iron dissolves in water as Fe²⁺. With oxygen it becomes Fe³⁺, and that forms solid rust: 4 Fe²⁺ + O₂ + 10 H₂O → 4 Fe(OH)₃ + 8 H⁺. Most of the red bands are 1.8 to 2.8 billion years old. Rock weathers, and so iron gets into the soil too; it makes soil brown or red.",
+        "advanced": "These banded iron formations hold more than 60 % of the known ore. Cyanobacteria are thought to have made the oxygen, but bacteria that oxidise Fe²⁺ with light and without O₂ could also have done part of it; that is still debated. In time the solid Fe(OH)₃ loses water and becomes haematite, Fe₂O₃."
+      },
+      "plant": {
+        "short": "Plant",
+        "name": "Roots fetch the iron",
+        "simple": "Plants need iron to become green. Their roots fetch it out of the soil, and water carries it up into the leaves. When you eat plants, the iron comes along. Or an animal ate them first.",
+        "school": "There is plenty of iron in the soil, but as rust it hardly dissolves. Roots help themselves: many give off acid and turn Fe³⁺ into Fe²⁺. In soil with a lot of lime that works badly, and the young leaves turn yellow. A plant needs only traces: about 0.1 g in a kilogram of dry leaves.",
+        "advanced": "Grasses release phytosiderophores, molecules that grip Fe³⁺ and are taken up together with it. Chlorophyll contains magnesium, not iron, but making it needs iron. Iron also carries electrons in the proteins of photosynthesis. In the plant it travels bound to molecules such as citrate, never as a bare ion as drawn here."
+      },
+      "blood": {
+        "short": "Blood",
+        "name": "The iron holds your breath",
+        "simple": "In your gut the iron goes into the blood. Your bones build it into new red blood cells. There it holds the oxygen you breathe. An atom from a star keeps you alive.",
+        "school": "An adult has about 3 to 4 g of iron, as much as in a nail. About two thirds of it is in haemoglobin, the red pigment of the blood. In the bone marrow more than 2 million red cells are made every second. They live up to 120 days, and then the body uses their iron again.",
+        "advanced": "Only about 1 mg a day is taken up from food and about as much is lost. Iron from meat (haem) is taken up better than that from plants. The body cannot actively get rid of iron, so it controls the uptake with the hormone hepcidin. Too little leads to anaemia, too much is toxic. Here the oxygen sits on the Fe²⁺ in the middle of the haem."
+      }
+    },
+    "origin": {
+      "title": "Work it out: how much of you comes from stars?",
+      "weight": "You weigh",
+      "fromStars": "from stars",
+      "hydrogen": "of hydrogen, from the Big Bang",
+      "iron": "of iron in you",
+      "ironAtoms": "iron atoms",
+      "note": "Calculated with 9.5 % hydrogen by mass and 50 mg of iron per kilogram, typical for men; women often have less. 10²² is a one with 22 zeros."
+    }
+  }
+}

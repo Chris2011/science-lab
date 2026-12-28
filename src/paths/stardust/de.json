@@ -1,0 +1,117 @@
+{
+  "stardust": {
+    "explain": {
+      "simple": "Dein Blut ist rot, weil Eisen darin ist. Dieses Eisen hat niemand auf der Erde gemacht. Es entstand in Sternen, die explodierten, lange bevor es die Sonne gab. Aus ihrem Staub wurde die Erde, Pflanzen holten das Eisen aus dem Boden, und mit dem Essen kam es in dich.",
+      "school": "Kurz nach dem Urknall gab es fast nur Wasserstoff und Helium. Daraus bauten Sterne durch Kernfusion die schwereren Elemente, und explodierende Sterne verteilten sie. Chemie ordnet Atome nur neu und ändert nie das Element. Ein Eisenatom in deinem Blut ist also dasselbe, das einmal einen Stern verlassen hat.",
+      "advanced": "Der Balken zeigt das Eisen in einem Kilogramm von dem, was du siehst: Gas wie das der Sonne, der Kern vor dem Kollaps, das, was die Explosion hinausschleudert (0,1 von etwa 23 Sonnenmassen), die ganze Erde, die Kontinentalkruste, trockene Blätter und Blut. Alle Werte sind gerundet, bei Blättern und Explosionen schwanken sie stark. Etwa die Hälfte unseres Eisens oder mehr stammt aus einer anderen Art Supernova, dem Typ Ia: einem Weißen Zwerg, der ganz verbrennt. Studien nennen zwischen einem Drittel und vier Fünfteln."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Wo ist das Eisen in deinem Blut entstanden?",
+        "a": "In Sternen, bevor es die Erde gab",
+        "b": "Im Erdkern",
+        "c": "In deinem Knochenmark",
+        "why": "Die Erde und dein Körper können Atome nur weitergeben. Neue Elemente wie Eisen brauchen die Hitze von Sternen und ihren Explosionen."
+      },
+      "q2": {
+        "ask": "Warum bricht der Kern eines Sterns zusammen, sobald er aus Eisen ist?",
+        "a": "Eisen zu verschmelzen bringt keine Energie mehr",
+        "b": "Eisen ist zu kalt zum Brennen",
+        "c": "Das Eisen rostet",
+        "why": "Bis zum Eisen setzt Fusion Energie frei, und die stützt den Stern. Danach kostet Fusion Energie. Ohne diese Stütze gewinnt die Schwerkraft."
+      },
+      "q3": {
+        "ask": "Wo ist das meiste Eisen der Erde?",
+        "a": "Im Erdkern",
+        "b": "Im Meer",
+        "c": "In den Bergen",
+        "why": "Als die Erde geschmolzen war, sank das schwere Eisen in die Mitte. Der Kern besteht zu etwa 85 % aus Eisen, die Kruste nur zu etwa 6 %."
+      }
+    },
+    "iron": {
+      "star": "Eisen in 1 kg des jungen Sterns: etwa {grams} g",
+      "onion": "Eisen in 1 kg des innersten Kerns: fast {grams} g",
+      "supernova": "Eisen in 1 kg der Wolke: etwa {grams} g",
+      "earth": "Eisen in 1 kg der Erde: etwa {grams} g",
+      "rust": "Eisen in 1 kg der Erdkruste: etwa {grams} g",
+      "plant": "Eisen in 1 kg trockener Blätter: etwa {grams} g",
+      "blood": "Eisen in 1 kg Blut: etwa {grams} g"
+    },
+    "part": {
+      "hydrogen": "Wasserstoff",
+      "helium": "Helium",
+      "carbon": "Kohlenstoff",
+      "oxygen": "Sauerstoff",
+      "silicon": "Silicium",
+      "iron": "Eisen",
+      "neutronStar": "Neutronenstern",
+      "core": "Kern",
+      "mantle": "Mantel",
+      "crust": "Kruste",
+      "sea": "Meer",
+      "rust": "Rost",
+      "root": "Wurzel",
+      "leaf": "Blatt"
+    },
+    "station": {
+      "star": {
+        "short": "Stern",
+        "name": "Ein Stern macht Helium",
+        "simple": "Ein Stern ist eine riesige Kugel aus heißem Gas, vor allem Wasserstoff. In seiner Mitte ist es so heiß, dass vier Wasserstoffkerne zu einem Heliumkern werden. Darum leuchtet der Stern.",
+        "school": "Atomkerne stoßen sich ab, weil sie alle positiv sind. Erst bei Millionen Grad sind sie schnell genug, um sich zu berühren: Kernfusion. Ein schwerer Stern leuchtet hell und verbraucht seinen Wasserstoff schnell: einer mit 25 Sonnenmassen in etwa 7 Millionen Jahren. Der Sonne reicht er für Milliarden.",
+        "advanced": "Vier Protonen wiegen 0,7 % mehr als ein ⁴He-Kern; der Unterschied wird zu Energie (E = mc²). Schwere Sterne verschmelzen im CNO-Zyklus mit Kohlenstoff als Katalysator, bei etwa 60 Millionen K. Das wenige Eisen an dieser Station stammt von noch älteren Sternen."
+      },
+      "onion": {
+        "short": "Zwiebel",
+        "name": "Fusion geht bis zum Eisen",
+        "simple": "Geht der Wasserstoff in der Mitte aus, wird der Stern noch heißer und macht immer schwerere Elemente: Kohlenstoff, Sauerstoff, Silicium. Am Ende hat der Stern Schichten wie eine Zwiebel. In der Mitte ist Eisen, und dort ist Schluss.",
+        "school": "Jeder neue Brennstoff braucht mehr Hitze und reicht kürzer. In einem Stern mit 25 Sonnenmassen reicht Helium 500.000 Jahre, Kohlenstoff 600 Jahre und Silicium einen einzigen Tag. Eisen zu verschmelzen bringt keine Energie mehr. Also drückt im Kern nichts mehr gegen die Schwerkraft.",
+        "advanced": "Silicium brennt bei etwa 4 Milliarden K. Dabei entsteht vor allem ⁵⁶Ni, nahe am Maximum der Bindungsenergie pro Nukleon (⁶²Ni 8,795 MeV, ⁵⁶Fe 8,790 MeV). Im Kern wird daraus Eisen. Das Bild lässt Neon und andere Elemente weg und zeichnet die Schichten gleich dick; in Wirklichkeit ist der Kern winzig gegen den Stern."
+      },
+      "supernova": {
+        "short": "Explosion",
+        "name": "Der Stern explodiert",
+        "simple": "Jetzt stürzt der Kern zusammen, in weniger als einer Sekunde. Der Rest des Sterns wird in einer gewaltigen Explosion hinausgeschleudert, einer Supernova. So verteilen sich die neuen Elemente im All.",
+        "school": "Wird der Kern schwerer als etwa 1,4 Sonnen, kann er sich nicht mehr halten. Er stürzt zu einer Kugel von weniger als 20 km Durchmesser zusammen, einem Neutronenstern. Die Schichten, die nachfallen, prallen ab und fliegen auseinander. Ihr Staub und Gas mischt sich mit anderen Wolken, und daraus entstehen neue Sterne und Planeten.",
+        "advanced": "Der Eisenkern selbst bleibt im Neutronenstern zurück. Das Eisen, das hinauskommt, entsteht in der Stoßwelle, und zwar als ⁵⁶Ni. Es zerfällt zu ⁵⁶Co (Halbwertszeit 6 Tage) und das zu ⁵⁶Fe (77 Tage); dieser Zerfall lässt die Supernova monatelang leuchten. Etwa 99 % der Energie gehen als Neutrinos weg. Sehr schwere Sterne können stattdessen zu Schwarzen Löchern werden."
+      },
+      "earth": {
+        "short": "Erde",
+        "name": "Die Erde entsteht, das Eisen sinkt",
+        "simple": "Vor etwa 4,5 Milliarden Jahren entstanden aus so einer Wolke die Sonne und die Planeten. Die junge Erde war heiß und geschmolzen. Das schwere Eisen sank in die Mitte. Dort ist es noch heute, als Erdkern.",
+        "school": "Aus Staub wurden Klumpen, aus Klumpen Planeten. Einschläge und radioaktiver Zerfall heizten die Erde auf, bis sie schmolz. Eisen ist dichter als Gestein, also sank es. Etwa ein Drittel der Erdmasse ist Eisen, das meiste davon im Kern. Sein äußerer Teil ist flüssig, und seine Strömungen erzeugen das Magnetfeld.",
+        "advanced": "Der Kern hat einen Radius von 3485 km, hier maßstäblich, und besteht zu etwa 85 % aus Eisen, dazu Nickel und leichtere Elemente. Das Verhältnis von Hafnium zu Wolfram datiert seine Entstehung: etwa 30 Millionen Jahre nach dem Beginn des Sonnensystems, in anderen Modellen bis zu 100 Millionen. Das sinkende Eisen setzte selbst viel Wärme frei."
+      },
+      "rust": {
+        "short": "Rost",
+        "name": "Das Meer rostet",
+        "simple": "Etwas Eisen blieb außen im Gestein. Wasser spülte es ins Meer. Als winzige Lebewesen anfingen, Sauerstoff zu machen, rostete das Eisen und sank zu Boden. So entstanden rote Schichten. Heute gräbt man daraus Eisenerz.",
+        "school": "Ohne Sauerstoff löst sich Eisen als Fe²⁺ in Wasser. Mit Sauerstoff wird es zu Fe³⁺, und das bildet festen Rost: 4 Fe²⁺ + O₂ + 10 H₂O → 4 Fe(OH)₃ + 8 H⁺. Die meisten roten Bänder sind 1,8 bis 2,8 Milliarden Jahre alt. Gestein verwittert, so kommt auch Eisen in den Boden; es färbt ihn braun oder rot.",
+        "advanced": "Diese Bändererze enthalten mehr als 60 % des bekannten Erzes. Den Sauerstoff machten vermutlich Cyanobakterien, aber auch Bakterien, die Fe²⁺ mit Licht und ohne O₂ oxidieren, könnten beteiligt gewesen sein; das ist noch umstritten. Mit der Zeit verliert das feste Fe(OH)₃ Wasser und wird zu Hämatit, Fe₂O₃."
+      },
+      "plant": {
+        "short": "Pflanze",
+        "name": "Wurzeln holen das Eisen",
+        "simple": "Pflanzen brauchen Eisen, um grün zu werden. Ihre Wurzeln holen es aus dem Boden, und Wasser trägt es in die Blätter hinauf. Isst du Pflanzen, kommt das Eisen mit. Oder ein Tier hat sie vorher gefressen.",
+        "school": "Im Boden ist reichlich Eisen, aber als Rost löst es sich kaum. Wurzeln helfen nach: Viele geben Säure ab und machen aus Fe³⁺ Fe²⁺. In kalkreichem Boden klappt das schlecht, und die jungen Blätter werden gelb. Eine Pflanze braucht nur Spuren: etwa 0,1 g in einem Kilogramm trockener Blätter.",
+        "advanced": "Gräser geben Phytosiderophore ab, Moleküle, die Fe³⁺ greifen und mit ihm zusammen aufgenommen werden. Chlorophyll enthält Magnesium, kein Eisen, aber seine Herstellung braucht Eisen. Eisen trägt auch Elektronen in den Proteinen der Fotosynthese. In der Pflanze reist es an Moleküle wie Citrat gebunden, nie als freies Ion wie hier gezeichnet."
+      },
+      "blood": {
+        "short": "Blut",
+        "name": "Das Eisen hält deinen Atem",
+        "simple": "Im Darm geht das Eisen ins Blut. Deine Knochen bauen es in neue rote Blutzellen ein. Dort hält es den Sauerstoff fest, den du atmest. Ein Atom aus einem Stern hält dich am Leben.",
+        "school": "Erwachsene haben etwa 3 bis 4 g Eisen, so viel wie in einem Nagel. Rund zwei Drittel davon stecken im Hämoglobin, dem roten Farbstoff des Bluts. Im Knochenmark entstehen jede Sekunde mehr als 2 Millionen rote Zellen. Sie leben bis zu 120 Tage, danach verwendet der Körper ihr Eisen wieder.",
+        "advanced": "Nur etwa 1 mg am Tag wird aus der Nahrung aufgenommen, und etwa so viel geht verloren. Eisen aus Fleisch (Häm) wird besser aufgenommen als das aus Pflanzen. Der Körper kann Eisen nicht aktiv ausscheiden, darum regelt er die Aufnahme mit dem Hormon Hepcidin. Zu wenig führt zu Blutarmut, zu viel ist giftig. Hier sitzt der Sauerstoff am Fe²⁺ in der Mitte des Häms."
+      }
+    },
+    "origin": {
+      "title": "Rechne nach: Wie viel von dir kommt aus Sternen?",
+      "weight": "Du wiegst",
+      "fromStars": "aus Sternen",
+      "hydrogen": "Wasserstoff, vom Urknall",
+      "iron": "Eisen in dir",
+      "ironAtoms": "Eisenatome",
+      "note": "Gerechnet mit 9,5 % Wasserstoff an der Masse und 50 mg Eisen pro Kilogramm, typisch für Männer; Frauen haben oft weniger. 10²² ist eine Eins mit 22 Nullen."
+    }
+  }
+}
