@@ -44,12 +44,14 @@ The first release is done when the base stands, reads well at all three levels i
 
 - [x] First path: from sunlight through leaf, sugar and blood to the muscle
 - [x] Second path: a breath from the air to the cell and back
+- [x] Third path: iron from a star to the blood
 - [ ] More paths that cross subjects
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-28: Third path: seven stations of the iron, with the grams of it per kilogram at each.
 - 2026-12-28: Figures in the texts of both paths checked against sources, listed in CONTRIBUTING.md.
 - 2026-12-27: Second path: seven stations of a breath, with the pressure of oxygen and carbon dioxide at each. What both paths share is in `src/paths/PathView.vue`.
 - 2026-12-27: First path through the subjects: six stations from the sun to climbing stairs, with the energy that is left at each.

@@ -27,4 +27,5 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
 export const PATHS: { id: string; path: string; topics: string[] }[] = [
   { id: 'sunToMuscle', path: '/paths/sun-to-muscle', topics: ['light', 'leaf', 'reactions', 'blood', 'body', 'energy'] },
   { id: 'breath', path: '/paths/breath', topics: ['planets', 'body', 'blood', 'elements', 'cell', 'acids', 'waves'] },
+  { id: 'stardust', path: '/paths/stardust', topics: ['light', 'elements', 'energy', 'planets', 'reactions', 'leaf', 'blood'] },
 ];

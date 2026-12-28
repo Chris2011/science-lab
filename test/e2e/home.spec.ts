@@ -56,6 +56,7 @@ test('no page scrolls sideways', async ({ page }) => {
     '/physics/circuit',
     '/paths/sun-to-muscle',
     '/paths/breath',
+    '/paths/stardust',
   ]) {
     await page.goto(path);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
