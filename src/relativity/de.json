@@ -1,0 +1,151 @@
+{
+  "relativity": {
+    "explain": {
+      "simple": "Licht ist immer gleich schnell, egal wie schnell du selbst fliegst. Das klingt harmlos, stellt aber alles auf den Kopf: Für jemanden, der sehr schnell fliegt, vergeht die Zeit langsamer, und Strecken werden kürzer. Und schwere Dinge machen eine Delle in Raum und Zeit. Diese Delle nennen wir Schwerkraft.",
+      "school": "Einstein, 1905: Die Naturgesetze sind für alle gleich, die sich gleichmäßig bewegen, und Licht hat für alle dieselbe Geschwindigkeit (etwa 300.000 km/s). Daraus folgen Zeitdehnung und Längenverkürzung um den Faktor γ. Einstein, 1915: Masse krümmt Raum und Zeit, und alles, sogar Licht, folgt darin dem geradesten Weg.",
+      "advanced": "Spezielle Relativität: γ = 1/√(1 − v²/c²), Δt = γ·Δτ, L = L₀/γ. Allgemeine Relativität: Die Krümmung der Raumzeit hängt über die Feldgleichungen an Energie und Impuls. Um eine nicht rotierende Kugel gilt die Schwarzschild-Metrik mit dem Radius rₛ = 2GM/c². Alle Werte dieser Seite kommen aus diesen Formeln."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Du fliegst fast so schnell wie Licht an mir vorbei. Wie geht deine eigene Uhr für dich?",
+        "a": "Ganz normal",
+        "b": "Sehr langsam",
+        "c": "Rückwärts",
+        "why": "An Bord läuft alles wie immer. Nur ich sehe deine Uhr langsam gehen, und du siehst auch meine langsam gehen."
+      },
+      "q2": {
+        "ask": "Warum muss Satellitennavigation die Relativität beachten?",
+        "a": "Die Uhren in den Satelliten gehen anders als die am Boden",
+        "b": "Die Satelliten fliegen schneller als Licht",
+        "c": "Die Satelliten sind im Weltall größer",
+        "why": "Sie gehen am Tag etwa 38 Millionstelsekunden vor. Ohne Korrektur läge der Ort bald um Kilometer daneben."
+      },
+      "q3": {
+        "ask": "Licht hat keine Masse. Warum lenkt die Sonne es trotzdem ab?",
+        "a": "Es folgt dem Raum selbst, und der ist gekrümmt",
+        "b": "Die Sonne pustet es zur Seite",
+        "c": "Licht ist magnetisch",
+        "why": "Masse krümmt Raum und Zeit. Licht nimmt darin den geradesten Weg, und von weitem sieht der gebogen aus."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "clock": "Lichtuhr",
+      "travel": "Schnell reisen",
+      "space": "Gekrümmter Raum"
+    },
+    "speed": "Geschwindigkeit",
+    "ofLight": "{percent} % der Lichtgeschwindigkeit",
+    "clockScene": "Zwei Uhren, in denen Licht zwischen Spiegeln auf und ab läuft. Die obere fliegt vorbei, ihr Licht nimmt einen Zickzackweg.",
+    "moving": "Ticks der fliegenden Uhr",
+    "rest": "Ticks der ruhenden Uhr",
+    "zero": "Beide auf null stellen",
+    "slower": "Die fliegende Uhr geht {gamma}-mal langsamer.",
+    "clock": {
+      "simple": "In jeder Uhr springt eine Lichtkugel zwischen zwei Spiegeln. In der fliegenden Uhr muss sie schräg laufen, der Weg ist also länger. Licht ist aber nie schneller. Darum tickt diese Uhr langsamer!",
+      "school": "Das Licht nimmt die Hypotenuse eines rechtwinkligen Dreiecks, in der anderen Uhr nur die kurze Seite. Mit Pythagoras ergibt das den Faktor γ = {gamma}. Nicht nur diese Uhr ist langsam, sondern alles an Bord: Herzschlag, Altern, Gedanken.",
+      "advanced": "(c·Δt)² = (c·Δτ)² + (v·Δt)² führt zu Δt = γ·Δτ mit γ = {gamma}. Der Effekt ist gegenseitig; ein Widerspruch ist das nicht, weil beide verschieden beurteilen, was gleichzeitig ist. Die Uhr ist längs ihres Wegs auch um γ verkürzt gezeichnet. Was ein Auge sähe (Lichtlaufzeit, Aberration), fehlt."
+    },
+    "example": {
+      "gps": {
+        "name": "In deinem Handy",
+        "simple": "Navigationssatelliten haben sehr genaue Uhren. Sie gehen ein winziges bisschen vor. Würde das niemand korrigieren, zeigte dein Handy dich bald am falschen Ort.",
+        "school": "Durch die Geschwindigkeit gehen die Uhren am Tag 7 Millionstelsekunden nach, durch die schwächere Schwerkraft 46 vor. Zusammen gehen sie 38 bis 39 vor.",
+        "advanced": "−7,2 µs/d (Geschwindigkeit) und +45,8 µs/d (Schwerkraft), zusammen +38,6 µs/d. Ohne Korrektur wüchse der Fehler der Entfernung um etwa 11 km am Tag. Die Frequenz wird darum schon vor dem Start etwas niedriger eingestellt."
+      },
+      "muon": {
+        "name": "Teilchen von oben",
+        "simple": "Hoch in der Luft entstehen winzige Teilchen, die sofort zerfallen. Eigentlich dürften sie nie bei uns ankommen. Weil sie so schnell sind, läuft ihre Zeit aber langsam, und sie schaffen es.",
+        "school": "Myonen leben im Mittel 2,2 Millionstelsekunden. Selbst mit Lichtgeschwindigkeit wären das nur 660 m. Bei 98 % der Lichtgeschwindigkeit leben sie für uns fünfmal so lang.",
+        "advanced": "Im eigenen System des Myons ist sein Leben nicht verlängert, dafür die Atmosphäre um γ flacher. Beide Sichten ergeben am Boden dieselbe Zahl. In einem Speicherring mit γ = 29,3 wurden 64,4 µs statt 2,2 µs gemessen."
+      },
+      "flight": {
+        "name": "Im Flugzeug",
+        "simple": "1971 flogen zwei Forscher mit Atomuhren um die Welt. Danach gingen die Uhren wirklich nicht mehr gleich wie die zu Hause.",
+        "school": "Hafele und Keating: Nach Osten verloren die Uhren etwa 59 Milliardstelsekunden, nach Westen gewannen sie etwa 273.",
+        "advanced": "Vorhergesagt −40 ± 23 ns und +275 ± 21 ns, gemessen −59 ± 10 ns und +273 ± 7 ns. Die Richtung zählt, weil sich der Boden selbst nach Osten dreht und kein Inertialsystem ist."
+      }
+    },
+    "target": {
+      "label": "Wohin?",
+      "proxima": "Nächster Stern",
+      "trappist": "TRAPPIST-1",
+      "centre": "Mitte der Milchstraße",
+      "andromeda": "Andromedagalaxie"
+    },
+    "wayPicture": "Zwei Bilder des Flugs: Von der Erde aus ist die Rakete verkürzt, von Bord aus der Weg.",
+    "wayEarth": "Von der Erde aus: {way} Lichtjahre",
+    "wayBoard": "Von Bord aus: {way} Lichtjahre",
+    "time": { "earth": "Auf der Erde vergehen", "board": "An Bord vergehen" },
+    "years": "{value} Jahre",
+    "days": "{value} Tage",
+    "hours": "{value} Stunden",
+    "probe": "So schnell wie die bisher schnellste Sonde, die Parker Solar Probe: 191 km/s.",
+    "collider": "Etwa so schnell sind Protonen im großen Beschleuniger am CERN.",
+    "travel": {
+      "simple": "Fast so schnell wie Licht kämst du in einem Leben überallhin, sogar zu anderen Galaxien. Zu Hause wären aber Tausende oder Millionen Jahre vergangen.",
+      "school": "Von der Erde aus ist die Zeit an Bord gedehnt. Für die Besatzung ist der Weg verkürzt: Darum kommt sie so bald an, obwohl sie nie schneller ist als Licht.",
+      "advanced": "L = L₀/γ und Δτ = Δt/γ sind dieselbe Aussage aus zwei Systemen. Anfahren und Bremsen fehlen hier. Mit dauernd 1 g den halben Weg und Bremsen auf der anderen Hälfte dauert ein Flug zur Mitte der Milchstraße an Bord etwa 20 Jahre."
+    },
+    "twins": {
+      "name": "Hin und zurück: die Zwillinge",
+      "now": "Ein Zwilling fliegt hin und sofort zurück: {board} älter. Der andere blieb zu Hause: {earth} älter.",
+      "simple": "Das ist wirklich so und kein Trick. Der gereiste Zwilling ist jünger geblieben.",
+      "school": "Ist es nicht für beide gleich? Nein: Der Reisende kehrt um und ändert dabei die Richtung. Der zu Hause nicht.",
+      "advanced": "Die Eigenzeit entlang einer Weltlinie hängt vom Weg durch die Raumzeit ab, und der gerade ist der längste. Wer umkehrt, nutzt zwei Inertialsysteme, darum ist die Lage nicht symmetrisch."
+    },
+    "body": {
+      "label": "Welcher Körper?",
+      "earth": {
+        "name": "Erde",
+        "simple": "Auch die Erde macht eine Delle, aber eine viel zu winzige zum Sehen. Sie reicht trotzdem, um dich am Boden zu halten.",
+        "school": "Licht, das an der Erde vorbeikommt, wird kaum abgelenkt. Was dich unten hält, ist vor allem die Krümmung der Zeit: Tiefer gelegene Uhren gehen langsamer.",
+        "advanced": "rₛ = 8,9 mm. Optische Uhren messen heute den Gangunterschied bei weniger als einem Zentimeter Höhenunterschied."
+      },
+      "sun": {
+        "name": "Sonne",
+        "simple": "Selbst die Sonne krümmt den Raum nur ganz wenig. Sehen konnte man es trotzdem: Bei einer Finsternis schienen Sterne neben der Sonne verrutscht. Das machte Einstein berühmt.",
+        "school": "Licht, das gerade den Rand streift, wird um 1,75 Bogensekunden gedreht, so klein wie eine Münze aus mehr als zwei Kilometern Entfernung. Zum ersten Mal gemessen wurde das bei der Sonnenfinsternis 1919. Stell den Regler auf 1.",
+        "advanced": "rₛ = 2,95 km, Ablenkung 4GM/(c²b). Die Hälfte kommt von der Krümmung der Zeit, die Hälfte von der des Raums; rein nach Newton gerechnet ergibt sich nur der halbe Wert."
+      },
+      "whiteDwarf": {
+        "name": "Weißer Zwerg",
+        "simple": "Ein ausgebrannter Stern: so schwer wie die Sonne, aber nur so groß wie die Erde. Jetzt ist die Delle gerade zu sehen.",
+        "school": "Die Werte sind die von Sirius B: 1,02 Sonnenmassen, 5.634 km Radius. Sein Licht kommt merklich gerötet bei uns an, weil die Zeit dort langsamer läuft.",
+        "advanced": "rₛ/R ≈ 5 · 10⁻⁴. Die Gravitationsrotverschiebung von Sirius B ist einer der klassischen Tests der Theorie. Getragen vom Entartungsdruck der Elektronen, höchstens bis etwa 1,4 Sonnenmassen."
+      },
+      "neutronStar": {
+        "name": "Neutronenstern",
+        "simple": "Schwerer als die Sonne, aber nur so groß wie eine Stadt. Hier hat der Raum einen richtigen Trichter, und Licht geht um die Ecke.",
+        "school": "1,4 Sonnenmassen bei etwa 10 km Radius. Du könntest einen Teil der Rückseite des Sterns sehen, weil ihr Licht zu dir herumgebogen wird. Uhren gehen dort fast ein Viertel langsamer.",
+        "advanced": "rₛ/R ≈ 0,41. Die Rotverschiebung an der Oberfläche wäre etwa 0,3. Radius und Masse sind typische Werte; echte Sterne rotieren, gerechnet ist hier mit einem, der es nicht tut."
+      },
+      "blackHole": {
+        "name": "Schwarzes Loch",
+        "simple": "Alles ist so dicht zusammengepresst, dass nicht einmal Licht herauskommt. Was zu nahe kommt, fällt hinein. Auf dem orangen Ring kann Licht im Kreis laufen.",
+        "school": "Die Werte sind die des Schwarzen Lochs in der Mitte unserer Milchstraße: 12 Millionen km Radius, mehr als vier Millionen Sonnen. Licht, das um weniger als etwa 2,6 Radien an der Mitte vorbei zielt, wird verschluckt. Probiere genau 2,6: Es läuft einmal ganz herum, bevor es entkommt!",
+        "advanced": "Der Horizont liegt bei rₛ, die Photonensphäre bei 1,5 rₛ, der kritische Stoßparameter ist (3√3/2) rₛ ≈ 2,598 rₛ. Der Trichter endet am Horizont senkrecht; was innen ist, lässt sich in diesem Bild nicht zeigen. Sagittarius A* rotiert, das lässt die Rechnung weg."
+      }
+    },
+    "beside": "Ziele das Licht an der Mitte vorbei um",
+    "radii": "{value} × Radius",
+    "light": "Licht wird gedreht um",
+    "surfaceClock": "Uhr an der Oberfläche",
+    "seconds": "{value} Bogensekunden",
+    "degrees": "{value} Grad",
+    "hits": "nichts, es trifft die Oberfläche",
+    "swallowed": "Es wird verschluckt",
+    "stands": "steht still, von weitem gesehen",
+    "lag": {
+      "thousandths": "geht im Jahr {value} Tausendstelsekunden nach",
+      "seconds": "geht im Jahr {value} Sekunden nach",
+      "days": "geht im Jahr {value} Tage nach"
+    },
+    "spaceScene": "{name} in einem Gitter, das zeigt, wie stark der Raum darum gekrümmt ist, und Licht, das vorbeikommt.",
+    "funnel": {
+      "simple": "Das Gitter zeigt eine flache Scheibe durch den Raum. Die Delle hat ihre echte Tiefe, nichts ist übertrieben.",
+      "school": "Die Delle zeigt nicht nach „unten“, eine solche Richtung gibt es im Raum nicht. Sie zeigt nur, dass die Abstände größer sind als gedacht. Die Körper sind gleich groß gezeichnet.",
+      "advanced": "Flammsches Paraboloid z = 2√(rₛ(r − rₛ)), innen die innere Lösung für konstante Dichte. Es zeigt nur die räumliche Krümmung der Äquatorebene; der Lichtweg ist mit der ganzen Metrik gerechnet (Raum und Zeit), er ist also nicht der kürzeste Weg auf dieser Fläche."
+    }
+  }
+}

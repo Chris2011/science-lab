@@ -1,0 +1,151 @@
+{
+  "relativity": {
+    "explain": {
+      "simple": "Light is always equally fast, no matter how fast you fly yourself. This sounds harmless, but it turns everything upside down: for someone who flies very fast, time passes more slowly and distances get shorter. And heavy things make a dent in space and time. That dent is what we call gravity.",
+      "school": "Einstein, 1905: the laws of nature are the same for everyone who moves steadily, and light has the same speed for all (about 300,000 km/s). From this follow time dilation and length contraction by the factor γ. Einstein, 1915: mass bends space and time, and everything, even light, follows the straightest way in them.",
+      "advanced": "Special relativity: γ = 1/√(1 − v²/c²), Δt = γ·Δτ, L = L₀/γ. General relativity: the curvature of spacetime is tied to energy and momentum by the field equations. Around a ball that does not rotate the Schwarzschild metric holds, with the radius rₛ = 2GM/c². All values on this page come from these formulas."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "You fly past me almost as fast as light. How does your own clock run for you?",
+        "a": "Quite normally",
+        "b": "Very slowly",
+        "c": "Backwards",
+        "why": "On board everything runs as always. Only I see your clock run slowly, and you see mine run slowly too."
+      },
+      "q2": {
+        "ask": "Why does satellite navigation have to take relativity into account?",
+        "a": "The clocks in the satellites run at a different rate from those on the ground",
+        "b": "The satellites fly faster than light",
+        "c": "The satellites are bigger in space",
+        "why": "They gain about 38 millionths of a second a day. Without correction the position would soon be off by kilometres."
+      },
+      "q3": {
+        "ask": "Light has no mass. Why does the Sun bend it nevertheless?",
+        "a": "It follows space itself, and that is curved",
+        "b": "The Sun blows it aside",
+        "c": "Light is magnetic",
+        "why": "Mass bends space and time. Light takes the straightest way through it, and from afar that way looks bent."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "clock": "Light clock",
+      "travel": "Travel fast",
+      "space": "Curved space"
+    },
+    "speed": "Speed",
+    "ofLight": "{percent} % of the speed of light",
+    "clockScene": "Two clocks in which light runs up and down between mirrors. The upper one flies past, its light takes a zigzag way.",
+    "moving": "Ticks of the flying clock",
+    "rest": "Ticks of the clock at rest",
+    "zero": "Set both to zero",
+    "slower": "The flying clock runs {gamma} times slower.",
+    "clock": {
+      "simple": "In each clock a ball of light jumps between two mirrors. In the flying clock it has to go slantwise, so the way is longer. But light is never faster. So this clock ticks more slowly!",
+      "school": "The light takes the hypotenuse of a right-angled triangle, the other clock only the short side. With Pythagoras this gives the factor γ = {gamma}. Not only this clock is slow, but everything on board: heartbeat, ageing, thoughts.",
+      "advanced": "(c·Δt)² = (c·Δτ)² + (v·Δt)² leads to Δt = γ·Δτ with γ = {gamma}. The effect is mutual; there is no contradiction, since both judge differently what happens at the same time. The clock is also shown shortened by γ along its way. What an eye would see (light travel time, aberration) is left out."
+    },
+    "example": {
+      "gps": {
+        "name": "In your phone",
+        "simple": "Navigation satellites have very precise clocks. They run a tiny bit fast. If nobody corrected that, your phone would soon show you in the wrong place.",
+        "school": "The speed makes the clocks lose 7 millionths of a second a day, the weaker gravity makes them gain 46. In total they gain 38 to 39.",
+        "advanced": "−7.2 µs/d (speed) and +45.8 µs/d (gravity), together +38.6 µs/d. Without correction the error in distance would grow by about 11 km a day. The frequency is therefore set slightly lower before launch."
+      },
+      "muon": {
+        "name": "Particles from above",
+        "simple": "High up in the air tiny particles are created that fall apart at once. Really they should never get down to us. But as they are so fast, their time runs slowly, and they make it.",
+        "school": "Muons live on average 2.2 millionths of a second. Even at the speed of light that would be only 660 m. At 98 % of the speed of light they live five times as long for us.",
+        "advanced": "In the muon's own system its life is not extended, but the atmosphere is flattened by γ. Both views give the same number at the ground. In a storage ring with γ = 29.3, 64.4 µs instead of 2.2 µs were measured."
+      },
+      "flight": {
+        "name": "In an aeroplane",
+        "simple": "In 1971 two researchers flew around the world with atomic clocks. Afterwards the clocks really were no longer in step with those at home.",
+        "school": "Hafele and Keating: eastwards the clocks lost about 59 billionths of a second, westwards they gained about 273.",
+        "advanced": "Predicted −40 ± 23 ns and +275 ± 21 ns, measured −59 ± 10 ns and +273 ± 7 ns. The direction matters, since the ground itself rotates eastwards and is not an inertial system."
+      }
+    },
+    "target": {
+      "label": "Where to?",
+      "proxima": "Nearest star",
+      "trappist": "TRAPPIST-1",
+      "centre": "Centre of the Milky Way",
+      "andromeda": "Andromeda Galaxy"
+    },
+    "wayPicture": "Two pictures of the flight: seen from Earth the rocket is shortened, seen from on board the way is.",
+    "wayEarth": "Seen from Earth: {way} light-years",
+    "wayBoard": "Seen from on board: {way} light-years",
+    "time": { "earth": "Passes on Earth", "board": "Passes on board" },
+    "years": "{value} years",
+    "days": "{value} days",
+    "hours": "{value} hours",
+    "probe": "As fast as the fastest probe so far, the Parker Solar Probe: 191 km/s.",
+    "collider": "Protons in the large accelerator at CERN are about this fast.",
+    "travel": {
+      "simple": "Nearly as fast as light you could get anywhere within a lifetime, even to other galaxies. But at home thousands or millions of years would have passed.",
+      "school": "From Earth it is the time on board that is stretched. For the crew it is the way that is shortened: that is why they arrive so soon, although they are never faster than light.",
+      "advanced": "L = L₀/γ and Δτ = Δt/γ are the same statement from two systems. Starting and braking are left out here. With a constant 1 g half the way and braking for the other half, a flight to the centre of the Milky Way takes about 20 years on board."
+    },
+    "twins": {
+      "name": "There and back: the twins",
+      "now": "One twin flies there and back at once: {board} older. The other one stayed at home: {earth} older.",
+      "simple": "This is really so and not a trick. The twin who travelled has stayed younger.",
+      "school": "Is it not the same for both? No: the traveller turns round and so changes direction. The one at home does not.",
+      "advanced": "The own time along a world line depends on the way through spacetime, and the straight one is the longest. The one who turns round uses two inertial systems, so the situation is not symmetrical."
+    },
+    "body": {
+      "label": "Which body?",
+      "earth": {
+        "name": "Earth",
+        "simple": "The Earth makes a dent too, but far too tiny to see. It is still enough to keep you on the ground.",
+        "school": "Light passing the Earth is hardly bent. What holds you down is mainly the bending of time: clocks lower down run more slowly.",
+        "advanced": "rₛ = 8.9 mm. Optical clocks today measure the difference in rate for a height difference of less than a centimetre."
+      },
+      "sun": {
+        "name": "Sun",
+        "simple": "Even the Sun bends space only a very little. But one could see it: during an eclipse stars next to the Sun seemed to have moved. That made Einstein famous.",
+        "school": "Light that just grazes the edge is turned by 1.75 seconds of arc, as small as a coin seen from more than two kilometres away. It was measured for the first time at the solar eclipse in 1919. Set the slider to 1.",
+        "advanced": "rₛ = 2.95 km, deflection 4GM/(c²b). Half comes from the bending of time, half from that of space; a purely Newtonian calculation gives only half the value."
+      },
+      "whiteDwarf": {
+        "name": "White dwarf",
+        "simple": "A burnt-out star: as heavy as the Sun, but only as big as the Earth. Now the dent is just visible.",
+        "school": "The values are those of Sirius B: 1.02 solar masses, 5,634 km radius. Its light reaches us noticeably reddened, since time runs more slowly there.",
+        "advanced": "rₛ/R ≈ 5 · 10⁻⁴. The gravitational redshift of Sirius B is one of the classical tests of the theory. Held up by the degeneracy pressure of the electrons, at most to about 1.4 solar masses."
+      },
+      "neutronStar": {
+        "name": "Neutron star",
+        "simple": "Heavier than the Sun, but only as big as a city. Here space has a real funnel, and light goes round the corner.",
+        "school": "1.4 solar masses with a radius of about 10 km. You could see part of the back of the star, because its light is bent around to you. Clocks there run almost a quarter slower.",
+        "advanced": "rₛ/R ≈ 0.41. The surface redshift would be about 0.3. Radius and mass are typical values; real stars rotate, the calculation here is for one that does not."
+      },
+      "blackHole": {
+        "name": "Black hole",
+        "simple": "Everything is squeezed so tightly that not even light gets out. Whatever comes too close falls in. The orange ring is where light can run in a circle.",
+        "school": "The values are those of the black hole at the centre of our Milky Way: 12 million km radius, more than four million Suns. Light aimed at less than about 2.6 radii beside the middle is swallowed. Try exactly 2.6: it runs right round the hole before it gets away!",
+        "advanced": "The horizon is at rₛ, the photon sphere at 1.5 rₛ, the critical impact parameter is (3√3/2) rₛ ≈ 2.598 rₛ. The funnel ends vertically at the horizon; what is inside cannot be shown in this picture. Sagittarius A* rotates, this calculation leaves that out."
+      }
+    },
+    "beside": "Aim the light past the middle by",
+    "radii": "{value} × radius",
+    "light": "Light is turned by",
+    "surfaceClock": "Clock at the surface",
+    "seconds": "{value} seconds of arc",
+    "degrees": "{value} degrees",
+    "hits": "nothing, it hits the surface",
+    "swallowed": "It is swallowed",
+    "stands": "stands still, seen from afar",
+    "lag": {
+      "thousandths": "loses {value} thousandths of a second a year",
+      "seconds": "loses {value} seconds a year",
+      "days": "loses {value} days a year"
+    },
+    "spaceScene": "{name} in a grid that shows how strongly space is curved around it, and light passing by.",
+    "funnel": {
+      "simple": "The grid shows a flat slice through space. The dent has its real depth, nothing is exaggerated.",
+      "school": "The dent does not point \"down\", there is no such direction in space. It only shows that the distances are larger than one would expect. The bodies are drawn equally large.",
+      "advanced": "Flamm's paraboloid z = 2√(rₛ(r − rₛ)), inside the interior solution for constant density. It shows only the spatial curvature of the equatorial plane; the light path is calculated with the full metric (space and time), so it is not the shortest way on this surface."
+    }
+  }
+}
