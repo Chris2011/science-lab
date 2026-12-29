@@ -1,0 +1,111 @@
+{
+  "radioactivity": {
+    "explain": {
+      "simple": "Die meisten Atome halten ewig. Bei einigen ist der Kern zu schwer oder schlecht ausgewogen. Irgendwann verändert er sich plötzlich und schießt etwas heraus: Strahlung. Niemand kann sagen, welches Atom als Nächstes dran ist. Aber von sehr vielen Atomen ist nach einer bestimmten Zeit immer die Hälfte weg. Strahlung kann lebende Zellen schädigen. Darum hält man Abstand zu starken Quellen, stellt Blei dazwischen und bleibt nur kurz.",
+      "school": "Instabile Kerne zerfallen zufällig. Nach einer Halbwertszeit ist die Hälfte übrig, nach zweien ein Viertel. Alphastrahlung besteht aus Heliumkernen, Betastrahlung aus Elektronen aus dem Kern, Gammastrahlung aus sehr energiereichem Licht. Bei Alpha- und Betazerfall ändert sich das Element, bei Gamma nicht. Hitze, Druck oder Chemie ändern die Halbwertszeit nicht.",
+      "advanced": "N(t) = N₀ · e^(−λt) mit λ = ln 2 / T½. Die Aktivität A = λN misst man in Becquerel (Zerfälle pro Sekunde). Alphateilchen tunneln durch den Coulombwall, deshalb erstrecken sich Halbwertszeiten über mehr als zwanzig Zehnerpotenzen. Beim Betazerfall macht die schwache Wechselwirkung aus einem Neutron ein Proton, ein Elektron und ein Antineutrino. Das Antineutrino nimmt einen Teil der Energie mit, darum haben die Elektronen ein kontinuierliches Spektrum."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Von 1.000 Kernen sind nach einer Stunde 500 zerfallen. Wie viele sind nach noch einer Stunde übrig?",
+        "a": "Etwa 250",
+        "b": "Keiner",
+        "c": "Immer noch 500",
+        "why": "Von den übrigen zerfällt wieder die Hälfte. Kerne haben kein Gedächtnis: Ein alter zerfällt so wahrscheinlich wie ein neuer."
+      },
+      "q2": {
+        "ask": "Welche Strahlung hält ein Blatt Papier auf?",
+        "a": "Alphastrahlung",
+        "b": "Gammastrahlung",
+        "c": "Jede",
+        "why": "Alphateilchen sind schwer und doppelt geladen und verlieren ihre Energie schnell. Genau darum sind sie so schädlich, wenn die Quelle in den Körper gelangt."
+      },
+      "q3": {
+        "ask": "Lebensmittel werden mit Gammastrahlen gegen Keime bestrahlt. Werden sie dadurch radioaktiv?",
+        "a": "Nein, die Strahlen treffen sie nur",
+        "b": "Ja, für immer",
+        "c": "Ja, eine Halbwertszeit lang",
+        "why": "Bestrahlt werden ist wie angeleuchtet werden. Zur Quelle wird etwas nur, wenn radioaktive Stoffe daran oder hinein gelangen."
+      }
+    },
+    "choose": "Was willst du tun?",
+    "view": { "decay": "Kerne zerfallen lassen", "shield": "Strahlung aufhalten" },
+    "cube": "Würfel aus 1.000 Kernen, {left} sind noch nicht zerfallen.",
+    "curve": "Zahl der übrigen Kerne im Lauf der Zeit. Gestrichelt: was das Zerfallsgesetz erwartet. Durchgezogen: was hier passiert ist.",
+    "halves": "Halbwertszeiten",
+    "half": "Halbwertszeit: {time}",
+    "unit": { "hours": "{value} Stunden", "days": "{value} Tage", "years": "{value} Jahre", "billionYears": "{value} Milliarden Jahre" },
+    "start": "Zeit laufen lassen",
+    "stop": "Anhalten",
+    "again": "Neue Kerne",
+    "passed": "Vergangene Zeit",
+    "left": "von 1.000 Kernen sind übrig",
+    "chance": {
+      "simple": "Jede orange Kugel ist ein Kern. Zerfällt er, fliegt etwas weg, und er wird grau. Nimm neue Kerne und starte noch einmal: Andere zerfallen, aber die Kurve sieht fast gleich aus.",
+      "school": "Für einen einzelnen Kern lässt sich nur eine Wahrscheinlichkeit angeben. Bei vielen wird das Gesetz verlässlich. Gegen Ende, wenn nur wenige übrig sind, siehst du den Zufall wieder: Die durchgezogene Linie springt um die gestrichelte.",
+      "advanced": "Die Zahl der Zerfälle in kurzer Zeit folgt einer Poisson-Verteilung mit der typischen Abweichung √N. Die Tochterkerne gelten hier als stabil; tatsächlich zerfallen die von Radon und Uran in einer langen Reihe weiter bis zum Blei."
+    },
+    "nuclide": {
+      "label": "Stoff",
+      "technetium": {
+        "name": "Technetium-99m",
+        "text": "Ärzte spritzen winzige Mengen davon, um Organe mit einer Gammakamera sichtbar zu machen. Nach einem Tag ist nur noch etwa ein Sechzehntel übrig."
+      },
+      "radon": {
+        "name": "Radon-222",
+        "text": "Ein Gas, das aus dem Boden dringt und sich in Kellern sammelt. Du atmest es ein, deshalb macht es einen großen Teil unserer natürlichen Dosis aus. Lüften hilft."
+      },
+      "iodine": {
+        "name": "Iod-131",
+        "text": "Die Schilddrüse sammelt Iod. Darum ist dieses nach einem Reaktorunfall gefährlich und gegen Schilddrüsenkrebs nützlich."
+      },
+      "carbon": {
+        "name": "Kohlenstoff-14",
+        "text": "Lebewesen nehmen ihn ständig aus der Luft auf. Nach dem Tod zerfällt er nur noch. Am Rest erkennt man das Alter von Holz oder Knochen, bis etwa 50.000 Jahre."
+      },
+      "uranium": {
+        "name": "Uran-238",
+        "text": "Etwa die Hälfte dessen, was es bei der Entstehung der Erde gab, ist noch da. Sein Zerfall hält das Innere der Erde mit heiß und verrät das Alter von Gesteinen."
+      }
+    },
+    "ray": {
+      "label": "Strahlung",
+      "alpha": {
+        "name": "Alpha",
+        "simple": "Schwere Brocken, die überall anstoßen. Ein Blatt Papier oder deine Haut hält sie auf. Aber so einen Stoff nie einatmen oder verschlucken.",
+        "school": "Heliumkerne aus Americium-241, wie es in manchen Rauchmeldern steckt. In Luft kommen sie etwa 4 cm weit. Im Körper richten sie den größten Schaden an, weil sie ihre ganze Energie an einer Stelle abgeben.",
+        "advanced": "Alle Alphateilchen einer Linie haben dieselbe Energie (5,49 MeV), daher die scharfe Reichweite. Berechnet mit der Bragg-Kleeman-Regel. Der Wichtungsfaktor für die Dosis ist 20, für Beta und Gamma 1."
+      },
+      "beta": {
+        "name": "Beta",
+        "simple": "Schnelle Elektronen. Papier stört sie kaum, ein paar Millimeter Metall halten sie auf.",
+        "school": "Elektronen aus Yttrium-90, sie gehören zu den schnelleren. In Luft kommen sie mehrere Meter weit. Aluminium ist hier besser als Blei, weil beim Abbremsen in Blei Röntgenstrahlung entsteht.",
+        "advanced": "Das Spektrum reicht bis 2,28 MeV. Berechnet als exponentielle Schwächung mit μ/ρ = 17 / E^1,14 cm²/g bis zur Reichweite nach Katz und Penfold. Die Röntgenstrahlung vom Abbremsen (Bremsstrahlung) ist weggelassen."
+      },
+      "gamma": {
+        "name": "Gamma",
+        "simple": "Wie Licht, aber mit viel mehr Energie. Es geht durch dich und durch Wände. Nur dickes Blei oder viel Beton hilft. Ganz hört es nie auf, es wird nur weniger.",
+        "school": "Gammastrahlen aus Caesium-137. Jede gleich dicke Schicht lässt denselben Anteil durch. Auch doppelter Abstand hilft: Dann kommt nur ein Viertel an.",
+        "advanced": "I = I₀ · e^(−μx) bei 0,662 MeV mit Werten des NIST. In diesem Bereich überwiegt die Compton-Streuung; in Blei trägt der Photoeffekt viel bei. Gestreute Strahlen zählen nicht mit, in Wirklichkeit kommt also etwas mehr durch."
+      }
+    },
+    "material": { "label": "Material", "paper": "Papier", "aluminium": "Aluminium", "lead": "Blei" },
+    "thickness": "Dicke",
+    "through": "kommt durch",
+    "halving": "{thickness} mm dieses Materials halbieren die Gammastrahlen.",
+    "plate": "Quelle mit {ray}-Strahlung vor einer Platte aus {material}, {thickness} dick. {share} kommt durch.",
+    "dose": {
+      "title": "Wie viel ist viel?",
+      "text": {
+        "simple": "Strahlung gibt es überall: aus dem All, aus dem Boden, sogar aus Bananen. Unsere Zellen reparieren kleine Schäden ständig. Erst sehr viel auf einmal macht krank.",
+        "school": "Die Dosis in Sievert berücksichtigt, wie schädlich die Strahlenart ist und welche Organe sie trifft. Drei Regeln schützen dich: Abstand halten, abschirmen, nur kurz bleiben.",
+        "advanced": "Ab etwa 0,5 bis 1 Sv auf einmal kommt es zur akuten Strahlenkrankheit. Für kleine Dosen nimmt man vorsorglich ein Krebsrisiko proportional zur Dosis an (lineares Modell ohne Schwelle); direkt messen lässt es sich dort nicht."
+      },
+      "banana": "Eine Banane essen (Kalium-40)",
+      "dental": "Röntgen beim Zahnarzt, höchstens",
+      "year": "Ein Jahr natürliche Strahlung, Weltdurchschnitt",
+      "scan": "CT des Brustkorbs",
+      "lethal": "Auf einmal: ohne Behandlung oft tödlich"
+    }
+  }
+}

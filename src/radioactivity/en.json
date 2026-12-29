@@ -1,0 +1,111 @@
+{
+  "radioactivity": {
+    "explain": {
+      "simple": "Most atoms last forever. In a few the nucleus is too heavy or badly balanced. At some point it suddenly changes and shoots something out: radiation. Nobody can say which atom is next. But of very many atoms, half are always gone after a certain time. Radiation can damage living cells, so people keep away from strong sources, put lead in between and stay only briefly.",
+      "school": "Unstable nuclei decay by chance. After one half-life half of them are left, after two a quarter. Alpha radiation consists of helium nuclei, beta radiation of electrons from the nucleus, gamma radiation of high-energy light. The element changes with alpha and beta decay, but not with gamma. Heat, pressure or chemistry do not change the half-life.",
+      "advanced": "N(t) = N₀ · e^(−λt) with λ = ln 2 / T½. The activity A = λN is measured in becquerels (decays per second). Alpha particles tunnel through the Coulomb barrier, which is why half-lives range over more than twenty powers of ten. In beta decay the weak interaction turns a neutron into a proton, electron and antineutrino. The antineutrino takes part of the energy, so the electrons have a continuous spectrum."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Of 1,000 nuclei, 500 have decayed after one hour. How many are left after another hour?",
+        "a": "About 250",
+        "b": "None",
+        "c": "Still 500",
+        "why": "Half of those that are left decay again. The nuclei have no memory: an old one is as likely to decay as a new one."
+      },
+      "q2": {
+        "ask": "Which radiation does a sheet of paper stop?",
+        "a": "Alpha radiation",
+        "b": "Gamma radiation",
+        "c": "All of it",
+        "why": "Alpha particles are heavy and doubly charged, so they lose their energy quickly. That is exactly why they are so harmful if the source gets into your body."
+      },
+      "q3": {
+        "ask": "Food is irradiated with gamma rays to kill germs. Does it become radioactive?",
+        "a": "No, it is only hit by the rays",
+        "b": "Yes, for ever",
+        "c": "Yes, for one half-life",
+        "why": "Being irradiated is like being lit up. Something becomes a source only if radioactive substances get onto or into it."
+      }
+    },
+    "choose": "What do you want to do?",
+    "view": { "decay": "Let nuclei decay", "shield": "Stop radiation" },
+    "cube": "Cube of 1,000 nuclei, {left} have not decayed yet.",
+    "curve": "Number of nuclei left against time. Dashed: what the law of decay expects. Solid: what happened here.",
+    "halves": "half-lives",
+    "half": "Half-life: {time}",
+    "unit": { "hours": "{value} hours", "days": "{value} days", "years": "{value} years", "billionYears": "{value} billion years" },
+    "start": "Let time run",
+    "stop": "Stop",
+    "again": "New nuclei",
+    "passed": "Time passed",
+    "left": "of 1,000 nuclei are left",
+    "chance": {
+      "simple": "Each orange ball is a nucleus. When it decays, something flies off and it turns grey. Take new nuclei and start again: others decay, but the curve looks nearly the same.",
+      "school": "For a single nucleus only a probability can be given. With many the law becomes reliable. Towards the end, when only a few are left, you see chance again: the solid line jumps around the dashed one.",
+      "advanced": "The number of decays in a short time follows a Poisson distribution, with a typical deviation of √N. The daughter nuclei count as stable here; in fact those of radon and uranium decay further in a long chain down to lead."
+    },
+    "nuclide": {
+      "label": "Substance",
+      "technetium": {
+        "name": "Technetium-99m",
+        "text": "Doctors inject tiny amounts of it to make organs visible with a gamma camera. After one day only about a sixteenth is left."
+      },
+      "radon": {
+        "name": "Radon-222",
+        "text": "A gas that seeps out of the ground and collects in cellars. You breathe it in, so it makes up a large part of our natural dose. Airing helps."
+      },
+      "iodine": {
+        "name": "Iodine-131",
+        "text": "The thyroid gland collects iodine. That makes this one dangerous after a reactor accident and useful against thyroid cancer."
+      },
+      "carbon": {
+        "name": "Carbon-14",
+        "text": "Living things constantly take it up from the air. After death it only decays. From what is left you can tell the age of wood or bones, up to about 50,000 years."
+      },
+      "uranium": {
+        "name": "Uranium-238",
+        "text": "About half of what was there when the Earth formed still exists. Its decay helps to keep the inside of the Earth hot, and it tells the age of rocks."
+      }
+    },
+    "ray": {
+      "label": "Radiation",
+      "alpha": {
+        "name": "Alpha",
+        "simple": "Heavy lumps that bump into everything. A sheet of paper or your skin stops them. But never breathe in or swallow such a substance.",
+        "school": "Helium nuclei from americium-241, as used in some smoke detectors. In air they get about 4 cm far. Inside the body they do the most damage, because they release all their energy in one place.",
+        "advanced": "All alpha particles of a line have the same energy (5.49 MeV), hence the sharp range. Computed with the Bragg–Kleeman rule. The weighting factor for the dose is 20, for beta and gamma 1."
+      },
+      "beta": {
+        "name": "Beta",
+        "simple": "Fast electrons. Paper hardly bothers them, a few millimetres of metal stop them.",
+        "school": "Electrons from yttrium-90, among the faster ones. They get several metres far in air. Aluminium is better than lead here, because braking in lead produces X-rays.",
+        "advanced": "The spectrum reaches up to 2.28 MeV. Computed as exponential weakening with μ/ρ = 17 / E^1.14 cm²/g up to the range by Katz and Penfold. The X-rays from braking (bremsstrahlung) are left out."
+      },
+      "gamma": {
+        "name": "Gamma",
+        "simple": "Like light, but with far more energy. It goes through you and through walls. Only thick lead or a lot of concrete helps. It never stops completely, it only gets less.",
+        "school": "Gamma rays from caesium-137. Each layer of the same thickness lets the same share through. Twice the distance also helps: only a quarter arrives.",
+        "advanced": "I = I₀ · e^(−μx) at 0.662 MeV with values from NIST. In this range Compton scattering dominates; in lead the photoelectric effect adds a lot. Scattered rays are not counted, so in reality a bit more gets through."
+      }
+    },
+    "material": { "label": "Material", "paper": "Paper", "aluminium": "Aluminium", "lead": "Lead" },
+    "thickness": "Thickness",
+    "through": "gets through",
+    "halving": "{thickness} mm of this material halve the gamma rays.",
+    "plate": "Source with {ray} radiation in front of a plate of {material}, {thickness} thick. {share} gets through.",
+    "dose": {
+      "title": "How much is a lot?",
+      "text": {
+        "simple": "Radiation is everywhere: from space, from the ground, even from bananas. Our cells repair small damage all the time. Only very much at once makes you ill.",
+        "school": "The dose in sieverts takes into account how harmful the type of radiation is and which organs it hits. Three rules protect you: keep your distance, use shielding, stay only briefly.",
+        "advanced": "Above roughly 0.5 to 1 Sv at once there is acute radiation sickness. For small doses a cancer risk proportional to the dose is assumed as a precaution (linear no-threshold model); it cannot be measured directly there."
+      },
+      "banana": "Eating a banana (potassium-40)",
+      "dental": "X-ray at the dentist, at most",
+      "year": "One year of natural radiation, world average",
+      "scan": "CT scan of the chest",
+      "lethal": "At once: often deadly without treatment"
+    }
+  }
+}
