@@ -1,6 +1,6 @@
-import { flushPromises, mount } from '@vue/test-utils';
+import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils';
 import { createPinia } from 'pinia';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import App from '@/app/App.vue';
 import { router } from '@/app/router';
 import { useSettings } from '@/settings/settings';
@@ -16,6 +16,8 @@ async function open(path: string) {
   return { app, settings: useSettings(pinia) };
 }
 
+// all apps share the router: one left mounted would render every later page as well
+enableAutoUnmount(afterEach);
 beforeEach(() => localStorage.clear());
 
 describe('app', () => {
@@ -79,7 +81,7 @@ describe('app', () => {
     // a new visit: only the browser storage is left
     const start = await open('/');
     expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 3 solved');
-    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 27 solved');
+    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 30 solved');
     expect(start.app.get('#physics').text()).not.toContain('Quiz:');
     start.app.unmount();
     expect((await open('/chemistry/inside')).app.text()).toContain('Question 2 of 3');

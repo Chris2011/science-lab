@@ -53,6 +53,10 @@
     },
     "states": { "title": "Aggregatzustände", "lead": "Erhitze und drücke Wasser und Trockeneis und sieh, was die Moleküle machen." },
     "rates": { "title": "Reaktionstempo", "lead": "Lass Teilchen zusammenstoßen und finde heraus, was eine Reaktion schnell macht." },
+    "carbon": {
+      "title": "Kohlenstoff und Kunststoffe",
+      "lead": "Verlängere Ketten von Erdgas bis Plastik und vergleiche Diamant mit Bleistiftmine."
+    },
     "cell": { "title": "Die Zelle", "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet." },
     "leaf": { "title": "Zoom ins Blatt", "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird." },
     "blood": { "title": "Zoom ins Blut", "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt." },
@@ -65,6 +69,10 @@
       "lead": "Vom Gehirn bis zu den Toren in einer Nervenzelle, und was es braucht, damit ein Nerv feuert."
     },
     "immunity": { "title": "Immunsystem", "lead": "Sieh zu, wie der Körper Viren abwehrt, und wann eine ganze Stadt geschützt ist." },
+    "protein": {
+      "title": "Vom Gen zum Protein",
+      "lead": "Sieh zu, wie die Zelle ein Gen kopiert und daraus eine Kette baut, und ändere einzelne Buchstaben."
+    },
     "dna": {
       "title": "DNA",
       "lead": "Der Bauplan des Lebens, geschrieben mit vier Buchstaben. Ändere ihn und sieh, was die Zelle daraus macht."
@@ -88,6 +96,10 @@
     },
     "waves": { "title": "Wellen", "lead": "Tauche zwei Finger ins Wasser und sieh, wie sich Wellen verstärken und auslöschen." },
     "sound": { "title": "Schall und Töne", "lead": "Sieh, wie Luft schwingt, mische Klänge und höre eine Sirene vorbeifahren." },
+    "relativity": {
+      "title": "Relativitätstheorie",
+      "lead": "Flieg fast so schnell wie Licht und sieh, wie schwere Dinge den Raum krümmen."
+    },
     "light": {
       "title": "Licht und Linsen",
       "lead": "Knicke Licht mit Wasser, Glas und Diamant und finde heraus, wie eine Linse ein Bild macht."

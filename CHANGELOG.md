@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Carbon and plastics: lengthen a chain from methane to wax and see it melt or boil, build five plastics link by link, and compare diamond, graphite, graphene, nanotube and buckyball.
+- From gene to protein: watch the copy being written and the ribosome building the start of beta-globin, change single letters and see what happens to the chain, and let a chain fold or come apart in the heat.
+- Relativity: a light clock flying past, journeys to the stars with the time on board and on Earth, and light passing the Earth, the Sun, a neutron star or a black hole in truly curved space.
 - Reaction speed: let particles collide, change temperature, amount and catalyst until the equilibrium is reached, and see what a fridge does.
 - Immune system: an infection day by day for the first time, with memory and without antibodies, and herd immunity in a town of 600.
 - Sound and tones: air particles in a sound wave, who hears what, sounds mixed from ten partials, and the Doppler effect up to the sonic boom. Tones can be played.

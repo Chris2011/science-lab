@@ -58,11 +58,17 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Chemistry: reaction speed
 - [x] Biology: immune system
 - [x] Physics: sound and tones
+- [x] Chemistry: carbon and plastics
+- [x] Biology: from gene to protein
+- [x] Physics: relativity
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-29: Relativity: light paths and the depth of the funnel are computed with the Schwarzschild metric, nothing is exaggerated.
+- 2026-12-29: From gene to protein: uses the genetic code of the DNA topic with the real start of the beta-globin gene; folding is a bead model.
+- 2026-12-29: Carbon and plastics: chains, plastics and lattices are built from bond lengths and angles, no stored models.
 - 2026-12-29: Sound: first topic that can be heard, with the audio of the browser and no sound files.
 - 2026-12-29: Immune system: an infection from four coupled equations, and an outbreak with random meetings.
 - 2026-12-29: Reaction speed: the equilibrium is not drawn but results from single collisions.

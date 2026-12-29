@@ -44,6 +44,10 @@
     "battery": { "title": "Batteries", "lead": "Put two metals into their solutions, watch the electrons run and read the voltage." },
     "states": { "title": "States of matter", "lead": "Heat and squeeze water and dry ice, and watch how the molecules behave." },
     "rates": { "title": "Reaction speed", "lead": "Let particles bump into each other and find out what makes a reaction fast." },
+    "carbon": {
+      "title": "Carbon and plastics",
+      "lead": "Lengthen chains from natural gas to plastic, and compare diamond with pencil lead."
+    },
     "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
     "leaf": { "title": "Zoom into a leaf", "lead": "From the leaf to the molecule that catches sunlight, and how sugar comes from it." },
     "blood": { "title": "Zoom into blood", "lead": "From the vessel to the iron atom that carries your oxygen." },
@@ -53,6 +57,10 @@
       "lead": "From the brain down to the gates in a nerve cell, and what it takes to make a nerve fire."
     },
     "immunity": { "title": "Immune system", "lead": "Watch the body fight off viruses, and see when a whole town is protected." },
+    "protein": {
+      "title": "From gene to protein",
+      "lead": "Watch the cell copy a gene and build a chain from it, and change single letters."
+    },
     "dna": {
       "title": "DNA",
       "lead": "The building plan of life, written with four letters. Change it and watch what the cell makes of it."
@@ -67,6 +75,7 @@
     },
     "waves": { "title": "Waves", "lead": "Dip two fingers into water and see how waves add up and cancel out." },
     "sound": { "title": "Sound and tones", "lead": "See how air swings, mix sounds and hear a siren drive past." },
+    "relativity": { "title": "Relativity", "lead": "Fly almost as fast as light, and see how heavy things bend space." },
     "light": { "title": "Light and lenses", "lead": "Bend light with water, glass and diamond, and find out how a lens makes a picture." },
     "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." },
     "magnets": {
