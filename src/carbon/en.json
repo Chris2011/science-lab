@@ -1,0 +1,212 @@
+{
+  "carbon": {
+    "explain": {
+      "simple": "Carbon has four arms and likes to hold on to itself. So it can build chains, rings, nets and balls. No other element can do this so well. That is why petrol, plastic, sugar, wood and you yourself are made of carbon chains. The longer a chain, the better it sticks to others: gas becomes liquid, and liquid becomes wax.",
+      "school": "Carbon atoms form four bonds with each other or with other elements. Hydrocarbons consist only of carbon and hydrogen. Between their molecules there are only weak van der Waals forces, but they grow with the length of the chain. If small molecules with a double bond are linked thousands of times, plastic is made: polymerisation.",
+      "advanced": "With four neighbours carbon is sp³-hybridised (tetrahedron, 109.5°), with three sp² (flat, 120°) and has one electron left over in a π system. This explains why diamond insulates and graphite conducts. The chains are drawn in the all-anti conformation, the one of lowest energy; at room temperature real chains are bent in many places."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why is candle wax solid and natural gas a gas, although both consist of carbon and hydrogen?",
+        "a": "The long chains in wax hold on to each other more strongly",
+        "b": "Wax contains more carbon atoms that are heavy as lead",
+        "c": "The gas is hotter",
+        "why": "Weak forces act along the whole chain. The longer it is, the more they add up. Move the slider and watch the boiling point."
+      },
+      "q2": {
+        "ask": "Diamond and pencil lead are both pure carbon. Why is one so hard and the other so soft?",
+        "a": "The atoms are arranged differently",
+        "b": "Diamond contains metal",
+        "c": "Pencil lead is wet",
+        "why": "In diamond every atom holds on to four others in all directions. Graphite consists of layers that slide over each other."
+      },
+      "q3": {
+        "ask": "Why does a plastic bottle hardly rot?",
+        "a": "Hardly any living thing has enzymes that can split these chains quickly",
+        "b": "It is too heavy",
+        "c": "Plastic is not made of atoms",
+        "why": "The chains are long, sturdy and new to nature. They crumble into ever smaller pieces, microplastic, but hardly disappear."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "chains": "Lengthen chains",
+      "plastics": "Make plastic",
+      "forms": "Pure carbon"
+    },
+    "chain": "Model of a zigzag chain of {count} carbon and {hydrogen} hydrogen atoms.",
+    "points": "Boiling point (solid line) and melting point (dashed line) against the number of carbon atoms.",
+    "count": "Carbon atoms in the chain",
+    "temperature": "Temperature",
+    "now": "{name}, now {state}",
+    "change": "Melts at {melting}, boils at {boiling}.",
+    "state": { "solid": "solid", "liquid": "liquid", "gas": "gas" },
+    "alkane": {
+      "n1": "Methane",
+      "n2": "Ethane",
+      "n3": "Propane",
+      "n4": "Butane",
+      "n5": "Pentane",
+      "n6": "Hexane",
+      "n7": "Heptane",
+      "n8": "Octane",
+      "n9": "Nonane",
+      "n10": "Decane",
+      "n11": "Undecane",
+      "n12": "Dodecane",
+      "n13": "Tridecane",
+      "n14": "Tetradecane",
+      "n15": "Pentadecane",
+      "n16": "Hexadecane",
+      "n17": "Heptadecane",
+      "n18": "Octadecane",
+      "n19": "Nonadecane",
+      "n20": "Eicosane"
+    },
+    "use": {
+      "natural": {
+        "name": "Natural gas",
+        "simple": "The smallest one burns in many heating systems and gas stoves. It also comes from cows and swamps.",
+        "school": "Natural gas is mostly methane, with some ethane. It burns to carbon dioxide and water: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+        "advanced": "Per unit of heat methane releases the least carbon dioxide of all fossil fuels, because it has the most hydrogen per carbon atom. Unburnt it is itself a strong greenhouse gas."
+      },
+      "bottled": {
+        "name": "Gas in bottles",
+        "simple": "Camping stoves and lighters contain these. Under pressure they become liquid, so a lot fits into a small bottle.",
+        "school": "Liquefied petroleum gas is a mixture of propane and butane. In winter you need propane: butane boils at only 0 °C, so below that no gas comes out of the bottle.",
+        "advanced": "From four carbon atoms on there are different forms with the same formula: n-butane and isobutane. The branched one boils lower, because its molecules touch over a smaller area."
+      },
+      "petrol": {
+        "name": "Petrol",
+        "simple": "These chains are liquid, but evaporate easily. You can smell it at the filling station. The vapour burns explosively and drives the engine.",
+        "school": "Petrol is a mixture of hundreds of substances with 4 to 12 carbon atoms. Refineries separate crude oil by boiling point in tall towers.",
+        "advanced": "Straight chains ignite too early (knocking), branched ones do not. The octane rating compares a petrol with a mixture of isooctane (100) and n-heptane (0). Refineries therefore rearrange and split the chains."
+      },
+      "diesel": {
+        "name": "Diesel and heating oil",
+        "simple": "Longer chains are thicker and evaporate hardly at all. Lorries, ships and heating systems burn them.",
+        "school": "Diesel contains 9 to 25 carbon atoms per molecule. In the cold the longest ones become solid as wax and clog the filter, so there is winter diesel.",
+        "advanced": "In a diesel engine straight chains are wanted, because they ignite by themselves under pressure. The measure is the cetane number: hexadecane is 100. The melting points rise in a zigzag for short chains, as even and odd ones pack differently in the crystal."
+      },
+      "wax": {
+        "name": "Wax",
+        "simple": "From here on it is solid at room temperature: candle wax. Even longer ones, thousands of atoms long, are plastic.",
+        "school": "Paraffin wax contains 20 to 40 carbon atoms. In a candle it is not the solid wax that burns, but its vapour at the wick.",
+        "advanced": "The boiling point rises more and more slowly with length. Above about 400 °C the C–C bonds break before the molecule evaporates, so long chains can only be distilled in a vacuum. Polyethylene is the same molecule with thousands of links."
+      }
+    },
+    "piece": "Model of a piece of {name} made of {units} links.",
+    "units": "Links in the chain",
+    "monomer": "Made from {name}:",
+    "linking": {
+      "simple": "Imagine paper clips: one alone is small, thousands in a row make a long chain. In real plastic there are thousands of links, here you see only a tiny piece.",
+      "school": "In the double bond one of the two bonds opens and grips the next molecule. That is how the links join without anything being left over (chain polymerisation).",
+      "advanced": "A radical or a metal catalyst starts the chain. In the model the groups change sides regularly (syndiotactic); depending on the catalyst they can also all be on one side or at random, which decides whether the plastic can crystallise. A chain of polystyrene has a molar mass of 100,000 to 400,000 g/mol, about 1,000 to 4,000 links."
+    },
+    "plastic": {
+      "label": "Plastic",
+      "polyethylene": {
+        "short": "PE",
+        "name": "Polyethylene",
+        "monomer": "ethylene",
+        "simple": "Bags, films, bottles, canisters. No other plastic is made as often.",
+        "school": "About a third of all plastic. The chain is a wax molecule without end. Straight chains lie close together and are firm (HDPE), branched ones give soft film (LDPE).",
+        "advanced": "HDPE melts at 120 to 130 °C, LDPE at 105 to 115 °C. The density stays below that of water (0.88 to 0.96 g/cm³), so it floats: this is used for sorting."
+      },
+      "polypropylene": {
+        "short": "PP",
+        "name": "Polypropylene",
+        "monomer": "propylene",
+        "simple": "Yoghurt cups, lunch boxes, ropes, car bumpers. It can stand boiling water.",
+        "school": "Second most common plastic. The small side arm made of carbon and hydrogen keeps the chains stiffer, so it melts only at 160 °C.",
+        "advanced": "Only when all methyl groups sit on the same side (isotactic) does it crystallise and become useful. Ziegler and Natta received the Nobel Prize in 1963 for the catalysts that do this."
+      },
+      "pvc": {
+        "short": "PVC",
+        "name": "Polyvinyl chloride",
+        "monomer": "vinyl chloride",
+        "simple": "Pipes, window frames, floors, cables. The green balls are chlorine.",
+        "school": "Third most common plastic, about 40 million tonnes a year. By itself it is hard; plasticisers make it soft, for example for cable sheaths.",
+        "advanced": "The polar C–Cl bond makes the chains attract each other strongly. When it burns, hydrogen chloride is released. Some phthalates used as plasticisers are restricted because they act like hormones."
+      },
+      "polystyrene": {
+        "short": "PS",
+        "name": "Polystyrene",
+        "monomer": "styrene",
+        "simple": "Foamed with air it is the white stuff around new devices. Unfoamed it is clear and brittle, like a CD case.",
+        "school": "The big rings get in each other's way. The chains cannot arrange themselves, so the plastic is clear as glass and breaks easily.",
+        "advanced": "Atactic polystyrene is amorphous and softens at its glass transition near 100 °C, without a melting point. Foam consists of air for the most part, and that is what insulates."
+      },
+      "ptfe": {
+        "short": "PTFE",
+        "name": "Teflon (PTFE)",
+        "monomer": "tetrafluoroethylene",
+        "simple": "The coating of non-stick pans. Nothing sticks to it, not even a gecko.",
+        "school": "Fluorine wraps the chain completely. It holds its electrons so tightly that other substances find nothing to grip. It melts only at 327 °C.",
+        "advanced": "The C–F bond is among the strongest single bonds. Real chains are slightly twisted, because fluorine is larger than hydrogen; the model shows them straight. Related small molecules (PFAS) remain in the environment for a very long time."
+      }
+    },
+    "waste": {
+      "title": "Where does it all go?",
+      "text": {
+        "simple": "People have made more than nine billion tonnes of plastic since 1950. That is more than a tonne for each of us. Less than a tenth was recycled. Use it for a long time, and do not throw it into nature.",
+        "school": "More than 400 million tonnes are added every year. Less than 10 % was recycled, about 14 % burnt, the rest lies in landfills or in the environment.",
+        "advanced": "Mixed and dirty plastics can hardly be recycled, because the different chains do not mix and become shorter with each melting. Figures: 9.2 billion tonnes made from 1950 to 2017 (Wikipedia, Plastic)."
+      }
+    },
+    "model": "Model of the arrangement of the atoms in {name}.",
+    "fact": {
+      "neighbours": "Each atom holds on to",
+      "hardness": "Hardness",
+      "current": "Electric current"
+    },
+    "form": {
+      "label": "Form of carbon",
+      "diamond": {
+        "name": "Diamond",
+        "neighbours": "4 others",
+        "hardness": "10 of 10 (Mohs)",
+        "current": "does not flow",
+        "simple": "Every ball holds on to four others, in all directions. That is why nothing in nature is harder. Diamonds cut stone and glass.",
+        "school": "A single huge molecule of tetrahedra. All electrons are fixed in bonds, so it is clear and does not conduct electricity. But it conducts heat better than any other natural material.",
+        "advanced": "C–C distance 154 pm, density 3.5 g/cm³, band gap 5.5 eV. At normal pressure graphite is slightly more stable; diamonds form deep in the Earth's mantle and stay as they are because the barrier is so high."
+      },
+      "graphite": {
+        "name": "Graphite",
+        "neighbours": "3 others",
+        "hardness": "1 to 2 of 10 (Mohs)",
+        "current": "flows along the layers",
+        "simple": "Layers like sheets of paper. They slide over each other easily. When you write with a pencil, layers stay on the paper.",
+        "school": "Inside a layer the bonds are strong, between the layers only weak. The fourth electron of each atom is free to move, so graphite conducts and is black.",
+        "advanced": "142 pm within the layer, 335 pm from layer to layer. Density 2.1 to 2.2 g/cm³. In lithium-ion batteries lithium slips in between the layers (LiC₆)."
+      },
+      "graphene": {
+        "name": "Graphene",
+        "neighbours": "3 others",
+        "hardness": "very tear-resistant",
+        "current": "flows very well",
+        "simple": "A single layer of graphite, only one atom thick. It was first pulled off with sticky tape!",
+        "school": "Geim and Novoselov isolated it in 2004 and received the Nobel Prize in 2010. It is regarded as the strongest material ever measured.",
+        "advanced": "Tensile strength about 130 GPa, Young's modulus about 1 TPa. Near the Dirac points the energy rises linearly with momentum, so electrons behave as if they had no mass."
+      },
+      "nanotube": {
+        "name": "Nanotube",
+        "neighbours": "3 others",
+        "hardness": "very tear-resistant",
+        "current": "depends on the way it is rolled",
+        "simple": "A layer rolled up into a tube, ten thousand times thinner than a hair or even more. It makes bicycle frames and rackets stronger.",
+        "school": "Tubes with a single wall are about 0.5 to 2 nm wide, but can be many thousand times as long. They became known in 1991 through Iijima.",
+        "advanced": "The rolling vector (n, m) decides: if n − m can be divided by 3, the tube conducts like a metal, otherwise it is a semiconductor. Here you see a (6,6) armchair tube, 0.81 nm wide."
+      },
+      "buckyball": {
+        "name": "Buckyball (C₆₀)",
+        "neighbours": "3 others",
+        "hardness": "soft as a crystal",
+        "current": "hardly flows",
+        "simple": "60 atoms, arranged like the corners of a football. There are such balls in soot and even in space.",
+        "school": "12 pentagons and 20 hexagons. The pentagons bend the net into a ball. Discovered in 1985 and named after the architect Buckminster Fuller, who built domes in this way.",
+        "advanced": "0.71 nm from nucleus to nucleus, density of the crystal 1.65 g/cm³. By Euler's formula every closed cage of pentagons and hexagons needs exactly 12 pentagons. Combined with potassium (K₃C₆₀) it becomes superconducting."
+      }
+    }
+  }
+}
