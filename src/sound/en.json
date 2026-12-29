@@ -1,0 +1,172 @@
+{
+  "sound": {
+    "explain": {
+      "simple": "Sound is air that trembles. A loudspeaker, a string or your voice pushes the air, and the push travels on to your ear. The air itself stays where it is. Fast trembling makes a high tone, slow trembling a low one. Strong trembling is loud. Where there is nothing, for example in space, there is no sound.",
+      "school": "Sound is a longitudinal wave: the particles swing in the direction in which the wave travels, so it becomes denser and thinner by turns. The frequency gives the pitch, the amplitude the loudness, the mixture of partials the timbre. In air at 20 °C sound travels at 343 m/s, in water more than four times and in iron about fifteen times as fast.",
+      "advanced": "For an ideal gas c = √(γRT/M): the speed depends on temperature and molar mass, but not on pressure. That is why a voice sounds different with helium. Sound is so fast that the compression is adiabatic. Loudness is given as a level in decibels: L = 20 · log₁₀(p / 20 µPa)."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "You see lightning and hear thunder six seconds later. How far away was it?",
+        "a": "About 2 km",
+        "b": "About 6 km",
+        "c": "About 20 km",
+        "why": "Sound needs about three seconds per kilometre. The light is there practically at once."
+      },
+      "q2": {
+        "ask": "A flute and a violin play the same note equally loud. Why do they sound different?",
+        "a": "Their partials are of different strength",
+        "b": "Their sound travels at different speeds",
+        "c": "The violin swings faster",
+        "why": "The lowest tone is the same. What is mixed in above it makes the timbre. Try it with the sliders."
+      },
+      "q3": {
+        "ask": "A spaceship explodes in space. What do you hear in another ship next to it?",
+        "a": "Nothing",
+        "b": "A dull bang",
+        "c": "A very loud bang",
+        "why": "Without air or another material nothing can carry the trembling. Films cheat here."
+      }
+    },
+    "choose": "What do you want to do?",
+    "view": { "air": "See and hear a tone", "timbre": "Mix a sound", "passing": "Drive past" },
+    "tube": "A loudspeaker pushes air particles through a tube, dense and thin zones travel to the right, five marked particles only swing to and fro.",
+    "frequency": "Swings per second",
+    "swing": "How far the air swings",
+    "play": "Play the tone",
+    "stop": "Stop",
+    "quiet": "Set your device to quiet first.",
+    "medium": { "label": "Sound travels through", "air": "Air", "water": "Water", "iron": "Iron" },
+    "length": "from one dense zone to the next, at {speed} m/s",
+    "who": "Who hears this tone?",
+    "hears": "hears it",
+    "deaf": "does not hear it",
+    "listener": { "human": "Humans", "dog": "Dogs", "cat": "Cats", "elephant": "Elephants", "porpoise": "Porpoises" },
+    "range": {
+      "infra": {
+        "name": "Infrasound",
+        "simple": "Too low for us. Elephants hear such tones and talk to each other with them.",
+        "school": "Below about 20 Hz we no longer hear a tone, at most we feel a trembling. Earthquakes, volcanoes and storms produce infrasound.",
+        "advanced": "Low frequencies are hardly absorbed by the air and travel very far. Stations around the world use this to detect nuclear tests."
+      },
+      "audible": {
+        "name": "We can hear this",
+        "simple": "The balls are drawn very slowly, in reality they would be far too fast to see. Look at the yellow ones: they stay in their place.",
+        "school": "Humans hear from 20 to 20,000 Hz, older people less and less of the high tones. The concert pitch A has 440 Hz, a piano reaches from 27.5 to 4,186 Hz.",
+        "advanced": "The movement is strongly exaggerated: in normal speech the air swings by far less than a thousandth of a millimetre. The number of waves in the picture rises with the pitch, but is not to scale. Pressure and displacement are a quarter wave apart."
+      },
+      "ultra": {
+        "name": "Ultrasound",
+        "simple": "Too high for us. A dog whistle works like this. Bats find moths with it in the dark.",
+        "school": "Bats and porpoises call and listen for the echo. Doctors use ultrasound of several million hertz to look into the belly.",
+        "advanced": "The smallest detail that can be seen is about one wavelength: at 5 MHz in the body around 0.3 mm. Higher frequencies show more, but do not get as deep."
+      }
+    },
+    "loud": {
+      "title": "How loud is loud?",
+      "text": {
+        "simple": "From about 85 on it becomes dangerous for your ears if it lasts long. The fine hairs in the ear do not grow back.",
+        "school": "Ten decibels more mean ten times the power, but to us it sounds only about twice as loud. At 85 dB the limit at work is eight hours a day, and with every 3 dB more only half as long.",
+        "advanced": "20 dB more mean ten times the sound pressure. The ear covers from the threshold of hearing (20 µPa) to pain a range of more than a million to one in pressure. The figures hold for certain distances, the jackhammer and jet engine for one metre."
+      },
+      "threshold": "The quietest we can hear",
+      "talk": "Conversation",
+      "car": "Car passing at 30 km/h",
+      "harm": "Harmful over a long time",
+      "hammer": "Jackhammer",
+      "pain": "It hurts",
+      "jet": "Jet engine close by"
+    },
+    "shape": "Shape of the wave that results from the partials.",
+    "wave": { "label": "Ready-made mixtures", "sine": "Pure tone", "triangle": "Triangle", "square": "Square", "sawtooth": "Sawtooth" },
+    "partial": "{hertz} Hz",
+    "timbre": {
+      "simple": "A pure tone sounds dull. Mix in higher ones: twice as fast, three times, four times. The tone does not get higher, only sharper and brighter. Every instrument has its own mixture.",
+      "school": "A string swings as a whole and at the same time in halves, thirds and quarters. These are the partials. In a clarinet the odd ones are strong, so it sounds hollow; that resembles the square wave.",
+      "advanced": "Every periodic wave can be put together from sines (Fourier). Square: odd partials with 1/n, triangle: odd ones with 1/n² and changing sign, sawtooth: all with 1/n. With only ten partials ripples remain near the jumps (Gibbs phenomenon). The phases change the picture, but we hardly hear them."
+    },
+    "interval": {
+      "label": "Add a second tone",
+      "none": "None",
+      "octave": "Octave",
+      "fifth": "Fifth",
+      "third": "Third",
+      "tritone": "Tritone",
+      "beat": "Out of tune"
+    },
+    "together": {
+      "none": {
+        "simple": "Add a second tone. Some fit well together, others rub.",
+        "school": "Two tones sound pleasant together if their frequencies form a simple ratio.",
+        "advanced": "What counts as consonant also depends on timbre and habit; a simple ratio lets many partials coincide."
+      },
+      "octave": {
+        "simple": "Exactly twice as fast. It fits so well that it sounds almost like one tone.",
+        "school": "Ratio 2 to 1. We give both tones the same name, such as A and A.",
+        "advanced": "All partials of the upper tone are contained in the lower one."
+      },
+      "fifth": {
+        "simple": "While one swings twice, the other swings three times. That sounds open and calm. Many songs begin like this.",
+        "school": "Ratio 3 to 2. Violin strings are tuned a fifth apart.",
+        "advanced": "On a piano the fifth is 2^(7/12) = 1.498, two hundredths of a semitone too narrow. Only so can all keys be played on the same instrument."
+      },
+      "third": {
+        "simple": "Four swings to five. With it a chord sounds cheerful.",
+        "school": "Ratio 5 to 4, the major third.",
+        "advanced": "Here the piano deviates clearly: 2^(4/12) = 1.260 instead of 1.250, 14 hundredths of a semitone too wide."
+      },
+      "tritone": {
+        "simple": "That rubs! Film music uses it when it gets creepy.",
+        "school": "Half an octave, ratio about 1.414. There is no simple ratio, the pattern of the wave hardly repeats.",
+        "advanced": "The ratio is √2, an irrational number: strictly speaking the sum is not periodic at all."
+      },
+      "beat": {
+        "simple": "Almost the same tone. Together they get louder and quieter again and again. This is how you tune a guitar: until the wobbling stops.",
+        "school": "The tones are 220 and 222.2 Hz. They get in and out of step 2.2 times per second, this is called a beat.",
+        "advanced": "sin a + sin b = 2 · sin((a+b)/2) · cos((a−b)/2). The loudness changes with the difference of the frequencies. The picture shows a hundred swings instead of four."
+      }
+    },
+    "speed": "Speed of the source",
+    "source": {
+      "label": "Speed of",
+      "bicycle": "Bicycle",
+      "ambulance": "Ambulance",
+      "train": "Fast train",
+      "airliner": "Airliner",
+      "fighter": "Fighter jet"
+    },
+    "circles": "Circles of sound around a source that moves to the right at {speed} km/h, with one listener ahead and one behind.",
+    "ahead": "Heard ahead",
+    "behind": "Heard behind",
+    "nothing": "nothing yet",
+    "siren": "The siren itself has {hertz}. It drives at {mach} times the speed of sound.",
+    "pass": "Hear it pass",
+    "cone": "The cone opens by {angle}° to each side.",
+    "moving": {
+      "still": {
+        "name": "At rest",
+        "simple": "The circles are the same on all sides. Everybody hears the same tone.",
+        "school": "The wavelength is equal in all directions, so the frequency is too.",
+        "advanced": "The same holds if source and listener move in the same way in still air."
+      },
+      "moving": {
+        "name": "Higher ahead, lower behind",
+        "simple": "The siren drives after its own sound. Ahead the circles crowd together: higher tone. Behind they are far apart: lower. That is why it goes eee-ooo when an ambulance passes.",
+        "school": "This is the Doppler effect. For a moving source f′ = f · c / (c ∓ v). Bats, speed cameras and doctors measure speeds with it.",
+        "advanced": "If the listener moves instead, f′ = f · (c ± v) / c: the medium makes a difference between the two. With light in a vacuum there is none, there only the relative speed counts. The red shift of galaxies is similar, but there space itself expands. The tone for passing is computed from the time the sound needs to a place 10 m beside the road."
+      },
+      "barrier": {
+        "name": "As fast as sound",
+        "simple": "The source rides exactly on its own sound. In front all the circles pile up into a wall.",
+        "school": "At 20 °C this is about 1,235 km/h. All crests arrive ahead at the same time.",
+        "advanced": "The formula gives an infinite frequency. In reality it becomes a shock wave, because strong compression travels faster. High up, where it is colder, sound is slower."
+      },
+      "boom": {
+        "name": "Faster than sound",
+        "simple": "The jet is there before its sound. The circles form a cone behind it. When it sweeps over you, you hear a bang. Not only once when it breaks the barrier, but everywhere along the way.",
+        "school": "Ahead nobody hears anything. The crests add up to a cone, the Mach cone. Its edge is the sonic boom.",
+        "advanced": "sin α = c / v = 1 / Ma for the half angle. A whip cracks for the same reason: its tip gets faster than sound."
+      }
+    }
+  }
+}
