@@ -1,0 +1,212 @@
+{
+  "carbon": {
+    "explain": {
+      "simple": "Kohlenstoff hat vier Arme und hält sich gern an sich selbst fest. So kann er Ketten, Ringe, Netze und Bälle bauen. Kein anderes Element kann das so gut. Darum bestehen Benzin, Plastik, Zucker, Holz und auch du aus Kohlenstoffketten. Je länger eine Kette, desto besser haftet sie an anderen: Aus Gas wird Flüssigkeit, aus Flüssigkeit Wachs.",
+      "school": "Kohlenstoffatome gehen vier Bindungen miteinander oder mit anderen Elementen ein. Kohlenwasserstoffe bestehen nur aus Kohlenstoff und Wasserstoff. Zwischen ihren Molekülen wirken nur schwache Van-der-Waals-Kräfte, sie wachsen aber mit der Kettenlänge. Verknüpft man kleine Moleküle mit Doppelbindung tausendfach, entsteht Kunststoff: Polymerisation.",
+      "advanced": "Mit vier Nachbarn ist Kohlenstoff sp³-hybridisiert (Tetraeder, 109,5°), mit dreien sp² (eben, 120°) und hat ein Elektron im π-System übrig. Darum isoliert Diamant, und Graphit leitet. Die Ketten sind in der all-anti-Konformation gezeichnet, der energieärmsten; bei Raumtemperatur sind echte Ketten an vielen Stellen geknickt."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum ist Kerzenwachs fest und Erdgas ein Gas, obwohl beide aus Kohlenstoff und Wasserstoff bestehen?",
+        "a": "Die langen Ketten im Wachs halten sich stärker aneinander fest",
+        "b": "Wachs enthält Kohlenstoffatome, die schwer wie Blei sind",
+        "c": "Das Gas ist heißer",
+        "why": "Schwache Kräfte wirken entlang der ganzen Kette. Je länger sie ist, desto mehr kommt zusammen. Bewege den Regler und achte auf den Siedepunkt."
+      },
+      "q2": {
+        "ask": "Diamant und Bleistiftmine sind beide reiner Kohlenstoff. Warum ist das eine so hart und das andere so weich?",
+        "a": "Die Atome sind anders angeordnet",
+        "b": "Diamant enthält Metall",
+        "c": "Die Mine ist nass",
+        "why": "Im Diamant hält jedes Atom vier andere in alle Richtungen fest. Graphit besteht aus Schichten, die übereinander gleiten."
+      },
+      "q3": {
+        "ask": "Warum verrottet eine Plastikflasche kaum?",
+        "a": "Kaum ein Lebewesen hat Enzyme, die diese Ketten schnell spalten",
+        "b": "Sie ist zu schwer",
+        "c": "Plastik besteht nicht aus Atomen",
+        "why": "Die Ketten sind lang, stabil und neu für die Natur. Sie zerbröseln zu immer kleineren Stücken, Mikroplastik, verschwinden aber kaum."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "chains": "Ketten verlängern",
+      "plastics": "Plastik machen",
+      "forms": "Reiner Kohlenstoff"
+    },
+    "chain": "Modell einer Zickzackkette aus {count} Kohlenstoff- und {hydrogen} Wasserstoffatomen.",
+    "points": "Siedepunkt (durchgezogen) und Schmelzpunkt (gestrichelt) gegen die Zahl der Kohlenstoffatome.",
+    "count": "Kohlenstoffatome in der Kette",
+    "temperature": "Temperatur",
+    "now": "{name}, jetzt {state}",
+    "change": "Schmilzt bei {melting}, siedet bei {boiling}.",
+    "state": { "solid": "fest", "liquid": "flüssig", "gas": "gasförmig" },
+    "alkane": {
+      "n1": "Methan",
+      "n2": "Ethan",
+      "n3": "Propan",
+      "n4": "Butan",
+      "n5": "Pentan",
+      "n6": "Hexan",
+      "n7": "Heptan",
+      "n8": "Octan",
+      "n9": "Nonan",
+      "n10": "Decan",
+      "n11": "Undecan",
+      "n12": "Dodecan",
+      "n13": "Tridecan",
+      "n14": "Tetradecan",
+      "n15": "Pentadecan",
+      "n16": "Hexadecan",
+      "n17": "Heptadecan",
+      "n18": "Octadecan",
+      "n19": "Nonadecan",
+      "n20": "Eicosan"
+    },
+    "use": {
+      "natural": {
+        "name": "Erdgas",
+        "simple": "Das kleinste verbrennt in vielen Heizungen und Gasherden. Es kommt auch aus Kühen und Sümpfen.",
+        "school": "Erdgas ist vor allem Methan mit etwas Ethan. Es verbrennt zu Kohlendioxid und Wasser: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+        "advanced": "Pro Wärmemenge setzt Methan von allen fossilen Brennstoffen am wenigsten Kohlendioxid frei, weil es am meisten Wasserstoff pro Kohlenstoffatom hat. Unverbrannt ist es selbst ein starkes Treibhausgas."
+      },
+      "bottled": {
+        "name": "Gas in Flaschen",
+        "simple": "Steckt in Campingkochern und Feuerzeugen. Unter Druck wird es flüssig, so passt viel in eine kleine Flasche.",
+        "school": "Flüssiggas ist eine Mischung aus Propan und Butan. Im Winter braucht man Propan: Butan siedet schon bei 0 °C, darunter kommt also kein Gas aus der Flasche.",
+        "advanced": "Ab vier Kohlenstoffatomen gibt es verschiedene Formen mit derselben Formel: n-Butan und Isobutan. Das verzweigte siedet niedriger, weil sich seine Moleküle auf kleinerer Fläche berühren."
+      },
+      "petrol": {
+        "name": "Benzin",
+        "simple": "Diese Ketten sind flüssig, verdunsten aber leicht. An der Tankstelle riechst du es. Der Dampf verbrennt explosionsartig und treibt den Motor an.",
+        "school": "Benzin ist eine Mischung aus Hunderten Stoffen mit 4 bis 12 Kohlenstoffatomen. Raffinerien trennen Rohöl in hohen Türmen nach dem Siedepunkt.",
+        "advanced": "Gerade Ketten zünden zu früh (Klopfen), verzweigte nicht. Die Oktanzahl vergleicht Benzin mit einer Mischung aus Isooctan (100) und n-Heptan (0). Raffinerien bauen die Ketten deshalb um und spalten sie."
+      },
+      "diesel": {
+        "name": "Diesel und Heizöl",
+        "simple": "Längere Ketten sind zäher und verdunsten kaum. Lastwagen, Schiffe und Heizungen verbrennen sie.",
+        "school": "Diesel enthält 9 bis 25 Kohlenstoffatome pro Molekül. Bei Kälte werden die längsten als Wachs fest und verstopfen den Filter, darum gibt es Winterdiesel.",
+        "advanced": "Im Dieselmotor sind gerade Ketten erwünscht, weil sie sich unter Druck selbst entzünden. Das Maß ist die Cetanzahl: Hexadecan hat 100. Die Schmelzpunkte steigen bei kurzen Ketten im Zickzack, weil sich gerade und ungerade im Kristall verschieden packen."
+      },
+      "wax": {
+        "name": "Wachs",
+        "simple": "Ab hier ist es bei Zimmertemperatur fest: Kerzenwachs. Noch längere, Tausende Atome lang, sind Plastik.",
+        "school": "Paraffinwachs enthält 20 bis 40 Kohlenstoffatome. Bei einer Kerze brennt nicht das feste Wachs, sondern sein Dampf am Docht.",
+        "advanced": "Der Siedepunkt steigt mit der Länge immer langsamer. Über etwa 400 °C brechen die C–C-Bindungen, bevor das Molekül verdampft, lange Ketten lassen sich also nur im Vakuum destillieren. Polyethylen ist dasselbe Molekül mit Tausenden Gliedern."
+      }
+    },
+    "piece": "Modell eines Stücks {name} aus {units} Gliedern.",
+    "units": "Glieder der Kette",
+    "monomer": "Hergestellt aus {name}:",
+    "linking": {
+      "simple": "Denk an Büroklammern: Eine allein ist klein, Tausende hintereinander sind eine lange Kette. In echtem Plastik sind es Tausende Glieder, hier siehst du nur ein winziges Stück.",
+      "school": "In der Doppelbindung öffnet sich eine der beiden Bindungen und greift das nächste Molekül. So verbinden sich die Glieder, ohne dass etwas übrig bleibt (Kettenpolymerisation).",
+      "advanced": "Ein Radikal oder ein Metallkatalysator startet die Kette. Im Modell wechseln die Gruppen regelmäßig die Seite (syndiotaktisch); je nach Katalysator können auch alle auf einer Seite oder zufällig sitzen, und das entscheidet, ob der Kunststoff kristallisieren kann. Eine Polystyrolkette hat eine molare Masse von 100.000 bis 400.000 g/mol, etwa 1.000 bis 4.000 Glieder."
+    },
+    "plastic": {
+      "label": "Kunststoff",
+      "polyethylene": {
+        "short": "PE",
+        "name": "Polyethylen",
+        "monomer": "Ethen",
+        "simple": "Tüten, Folien, Flaschen, Kanister. Kein anderer Kunststoff wird so oft hergestellt.",
+        "school": "Etwa ein Drittel aller Kunststoffe. Die Kette ist ein Wachsmolekül ohne Ende. Gerade Ketten liegen eng beieinander und sind fest (HDPE), verzweigte ergeben weiche Folie (LDPE).",
+        "advanced": "HDPE schmilzt bei 120 bis 130 °C, LDPE bei 105 bis 115 °C. Die Dichte bleibt unter der von Wasser (0,88 bis 0,96 g/cm³), es schwimmt also: Das nutzt man zum Sortieren."
+      },
+      "polypropylene": {
+        "short": "PP",
+        "name": "Polypropylen",
+        "monomer": "Propen",
+        "simple": "Joghurtbecher, Brotdosen, Seile, Stoßstangen. Es verträgt kochendes Wasser.",
+        "school": "Zweithäufigster Kunststoff. Der kleine Seitenarm aus Kohlenstoff und Wasserstoff macht die Ketten steifer, es schmilzt erst bei 160 °C.",
+        "advanced": "Nur wenn alle Methylgruppen auf derselben Seite sitzen (isotaktisch), kristallisiert es und wird brauchbar. Ziegler und Natta bekamen 1963 den Nobelpreis für die Katalysatoren, die das schaffen."
+      },
+      "pvc": {
+        "short": "PVC",
+        "name": "Polyvinylchlorid",
+        "monomer": "Vinylchlorid",
+        "simple": "Rohre, Fensterrahmen, Böden, Kabel. Die grünen Kugeln sind Chlor.",
+        "school": "Dritthäufigster Kunststoff, etwa 40 Millionen Tonnen im Jahr. Von sich aus ist es hart; Weichmacher machen es weich, etwa für Kabelmäntel.",
+        "advanced": "Durch die polare C–Cl-Bindung ziehen sich die Ketten stark an. Beim Verbrennen entsteht Chlorwasserstoff. Einige Phthalate, die als Weichmacher dienen, sind beschränkt, weil sie wie Hormone wirken."
+      },
+      "polystyrene": {
+        "short": "PS",
+        "name": "Polystyrol",
+        "monomer": "Styrol",
+        "simple": "Mit Luft aufgeschäumt ist es das weiße Zeug um neue Geräte. Ungeschäumt ist es klar und spröde wie eine CD-Hülle.",
+        "school": "Die großen Ringe sind sich im Weg. Die Ketten können sich nicht ordnen, darum ist der Kunststoff glasklar und bricht leicht.",
+        "advanced": "Ataktisches Polystyrol ist amorph und erweicht an seinem Glasübergang nahe 100 °C, ohne Schmelzpunkt. Schaum besteht zum größten Teil aus Luft, und die isoliert."
+      },
+      "ptfe": {
+        "short": "PTFE",
+        "name": "Teflon (PTFE)",
+        "monomer": "Tetrafluorethen",
+        "simple": "Die Beschichtung von Antihaftpfannen. Nichts klebt daran, nicht einmal ein Gecko.",
+        "school": "Fluor hüllt die Kette ganz ein. Es hält seine Elektronen so fest, dass andere Stoffe keinen Halt finden. Es schmilzt erst bei 327 °C.",
+        "advanced": "Die C–F-Bindung gehört zu den stärksten Einfachbindungen. Echte Ketten sind leicht verdreht, weil Fluor größer ist als Wasserstoff; das Modell zeigt sie gerade. Verwandte kleine Moleküle (PFAS) bleiben sehr lange in der Umwelt."
+      }
+    },
+    "waste": {
+      "title": "Wo bleibt das alles?",
+      "text": {
+        "simple": "Seit 1950 haben Menschen mehr als neun Milliarden Tonnen Plastik hergestellt. Das ist mehr als eine Tonne für jeden von uns. Weniger als ein Zehntel wurde wiederverwertet. Nutze es lange und wirf es nicht in die Natur.",
+        "school": "Jedes Jahr kommen mehr als 400 Millionen Tonnen dazu. Weniger als 10 % wurden wiederverwertet, etwa 14 % verbrannt, der Rest liegt auf Deponien oder in der Umwelt.",
+        "advanced": "Gemischte und verschmutzte Kunststoffe lassen sich kaum verwerten, weil sich die verschiedenen Ketten nicht mischen und bei jedem Schmelzen kürzer werden. Zahlen: 9,2 Milliarden Tonnen von 1950 bis 2017 (Wikipedia, Plastic)."
+      }
+    },
+    "model": "Modell der Anordnung der Atome in {name}.",
+    "fact": {
+      "neighbours": "Jedes Atom hält sich fest an",
+      "hardness": "Härte",
+      "current": "Elektrischer Strom"
+    },
+    "form": {
+      "label": "Form des Kohlenstoffs",
+      "diamond": {
+        "name": "Diamant",
+        "neighbours": "4 anderen",
+        "hardness": "10 von 10 (Mohs)",
+        "current": "fließt nicht",
+        "simple": "Jede Kugel hält sich an vier anderen fest, in alle Richtungen. Darum ist nichts in der Natur härter. Diamanten schneiden Stein und Glas.",
+        "school": "Ein einziges Riesenmolekül aus Tetraedern. Alle Elektronen stecken fest in Bindungen, darum ist es klar und leitet keinen Strom. Wärme leitet es aber besser als jedes andere natürliche Material.",
+        "advanced": "C–C-Abstand 154 pm, Dichte 3,5 g/cm³, Bandlücke 5,5 eV. Bei normalem Druck ist Graphit etwas stabiler; Diamanten entstehen tief im Erdmantel und bleiben, wie sie sind, weil die Schwelle so hoch ist."
+      },
+      "graphite": {
+        "name": "Graphit",
+        "neighbours": "3 anderen",
+        "hardness": "1 bis 2 von 10 (Mohs)",
+        "current": "fließt entlang der Schichten",
+        "simple": "Schichten wie Blätter Papier. Sie gleiten leicht übereinander. Schreibst du mit dem Bleistift, bleiben Schichten auf dem Papier.",
+        "school": "In einer Schicht sind die Bindungen stark, zwischen den Schichten nur schwach. Das vierte Elektron jedes Atoms ist beweglich, darum leitet Graphit und ist schwarz.",
+        "advanced": "142 pm in der Schicht, 335 pm von Schicht zu Schicht. Dichte 2,1 bis 2,2 g/cm³. In Lithium-Ionen-Akkus schlüpft Lithium zwischen die Schichten (LiC₆)."
+      },
+      "graphene": {
+        "name": "Graphen",
+        "neighbours": "3 anderen",
+        "hardness": "sehr reißfest",
+        "current": "fließt sehr gut",
+        "simple": "Eine einzige Schicht Graphit, nur ein Atom dick. Zuerst wurde sie mit Klebeband abgezogen!",
+        "school": "Geim und Novoselov isolierten es 2004 und bekamen 2010 den Nobelpreis. Es gilt als das stärkste je gemessene Material.",
+        "advanced": "Zugfestigkeit etwa 130 GPa, Elastizitätsmodul etwa 1 TPa. Nahe den Dirac-Punkten steigt die Energie linear mit dem Impuls, die Elektronen verhalten sich also, als hätten sie keine Masse."
+      },
+      "nanotube": {
+        "name": "Nanoröhre",
+        "neighbours": "3 anderen",
+        "hardness": "sehr reißfest",
+        "current": "hängt von der Art der Rollung ab",
+        "simple": "Eine Schicht, zur Röhre gerollt, zehntausendmal dünner als ein Haar oder noch dünner. Sie macht Fahrradrahmen und Schläger stabiler.",
+        "school": "Röhren mit einer Wand sind etwa 0,5 bis 2 nm dick, können aber viele tausend Mal so lang sein. Bekannt wurden sie 1991 durch Iijima.",
+        "advanced": "Der Rollvektor (n, m) entscheidet: Ist n − m durch 3 teilbar, leitet die Röhre wie ein Metall, sonst ist sie ein Halbleiter. Hier siehst du eine (6,6)-Armchair-Röhre, 0,81 nm dick."
+      },
+      "buckyball": {
+        "name": "Fußballmolekül (C₆₀)",
+        "neighbours": "3 anderen",
+        "hardness": "als Kristall weich",
+        "current": "fließt kaum",
+        "simple": "60 Atome, angeordnet wie die Ecken eines Fußballs. Solche Bälle gibt es im Ruß und sogar im Weltall.",
+        "school": "12 Fünfecke und 20 Sechsecke. Die Fünfecke biegen das Netz zum Ball. 1985 entdeckt und nach dem Architekten Buckminster Fuller benannt, der so Kuppeln baute.",
+        "advanced": "0,71 nm von Kern zu Kern, Dichte des Kristalls 1,65 g/cm³. Nach der Eulerschen Formel braucht jeder geschlossene Käfig aus Fünf- und Sechsecken genau 12 Fünfecke. Mit Kalium (K₃C₆₀) wird es supraleitend."
+      }
+    }
+  }
+}
