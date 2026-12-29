@@ -1,0 +1,96 @@
+{
+  "rates": {
+    "explain": {
+      "simple": "For two substances to react, their particles have to bump into each other, and hard enough. When it is warm, they are faster: more bumps are hard enough. More particles in the same room bump into each other more often. A catalyst is a helper that shows an easier way and is not used up. You have such helpers in your belly: they are called enzymes.",
+      "school": "Every reaction has to get over a barrier, the activation energy. Heat gives more particles enough energy, a higher concentration makes them meet more often, a catalyst lowers the barrier. Many reactions also run backwards. When both directions are equally fast, the amounts stay the same: chemical equilibrium. A catalyst makes it come sooner, but does not shift it.",
+      "advanced": "k = A · e^(−Eₐ/RT) (Arrhenius). In the picture balls join with the probability e^(−E/kT) at each impact, and pairs break with a barrier that is higher by the energy gained. Forward and backward rate then give an equilibrium constant that follows van 't Hoff: in a reaction that gives off heat, more heat shifts it back to the start. The energies are far lower than in reality, or hardly anything would happen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What does a catalyst do?",
+        "a": "It lowers the barrier and is not used up",
+        "b": "It heats up the mixture",
+        "c": "It makes more product than would be possible without it",
+        "why": "It speeds up both directions equally. The equilibrium comes sooner, but it is the same."
+      },
+      "q2": {
+        "ask": "The curve does not rise any more. What are the balls doing?",
+        "a": "As many pairs form as break",
+        "b": "Nothing, the reaction has stopped",
+        "c": "They are all in pairs",
+        "why": "It is a balance in motion. Look into the box: pairs keep forming and breaking."
+      },
+      "q3": {
+        "ask": "Why does flour dust in the air explode, while a sack of flour hardly burns?",
+        "a": "Dust touches the air almost everywhere",
+        "b": "Dust is a different substance",
+        "c": "The sack is wet",
+        "why": "Only where flour meets oxygen can they react. The finer something is, the more surface it has."
+      }
+    },
+    "choose": "What do you want to do?",
+    "view": { "mix": "Let particles react", "tempo": "Fridge and pan" },
+    "box": "Box with {count} balls of each colour, {share} % of them in pairs.",
+    "curve": "Share of the balls in pairs over the last minute.",
+    "temperature": "Temperature",
+    "amount": "Particles in the box",
+    "each": "{count} of each",
+    "catalyst": "Add a catalyst",
+    "restart": "Start again",
+    "paired": "of the balls are in pairs",
+    "strong": "{share} % of the bumps between two different balls are strong enough.",
+    "hill": {
+      "label": "Energy on the way from two single balls over a barrier down to a pair. A catalyst lowers the barrier.",
+      "single": "single",
+      "pair": "pair",
+      "barrier": "Activation energy"
+    },
+    "result": {
+      "cold": {
+        "name": "Slow",
+        "simple": "Orange and blue would like to join. But they are too slow, and nearly all just bounce off. Make it warmer or add the helper.",
+        "school": "Hardly any bump has enough energy. In the end most would be in pairs, but it takes very long. That is how wood and air can lie side by side for years without burning.",
+        "advanced": "The mixture is kinetically hindered: thermodynamics favours the pairs, but the rate is tiny. Diamond is another example, it should turn into graphite."
+      },
+      "warm": {
+        "name": "Faster",
+        "simple": "Now it works more often. Do you see that some pairs break again?",
+        "school": "More bumps are strong enough. The curve rises and levels off once forward and backward reaction are equally fast.",
+        "advanced": "The start of the curve gives the initial rate, v = k · c(A) · c(B). Double both amounts: four times as many bumps per second, and a larger share in pairs at the end."
+      },
+      "hot": {
+        "name": "Fast, but few pairs",
+        "simple": "It is so hot that the pairs quickly shake apart again. So hotter is not always better.",
+        "school": "Joining gives off heat. Then heat favours the way back (Le Chatelier). Ammonia for fertiliser has the same problem: it is made at 400 to 500 °C and over 150 bar, and only about 15 % reacts at each pass.",
+        "advanced": "The Haber–Bosch process releases 92 kJ per mole of nitrogen. The temperature is a compromise: lower would favour the yield, but the iron catalyst needs at least 400 °C. High pressure shifts the balance towards fewer molecules."
+      },
+      "catalyst": {
+        "name": "The helper is at work",
+        "simple": "The green dust shows an easier way. Now it is fast even when it is cold. And the dust is still there afterwards.",
+        "school": "The green curve has a lower barrier. In a car the catalytic converter turns carbon monoxide and nitrogen oxides into harmless gases on platinum, palladium and rhodium.",
+        "advanced": "The barrier drops by the same amount for both directions, so the equilibrium constant stays the same. The enzyme catalase breaks down millions of hydrogen peroxide molecules per second. In the picture the dust is only a sign; the lower barrier holds everywhere in the box."
+      }
+    },
+    "place": {
+      "label": "Temperature at a certain place",
+      "freezer": "Freezer",
+      "fridge": "Fridge",
+      "room": "Room",
+      "body": "Body",
+      "boiling": "Boiling water"
+    },
+    "tempo": {
+      "curve": "Speed of the reaction compared with 20 °C against the temperature. Each line upwards is a hundred times more.",
+      "same": "This is the comparison: 20 °C",
+      "faster": "{factor} times as fast as at 20 °C",
+      "slower": "{factor} times slower than at 20 °C",
+      "one": "About one in {count} collisions is strong enough.",
+      "ten": "Ten degrees more than 20 °C: {factor} times as fast.",
+      "about": {
+        "simple": "Milk turns sour because of tiny living things, and in them chemistry is at work too. When it is cold, everything is slower. That is why a fridge keeps food fresh for longer. In a hot pan it goes the other way: the egg is done in minutes.",
+        "school": "Rule of thumb: 10 °C more make many reactions two to three times as fast. Move the barrier: the higher it is, the more the temperature matters.",
+        "advanced": "The factor is e^(Eₐ/R · (1/293 K − 1/T)). A barrier of about 50 kJ/mol gives the doubling per 10 °C near room temperature. Enzymes and living things follow it only up to a point: at 40 to 60 °C many proteins lose their shape. The change at the freezing point is left out here."
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "rates": {
+    "explain": {
+      "simple": "Damit zwei Stoffe reagieren, müssen ihre Teilchen zusammenstoßen, und zwar fest genug. Ist es warm, sind sie schneller: Mehr Stöße sind fest genug. Mehr Teilchen im selben Raum stoßen öfter zusammen. Ein Katalysator ist ein Helfer, der einen leichteren Weg zeigt und nicht verbraucht wird. Solche Helfer hast du im Bauch: Sie heißen Enzyme.",
+      "school": "Jede Reaktion muss über eine Schwelle, die Aktivierungsenergie. Wärme gibt mehr Teilchen genug Energie, eine höhere Konzentration lässt sie öfter zusammentreffen, ein Katalysator senkt die Schwelle. Viele Reaktionen laufen auch rückwärts. Sind beide Richtungen gleich schnell, bleiben die Mengen gleich: chemisches Gleichgewicht. Ein Katalysator lässt es früher eintreten, verschiebt es aber nicht.",
+      "advanced": "k = A · e^(−Eₐ/RT) (Arrhenius). Im Bild verbinden sich Kugeln bei jedem Stoß mit der Wahrscheinlichkeit e^(−E/kT), und Paare zerbrechen über eine Schwelle, die um die gewonnene Energie höher ist. Hin- und Rückreaktion ergeben so eine Gleichgewichtskonstante, die van 't Hoff folgt: Gibt eine Reaktion Wärme ab, verschiebt mehr Wärme sie zurück zum Anfang. Die Energien sind viel kleiner als in Wirklichkeit, sonst würde kaum etwas passieren."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Was macht ein Katalysator?",
+        "a": "Er senkt die Schwelle und wird nicht verbraucht",
+        "b": "Er heizt die Mischung auf",
+        "c": "Er macht mehr Produkt, als ohne ihn möglich wäre",
+        "why": "Er beschleunigt beide Richtungen gleich. Das Gleichgewicht kommt früher, ist aber dasselbe."
+      },
+      "q2": {
+        "ask": "Die Kurve steigt nicht mehr. Was machen die Kugeln?",
+        "a": "Es entstehen so viele Paare, wie zerbrechen",
+        "b": "Nichts, die Reaktion hat aufgehört",
+        "c": "Alle sind in Paaren",
+        "why": "Es ist ein Gleichgewicht in Bewegung. Schau in den Kasten: Ständig entstehen und zerbrechen Paare."
+      },
+      "q3": {
+        "ask": "Warum explodiert Mehlstaub in der Luft, während ein Sack Mehl kaum brennt?",
+        "a": "Staub berührt die Luft fast überall",
+        "b": "Staub ist ein anderer Stoff",
+        "c": "Der Sack ist nass",
+        "why": "Nur wo Mehl auf Sauerstoff trifft, können sie reagieren. Je feiner etwas ist, desto mehr Oberfläche hat es."
+      }
+    },
+    "choose": "Was willst du tun?",
+    "view": { "mix": "Teilchen reagieren lassen", "tempo": "Kühlschrank und Pfanne" },
+    "box": "Kasten mit {count} Kugeln jeder Farbe, {share} % davon in Paaren.",
+    "curve": "Anteil der Kugeln in Paaren in der letzten Minute.",
+    "temperature": "Temperatur",
+    "amount": "Teilchen im Kasten",
+    "each": "je {count}",
+    "catalyst": "Katalysator zugeben",
+    "restart": "Neu starten",
+    "paired": "der Kugeln sind in Paaren",
+    "strong": "{share} % der Stöße zwischen zwei verschiedenen Kugeln sind stark genug.",
+    "hill": {
+      "label": "Energie auf dem Weg von zwei einzelnen Kugeln über eine Schwelle hinab zum Paar. Ein Katalysator senkt die Schwelle.",
+      "single": "einzeln",
+      "pair": "Paar",
+      "barrier": "Aktivierungsenergie"
+    },
+    "result": {
+      "cold": {
+        "name": "Langsam",
+        "simple": "Orange und Blau würden sich gern verbinden. Aber sie sind zu langsam, und fast alle prallen nur ab. Mach es wärmer oder gib den Helfer dazu.",
+        "school": "Kaum ein Stoß hat genug Energie. Am Ende wären die meisten in Paaren, aber das dauert sehr lange. So können Holz und Luft jahrelang nebeneinander sein, ohne zu brennen.",
+        "advanced": "Die Mischung ist kinetisch gehemmt: Die Thermodynamik bevorzugt die Paare, aber die Geschwindigkeit ist winzig. Auch Diamant ist so ein Fall, er müsste eigentlich zu Graphit werden."
+      },
+      "warm": {
+        "name": "Schneller",
+        "simple": "Jetzt klappt es öfter. Siehst du, dass manche Paare wieder zerbrechen?",
+        "school": "Mehr Stöße sind stark genug. Die Kurve steigt und flacht ab, sobald Hin- und Rückreaktion gleich schnell sind.",
+        "advanced": "Der Anfang der Kurve zeigt die Anfangsgeschwindigkeit, v = k · c(A) · c(B). Verdopple beide Mengen: viermal so viele Stöße pro Sekunde, und am Ende ist ein größerer Anteil in Paaren."
+      },
+      "hot": {
+        "name": "Schnell, aber wenige Paare",
+        "simple": "Es ist so heiß, dass die Paare schnell wieder auseinanderfallen. Heißer ist also nicht immer besser.",
+        "school": "Das Verbinden gibt Wärme ab. Dann begünstigt Wärme den Rückweg (Le Chatelier). Ammoniak für Dünger hat dasselbe Problem: Man stellt es bei 400 bis 500 °C und über 150 bar her, und pro Durchlauf reagieren nur etwa 15 %.",
+        "advanced": "Das Haber-Bosch-Verfahren setzt 92 kJ pro Mol Stickstoff frei. Die Temperatur ist ein Kompromiss: Niedriger wäre besser für die Ausbeute, aber der Eisenkatalysator braucht mindestens 400 °C. Hoher Druck verschiebt das Gleichgewicht zu weniger Molekülen."
+      },
+      "catalyst": {
+        "name": "Der Helfer arbeitet",
+        "simple": "Der grüne Staub zeigt einen leichteren Weg. Jetzt geht es sogar kalt schnell. Und der Staub ist danach noch da.",
+        "school": "Die grüne Kurve hat eine niedrigere Schwelle. Im Auto macht der Katalysator an Platin, Palladium und Rhodium aus Kohlenmonoxid und Stickoxiden harmlose Gase.",
+        "advanced": "Die Schwelle sinkt für beide Richtungen um denselben Betrag, die Gleichgewichtskonstante bleibt also gleich. Das Enzym Katalase zerlegt Millionen Moleküle Wasserstoffperoxid pro Sekunde. Im Bild ist der Staub nur ein Zeichen; die niedrigere Schwelle gilt überall im Kasten."
+      }
+    },
+    "place": {
+      "label": "Temperatur an einem bestimmten Ort",
+      "freezer": "Gefrierfach",
+      "fridge": "Kühlschrank",
+      "room": "Zimmer",
+      "body": "Körper",
+      "boiling": "Kochendes Wasser"
+    },
+    "tempo": {
+      "curve": "Tempo der Reaktion im Vergleich zu 20 °C gegen die Temperatur. Jede Linie nach oben ist hundertmal mehr.",
+      "same": "Das ist der Vergleich: 20 °C",
+      "faster": "{factor}-mal so schnell wie bei 20 °C",
+      "slower": "{factor}-mal langsamer als bei 20 °C",
+      "one": "Etwa einer von {count} Stößen ist stark genug.",
+      "ten": "Zehn Grad mehr als 20 °C: {factor}-mal so schnell.",
+      "about": {
+        "simple": "Milch wird durch winzige Lebewesen sauer, und auch in ihnen arbeitet Chemie. Ist es kalt, geht alles langsamer. Darum hält der Kühlschrank Essen länger frisch. In der heißen Pfanne ist es umgekehrt: Das Ei ist in Minuten fertig.",
+        "school": "Faustregel: 10 °C mehr machen viele Reaktionen zwei- bis dreimal so schnell. Verschiebe die Schwelle: Je höher sie ist, desto mehr zählt die Temperatur.",
+        "advanced": "Der Faktor ist e^(Eₐ/R · (1/293 K − 1/T)). Eine Schwelle von etwa 50 kJ/mol ergibt die Verdopplung pro 10 °C nahe Raumtemperatur. Enzyme und Lebewesen folgen dem nur bis zu einem Punkt: Bei 40 bis 60 °C verlieren viele Proteine ihre Form. Die Änderung am Gefrierpunkt ist hier weggelassen."
+      }
+    }
+  }
+}
