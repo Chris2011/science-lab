@@ -1,0 +1,99 @@
+{
+  "heredity": {
+    "explain": {
+      "simple": "Du hast die Hälfte deines Bauplans von deiner Mutter und die Hälfte von deinem Vater. Fast jede Anweisung hast du also doppelt. Manchmal sagen die beiden etwas Verschiedenes. Oft ist eine lauter, und nur die sieht man. Die leise ist trotzdem da und kann bei deinen Kindern wieder auftauchen. Welche der beiden ein Kind bekommt, ist reiner Zufall.",
+      "school": "Verschiedene Fassungen eines Gens heißen Allele. Ein dominantes Allel sieht man schon, wenn es einmal da ist, ein rezessives nur, wenn es doppelt da ist. Ei- und Samenzellen tragen von jedem Gen nur ein Allel. Das Kreuzungsschema zeigt alle Kombinationen. Gregor Mendel fand diese Regeln ab 1856 mit etwa 28.000 Erbsenpflanzen, ohne etwas von DNA zu wissen.",
+      "advanced": "Mendels Unabhängigkeitsregel gilt für Gene auf verschiedenen Chromosomen; liegen sie auf einem nah beieinander, werden sie gemeinsam vererbt und nur durch Crossing-over getrennt. Die meisten Merkmale des Menschen wie die Körpergröße hängen von sehr vielen Genen und der Umwelt ab. Der runzligen Erbse fehlt ein funktionierendes Enzym für verzweigte Stärke: Das dominante Allel liefert einfach genug davon, eine Kopie reicht."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Zwei gelbe Erbsen haben einen grünen Nachkommen. Wie geht das?",
+        "a": "Beide Eltern tragen verborgen ein grünes Allel",
+        "b": "Der Samen war nicht reif",
+        "c": "Das muss eine Mutation sein",
+        "why": "Beide sind Yy. Mit einer Chance von eins zu vier bekommt ein Kind von beiden das y. Probiere es mit Yy und Yy."
+      },
+      "q2": {
+        "ask": "Ein Paar hat drei Töchter. Wie wahrscheinlich ist als Nächstes ein Sohn?",
+        "a": "Etwa die Hälfte, wie immer",
+        "b": "Viel wahrscheinlicher als eine Tochter",
+        "c": "Unmöglich",
+        "why": "Der Zufall hat kein Gedächtnis. Jedes Kind bekommt vom Vater aufs Neue ein X oder ein Y."
+      },
+      "q3": {
+        "ask": "Warum haben viel mehr Männer als Frauen eine Rot-Grün-Schwäche?",
+        "a": "Männer haben nur ein X-Chromosom, nichts verdeckt das veränderte Gen",
+        "b": "Ihre Augen sind größer",
+        "c": "Sie wird mit dem Y-Chromosom vererbt",
+        "why": "Etwa 8 % der Männer sind betroffen, aber nur etwa 0,5 % der Frauen: Sie müssten das veränderte Gen doppelt bekommen."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": { "peas": "Erbsen kreuzen", "people": "Blutgruppen und Farbensehen" },
+    "tray": "Kiste mit geernteten Erbsen: {count}",
+    "sow": "{count} Samen ernten",
+    "empty": "Kiste leeren",
+    "seed": "Samen",
+    "chance": "Chance",
+    "expected": "Erwartet",
+    "counted": "Gezählt",
+    "first": "Pflanze 1",
+    "second": "Pflanze 2",
+    "mother": "Mutter",
+    "father": "Vater",
+    "passed": "Weitergegeben",
+    "square": "Zeilen: was {first} weitergibt. Spalten: was {second} weitergibt. Alle Felder sind gleich wahrscheinlich.",
+    "each": "Für jedes Kind",
+    "colour": { "label": "Gene für die Farbe", "YY": "YY, gelb", "Yy": "Yy, gelb", "yy": "yy, grün" },
+    "shape": { "label": "Gene für die Form", "RR": "RR, rund", "Rr": "Rr, rund", "rr": "rr, runzlig" },
+    "pea": {
+      "yellowRound": "gelb, rund",
+      "yellowWrinkled": "gelb, runzlig",
+      "greenRound": "grün, rund",
+      "greenWrinkled": "grün, runzlig"
+    },
+    "result": {
+      "uniform": {
+        "name": "Alle sehen gleich aus",
+        "simple": "Jeder Samen sieht gleich aus, egal wie viele du erntest. Aber schau ins Schema: Manche tragen vielleicht einen verborgenen Buchstaben.",
+        "school": "Unterscheiden sich reinerbige Eltern, sehen alle Kinder gleich aus (Uniformitätsregel). Man sieht das dominante Allel. Das rezessive ist nur verdeckt: Kreuze diese Kinder miteinander.",
+        "advanced": "Gleiches Aussehen heißt nicht gleicher Genotyp. Eine Testkreuzung mit yy rr zeigt es: Tauchen rezessive Nachkommen auf, war der Elternteil mischerbig."
+      },
+      "mixed": {
+        "name": "Es spaltet sich auf",
+        "simple": "Verschiedene Samen von denselben Eltern. Bei zehn Samen spielt dir der Zufall Streiche, bei tausend kommt es fast wie erwartet.",
+        "school": "Verborgene Allele werden wieder sichtbar (Spaltungsregel). Yy × Yy ergibt drei gelbe zu einem grünen, Yy × yy eins zu eins.",
+        "advanced": "Mendel zählte 6.022 gelbe und 2.001 grüne Samen, also 3,01 zu 1. Die typische Abweichung wächst nur mit der Wurzel der Anzahl, der Anteil wird also immer genauer."
+      },
+      "both": {
+        "name": "Neun zu drei zu drei zu eins",
+        "simple": "Farbe und Form werden neu gemischt. So entstehen Samen, die keinem der Eltern gleichen: gelb und runzlig oder grün und rund.",
+        "school": "Die beiden Gene werden unabhängig vererbt (Unabhängigkeitsregel). Von 16 Feldern sind neun gelb und rund, drei gelb und runzlig, drei grün und rund, eines grün und runzlig zugleich.",
+        "advanced": "Die Anteile multiplizieren sich: ¾ · ¾ = 9/16 und so weiter. Bei der Erbse liegen die Gene für diese beiden Merkmale auf verschiedenen Chromosomen; bei gekoppelten Genen würde sich das Verhältnis zu den Eltern hin verschieben."
+      }
+    },
+    "trait": { "label": "Merkmal", "blood": "Blutgruppe", "vision": "Rot-Grün-Sehen" },
+    "blood": { "option": "Gruppe {group} (Gene {genes})", "group": "Gruppe {group}" },
+    "mothers": { "XX": "XX, sieht alle Farben", "Xx": "Xx, sieht alle Farben, Überträgerin", "xx": "xx, farbenblind" },
+    "fathers": { "XY": "XY, sieht alle Farben", "xY": "xY, farbenblind" },
+    "child": {
+      "daughter": "Tochter, sieht alle Farben",
+      "daughterCarrier": "Tochter, Überträgerin",
+      "daughterAffected": "Tochter, farbenblind",
+      "son": "Sohn, sieht alle Farben",
+      "sonAffected": "Sohn, farbenblind"
+    },
+    "about": {
+      "blood": {
+        "simple": "Hier gibt es drei Fassungen: A, B und 0, hier O geschrieben. A und B sind gleich laut: Wer beide hat, hat Gruppe AB. O ist leise. Darum können Eltern mit A und B ein Kind mit O haben.",
+        "school": "A und B sind kodominant, O ist rezessiv. Die Buchstaben stehen für Zuckerketten auf den roten Blutzellen. Wem A oder B fehlt, der hat Antikörper dagegen, deshalb ist eine falsche Bluttransfusion gefährlich.",
+        "advanced": "Das Gen codiert ein Enzym, das einen Zucker anhängt: Die Fassungen A und B unterscheiden sich darin, welchen, O liefert eine ohne Funktion. Der Rhesusfaktor ist ein anderes Gen. Seltene Fälle wie der Bombay-Typ durchbrechen das Schema, Blutgruppen allein beweisen also keine Elternschaft."
+      },
+      "vision": {
+        "simple": "Die Anweisung für das Sehen von Rot und Grün liegt auf dem X-Chromosom. Mädchen haben zwei X, eine gute Kopie kann einspringen. Jungen haben nur eines. Ist es verändert, verwechseln sie Rot und Grün.",
+        "school": "Söhne bekommen ihr X immer von der Mutter. Ein farbenblinder Vater gibt es also nie an Söhne weiter, aber an alle Töchter. Die sind meist Überträgerinnen und sehen normal.",
+        "advanced": "Die Gene für das rote und das grüne Opsin liegen auf dem X-Chromosom nebeneinander und sind sich sehr ähnlich, deshalb passieren beim Crossing-over leicht Fehler. Bei Überträgerinnen ist in jeder Zelle ein X abgeschaltet; ihre Netzhaut ist ein Mosaik. Die Bluterkrankheit wird genauso vererbt."
+      }
+    }
+  }
+}

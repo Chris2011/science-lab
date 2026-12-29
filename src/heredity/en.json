@@ -1,0 +1,99 @@
+{
+  "heredity": {
+    "explain": {
+      "simple": "You got half of your building plan from your mother and half from your father. So you have almost every instruction twice. Sometimes the two say different things. Often one of them is louder, and only that one can be seen. The quiet one is still there and can show up again in your children. Which of the two a child gets is pure chance.",
+      "school": "Different versions of a gene are called alleles. A dominant allele is visible even if it is there only once, a recessive one only if it is there twice. Egg and sperm cells carry just one allele of each gene. The Punnett square lists all combinations. Gregor Mendel found these rules from 1856 on with some 28,000 pea plants, without knowing anything about DNA.",
+      "advanced": "Mendel's law of independent assortment holds for genes on different chromosomes; genes close together on one are inherited together and separated only by crossing over. Most human traits such as height depend on very many genes and the environment. The wrinkled pea lacks a working enzyme for branched starch: the dominant allele simply delivers enough of it, one copy is enough."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Two yellow peas have a green offspring. How is that possible?",
+        "a": "Both parents carry a hidden green allele",
+        "b": "The seed was not ripe",
+        "c": "It must be a mutation",
+        "why": "Both are Yy. With a chance of one in four a child gets y from both. Try it with Yy and Yy."
+      },
+      "q2": {
+        "ask": "A couple has three daughters. How likely is a son next?",
+        "a": "About one half, as always",
+        "b": "Much more likely than a daughter",
+        "c": "Impossible",
+        "why": "Chance has no memory. Every child gets an X or a Y from the father anew."
+      },
+      "q3": {
+        "ask": "Why are far more men than women red-green colour-blind?",
+        "a": "Men have only one X chromosome, so nothing covers the changed gene",
+        "b": "Their eyes are bigger",
+        "c": "It is passed on by the Y chromosome",
+        "why": "About 8 % of men are affected, but only about 0.5 % of women: they would have to get the changed gene twice."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "peas": "Cross peas", "people": "Blood groups and colour vision" },
+    "tray": "Tray with harvested peas: {count}",
+    "sow": "Harvest {count} seeds",
+    "empty": "Empty the tray",
+    "seed": "Seed",
+    "chance": "Chance",
+    "expected": "Expected",
+    "counted": "Counted",
+    "first": "Plant 1",
+    "second": "Plant 2",
+    "mother": "Mother",
+    "father": "Father",
+    "passed": "Passed on",
+    "square": "Rows: what {first} passes on. Columns: what {second} passes on. All fields are equally likely.",
+    "each": "For every child",
+    "colour": { "label": "Genes for the colour", "YY": "YY, yellow", "Yy": "Yy, yellow", "yy": "yy, green" },
+    "shape": { "label": "Genes for the shape", "RR": "RR, round", "Rr": "Rr, round", "rr": "rr, wrinkled" },
+    "pea": {
+      "yellowRound": "yellow, round",
+      "yellowWrinkled": "yellow, wrinkled",
+      "greenRound": "green, round",
+      "greenWrinkled": "green, wrinkled"
+    },
+    "result": {
+      "uniform": {
+        "name": "All look the same",
+        "simple": "Every seed looks alike, no matter how many you harvest. But look into the square: some may carry a hidden letter.",
+        "school": "If pure-bred parents differ, all their children look the same (first law). You see the dominant allele. The recessive one is only hidden: cross these children with each other.",
+        "advanced": "The same look does not mean the same genotype. A test cross with yy rr shows it: if recessive offspring appear, the parent was mixed."
+      },
+      "mixed": {
+        "name": "It splits up",
+        "simple": "Different seeds from the same parents. With ten seeds chance plays tricks on you, with a thousand it comes out nearly as expected.",
+        "school": "Hidden alleles become visible again (second law). Yy × Yy gives three yellow to one green, Yy × yy one to one.",
+        "advanced": "Mendel counted 6,022 yellow and 2,001 green seeds, that is 3.01 to 1. The typical deviation grows only with the square root of the number, so the share gets more and more exact."
+      },
+      "both": {
+        "name": "Nine to three to three to one",
+        "simple": "Colour and shape are mixed anew. That is how seeds appear that look like neither parent: yellow and wrinkled, or green and round.",
+        "school": "The two genes are passed on independently (third law). Out of 16 fields nine are yellow and round, three yellow and wrinkled, three green and round, one is both green and wrinkled.",
+        "advanced": "The shares multiply: ¾ · ¾ = 9/16 and so on. In peas the genes for these two traits are on different chromosomes; for coupled genes the ratio would shift towards the parents."
+      }
+    },
+    "trait": { "label": "Trait", "blood": "Blood group", "vision": "Red-green colour vision" },
+    "blood": { "option": "Group {group} (genes {genes})", "group": "Group {group}" },
+    "mothers": { "XX": "XX, sees all colours", "Xx": "Xx, sees all colours, carrier", "xx": "xx, colour-blind" },
+    "fathers": { "XY": "XY, sees all colours", "xY": "xY, colour-blind" },
+    "child": {
+      "daughter": "Daughter, sees all colours",
+      "daughterCarrier": "Daughter, carrier",
+      "daughterAffected": "Daughter, colour-blind",
+      "son": "Son, sees all colours",
+      "sonAffected": "Son, colour-blind"
+    },
+    "about": {
+      "blood": {
+        "simple": "Here there are three versions: A, B and O. A and B are equally loud: whoever has both has group AB. O is quiet. So two parents with A and B can have a child with O.",
+        "school": "A and B are codominant, O is recessive. The letters stand for sugar chains on the red blood cells. Whoever lacks A or B has antibodies against it, so a wrong blood transfusion is dangerous.",
+        "advanced": "The gene codes for an enzyme that attaches a sugar: the A and B versions differ in which one, O makes a version without function. The rhesus factor is a different gene. Rare cases such as the Bombay type break the scheme, so blood groups alone prove no parentage."
+      },
+      "vision": {
+        "simple": "The instruction for seeing red and green lies on the X chromosome. Girls have two X, so a good copy can step in. Boys have only one. If it is changed, they mix up red and green.",
+        "school": "Sons get their X always from the mother, so a colour-blind father never passes it to his sons, but to all his daughters. They are usually carriers and see normally.",
+        "advanced": "The genes for the red and green opsins lie next to each other on the X chromosome and are very similar, so mistakes happen easily during crossing over. In carriers one X is switched off in each cell; their retina is a mosaic. Haemophilia is inherited in the same way."
+      }
+    }
+  }
+}
