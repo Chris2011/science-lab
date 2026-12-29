@@ -1,0 +1,134 @@
+{
+  "nerves": {
+    "explain": {
+      "simple": "Nerven sind die Leitungen deines Körpers. Wenn du etwas berührst, saust ein Signal vom Finger zum Gehirn und ein anderes zurück zu den Muskeln. In einer Nervenzelle ist das Signal elektrisch. Zwischen zwei Zellen ist ein winziger Spalt: Dort kommt es mit kleinen Botenstoffen hinüber. Du denkst, fühlst und bewegst dich, weil Milliarden Nervenzellen solche Signale weitergeben.",
+      "school": "Eine Nervenzelle empfängt Signale an ihren Dendriten und sendet sie über das Axon. In Ruhe ist sie innen etwa 70 mV negativ gegenüber außen. Hebt ein Reiz sie über eine Schwelle, öffnen sich Natriumkanäle, und die Spannung kippt für etwa eine Millisekunde um: das Aktionspotential. Es ist immer gleich groß. Ein stärkerer Reiz löst mehr davon pro Sekunde aus, nicht größere. An der Synapse wird das Signal chemisch übergeben.",
+      "advanced": "Das Membranpotential folgt aus Ionengradienten und Durchlässigkeiten (Goldman-Gleichung). Spannungsgesteuerte Natriumkanäle öffnen schnell und inaktivieren, Kaliumkanäle folgen später. Hodgkin und Huxley beschrieben das 1952 mit vier Differentialgleichungen; die Kurve hier löst genau diese. In Fasern mit Myelin wird der Impuls nur an den Ranvier-Schnürringen erneuert (saltatorische Leitung). An der Synapse strömt Calcium ein und lässt die Vesikel mit der Membran verschmelzen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Du drückst fester auf eine Nadel. Wie sagt der Nerv das dem Gehirn?",
+        "a": "Er schickt mehr Impulse pro Sekunde",
+        "b": "Er schickt größere Impulse",
+        "c": "Er schickt schnellere Impulse",
+        "why": "Ein Impuls kommt oder er kommt nicht, und er ist immer gleich groß. Probiere es: Über der Schwelle ändert mehr Stärke die Kurve kaum."
+      },
+      "q2": {
+        "ask": "Wie kommt das Signal über den Spalt zwischen zwei Nervenzellen?",
+        "a": "Mit Botenstoffen",
+        "b": "Als Funke",
+        "c": "Durch einen winzigen Draht",
+        "why": "Vesikel setzen die Botenstoffe frei, und Rezeptoren gegenüber fangen sie auf. Viele Medikamente und Gifte wirken genau dort."
+      },
+      "q3": {
+        "ask": "Warum macht Myelin einen Nerv schneller?",
+        "a": "Der Impuls wird nur in den Lücken erneuert",
+        "b": "Myelin leitet Strom sehr gut",
+        "c": "Es hält den Nerv warm",
+        "why": "Myelin isoliert. Dazwischen breitet sich die Spannung fast sofort aus, nur die Lücken kosten Zeit. Bei multipler Sklerose wird Myelin zerstört, und Signale werden langsam oder gehen verloren."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": { "zoom": "Zoom in den Nerv", "signal": "Signal auslösen" },
+    "scene": "Zoom ins Nervensystem, Stufe: {stage}",
+    "on": "Signale laufen",
+    "part": {
+      "cerebrum": "Großhirn",
+      "cerebellum": "Kleinhirn",
+      "cord": "Rückenmark",
+      "nerves": "Nerven",
+      "sheath": "Hülle",
+      "fibre": "Nackte Faser",
+      "myelin": "Myelin",
+      "dendrite": "Dendriten",
+      "nucleus": "Zellkern",
+      "axon": "Axon",
+      "node": "Lücke",
+      "ending": "Nervenende",
+      "vesicle": "Vesikel",
+      "cleft": "Spalt",
+      "receptor": "Rezeptor",
+      "sodium": "Natrium",
+      "potassium": "Kalium",
+      "pump": "Pumpe",
+      "outside": "Außen",
+      "inside": "Innen"
+    },
+    "stage": {
+      "brain": {
+        "name": "Gehirn und Nerven",
+        "simple": "Das Gehirn ist die Zentrale. Über das Rückenmark in deinem Rücken ist es mit dem ganzen Körper verbunden. Die gelben Punkte sind Signale von der Haut auf dem Weg zum Gehirn.",
+        "school": "Gehirn und Rückenmark sind das zentrale Nervensystem, alle Nerven außerhalb das periphere. Zwischen den Wirbeln verlassen Nervenpaare das Rückenmark. Manche Reflexe werden schon im Rückenmark geschaltet, deshalb ist die Hand von der Herdplatte, bevor du den Schmerz spürst.",
+        "advanced": "31 Paare Spinalnerven verlassen das Rückenmark; das Bild zeigt neun. Sensorische Fasern treten hinten ein, motorische vorne aus. Das Kleinhirn stimmt Bewegungen fein ab. Die Falten geben der Hirnrinde im selben Schädel viel mehr Oberfläche."
+      },
+      "nerve": {
+        "name": "Ein Nerv im Schnitt",
+        "simple": "Ein Nerv ist wie ein Kabel mit vielen Drähten. Manche sind dick und umwickelt, andere dünn und nackt. Die umwickelten sind viel schneller.",
+        "school": "Jede Faser ist das Axon einer Nervenzelle. Dicke Fasern haben eine Hülle aus Myelin und melden Berührung oder steuern Muskeln. Dünne nackte melden Wärme und dumpfen Schmerz. Darum spürst du erst den Stoß und später das Pochen.",
+        "advanced": "Bei Fasern mit Myelin wächst das Tempo ungefähr mit dem Durchmesser, bei nackten nur mit dessen Wurzel. Echte Nerven haben mehrere Bündel mit je eigener Hülle und Blutgefäße dazwischen. Viele nackte Fasern teilen sich eine Schwann-Zelle."
+      },
+      "neuron": {
+        "name": "Eine Nervenzelle",
+        "simple": "Die Zelle hat kurze Arme, die zuhören, und einen langen Arm, der spricht. Auf dem umwickelten Arm scheint das Signal von Lücke zu Lücke zu springen.",
+        "school": "Dendriten sammeln Signale anderer Zellen. Kommt genug zusammen, startet am Anfang des Axons ein Impuls. Das Axon ist hier viel zu kurz: Eines, das bis in den Fuß reicht, ist über einen Meter lang.",
+        "advanced": "Erregende und hemmende Eingänge werden räumlich und zeitlich summiert, der Axonhügel entscheidet. Die Ranvier-Schnürringe sind 1 bis 2 µm lang, die umwickelten Stücke dazwischen bis etwa 1,5 mm. In den Nerven bilden Schwann-Zellen das Myelin, im Gehirn Oligodendrozyten."
+      },
+      "synapse": {
+        "name": "Die Synapse",
+        "simple": "Hier endet eine Zelle, und nach einem winzigen Spalt beginnt die nächste. Kleine Bläschen platzen und lassen Botenstoffe frei. Die schwimmen hinüber und docken drüben an.",
+        "school": "Der Impuls öffnet Calciumkanäle. Calcium lässt die Vesikel mit der Membran verschmelzen und den Botenstoff freisetzen. Er passt wie ein Schlüssel in die Rezeptoren und öffnet Ionenkanäle der nächsten Zelle. Danach wird er abgebaut oder zurückgeholt.",
+        "advanced": "Der Spalt ist etwa 20 nm breit, hier ist er viel breiter gezeichnet. Die Übertragung dauert zwischen wenigen Zehnteln und etwa einer Millisekunde. Ob ein Botenstoff erregt oder hemmt, entscheidet der Rezeptor. Lernen verändert, wie stark Synapsen sind."
+      },
+      "channel": {
+        "name": "Tore in der Membran",
+        "simple": "Die Haut der Zelle hat Tore. Erst strömt das gelbe Natrium hinein, dann das lila Kalium hinaus. Das ist das elektrische Signal. Eine Pumpe räumt danach auf.",
+        "school": "Außen ist viel mehr Natrium, innen mehr Kalium. Öffnet sich das Natriumtor, strömen positive Ionen ein, und innen wird es positiv. Dann fließt Kalium hinaus, und es wird wieder negativ. Die Pumpe bringt drei Natrium-Ionen hinaus und zwei Kalium-Ionen hinein und verbraucht dabei ATP.",
+        "advanced": "Ein einzelner Impuls bewegt nur einen winzigen Teil der Ionen, die Pumpe muss also nicht sofort nachkommen. Natriumkanäle schließen durch Inaktivierung, daher kommt die Refraktärzeit. Örtliche Betäubungsmittel wie Lidocain blockieren genau diese Kanäle."
+      }
+    },
+    "signal": {
+      "strength": "Stärke des Reizes",
+      "again": "Ein zweites Mal reizen",
+      "gap": "Zweiter Reiz nach",
+      "curve": "Spannung an der Membran über 30 Millisekunden. Höchster Wert: {peak} Millivolt. Darunter: Öffnung der Natrium- und Kaliumtore.",
+      "gates": "Wie weit die Tore offen sind",
+      "time": "{time} ms",
+      "model": "Berechnet mit den Gleichungen von Hodgkin und Huxley (1952) für das Riesenaxon eines Tintenfischs bei 6 °C. In deinen warmen Nerven läuft alles schneller.",
+      "weak": {
+        "name": "Zu schwach",
+        "simple": "Die Spannung zuckt nur ein wenig und fällt zurück. Es startet kein Signal. Schieb den Regler etwas höher.",
+        "school": "Der Reiz bleibt unter der Schwelle. Einige Natriumtore öffnen sich, aber es fließt mehr Kalium hinaus als Natrium hinein.",
+        "advanced": "Unter der Schwelle überwiegen Leck- und Kaliumstrom den Natriumstrom. Das Potential kehrt mit einer kleinen gedämpften Schwingung zurück."
+      },
+      "fires": {
+        "name": "Der Nerv feuert",
+        "simple": "Jetzt läuft das Signal los. Drück stärker: Es wird nicht größer. Ein Nerv kann nur Ja oder Nein sagen.",
+        "school": "Über der Schwelle öffnet jedes offene Tor weitere. Die Spannung schießt über null, dann holt Kalium sie zurück und sogar etwas unter den Ruhewert. Alles oder nichts.",
+        "advanced": "Die positive Rückkopplung der Natriumkanäle treibt das Potential zum Natrium-Gleichgewicht von +50 mV, ohne es zu erreichen. Dann inaktiviert Natrium, und der verzögerte Kaliumstrom zieht es in Richtung −77 mV."
+      },
+      "resting": {
+        "name": "Der zweite Reiz kommt zu früh",
+        "simple": "Der Nerv braucht eine kurze Pause. Warte mit dem zweiten Reiz länger.",
+        "school": "Nach einem Impuls sind die Natriumtore kurz gesperrt. Diese Refraktärzeit begrenzt, wie viele Impulse in eine Sekunde passen, und lässt das Signal nur in eine Richtung laufen.",
+        "advanced": "Die Torvariable h hat sich noch nicht erholt, und Kaliumkanäle sind noch offen. In der relativen Refraktärzeit gelingt es mit einem stärkeren Reiz früher: Erhöhe die Stärke und verkürze den Abstand."
+      },
+      "twice": {
+        "name": "Zwei Impulse",
+        "simple": "Die Pause war lang genug: Der Nerv feuert zweimal. Viele schnelle Signale bedeuten: starker Reiz.",
+        "school": "Die Tore haben sich erholt. Das Gehirn liest die Stärke eines Reizes daran ab, wie dicht die Impulse aufeinander folgen.",
+        "advanced": "Verkürze den Abstand Schritt für Schritt, um das Ende der relativen Refraktärzeit für diese Stärke zu finden."
+      }
+    },
+    "way": {
+      "title": "Wie lange braucht das Signal?",
+      "length": "Länge des Weges",
+      "wrapped": "Umwickelte Faser zu einem Muskel, {speed} m/s",
+      "bare": "Dünne nackte Faser, {speed} m/s",
+      "text": {
+        "simple": "Vom Zeh bis zum Rücken ist es etwa ein Meter. Die schnelle Faser braucht dafür nur einen Wimpernschlag, die langsame eine ganze Sekunde.",
+        "school": "Reagieren dauert länger als der Weg allein: Zwischen einem Licht und dem Druck auf einen Knopf vergehen etwa 200 ms. Das meiste davon verbrauchen Auge und Gehirn.",
+        "advanced": "Werte für motorische Fasern (50 bis 60 m/s) und C-Fasern (0,5 bis 2 m/s). Die schnellsten Fasern erreichen etwa 120 m/s. Jede Synapse auf dem Weg kostet bis zu etwa einer Millisekunde."
+      }
+    }
+  }
+}

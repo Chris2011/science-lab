@@ -1,0 +1,134 @@
+{
+  "nerves": {
+    "explain": {
+      "simple": "Nerves are the wires of your body. When you touch something, a signal races from your finger to your brain, and another one back to the muscles. In a nerve cell the signal is electric. Between two cells there is a tiny gap: there it crosses with small messenger substances. You think, feel and move because billions of nerve cells pass such signals on.",
+      "school": "A nerve cell receives signals at its dendrites and sends them along the axon. At rest its inside is about 70 mV negative against the outside. If a stimulus lifts it above a threshold, sodium channels open and the voltage flips for about a millisecond: the action potential. It is always equally big. A stronger stimulus causes more of them per second, not bigger ones. At the synapse the signal is handed over chemically.",
+      "advanced": "The membrane potential follows from ion gradients and permeabilities (Goldman equation). Voltage-gated sodium channels open quickly and inactivate, potassium channels follow later. Hodgkin and Huxley described this in 1952 with four differential equations; the curve here solves exactly these. In myelinated fibres the impulse is renewed only at the nodes of Ranvier (saltatory conduction). At the synapse calcium flows in and makes the vesicles fuse with the membrane."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "You press harder on a needle. How does the nerve tell the brain?",
+        "a": "It sends more impulses per second",
+        "b": "It sends bigger impulses",
+        "c": "It sends faster impulses",
+        "why": "An impulse happens or it does not, and it is always equally big. Try it: above the threshold, more strength hardly changes the curve."
+      },
+      "q2": {
+        "ask": "How does the signal get across the gap between two nerve cells?",
+        "a": "With messenger substances",
+        "b": "As a spark",
+        "c": "Through a tiny wire",
+        "why": "Vesicles release the messengers, and receptors on the other side catch them. Many medicines and poisons act right there."
+      },
+      "q3": {
+        "ask": "Why does myelin make a nerve faster?",
+        "a": "The impulse is renewed only in the gaps",
+        "b": "Myelin conducts electricity very well",
+        "c": "It keeps the nerve warm",
+        "why": "Myelin insulates. In between the voltage spreads almost at once, and only the gaps cost time. In multiple sclerosis myelin is destroyed, and signals get slow or lost."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "zoom": "Zoom into the nerve", "signal": "Trigger a signal" },
+    "scene": "Zoom into the nervous system, stage: {stage}",
+    "on": "Signals are running",
+    "part": {
+      "cerebrum": "Cerebrum",
+      "cerebellum": "Cerebellum",
+      "cord": "Spinal cord",
+      "nerves": "Nerves",
+      "sheath": "Sheath",
+      "fibre": "Bare fibre",
+      "myelin": "Myelin",
+      "dendrite": "Dendrites",
+      "nucleus": "Nucleus",
+      "axon": "Axon",
+      "node": "Gap",
+      "ending": "Nerve ending",
+      "vesicle": "Vesicle",
+      "cleft": "Gap",
+      "receptor": "Receptor",
+      "sodium": "Sodium",
+      "potassium": "Potassium",
+      "pump": "Pump",
+      "outside": "Outside",
+      "inside": "Inside"
+    },
+    "stage": {
+      "brain": {
+        "name": "Brain and nerves",
+        "simple": "The brain is the head office. Through the spinal cord in your back it is connected with the whole body. The yellow dots are signals from the skin on their way to the brain.",
+        "school": "Brain and spinal cord are the central nervous system, all nerves outside are the peripheral one. Pairs of nerves leave the spinal cord between the vertebrae. Some reflexes are switched already in the spinal cord, so your hand is off the stove before you feel the pain.",
+        "advanced": "31 pairs of spinal nerves leave the cord; the picture shows nine. Sensory fibres enter at the back, motor fibres leave at the front. The cerebellum fine-tunes movements. The folds give the cortex far more surface in the same skull."
+      },
+      "nerve": {
+        "name": "A nerve, cut across",
+        "simple": "A nerve is like a cable with many wires. Some are thick and wrapped, others thin and bare. The wrapped ones are much faster.",
+        "school": "Each fibre is the axon of one nerve cell. Thick fibres have a sheath of myelin and report touch or drive muscles. Thin bare ones report warmth and dull pain. That is why you feel the bump first and the ache later.",
+        "advanced": "In myelinated fibres speed grows roughly with the diameter, in bare ones only with its square root. Real nerves have several bundles, each in its own sheath, with blood vessels between them. Many bare fibres share one Schwann cell."
+      },
+      "neuron": {
+        "name": "A nerve cell",
+        "simple": "The cell has short arms that listen and one long arm that speaks. The signal seems to jump from gap to gap along the wrapped arm.",
+        "school": "Dendrites collect signals from other cells. If they add up strongly enough, an impulse starts at the beginning of the axon. Here the axon is far too short: one that reaches your foot is over a metre long.",
+        "advanced": "Excitatory and inhibitory inputs are summed in space and time, and the axon hillock decides. The nodes of Ranvier are 1 to 2 µm long, the wrapped parts between them up to about 1.5 mm. In the nerves Schwann cells build the myelin, in the brain oligodendrocytes do."
+      },
+      "synapse": {
+        "name": "The synapse",
+        "simple": "Here one cell ends, and after a tiny gap the next one begins. Little bubbles burst and let messengers out. They swim across and dock on the other side.",
+        "school": "The impulse opens calcium channels. Calcium makes the vesicles fuse with the membrane and release the messenger substance. It fits the receptors like a key and opens ion channels in the next cell. After that it is broken down or taken back.",
+        "advanced": "The gap is about 20 nm wide, here it is drawn much wider. Crossing takes between a few tenths of a millisecond and about one. Whether a messenger excites or inhibits is decided by the receptor. Learning changes how strong synapses are."
+      },
+      "channel": {
+        "name": "Gates in the membrane",
+        "simple": "The skin of the cell has gates. First the yellow sodium rushes in, then the purple potassium flows out. That is the electric signal. A pump tidies up afterwards.",
+        "school": "There is much more sodium outside, and more potassium inside. If the sodium gate opens, positive ions flow in and the inside becomes positive. Then potassium flows out and it becomes negative again. The pump carries three sodium ions out and two potassium ions in, using ATP.",
+        "advanced": "A single impulse moves only a tiny share of the ions, so the pump does not have to catch up at once. Sodium channels close by inactivation, which causes the refractory period. Local anaesthetics such as lidocaine block exactly these channels."
+      }
+    },
+    "signal": {
+      "strength": "Strength of the stimulus",
+      "again": "Stimulate a second time",
+      "gap": "Second stimulus after",
+      "curve": "Voltage across the membrane over 30 milliseconds. Highest value: {peak} millivolts. Below: opening of the sodium and potassium gates.",
+      "gates": "How far the gates are open",
+      "time": "{time} ms",
+      "model": "Computed with the equations of Hodgkin and Huxley (1952) for the giant axon of a squid at 6 °C. In your warm nerves everything runs faster.",
+      "weak": {
+        "name": "Too weak",
+        "simple": "The voltage only twitches a little and falls back. No signal starts. Push the slider up a bit.",
+        "school": "The stimulus stays below the threshold. A few sodium gates open, but more potassium flows out than sodium in.",
+        "advanced": "Below the threshold the leak and potassium currents outweigh the sodium current. The potential returns with a small damped oscillation."
+      },
+      "fires": {
+        "name": "The nerve fires",
+        "simple": "Now the signal runs off. Push harder: it does not get any bigger. A nerve can only say yes or no.",
+        "school": "Above the threshold each open gate opens further ones. The voltage shoots above zero, then potassium brings it back and even a little below the resting value. All or nothing.",
+        "advanced": "Positive feedback of the sodium channels drives the potential towards the sodium equilibrium of +50 mV without reaching it. Then sodium inactivates and the delayed potassium current pulls it towards −77 mV."
+      },
+      "resting": {
+        "name": "The second stimulus comes too early",
+        "simple": "The nerve needs a short break. Wait longer with the second push.",
+        "school": "After an impulse the sodium gates are locked for a moment. This refractory period limits how many impulses fit into a second, and it lets the signal run in one direction only.",
+        "advanced": "The gate variable h has not recovered yet and potassium channels are still open. In the relative refractory period a stronger stimulus succeeds sooner: raise the strength and shorten the gap."
+      },
+      "twice": {
+        "name": "Two impulses",
+        "simple": "The break was long enough: the nerve fires twice. Many quick signals mean: strong stimulus.",
+        "school": "The gates have recovered. The brain reads the strength of a stimulus from how closely the impulses follow each other.",
+        "advanced": "Shorten the gap step by step to find the end of the relative refractory period for this strength."
+      }
+    },
+    "way": {
+      "title": "How long does the signal take?",
+      "length": "Length of the way",
+      "wrapped": "Wrapped fibre to a muscle, {speed} m/s",
+      "bare": "Thin bare fibre, {speed} m/s",
+      "text": {
+        "simple": "From your toe to your back it is about a metre. The fast fibre needs only a blink for it, the slow one a whole second.",
+        "school": "Reacting takes longer than the way alone: about 200 ms pass between a light and the press of a button. Most of it is spent in the eye and in the brain.",
+        "advanced": "Values for motor fibres (50 to 60 m/s) and C fibres (0.5 to 2 m/s). The fastest fibres reach about 120 m/s. Every synapse on the way adds up to about a millisecond."
+      }
+    }
+  }
+}
