@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- States of matter: change temperature and pressure of water and carbon dioxide, see the molecules and the phase diagram, and heat ice until it is steam.
+- Heredity: cross peas and count up to thousands of seeds against Mendel's laws; blood groups and red-green colour vision of children.
+- Radioactivity: let 1,000 nuclei decay, and stop alpha, beta and gamma radiation with paper, aluminium and lead.
 - Batteries: combine eight metals, change the ions, read the voltage and see which metal dissolves.
 - Nerves and brain: zoom from the brain to the gates in the membrane, and make a nerve fire with the equations of Hodgkin and Huxley.
 - Magnets and induction: field lines and compass needles around a magnet, coil and electromagnet, and current from a moving magnet.

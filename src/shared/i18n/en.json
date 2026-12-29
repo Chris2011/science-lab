@@ -42,6 +42,7 @@
     "reactions": { "title": "Chemical reactions", "lead": "Atoms never vanish, they only change partners. Make both sides match." },
     "acids": { "title": "Acids and bases", "lead": "Test liquids from the kitchen and drip base into an acid until both are gone." },
     "battery": { "title": "Batteries", "lead": "Put two metals into their solutions, watch the electrons run and read the voltage." },
+    "states": { "title": "States of matter", "lead": "Heat and squeeze water and dry ice, and watch how the molecules behave." },
     "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
     "leaf": { "title": "Zoom into a leaf", "lead": "From the leaf to the molecule that catches sunlight, and how sugar comes from it." },
     "blood": { "title": "Zoom into blood", "lead": "From the vessel to the iron atom that carries your oxygen." },
@@ -54,6 +55,7 @@
       "title": "DNA",
       "lead": "The building plan of life, written with four letters. Change it and watch what the cell makes of it."
     },
+    "heredity": { "title": "Heredity", "lead": "Cross peas, count the offspring and see what children can get from their parents." },
     "evolution": { "title": "Evolution", "lead": "Let beetles live in a world with birds and watch their colour change over generations." },
     "motion": { "title": "Throwing and falling", "lead": "Throw a ball on Earth, the Moon or Jupiter and compare the paths." },
     "energy": { "title": "Energy", "lead": "Let a ball roll and watch how height becomes speed and speed becomes heat." },
@@ -67,7 +69,8 @@
     "magnets": {
       "title": "Magnets and electricity",
       "lead": "See the field of a magnet, build one from current, and make current with a magnet."
-    }
+    },
+    "radioactivity": { "title": "Radioactivity", "lead": "Let nuclei decay and find out what stops their radiation." }
   },
   "quiz": {
     "question": "Question {number} of {all}",

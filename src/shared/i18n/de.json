@@ -51,6 +51,7 @@
       "title": "Batterien",
       "lead": "Stell zwei Metalle in ihre Lösungen, sieh den Elektronen beim Laufen zu und lies die Spannung ab."
     },
+    "states": { "title": "Aggregatzustände", "lead": "Erhitze und drücke Wasser und Trockeneis und sieh, was die Moleküle machen." },
     "cell": { "title": "Die Zelle", "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet." },
     "leaf": { "title": "Zoom ins Blatt", "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird." },
     "blood": { "title": "Zoom ins Blut", "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt." },
@@ -65,6 +66,10 @@
     "dna": {
       "title": "DNA",
       "lead": "Der Bauplan des Lebens, geschrieben mit vier Buchstaben. Ändere ihn und sieh, was die Zelle daraus macht."
+    },
+    "heredity": {
+      "title": "Vererbung",
+      "lead": "Kreuze Erbsen, zähle die Nachkommen und sieh, was Kinder von ihren Eltern bekommen können."
     },
     "evolution": {
       "title": "Evolution",
@@ -88,7 +93,8 @@
     "magnets": {
       "title": "Magnete und Induktion",
       "lead": "Sieh das Feld eines Magneten, baue einen aus Strom und mach Strom mit einem Magneten."
-    }
+    },
+    "radioactivity": { "title": "Radioaktivität", "lead": "Lass Kerne zerfallen und finde heraus, was ihre Strahlung aufhält." }
   },
   "quiz": {
     "question": "Frage {number} von {all}",
