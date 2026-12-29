@@ -1,0 +1,84 @@
+{
+  "battery": {
+    "explain": {
+      "simple": "Some metals hold their electrons loosely, others pull hard. Put both into salty water and join them with a wire: the electrons run from the loose one to the one that pulls. On their way they light a lamp. That is a battery. The loose metal slowly dissolves, and when it is used up the battery is empty.",
+      "school": "Giving electrons away is called oxidation, taking them reduction. In a galvanic cell both happen in separate places, so the electrons have to go through the wire. The less noble metal is the minus pole and dissolves, at the plus pole ions become metal. The salt bridge lets ions pass and closes the circuit. The further apart the metals are in the series, the higher the voltage.",
+      "advanced": "Without a load, E = E°(cathode) − E°(anode) at 25 °C and activity 1. For other concentrations the Nernst equation holds: E = E° + (0.059 V / z) · lg c, here with concentrations in place of activities. ΔG = −zFE. Under load the voltage drops through internal resistance and overpotentials. Aluminium and magnesium reach less in practice, because an oxide layer covers them and water reacts too."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Zinc and copper form a battery. Which metal dissolves?",
+        "a": "Zinc",
+        "b": "Copper",
+        "c": "Both equally fast",
+        "why": "Zinc is less noble, it gives its electrons away more easily. What stays behind are zinc ions, and they go into the water."
+      },
+      "q2": {
+        "ask": "Which pair gives the highest voltage?",
+        "a": "Magnesium and silver",
+        "b": "Zinc and copper",
+        "c": "Silver and silver",
+        "why": "They are furthest apart in the series: 0.80 V − (−2.37 V) = 3.17 V. Try it."
+      },
+      "q3": {
+        "ask": "Why does the lamp go out when you take the salt bridge away?",
+        "a": "Without it no ions can balance the charge",
+        "b": "The electrons travel through the bridge",
+        "c": "The metals get too cold",
+        "why": "Electrons only run through the wire. Without the bridge, one beaker would become positive and the other negative, and the flow stops at once."
+      }
+    },
+    "scene": "Two beakers with metals, joined by a wire with a lamp. Minus: {minus}, plus: {plus}, voltage: {voltage}.",
+    "left": "Metal on the left",
+    "right": "Metal on the right",
+    "ions": { "left": "Ions on the left", "right": "Ions on the right" },
+    "closed": "Wire connected",
+    "pole": { "minus": "Minus pole", "plus": "Plus pole" },
+    "state": {
+      "running": {
+        "name": "Electrons are running",
+        "simple": "{minus} lets go of its electrons, {plus} pulls them over. The yellow dots are electrons. {minus} gets thinner, {plus} gets thicker.",
+        "school": "{minus} is oxidised: its atoms leave electrons behind and go into the solution as ions. At {plus}, ions take the electrons and settle as metal. The picture shows the change much faster than it really is.",
+        "advanced": "Anode: {minus}, cathode: {plus}. Diluting the ions at the anode or adding ions at the cathode raises the voltage. The equations are written per ion; for the whole reaction, multiply them until the electrons match."
+      },
+      "open": {
+        "name": "The wire is cut",
+        "simple": "The electrons cannot get across, so the lamp stays dark. The push is still there, just like in a battery in a drawer.",
+        "school": "No current flows, but the voltage between the metals remains. This is how a voltmeter measures it: it lets almost no current through.",
+        "advanced": "This is the open-circuit voltage. Each electrode is in its own equilibrium between metal and ions, and the difference in potential just balances the tendency to react."
+      },
+      "same": {
+        "name": "Nothing happens",
+        "simple": "Both sides pull equally hard on the electrons. Nobody wins, so nothing moves. Choose two different metals.",
+        "school": "Same metal, same concentration: both electrodes have the same potential, so there is no voltage.",
+        "advanced": "E = 0, because both half-cells are identical. Change one concentration and you get a concentration cell."
+      },
+      "dilution": {
+        "name": "A battery from a difference in salt",
+        "simple": "Both metals are the same, but there are more ions on one side. That alone gives a tiny push, until both sides are equal.",
+        "school": "In the thinner solution metal dissolves, in the stronger one ions settle. This goes on until both concentrations are equal. The voltage stays below 0.2 V.",
+        "advanced": "Concentration cell: E = (0.059 V / z) · lg(c₁/c₂). The cell is driven only by the entropy of mixing. Nerve cells use the same principle: their voltage comes from differences in ion concentrations."
+      }
+    },
+    "everyday": {
+      "title": "Batteries around you",
+      "poles": "Minus: {minus}, plus: {plus}",
+      "lemon": {
+        "name": "Lemon with a nail and a coin",
+        "text": "A zinc-coated nail dissolves. At the copper, the acid of the lemon takes the electrons and becomes hydrogen gas. The energy comes from the zinc, not from the lemon. Do not eat it afterwards."
+      },
+      "alkaline": {
+        "name": "Alkaline battery",
+        "text": "The usual AA battery. Zinc powder gives electrons to manganese dioxide, with potassium hydroxide in between. It is not made for recharging."
+      },
+      "lead": {
+        "name": "Car battery",
+        "text": "Lead and lead dioxide stand in sulphuric acid. Six cells in a row make 12 V. Current from outside turns the reaction round and charges it again."
+      },
+      "lithium": {
+        "name": "Lithium-ion battery",
+        "text": "In a phone, lithium ions move from graphite into a layered cobalt oxide and back when charging. Light and strong, but never pierce or crush one: it can catch fire."
+      }
+    }
+  }
+}

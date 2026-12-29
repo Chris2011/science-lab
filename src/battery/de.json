@@ -1,0 +1,84 @@
+{
+  "battery": {
+    "explain": {
+      "simple": "Manche Metalle halten ihre Elektronen nur locker fest, andere ziehen kräftig. Stell beide in salziges Wasser und verbinde sie mit einem Draht: Die Elektronen laufen vom lockeren zu dem, das zieht. Unterwegs bringen sie eine Lampe zum Leuchten. Das ist eine Batterie. Das lockere Metall löst sich langsam auf, und wenn es verbraucht ist, ist die Batterie leer.",
+      "school": "Elektronen abgeben heißt Oxidation, aufnehmen heißt Reduktion. In einer galvanischen Zelle passiert beides an getrennten Orten, also müssen die Elektronen durch den Draht. Das unedlere Metall ist der Minuspol und löst sich auf, am Pluspol werden Ionen zu Metall. Die Salzbrücke lässt Ionen durch und schließt den Stromkreis. Je weiter die Metalle in der Reihe auseinanderstehen, desto höher ist die Spannung.",
+      "advanced": "Ohne Last gilt E = E°(Kathode) − E°(Anode) bei 25 °C und Aktivität 1. Für andere Konzentrationen gilt die Nernst-Gleichung: E = E° + (0,059 V / z) · lg c, hier mit Konzentrationen statt Aktivitäten. ΔG = −zFE. Unter Last sinkt die Spannung durch Innenwiderstand und Überspannungen. Aluminium und Magnesium erreichen in der Praxis weniger, weil eine Oxidschicht sie bedeckt und auch das Wasser reagiert."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Zink und Kupfer bilden eine Batterie. Welches Metall löst sich auf?",
+        "a": "Zink",
+        "b": "Kupfer",
+        "c": "Beide gleich schnell",
+        "why": "Zink ist unedler, es gibt seine Elektronen leichter ab. Zurück bleiben Zink-Ionen, und die gehen ins Wasser."
+      },
+      "q2": {
+        "ask": "Welches Paar liefert die höchste Spannung?",
+        "a": "Magnesium und Silber",
+        "b": "Zink und Kupfer",
+        "c": "Silber und Silber",
+        "why": "Sie stehen in der Reihe am weitesten auseinander: 0,80 V − (−2,37 V) = 3,17 V. Probiere es aus."
+      },
+      "q3": {
+        "ask": "Warum geht die Lampe aus, wenn du die Salzbrücke wegnimmst?",
+        "a": "Ohne sie gleichen keine Ionen die Ladung aus",
+        "b": "Die Elektronen laufen durch die Brücke",
+        "c": "Die Metalle werden zu kalt",
+        "why": "Elektronen laufen nur durch den Draht. Ohne Brücke würde ein Becher positiv und der andere negativ, und der Strom hört sofort auf."
+      }
+    },
+    "scene": "Zwei Becher mit Metallen, verbunden durch einen Draht mit Lampe. Minus: {minus}, Plus: {plus}, Spannung: {voltage}.",
+    "left": "Metall links",
+    "right": "Metall rechts",
+    "ions": { "left": "Ionen links", "right": "Ionen rechts" },
+    "closed": "Draht verbunden",
+    "pole": { "minus": "Minuspol", "plus": "Pluspol" },
+    "state": {
+      "running": {
+        "name": "Elektronen laufen",
+        "simple": "{minus} lässt seine Elektronen los, {plus} zieht sie zu sich. Die gelben Punkte sind Elektronen. {minus} wird dünner, {plus} wird dicker.",
+        "school": "{minus} wird oxidiert: Seine Atome lassen Elektronen zurück und gehen als Ionen in die Lösung. Am {plus} nehmen Ionen die Elektronen auf und setzen sich als Metall ab. Das Bild zeigt die Veränderung viel schneller, als sie wirklich ist.",
+        "advanced": "Anode: {minus}, Kathode: {plus}. Weniger Ionen an der Anode oder mehr an der Kathode erhöhen die Spannung. Die Gleichungen gelten je Ion; für die Gesamtreaktion multipliziert man sie, bis die Elektronen übereinstimmen."
+      },
+      "open": {
+        "name": "Der Draht ist getrennt",
+        "simple": "Die Elektronen kommen nicht hinüber, die Lampe bleibt dunkel. Der Antrieb ist trotzdem da, wie bei einer Batterie in der Schublade.",
+        "school": "Es fließt kein Strom, aber die Spannung zwischen den Metallen bleibt. So misst sie auch ein Voltmeter: Es lässt fast keinen Strom durch.",
+        "advanced": "Das ist die Leerlaufspannung. Jede Elektrode steht für sich im Gleichgewicht zwischen Metall und Ionen, und der Potentialunterschied hält der Reaktionsneigung gerade die Waage."
+      },
+      "same": {
+        "name": "Nichts passiert",
+        "simple": "Beide Seiten ziehen gleich stark an den Elektronen. Keiner gewinnt, also bewegt sich nichts. Wähle zwei verschiedene Metalle.",
+        "school": "Gleiches Metall, gleiche Konzentration: Beide Elektroden haben dasselbe Potential, also gibt es keine Spannung.",
+        "advanced": "E = 0, weil beide Halbzellen gleich sind. Ändere eine Konzentration, und du erhältst eine Konzentrationszelle."
+      },
+      "dilution": {
+        "name": "Eine Batterie aus Salzunterschied",
+        "simple": "Beide Metalle sind gleich, aber auf einer Seite sind mehr Ionen. Das allein gibt einen winzigen Antrieb, bis beide Seiten gleich sind.",
+        "school": "In der dünneren Lösung löst sich Metall auf, in der stärkeren setzen sich Ionen ab. Das geht so lange, bis beide Konzentrationen gleich sind. Die Spannung bleibt unter 0,2 V.",
+        "advanced": "Konzentrationszelle: E = (0,059 V / z) · lg(c₁/c₂). Angetrieben wird sie allein von der Mischungsentropie. Nervenzellen nutzen dasselbe Prinzip: Ihre Spannung kommt aus Unterschieden der Ionenkonzentration."
+      }
+    },
+    "everyday": {
+      "title": "Batterien um dich herum",
+      "poles": "Minus: {minus}, Plus: {plus}",
+      "lemon": {
+        "name": "Zitrone mit Nagel und Münze",
+        "text": "Ein verzinkter Nagel löst sich auf. Am Kupfer nimmt die Säure der Zitrone die Elektronen auf und wird zu Wasserstoffgas. Die Energie kommt aus dem Zink, nicht aus der Zitrone. Iss sie danach nicht mehr."
+      },
+      "alkaline": {
+        "name": "Alkali-Batterie",
+        "text": "Die übliche AA-Batterie. Zinkpulver gibt Elektronen an Mangandioxid ab, dazwischen ist Kalilauge. Zum Aufladen ist sie nicht gemacht."
+      },
+      "lead": {
+        "name": "Autobatterie",
+        "text": "Blei und Bleidioxid stehen in Schwefelsäure. Sechs Zellen hintereinander ergeben 12 V. Strom von außen dreht die Reaktion um und lädt sie wieder auf."
+      },
+      "lithium": {
+        "name": "Lithium-Ionen-Akku",
+        "text": "Im Handy wandern Lithium-Ionen aus Graphit in ein geschichtetes Cobaltoxid und beim Laden zurück. Leicht und stark, aber nie anstechen oder quetschen: Er kann Feuer fangen."
+      }
+    }
+  }
+}
