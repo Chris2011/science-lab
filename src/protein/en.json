@@ -1,0 +1,161 @@
+{
+  "protein": {
+    "explain": {
+      "simple": "Your genes are building instructions. But the instructions stay safe in the cell nucleus. So the cell writes a copy and sends it to a small machine, the ribosome. It reads three letters at a time and strings together matching beads. The chain curls up on its own, and a tool for the body is finished.",
+      "school": "First step, transcription: an enzyme (RNA polymerase) opens the DNA and writes a messenger RNA, with U in place of T. Second step, translation: in the ribosome each group of three letters (codon) is matched by a carrier (tRNA) that brings a certain amino acid. The order of the amino acids decides how the chain folds, and the shape decides what the protein can do.",
+      "advanced": "The gene shown is the start of the one for beta-globin (HBB), without its introns; the whole chain has 147 amino acids including the first methionine, which is cut off later. In eukaryotes the pre-mRNA gets a cap and a poly(A) tail and is spliced before it leaves the nucleus. The code is redundant (61 codons for 20 amino acids) and almost the same in all living things."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why does the cell make a copy instead of taking the DNA itself?",
+        "a": "The original stays safe, and many copies can be used at the same time",
+        "b": "DNA has no letters",
+        "c": "The ribosome cannot stand A and G",
+        "why": "The copy is short-lived and cheap. Many ribosomes read many copies at once, and the original is not worn out."
+      },
+      "q2": {
+        "ask": "A single letter is missing in the middle of a gene. Why is this often worse than a wrong letter?",
+        "a": "All groups of three after it shift",
+        "b": "The cell then has too little DNA",
+        "c": "The missing letter is poisonous",
+        "why": "A wrong letter changes one bead at most. A missing one shifts the reading frame, so everything after it becomes nonsense. Try it in \"Try mutations\"."
+      },
+      "q3": {
+        "ask": "Why does an egg become firm when you boil it?",
+        "a": "The proteins lose their shape and tangle",
+        "b": "The water in it freezes",
+        "c": "The shell melts and flows in",
+        "why": "Heat shakes the folded chains open. They then stick to each other in one big net. Cooling down does not untangle it."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "build": "Read and build",
+      "mutate": "Try mutations",
+      "fold": "Fold the chain"
+    },
+    "step": {
+      "label": "Step",
+      "copy": {
+        "name": "1. Write the copy",
+        "scene": "An enzyme opens the DNA double helix and writes the messenger RNA letter by letter.",
+        "simple": "The green cloud is the copying machine. It opens the DNA like a zip, writes down the letters and closes it again behind it. The pink strand is the copy.",
+        "school": "RNA polymerase reads one strand and attaches the matching partners: A to T, U to A, G to C, C to G. So the copy has the same text as the other strand, only with U in place of T.",
+        "advanced": "The polymerase reads the template strand from 3′ to 5′ and writes from 5′ to 3′, at about 10 to 100 letters per second. About 8 to 9 pairs of RNA and DNA stay together in the bubble; the drawing shows fewer and leaves out the twist there."
+      },
+      "build": {
+        "name": "2. Build the chain",
+        "scene": "A ribosome reads the messenger RNA; carriers bring amino acids and the chain grows out at the top.",
+        "simple": "The purple machine is the ribosome. Blue carriers bring the beads. Only the carrier whose three letters match fits. Then its bead is hung onto the chain.",
+        "school": "Each carrier (tRNA) has three letters at the bottom (anticodon) that match the codon, and the amino acid at the top. The chain passes over to the new carrier, then the ribosome moves on by three letters.",
+        "advanced": "In bacteria up to about 20 amino acids per second are linked, in our cells 6 to 9. The bond is made by the ribosomal RNA itself, not by a protein. Two carriers sit next to each other in the A and P sites, spent ones leave by the E site. The model skips the start in the P site and the energy from GTP."
+      }
+    },
+    "written": "Letters written",
+    "linked": "Amino acids in the chain",
+    "next": "Next amino acid",
+    "waiting": "{codon} is waiting for {amino}.",
+    "goesOn": "This is only the start of the gene. The whole chain has 147 amino acids; then comes a stop.",
+    "uracil": "T, in the RNA U",
+    "kind": {
+      "oily": "avoids water",
+      "polar": "likes water",
+      "positive": "positively charged",
+      "negative": "negatively charged"
+    },
+    "likesWater": "likes water",
+    "differs": "changed",
+    "examples": "Examples:",
+    "variant": {
+      "normal": "Healthy",
+      "silent": "Silent",
+      "sickle": "Sickle cell",
+      "stop": "Stop",
+      "shift": "Letter missing"
+    },
+    "place": "Place in the gene",
+    "swap": "Make it {base}",
+    "remove": "Take it out",
+    "insert": "Put A before it",
+    "before": "Chain without a change",
+    "after": "Chain with your change",
+    "effect": {
+      "normal": {
+        "name": "No change",
+        "simple": "This is how it should be. This chain is part of the red blood pigment that carries oxygen.",
+        "school": "The start of the gene for beta-globin. Two such chains and two alpha chains together make haemoglobin.",
+        "advanced": "HBB, codons 1 to 20 of 147. In older numbering the first methionine does not count, so the seventh codon is called β6."
+      },
+      "silent": {
+        "name": "Silent: nothing happens",
+        "simple": "One letter is different, but the bead is the same. Lucky!",
+        "school": "Several codons mean the same amino acid, mostly the third letter does not matter. The protein stays exactly the same.",
+        "advanced": "Not always entirely without effect: the choice of codon can change the speed at the ribosome, the stability of the mRNA or splicing."
+      },
+      "sickle": {
+        "name": "Sickle cell disease",
+        "simple": "A single bead is different, and the red blood cells bend into sickles. They get stuck in narrow vessels and that hurts a lot.",
+        "school": "GAG has become GTG: valine instead of glutamic acid. A charged spot became one that avoids water. So the haemoglobin molecules stick together in long fibres.",
+        "advanced": "HbS, β6 Glu→Val. The fibres form without oxygen. People with only one changed copy are mostly healthy and better protected against severe malaria, so the variant is common where malaria occurs."
+      },
+      "swap": {
+        "name": "One amino acid is different",
+        "simple": "One bead has been swapped. Sometimes that does nothing, sometimes the protein no longer works.",
+        "school": "Compare the colours: if the new one is of the same kind, the shape often stays. If a charge disappears or appears, it is more dangerous.",
+        "advanced": "Missense mutation. What it does depends on the place: at the surface it is often harmless, in the core or at the binding site often serious."
+      },
+      "stop": {
+        "name": "Stop too early",
+        "simple": "The machine reads \"finished\" far too early. The chain is much too short and useless.",
+        "school": "A codon has become a stop codon (UAA, UAG or UGA). The rest is missing. In beta-globin this leads to severe anaemia (thalassaemia).",
+        "advanced": "Nonsense mutation. Cells recognise such mRNA mostly and break it down (nonsense-mediated decay), so hardly any short protein is made."
+      },
+      "shift": {
+        "name": "Everything shifted",
+        "simple": "Because one letter is missing or too many, the machine reads the wrong groups of three from there on. Like THE CAT ATE becoming THE ATA TE.",
+        "school": "The reading frame has shifted. All the amino acids after it are wrong, and mostly a stop appears soon by chance.",
+        "advanced": "Frameshift. Exactly this loss of the A in the seventh codon is a known cause of beta-thalassaemia. A second change of the opposite kind nearby can restore the frame."
+      },
+      "length": {
+        "name": "Longer or shorter, but in step",
+        "simple": "Three letters more or fewer: a bead has been added or lost, the rest still fits.",
+        "school": "If the number of missing or added letters can be divided by three, the reading frame is kept after it.",
+        "advanced": "In-frame insertion or deletion. The most common cause of cystic fibrosis is of this kind: in the CFTR gene phenylalanine 508 is missing."
+      },
+      "start": {
+        "name": "The start is missing",
+        "simple": "Without the start sign the machine does not know where to begin.",
+        "school": "The ribosome looks for AUG. If it is destroyed, it either takes the next AUG or makes nothing. The list only shows what would be read from here.",
+        "advanced": "In eukaryotes the small subunit searches from the cap to the first AUG in a suitable environment (Kozak sequence). Without it, reading mostly starts further along, often in the wrong frame."
+      }
+    },
+    "foldScene": "A chain of 48 beads in water that curls up or opens, depending on the temperature.",
+    "temperature": "Temperature",
+    "again": "Start with a stretched chain",
+    "shape": {
+      "folding": {
+        "name": "The chain is looking for its shape",
+        "simple": "Orange beads do not like water. They want to go inside, next to each other. So the chain curls up on its own.",
+        "school": "Nobody folds the chain. The water molecules jostle it, and the parts that avoid water find each other.",
+        "advanced": "The hydrophobic effect: water gains disorder when it does not have to surround greasy side chains. It is the main driving force, hydrogen bonds then arrange helices and sheets."
+      },
+      "folded": {
+        "name": "Folded",
+        "simple": "Done: orange inside, red outside in the water. Now the protein has its shape and can work.",
+        "school": "The core avoids water, the surface likes it. In a real protein every chain with the same order folds into the same shape. It creates pockets into which other molecules fit exactly.",
+        "advanced": "Small proteins need milliseconds, the fastest a few microseconds. If the chain tried all shapes, it would take longer than the age of the universe (Levinthal's paradox); instead the energy leads it down like a funnel. Helpers (chaperones) prevent clumping."
+      },
+      "open": {
+        "name": "Too hot: the shape is lost",
+        "simple": "The heat shakes the chain so hard that it comes apart. The same happens in a fried egg and in a high fever this gets dangerous.",
+        "school": "The protein is denatured. The chain itself is still whole, only the shape is lost. If it is cooled carefully, some small proteins fold again. Try it.",
+        "advanced": "The transition is sharp because many weak bonds break together. Here it lies at about 60 °C, a typical figure and not that of a certain protein. In egg white the open chains stick together, therefore it stays firm."
+      }
+    },
+    "model": {
+      "simple": "This is a simplified toy: real chains have hundreds of beads of 20 kinds.",
+      "school": "Simplified: only two kinds of beads and a short chain. Real proteins have mostly a few hundred amino acids, the largest, titin in the muscle, about 34,000.",
+      "advanced": "Bead model with springs, soft repulsion, attraction among hydrophobic beads and random jolts (Langevin dynamics). It shows the collapse into a core, but no helices, no fixed end shape and no true time scale."
+    }
+  }
+}

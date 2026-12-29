@@ -1,0 +1,161 @@
+{
+  "protein": {
+    "explain": {
+      "simple": "Deine Gene sind Bauanleitungen. Die Anleitung bleibt aber sicher im Zellkern. Darum schreibt die Zelle eine Kopie und schickt sie zu einer kleinen Maschine, dem Ribosom. Es liest immer drei Buchstaben und fädelt passende Perlen auf. Die Kette knäuelt sich von selbst zusammen, und ein Werkzeug für den Körper ist fertig.",
+      "school": "Erster Schritt, Transkription: Ein Enzym (RNA-Polymerase) öffnet die DNA und schreibt eine Boten-RNA, mit U statt T. Zweiter Schritt, Translation: Im Ribosom passt zu jeder Dreiergruppe (Codon) ein Träger (tRNA), der eine bestimmte Aminosäure bringt. Die Reihenfolge der Aminosäuren bestimmt, wie sich die Kette faltet, und die Form bestimmt, was das Protein kann.",
+      "advanced": "Gezeigt ist der Anfang des Gens für Beta-Globin (HBB), ohne Introns; die ganze Kette hat 147 Aminosäuren mit dem ersten Methionin, das später abgeschnitten wird. Bei Eukaryoten bekommt die prä-mRNA eine Kappe und einen Poly(A)-Schwanz und wird gespleißt, bevor sie den Kern verlässt. Der Code ist redundant (61 Codons für 20 Aminosäuren) und bei allen Lebewesen fast gleich."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum macht die Zelle eine Kopie, statt die DNA selbst zu nehmen?",
+        "a": "Das Original bleibt sicher, und viele Kopien lassen sich gleichzeitig nutzen",
+        "b": "DNA hat keine Buchstaben",
+        "c": "Das Ribosom verträgt A und G nicht",
+        "why": "Die Kopie ist kurzlebig und billig. Viele Ribosomen lesen viele Kopien zugleich, und das Original nutzt sich nicht ab."
+      },
+      "q2": {
+        "ask": "Mitten in einem Gen fehlt ein einziger Buchstabe. Warum ist das oft schlimmer als ein falscher?",
+        "a": "Alle Dreiergruppen danach verschieben sich",
+        "b": "Die Zelle hat dann zu wenig DNA",
+        "c": "Der fehlende Buchstabe ist giftig",
+        "why": "Ein falscher Buchstabe ändert höchstens eine Perle. Ein fehlender verschiebt das Leseraster, alles danach wird Unsinn. Probiere es unter „Mutationen ausprobieren“."
+      },
+      "q3": {
+        "ask": "Warum wird ein Ei beim Kochen fest?",
+        "a": "Die Proteine verlieren ihre Form und verheddern sich",
+        "b": "Das Wasser darin gefriert",
+        "c": "Die Schale schmilzt und fließt hinein",
+        "why": "Hitze schüttelt die gefalteten Ketten auf. Dann haften sie aneinander zu einem großen Netz. Abkühlen entwirrt es nicht."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "build": "Lesen und bauen",
+      "mutate": "Mutationen ausprobieren",
+      "fold": "Kette falten"
+    },
+    "step": {
+      "label": "Schritt",
+      "copy": {
+        "name": "1. Kopie schreiben",
+        "scene": "Ein Enzym öffnet die DNA-Doppelhelix und schreibt Buchstabe für Buchstabe die Boten-RNA.",
+        "simple": "Die grüne Wolke ist die Kopiermaschine. Sie öffnet die DNA wie einen Reißverschluss, schreibt die Buchstaben ab und schließt sie hinter sich wieder. Der rosa Strang ist die Kopie.",
+        "school": "Die RNA-Polymerase liest einen Strang und setzt die passenden Partner an: A zu T, U zu A, G zu C, C zu G. Die Kopie hat also denselben Text wie der andere Strang, nur mit U statt T.",
+        "advanced": "Die Polymerase liest den Matrizenstrang von 3′ nach 5′ und schreibt von 5′ nach 3′, etwa 10 bis 100 Buchstaben pro Sekunde. Etwa 8 bis 9 Paare aus RNA und DNA bleiben in der Blase zusammen; die Zeichnung zeigt weniger und lässt dort die Verdrillung weg."
+      },
+      "build": {
+        "name": "2. Kette bauen",
+        "scene": "Ein Ribosom liest die Boten-RNA; Träger bringen Aminosäuren, und oben wächst die Kette heraus.",
+        "simple": "Die lila Maschine ist das Ribosom. Blaue Träger bringen die Perlen. Nur der Träger mit den passenden drei Buchstaben passt. Dann wird seine Perle an die Kette gehängt.",
+        "school": "Jeder Träger (tRNA) hat unten drei Buchstaben (Anticodon), die zum Codon passen, und oben die Aminosäure. Die Kette geht auf den neuen Träger über, dann rückt das Ribosom drei Buchstaben weiter.",
+        "advanced": "In Bakterien werden bis zu etwa 20 Aminosäuren pro Sekunde verknüpft, in unseren Zellen 6 bis 9. Die Bindung knüpft die ribosomale RNA selbst, kein Protein. Zwei Träger sitzen nebeneinander in A- und P-Stelle, leere gehen über die E-Stelle. Das Modell lässt den Start in der P-Stelle und die Energie aus GTP weg."
+      }
+    },
+    "written": "Geschriebene Buchstaben",
+    "linked": "Aminosäuren in der Kette",
+    "next": "Nächste Aminosäure",
+    "waiting": "{codon} wartet auf {amino}.",
+    "goesOn": "Das ist nur der Anfang des Gens. Die ganze Kette hat 147 Aminosäuren, dann kommt ein Stopp.",
+    "uracil": "T, in der RNA U",
+    "kind": {
+      "oily": "meidet Wasser",
+      "polar": "mag Wasser",
+      "positive": "positiv geladen",
+      "negative": "negativ geladen"
+    },
+    "likesWater": "mag Wasser",
+    "differs": "verändert",
+    "examples": "Beispiele:",
+    "variant": {
+      "normal": "Gesund",
+      "silent": "Stumm",
+      "sickle": "Sichelzelle",
+      "stop": "Stopp",
+      "shift": "Buchstabe fehlt"
+    },
+    "place": "Stelle im Gen",
+    "swap": "Mach {base} daraus",
+    "remove": "Herausnehmen",
+    "insert": "A davor einfügen",
+    "before": "Kette ohne Änderung",
+    "after": "Kette mit deiner Änderung",
+    "effect": {
+      "normal": {
+        "name": "Keine Änderung",
+        "simple": "So soll es sein. Diese Kette ist ein Teil des roten Blutfarbstoffs, der Sauerstoff trägt.",
+        "school": "Der Anfang des Gens für Beta-Globin. Zwei solche Ketten und zwei Alpha-Ketten bilden zusammen Hämoglobin.",
+        "advanced": "HBB, Codon 1 bis 20 von 147. In älterer Zählung zählt das erste Methionin nicht mit, das siebte Codon heißt dann β6."
+      },
+      "silent": {
+        "name": "Stumm: Es passiert nichts",
+        "simple": "Ein Buchstabe ist anders, die Perle aber gleich. Glück gehabt!",
+        "school": "Mehrere Codons bedeuten dieselbe Aminosäure, meist ist der dritte Buchstabe egal. Das Protein bleibt genau gleich.",
+        "advanced": "Nicht immer ganz ohne Folgen: Die Wahl des Codons kann das Tempo am Ribosom, die Haltbarkeit der mRNA oder das Spleißen verändern."
+      },
+      "sickle": {
+        "name": "Sichelzellkrankheit",
+        "simple": "Eine einzige Perle ist anders, und die roten Blutkörperchen biegen sich zu Sicheln. Sie bleiben in engen Adern stecken, und das tut sehr weh.",
+        "school": "Aus GAG wurde GTG: Valin statt Glutaminsäure. Aus einer geladenen Stelle wurde eine, die Wasser meidet. Darum haften die Hämoglobin-Moleküle in langen Fasern aneinander.",
+        "advanced": "HbS, β6 Glu→Val. Die Fasern bilden sich ohne Sauerstoff. Menschen mit nur einer veränderten Kopie sind meist gesund und besser vor schwerer Malaria geschützt, darum ist die Variante dort häufig, wo Malaria vorkommt."
+      },
+      "swap": {
+        "name": "Eine Aminosäure ist anders",
+        "simple": "Eine Perle wurde getauscht. Manchmal macht das nichts, manchmal funktioniert das Protein nicht mehr.",
+        "school": "Vergleiche die Farben: Ist die neue von derselben Art, bleibt die Form oft erhalten. Verschwindet oder entsteht eine Ladung, ist es gefährlicher.",
+        "advanced": "Missense-Mutation. Die Wirkung hängt vom Ort ab: an der Oberfläche oft harmlos, im Kern oder an der Bindungsstelle oft schwer."
+      },
+      "stop": {
+        "name": "Zu früh gestoppt",
+        "simple": "Die Maschine liest viel zu früh „fertig“. Die Kette ist viel zu kurz und nutzlos.",
+        "school": "Aus einem Codon wurde ein Stoppcodon (UAA, UAG oder UGA). Der Rest fehlt. Bei Beta-Globin führt das zu schwerer Blutarmut (Thalassämie).",
+        "advanced": "Nonsense-Mutation. Zellen erkennen solche mRNA meist und bauen sie ab (Nonsense-mediated decay), es entsteht also kaum kurzes Protein."
+      },
+      "shift": {
+        "name": "Alles verschoben",
+        "simple": "Weil ein Buchstabe fehlt oder zu viel ist, liest die Maschine ab da die falschen Dreiergruppen. Wie wenn aus DER HUT WAR plötzlich DER UTW AR wird.",
+        "school": "Das Leseraster ist verschoben. Alle Aminosäuren danach sind falsch, und meist kommt durch Zufall bald ein Stopp.",
+        "advanced": "Frameshift. Genau dieser Verlust des A im siebten Codon ist eine bekannte Ursache von Beta-Thalassämie. Eine zweite, entgegengesetzte Änderung in der Nähe kann das Raster wiederherstellen."
+      },
+      "length": {
+        "name": "Länger oder kürzer, aber im Takt",
+        "simple": "Drei Buchstaben mehr oder weniger: Eine Perle kam dazu oder ging verloren, der Rest passt noch.",
+        "school": "Ist die Zahl der fehlenden oder zusätzlichen Buchstaben durch drei teilbar, bleibt das Leseraster danach erhalten.",
+        "advanced": "In-frame-Insertion oder -Deletion. Die häufigste Ursache der Mukoviszidose ist von dieser Art: Im CFTR-Gen fehlt Phenylalanin 508."
+      },
+      "start": {
+        "name": "Der Start fehlt",
+        "simple": "Ohne Startzeichen weiß die Maschine nicht, wo sie anfangen soll.",
+        "school": "Das Ribosom sucht AUG. Ist es zerstört, nimmt es das nächste AUG oder baut gar nichts. Die Liste zeigt nur, was ab hier gelesen würde.",
+        "advanced": "Bei Eukaryoten sucht die kleine Untereinheit von der Kappe aus das erste AUG in passender Umgebung (Kozak-Sequenz). Ohne es beginnt das Lesen meist weiter hinten, oft im falschen Raster."
+      }
+    },
+    "foldScene": "Eine Kette aus 48 Perlen in Wasser, die sich je nach Temperatur zusammenknäuelt oder öffnet.",
+    "temperature": "Temperatur",
+    "again": "Mit gestreckter Kette beginnen",
+    "shape": {
+      "folding": {
+        "name": "Die Kette sucht ihre Form",
+        "simple": "Orange Perlen mögen kein Wasser. Sie wollen nach innen, dicht zueinander. Darum knäuelt sich die Kette von selbst zusammen.",
+        "school": "Niemand faltet die Kette. Die Wassermoleküle schubsen sie, und die Teile, die Wasser meiden, finden zueinander.",
+        "advanced": "Der hydrophobe Effekt: Wasser gewinnt an Unordnung, wenn es fettige Seitenketten nicht umhüllen muss. Er ist der wichtigste Antrieb, Wasserstoffbrücken ordnen dann Helices und Faltblätter."
+      },
+      "folded": {
+        "name": "Gefaltet",
+        "simple": "Fertig: Orange innen, Rot außen im Wasser. Jetzt hat das Protein seine Form und kann arbeiten.",
+        "school": "Der Kern meidet Wasser, die Oberfläche mag es. Bei einem echten Protein faltet sich jede Kette mit derselben Reihenfolge in dieselbe Form. So entstehen Taschen, in die andere Moleküle genau passen.",
+        "advanced": "Kleine Proteine brauchen Millisekunden, die schnellsten wenige Mikrosekunden. Würde die Kette alle Formen durchprobieren, dauerte es länger als das Alter des Universums (Levinthal-Paradox); stattdessen führt die Energie sie wie ein Trichter hinab. Helfer (Chaperone) verhindern Klumpen."
+      },
+      "open": {
+        "name": "Zu heiß: Die Form geht verloren",
+        "simple": "Die Hitze schüttelt die Kette so stark, dass sie aufgeht. Das Gleiche passiert im Spiegelei, und bei hohem Fieber wird es gefährlich.",
+        "school": "Das Protein ist denaturiert. Die Kette selbst ist noch heil, nur die Form ist weg. Kühlt man vorsichtig ab, falten sich manche kleinen Proteine wieder. Probiere es.",
+        "advanced": "Der Übergang ist scharf, weil viele schwache Bindungen gemeinsam brechen. Hier liegt er bei etwa 60 °C, ein typischer Wert und nicht der eines bestimmten Proteins. Im Eiweiß haften die offenen Ketten aneinander, darum bleibt es fest."
+      }
+    },
+    "model": {
+      "simple": "Das ist ein vereinfachtes Spielzeug: Echte Ketten haben Hunderte Perlen aus 20 Sorten.",
+      "school": "Vereinfacht: nur zwei Sorten Perlen und eine kurze Kette. Echte Proteine haben meist einige Hundert Aminosäuren, das größte, Titin im Muskel, etwa 34.000.",
+      "advanced": "Perlenmodell mit Federn, weicher Abstoßung, Anziehung zwischen hydrophoben Perlen und zufälligen Stößen (Langevin-Dynamik). Es zeigt den Kollaps zu einem Kern, aber keine Helices, keine feste Endform und keinen echten Zeitmaßstab."
+    }
+  }
+}
