@@ -36,39 +36,37 @@ test('switches the theme', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'science-lab-dark');
 });
 
-test('no page scrolls sideways', async ({ page }) => {
-  for (const path of [
-    '/',
-    '/chemistry/elements',
-    '/chemistry/orbitals',
-    '/chemistry/build',
-    '/chemistry/reactions',
-    '/chemistry/acids',
-    '/chemistry/battery',
-    '/biology/cell',
-    '/biology/leaf',
-    '/biology/blood',
-    '/biology/body',
-    '/biology/nerves',
-    '/biology/dna',
-    '/physics/motion',
-    '/physics/energy',
-    '/physics/planets',
-    '/physics/light',
-    '/physics/circuit',
-    '/physics/magnets',
-    '/paths/sun-to-muscle',
-    '/paths/breath',
-    '/paths/stardust',
-  ]) {
+// one test per page, so the time limit does not depend on how many pages there are
+for (const path of [
+  '/',
+  '/chemistry/elements',
+  '/chemistry/orbitals',
+  '/chemistry/build',
+  '/chemistry/reactions',
+  '/chemistry/acids',
+  '/chemistry/battery',
+  '/biology/cell',
+  '/biology/leaf',
+  '/biology/blood',
+  '/biology/body',
+  '/biology/nerves',
+  '/biology/dna',
+  '/physics/motion',
+  '/physics/energy',
+  '/physics/planets',
+  '/physics/light',
+  '/physics/circuit',
+  '/physics/magnets',
+  '/paths/sun-to-muscle',
+  '/paths/breath',
+  '/paths/stardust',
+]) {
+  test(`${path} does not scroll sideways`, async ({ page }) => {
     await page.goto(path);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    expect(
-      await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth),
-      path,
-    ).toBeLessThanOrEqual(0);
-  }
-});
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+  });
+}
 
 test('an unknown address shows the not-found page with a way back', async ({ page }) => {
   await page.goto('/nowhere');
