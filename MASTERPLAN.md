@@ -55,11 +55,17 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Chemistry: states of matter
 - [x] Biology: heredity
 - [x] Physics: radioactivity
+- [x] Chemistry: reaction speed
+- [x] Biology: immune system
+- [x] Physics: sound and tones
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-29: Sound: first topic that can be heard, with the audio of the browser and no sound files.
+- 2026-12-29: Immune system: an infection from four coupled equations, and an outbreak with random meetings.
+- 2026-12-29: Reaction speed: the equilibrium is not drawn but results from single collisions.
 - 2026-12-29: Radioactivity: every nucleus draws its own time of decay, so time can also run back; shielding from ranges and attenuation.
 - 2026-12-29: Heredity: one engine for peas, blood groups and genes on the X chromosome.
 - 2026-12-29: States of matter: the lines of the phase diagram are the reference equations, checked against tabulated values.

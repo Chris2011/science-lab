@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Reaction speed: let particles collide, change temperature, amount and catalyst until the equilibrium is reached, and see what a fridge does.
+- Immune system: an infection day by day for the first time, with memory and without antibodies, and herd immunity in a town of 600.
+- Sound and tones: air particles in a sound wave, who hears what, sounds mixed from ten partials, and the Doppler effect up to the sonic boom. Tones can be played.
 - States of matter: change temperature and pressure of water and carbon dioxide, see the molecules and the phase diagram, and heat ice until it is steam.
 - Heredity: cross peas and count up to thousands of seeds against Mendel's laws; blood groups and red-green colour vision of children.
 - Radioactivity: let 1,000 nuclei decay, and stop alpha, beta and gamma radiation with paper, aluminium and lead.
