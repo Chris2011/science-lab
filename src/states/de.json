@@ -1,0 +1,124 @@
+{
+  "states": {
+    "explain": {
+      "simple": "Alles besteht aus winzigen Teilchen, die nie stillstehen. Ist es kalt, halten sie sich aneinander fest und zittern nur: fest. Wird es wärmer, gleiten sie aneinander vorbei: flüssig. Ist es heiß, fliegen sie frei herum: gasförmig. Auch der Druck zählt: Er schiebt die Teilchen zusammen. Darum kocht Wasser auf einem Berg früher.",
+      "school": "Die Temperatur misst, wie stark sich die Teilchen bewegen. Kräfte zwischen ihnen halten Festes und Flüssiges zusammen. Während ein Stoff schmilzt oder siedet, bleibt seine Temperatur gleich: Alle Wärme geht in das Trennen der Teilchen. Das Phasendiagramm zeigt, welcher Zustand zu welcher Temperatur und welchem Druck gehört. Am Tripelpunkt gibt es alle drei nebeneinander.",
+      "advanced": "Auf den Linien des Diagramms haben zwei Phasen dasselbe chemische Potential. Ihre Steigung folgt Clausius-Clapeyron: dp/dT = ΔH / (T ΔV). Eis braucht mehr Platz als Wasser, ΔV ist also negativ, und die Schmelzlinie neigt sich nach links. Über dem kritischen Punkt lassen sich Flüssigkeit und Gas nicht mehr unterscheiden. Die Linien sind die Referenzgleichungen der IAPWS für Wasser und von Span und Wagner für Kohlendioxid."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Wasser kocht im Topf. Du drehst den Herd höher. Was macht das Wasser?",
+        "a": "Es bleibt gleich heiß und verkocht schneller",
+        "b": "Es wird viel heißer als 100 °C",
+        "c": "Es hört auf zu kochen",
+        "why": "Die zusätzliche Wärme holt nur mehr Teilchen aus der Flüssigkeit. Zum Kochen reicht eine kleine Flamme. Sieh dir das flache Stück der Heizkurve an."
+      },
+      "q2": {
+        "ask": "Warum trocknet eine nasse Socke auf der Leine, obwohl sie nie kocht?",
+        "a": "Die schnellsten Teilchen entkommen bei jeder Temperatur",
+        "b": "Der Wind bringt das Wasser zum Kochen",
+        "c": "Das Wasser läuft in die Leine",
+        "why": "Das ist Verdunsten. Die schnellen gehen, die langsamen bleiben, also wird der Rest kälter. So kühlt dich auch Schweiß."
+      },
+      "q3": {
+        "ask": "Warum hinterlässt Trockeneis keine Pfütze?",
+        "a": "Bei normalem Druck gibt es Kohlendioxid nicht flüssig",
+        "b": "Die Pfütze ist unsichtbar",
+        "c": "Es schmilzt zu langsam",
+        "why": "Sein Tripelpunkt liegt bei etwa 5 bar. Darunter wird es direkt von fest zu gasförmig. Erhöhe den Druck, und es wird flüssig."
+      }
+    },
+    "choose": "Was willst du tun?",
+    "view": { "phase": "Temperatur und Druck ändern", "heating": "Wasser erhitzen" },
+    "scene": "Glaskasten mit Molekülen. {substance}, {phase}.",
+    "diagram": "Phasendiagramm: Temperatur nach rechts, Druck nach oben. Der Punkt zeigt die gewählten Werte.",
+    "substance": { "label": "Stoff", "water": "Wasser", "carbonDioxide": "Kohlendioxid" },
+    "temperature": "Temperatur",
+    "pressure": "Druck",
+    "place": {
+      "label": "Druck an einem bestimmten Ort",
+      "sea": "Auf Meereshöhe",
+      "everest": "Auf dem Mount Everest",
+      "cooker": "Im Schnellkochtopf",
+      "mars": "Auf dem Mars"
+    },
+    "boils": "Bei diesem Druck siedet es bei {temperature}.",
+    "sublimes": "Bei diesem Druck wird es bei {temperature} direkt von fest zu gasförmig.",
+    "never": "Bei diesem Druck siedet nichts, egal wie heiß es wird.",
+    "point": { "triple": "Tripelpunkt", "critical": "Kritischer Punkt" },
+    "short": { "solid": "fest", "liquid": "flüssig", "gas": "gasförmig", "supercritical": "überkritisch" },
+    "phase": {
+      "solid": {
+        "name": "Fest",
+        "simple": "Jede Kugel hat ihren Platz und zittert dort nur. Darum behalten feste Dinge ihre Form.",
+        "school": "Die Teilchen sitzen in einem regelmäßigen Gitter und schwingen um ihre Plätze. Je wärmer, desto stärker. Wird es zu stark, bricht das Gitter zusammen: Es schmilzt.",
+        "advanced": "Selbst am absoluten Nullpunkt bliebe eine Nullpunktschwingung. Das Bild vereinfacht das Gitter; echtes Eis bildet Sechsecke, und unter hohem Druck gibt es viele weitere Eisarten."
+      },
+      "liquid": {
+        "name": "Flüssig",
+        "simple": "Die Kugeln berühren sich, gleiten aber aneinander vorbei. Darum nimmt eine Flüssigkeit die Form des Glases an, füllt aber nicht den ganzen Raum.",
+        "school": "Die Anziehung reicht, um die Teilchen beisammenzuhalten, aber nicht, um sie an ihrem Platz zu halten. Ständig verlassen ein paar schnelle die Oberfläche.",
+        "advanced": "Es gibt Nahordnung, aber keine Fernordnung. Flüssigkeiten lassen sich kaum zusammendrücken. Im Gleichgewicht verlassen so viele Teilchen die Oberfläche, wie zurückkehren; den Druck dieses Dampfes zeigt die Siedelinie."
+      },
+      "gas": {
+        "name": "Gasförmig",
+        "simple": "Jetzt fliegen sie frei herum und stoßen aneinander und an die Wände. Ein Gas füllt jeden Raum. Das Stoßen an die Wände ist der Druck.",
+        "school": "Die Anziehung spielt kaum noch eine Rolle. Dampf von 100 °C braucht etwa 1.600-mal so viel Platz wie das Wasser, aus dem er kam; das kann das Bild nicht zeigen.",
+        "advanced": "Weit weg von der Siedelinie gilt pV = nRT gut. Im Bild bleibt die Zahl der Kugeln im Kasten gleich, ihr Abstand folgt also nicht dem Druckregler."
+      },
+      "supercritical": {
+        "name": "Überkritisch",
+        "simple": "Weder flüssig noch Gas, sondern etwas von beidem: dicht wie eine Flüssigkeit, und es kriecht durch jede Ritze wie ein Gas.",
+        "school": "Über dem kritischen Punkt gibt es keine Oberfläche mehr zwischen Flüssigkeit und Gas. Überkritisches Kohlendioxid löst Koffein aus Kaffeebohnen und hinterlässt keine Rückstände.",
+        "advanced": "Dichte und Lösevermögen lassen sich über den Druck stufenlos einstellen. Nahe am kritischen Punkt schwankt die Dichte so stark, dass der Stoff trüb wird (kritische Opaleszenz)."
+      }
+    },
+    "about": {
+      "water": {
+        "simple": "Eis ist etwas Besonderes: Es braucht mehr Platz als Wasser. Darum schwimmt es, und darum platzen volle Flaschen im Gefrierfach.",
+        "school": "Wasserstoffbrücken halten die Moleküle im Eis auf Abstand. Eis hat 0,917 g/cm³, Wasser bei 0 °C 1,000 g/cm³. Die meisten anderen Stoffe gehen in ihrer eigenen Schmelze unter.",
+        "advanced": "Die Schmelzlinie neigt sich nach links: Bei −10 °C braucht es mehr als 1.000 bar, um Eis zu schmelzen. Das Gewicht eines Schlittschuhläufers reicht dafür nicht; Eis ist vor allem wegen seiner locker gebundenen Oberfläche glatt."
+      },
+      "carbonDioxide": {
+        "simple": "Dieses Gas steckt in deinem Atem und im Sprudel. Gefroren heißt es Trockeneis. Es ist −78 °C kalt: nie mit bloßen Händen anfassen.",
+        "school": "Trockeneis sublimiert: Es wird zu Gas, ohne zu schmelzen. Im Feuerlöscher ist Kohlendioxid flüssig, weil es dort bei 20 °C unter fast 60 bar steht.",
+        "advanced": "Der Tripelpunkt liegt bei 5,18 bar und −56,6 °C, bei normalem Druck gibt es also keine Flüssigkeit. Die Polkappen des Mars bestehen zum Teil aus gefrorenem Kohlendioxid; stell den Druck auf Mars. In geschlossenen Räumen kann Trockeneis den Sauerstoff verdrängen."
+      }
+    },
+    "heating": {
+      "energy": "Wärme in 1 kg Eis",
+      "kettle": "Ein Wasserkocher mit 2.000 W braucht dafür {minutes} Minuten.",
+      "curve": "Temperatur von einem Kilogramm Wasser gegen die zugeführte Wärme. Sie steht still, während das Eis schmilzt und, viel länger, während das Wasser siedet.",
+      "ice": {
+        "name": "Das Eis wird wärmer",
+        "simple": "Es beginnt bei −20 °C. Die Teilchen zittern immer stärker.",
+        "school": "Eis braucht pro Grad nur halb so viel Wärme wie flüssiges Wasser: etwa 2 kJ pro Kilogramm.",
+        "advanced": "Spezifische Wärmekapazität 2,03 kJ/(kg·K) bei −10 °C, hier als konstant angenommen."
+      },
+      "melting": {
+        "name": "Das Eis schmilzt: {share} %",
+        "simple": "Du heizt weiter, aber es wird nicht wärmer. Erst muss das ganze Eis schmelzen.",
+        "school": "Schmelzen kostet 334 kJ pro Kilogramm. Mit derselben Wärme könntest du das geschmolzene Wasser von 0 auf 80 °C bringen.",
+        "advanced": "Die Schmelzwärme lockert einen Teil der Wasserstoffbrücken. Weil am Schmelzpunkt ΔG = 0 ist, gilt ΔS = ΔH/T = 22 J/(mol·K)."
+      },
+      "water": {
+        "name": "Das Wasser wird wärmer",
+        "simple": "Jetzt klettert die Temperatur wieder, bis 100 °C.",
+        "school": "4,18 kJ pro Kilogramm und Grad: Wasser speichert viel Wärme. Darum hält das Meer die Küste mild.",
+        "advanced": "Kaum eine andere Flüssigkeit hat pro Gramm eine so hohe Wärmekapazität. Grund sind wieder die Wasserstoffbrücken, die beim Lockern Energie aufnehmen."
+      },
+      "boiling": {
+        "name": "Das Wasser siedet: {share} % ist Dampf",
+        "simple": "Es bleibt bei 100 °C, bis der letzte Tropfen weg ist. Das dauert sehr lange. Dampf verbrennt so schlimm, weil er all diese Wärme auf deiner Haut wieder abgibt.",
+        "school": "Verdampfen kostet 2.257 kJ pro Kilogramm, mehr als fünfmal so viel wie das Erwärmen von 0 auf 100 °C.",
+        "advanced": "Das meiste löst die Wasserstoffbrücken, etwa 170 kJ sind Arbeit des sich ausdehnenden Dampfs gegen die Luft (pΔV). Gilt bei 1,013 bar."
+      },
+      "steam": {
+        "name": "Der Dampf wird heißer",
+        "simple": "Jetzt ist alles Gas. Erst jetzt wird es heißer als 100 °C. Echter Dampf ist unsichtbar; die weiße Wolke sind winzige Tropfen.",
+        "school": "Dampf braucht nur etwa 2 kJ pro Kilogramm und Grad. In Kraftwerken wird er weit über 100 °C erhitzt, um Turbinen anzutreiben.",
+        "advanced": "Spezifische Wärmekapazität 2,08 kJ/(kg·K) bei konstantem Druck nahe 100 °C."
+      }
+    }
+  }
+}

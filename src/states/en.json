@@ -1,0 +1,124 @@
+{
+  "states": {
+    "explain": {
+      "simple": "Everything is made of tiny particles that never stand still. When it is cold, they hold on to each other and only tremble: solid. When it gets warmer, they slide past each other: liquid. When it is hot, they fly around freely: gas. Pressure counts too: it pushes the particles together. That is why water boils sooner on a mountain.",
+      "school": "Temperature measures how strongly the particles move. The forces between them hold solids and liquids together. While a substance melts or boils, its temperature stays the same: all the heat goes into pulling the particles apart. The phase diagram shows which state belongs to which temperature and pressure. At the triple point all three exist side by side.",
+      "advanced": "On the lines of the diagram two phases have the same chemical potential. Their slope follows Clausius–Clapeyron: dp/dT = ΔH / (T ΔV). Ice takes more room than water, so ΔV is negative and the melting line leans to the left. Above the critical point liquid and gas can no longer be told apart. The lines are the reference equations of the IAPWS for water and of Span and Wagner for carbon dioxide."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Water is boiling in a pot. You turn the stove up. What does the water do?",
+        "a": "It stays at the same temperature and boils away faster",
+        "b": "It gets much hotter than 100 °C",
+        "c": "It stops boiling",
+        "why": "The extra heat only pulls more particles out of the liquid. For cooking, a low flame is enough. Look at the flat part of the heating curve."
+      },
+      "q2": {
+        "ask": "Why does a wet sock dry on the line, although it never boils?",
+        "a": "The fastest particles escape at any temperature",
+        "b": "The wind makes the water boil",
+        "c": "The water runs into the line",
+        "why": "This is evaporation. The fast ones leave, the slow ones stay, so the rest gets colder. That is how sweat cools you."
+      },
+      "q3": {
+        "ask": "Why does dry ice leave no puddle?",
+        "a": "At normal pressure carbon dioxide has no liquid state",
+        "b": "The puddle is invisible",
+        "c": "It melts too slowly",
+        "why": "Its triple point is at about 5 bar. Below that it goes straight from solid to gas. Raise the pressure and it turns liquid."
+      }
+    },
+    "choose": "What do you want to do?",
+    "view": { "phase": "Change temperature and pressure", "heating": "Heat up water" },
+    "scene": "Glass box with molecules. {substance}, {phase}.",
+    "diagram": "Phase diagram: temperature to the right, pressure upwards. The dot shows the chosen values.",
+    "substance": { "label": "Substance", "water": "Water", "carbonDioxide": "Carbon dioxide" },
+    "temperature": "Temperature",
+    "pressure": "Pressure",
+    "place": {
+      "label": "Pressure at a certain place",
+      "sea": "At sea level",
+      "everest": "On Mount Everest",
+      "cooker": "In a pressure cooker",
+      "mars": "On Mars"
+    },
+    "boils": "At this pressure it boils at {temperature}.",
+    "sublimes": "At this pressure it goes straight from solid to gas at {temperature}.",
+    "never": "At this pressure there is no boiling, however hot it gets.",
+    "point": { "triple": "Triple point", "critical": "Critical point" },
+    "short": { "solid": "solid", "liquid": "liquid", "gas": "gas", "supercritical": "supercritical" },
+    "phase": {
+      "solid": {
+        "name": "Solid",
+        "simple": "Every ball has its place and only trembles there. That is why solid things keep their shape.",
+        "school": "The particles sit in a regular lattice and vibrate around their places. The warmer it is, the stronger they do. When it gets too strong, the lattice breaks down: it melts.",
+        "advanced": "Even at absolute zero a zero-point vibration would remain. The picture simplifies the lattice; real ice forms hexagons, and under high pressure there are many other kinds of ice."
+      },
+      "liquid": {
+        "name": "Liquid",
+        "simple": "The balls touch, but they slide past each other. So a liquid takes the shape of its glass, but it does not fill the room.",
+        "school": "The attraction is strong enough to keep the particles together, but not to hold them in place. A few fast ones leave through the surface all the time.",
+        "advanced": "There is short-range but no long-range order. Liquids can hardly be compressed. In equilibrium as many particles leave the surface as return; the pressure of this vapour is what the boiling line shows."
+      },
+      "gas": {
+        "name": "Gas",
+        "simple": "Now they fly around freely and bump into each other and the walls. A gas fills any room. The bumping against the walls is the pressure.",
+        "school": "The attraction hardly matters any more. Steam at 100 °C takes about 1,600 times the room of the water it came from; the picture cannot show that.",
+        "advanced": "Far from the boiling line pV = nRT holds well. In the picture the number of balls in the box stays the same, so their distance does not follow the pressure slider."
+      },
+      "supercritical": {
+        "name": "Supercritical",
+        "simple": "Neither liquid nor gas, but something of both: dense like a liquid, and it creeps through every gap like a gas.",
+        "school": "Above the critical point there is no surface between liquid and gas any more. Supercritical carbon dioxide dissolves caffeine out of coffee beans and leaves no residue.",
+        "advanced": "Density and solvent power can be tuned continuously by the pressure. Near the critical point the density fluctuates so strongly that the substance turns cloudy (critical opalescence)."
+      }
+    },
+    "about": {
+      "water": {
+        "simple": "Ice is something special: it takes more room than water. That is why it floats and why full bottles burst in the freezer.",
+        "school": "Hydrogen bonds hold the molecules at a distance in ice. Ice has 0.917 g/cm³, water at 0 °C 1.000 g/cm³. Most other substances sink in their own melt.",
+        "advanced": "The melting line leans to the left: at −10 °C you need more than 1,000 bar to melt ice. The weight of a skater is not enough for that; ice is slippery mainly because of its loosely bound surface layer."
+      },
+      "carbonDioxide": {
+        "simple": "This gas is in your breath and in fizzy drinks. Frozen it is called dry ice. It is −78 °C cold: never touch it with bare hands.",
+        "school": "Dry ice sublimes: it becomes gas without melting. In a fire extinguisher carbon dioxide is liquid, because it is under almost 60 bar at 20 °C.",
+        "advanced": "The triple point is at 5.18 bar and −56.6 °C, so there is no liquid at normal pressure. The polar caps of Mars consist partly of frozen carbon dioxide; set the pressure to Mars. In closed rooms dry ice can displace the oxygen."
+      }
+    },
+    "heating": {
+      "energy": "Heat put into 1 kg of ice",
+      "kettle": "A kettle with 2,000 W needs {minutes} minutes for that.",
+      "curve": "Temperature of one kilogram of water against the heat put in. It stands still while the ice melts and, much longer, while the water boils.",
+      "ice": {
+        "name": "The ice gets warmer",
+        "simple": "It starts at −20 °C. The particles tremble more and more.",
+        "school": "Ice needs only half as much heat per degree as liquid water: about 2 kJ per kilogram.",
+        "advanced": "Specific heat capacity 2.03 kJ/(kg·K) at −10 °C, taken as constant here."
+      },
+      "melting": {
+        "name": "The ice melts: {share} %",
+        "simple": "You keep heating, but it does not get any warmer. First all the ice has to melt.",
+        "school": "Melting takes 334 kJ per kilogram. With the same heat you could bring the melted water from 0 to 80 °C.",
+        "advanced": "The heat of fusion loosens part of the hydrogen bonds. Because ΔG = 0 at the melting point, ΔS = ΔH/T = 22 J/(mol·K)."
+      },
+      "water": {
+        "name": "The water gets warmer",
+        "simple": "Now the temperature climbs again, up to 100 °C.",
+        "school": "4.18 kJ per kilogram and degree: water stores a lot of heat. That is why the sea keeps the coast mild.",
+        "advanced": "Hardly any other liquid has such a high heat capacity per gram. The reason is again hydrogen bonds, which take up energy when they loosen."
+      },
+      "boiling": {
+        "name": "The water boils: {share} % is steam",
+        "simple": "It stays at 100 °C until the last drop is gone. That takes a very long time. Steam burns so badly because it gives all this heat back on your skin.",
+        "school": "Evaporating takes 2,257 kJ per kilogram, more than five times as much as heating from 0 to 100 °C.",
+        "advanced": "Most of it breaks the hydrogen bonds, about 170 kJ is work of the expanding steam against the air (pΔV). Holds at 1.013 bar."
+      },
+      "steam": {
+        "name": "The steam gets hotter",
+        "simple": "Everything is gas now. Only now does it get hotter than 100 °C. Real steam is invisible; the white cloud is tiny drops.",
+        "school": "Steam needs only about 2 kJ per kilogram and degree. In power stations it is heated far beyond 100 °C to drive turbines.",
+        "advanced": "Specific heat capacity 2.08 kJ/(kg·K) at constant pressure near 100 °C."
+      }
+    }
+  }
+}
