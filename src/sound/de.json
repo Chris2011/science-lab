@@ -1,0 +1,172 @@
+{
+  "sound": {
+    "explain": {
+      "simple": "Schall ist Luft, die zittert. Ein Lautsprecher, eine Saite oder deine Stimme schubst die Luft an, und der Schubs wandert weiter bis zu deinem Ohr. Die Luft selbst bleibt, wo sie ist. Schnelles Zittern macht einen hohen Ton, langsames einen tiefen. Starkes Zittern ist laut. Wo nichts ist, zum Beispiel im Weltall, gibt es keinen Schall.",
+      "school": "Schall ist eine Längswelle: Die Teilchen schwingen in die Richtung, in die die Welle läuft, darum wird es abwechselnd dichter und dünner. Die Frequenz bestimmt die Tonhöhe, die Amplitude die Lautstärke, die Mischung der Teiltöne die Klangfarbe. In Luft von 20 °C läuft Schall mit 343 m/s, in Wasser mehr als viermal und in Eisen etwa fünfzehnmal so schnell.",
+      "advanced": "Für ein ideales Gas gilt c = √(γRT/M): Die Geschwindigkeit hängt von Temperatur und molarer Masse ab, aber nicht vom Druck. Darum klingt eine Stimme mit Helium anders. Schall ist so schnell, dass die Verdichtung adiabatisch ist. Lautstärke gibt man als Pegel in Dezibel an: L = 20 · log₁₀(p / 20 µPa)."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Du siehst einen Blitz und hörst sechs Sekunden später den Donner. Wie weit weg war er?",
+        "a": "Etwa 2 km",
+        "b": "Etwa 6 km",
+        "c": "Etwa 20 km",
+        "why": "Schall braucht etwa drei Sekunden pro Kilometer. Das Licht ist praktisch sofort da."
+      },
+      "q2": {
+        "ask": "Eine Flöte und eine Geige spielen denselben Ton gleich laut. Warum klingen sie verschieden?",
+        "a": "Ihre Teiltöne sind verschieden stark",
+        "b": "Ihr Schall ist verschieden schnell",
+        "c": "Die Geige schwingt schneller",
+        "why": "Der tiefste Ton ist derselbe. Was darüber beigemischt ist, macht die Klangfarbe. Probiere es mit den Reglern."
+      },
+      "q3": {
+        "ask": "Im Weltall explodiert ein Raumschiff. Was hörst du in einem Schiff daneben?",
+        "a": "Nichts",
+        "b": "Einen dumpfen Knall",
+        "c": "Einen sehr lauten Knall",
+        "why": "Ohne Luft oder ein anderes Material kann nichts das Zittern weitertragen. Filme schummeln hier."
+      }
+    },
+    "choose": "Was willst du tun?",
+    "view": { "air": "Einen Ton sehen und hören", "timbre": "Einen Klang mischen", "passing": "Vorbeifahren" },
+    "tube": "Ein Lautsprecher schiebt Luftteilchen durch ein Rohr, dichte und dünne Zonen wandern nach rechts, fünf markierte Teilchen schwingen nur hin und her.",
+    "frequency": "Schwingungen pro Sekunde",
+    "swing": "Wie weit die Luft schwingt",
+    "play": "Ton abspielen",
+    "stop": "Anhalten",
+    "quiet": "Stell dein Gerät vorher leise.",
+    "medium": { "label": "Schall läuft durch", "air": "Luft", "water": "Wasser", "iron": "Eisen" },
+    "length": "von einer dichten Zone zur nächsten, bei {speed} m/s",
+    "who": "Wer hört diesen Ton?",
+    "hears": "hört ihn",
+    "deaf": "hört ihn nicht",
+    "listener": { "human": "Menschen", "dog": "Hunde", "cat": "Katzen", "elephant": "Elefanten", "porpoise": "Schweinswale" },
+    "range": {
+      "infra": {
+        "name": "Infraschall",
+        "simple": "Zu tief für uns. Elefanten hören solche Töne und unterhalten sich damit.",
+        "school": "Unter etwa 20 Hz hören wir keinen Ton mehr, höchstens spüren wir ein Zittern. Erdbeben, Vulkane und Stürme erzeugen Infraschall.",
+        "advanced": "Tiefe Frequenzen schluckt die Luft kaum, sie reichen sehr weit. Messstationen auf der ganzen Welt erkennen so Atomtests."
+      },
+      "audible": {
+        "name": "Das können wir hören",
+        "simple": "Die Kugeln sind ganz langsam gezeichnet, in Wirklichkeit wären sie viel zu schnell. Schau auf die gelben: Sie bleiben an ihrem Platz.",
+        "school": "Menschen hören von 20 bis 20.000 Hz, Ältere immer weniger von den hohen Tönen. Der Kammerton A hat 440 Hz, ein Klavier reicht von 27,5 bis 4.186 Hz.",
+        "advanced": "Die Bewegung ist stark übertrieben: Bei normalem Sprechen schwingt die Luft um weit weniger als ein tausendstel Millimeter. Die Zahl der Wellen im Bild steigt mit der Tonhöhe, ist aber nicht maßstäblich. Druck und Auslenkung sind um eine Viertelwelle versetzt."
+      },
+      "ultra": {
+        "name": "Ultraschall",
+        "simple": "Zu hoch für uns. So funktioniert eine Hundepfeife. Fledermäuse finden damit im Dunkeln Motten.",
+        "school": "Fledermäuse und Schweinswale rufen und lauschen auf das Echo. Ärzte schauen mit Ultraschall von mehreren Millionen Hertz in den Bauch.",
+        "advanced": "Das kleinste erkennbare Detail ist etwa eine Wellenlänge groß: bei 5 MHz im Körper rund 0,3 mm. Höhere Frequenzen zeigen mehr, kommen aber nicht so tief."
+      }
+    },
+    "loud": {
+      "title": "Wie laut ist laut?",
+      "text": {
+        "simple": "Ab etwa 85 wird es für deine Ohren gefährlich, wenn es lange dauert. Die feinen Härchen im Ohr wachsen nicht nach.",
+        "school": "Zehn Dezibel mehr sind zehnmal so viel Leistung, für uns klingt es aber nur etwa doppelt so laut. Bei 85 dB liegt die Grenze am Arbeitsplatz bei acht Stunden am Tag, mit je 3 dB mehr nur noch bei der Hälfte.",
+        "advanced": "20 dB mehr sind der zehnfache Schalldruck. Das Ohr umfasst von der Hörschwelle (20 µPa) bis zum Schmerz beim Druck einen Bereich von mehr als eins zu einer Million. Die Werte gelten für bestimmte Abstände, Presslufthammer und Triebwerk für einen Meter."
+      },
+      "threshold": "Das Leiseste, was wir hören",
+      "talk": "Gespräch",
+      "car": "Auto fährt mit 30 km/h vorbei",
+      "harm": "Auf Dauer schädlich",
+      "hammer": "Presslufthammer",
+      "pain": "Es tut weh",
+      "jet": "Triebwerk ganz nah"
+    },
+    "shape": "Form der Welle, die aus den Teiltönen entsteht.",
+    "wave": { "label": "Fertige Mischungen", "sine": "Reiner Ton", "triangle": "Dreieck", "square": "Rechteck", "sawtooth": "Sägezahn" },
+    "partial": "{hertz} Hz",
+    "timbre": {
+      "simple": "Ein reiner Ton klingt dumpf. Mische höhere dazu: doppelt so schnell, dreimal, viermal. Der Ton wird nicht höher, nur schärfer und heller. Jedes Instrument hat seine eigene Mischung.",
+      "school": "Eine Saite schwingt als Ganzes und zugleich in Hälften, Dritteln und Vierteln. Das sind die Teiltöne. Bei der Klarinette sind die ungeraden stark, darum klingt sie hohl; das ähnelt der Rechteckwelle.",
+      "advanced": "Jede periodische Welle lässt sich aus Sinuswellen zusammensetzen (Fourier). Rechteck: ungerade Teiltöne mit 1/n, Dreieck: ungerade mit 1/n² und wechselndem Vorzeichen, Sägezahn: alle mit 1/n. Mit nur zehn Teiltönen bleiben Wellen neben den Sprüngen (Gibbssches Phänomen). Die Phasen ändern das Bild, hören können wir sie kaum."
+    },
+    "interval": {
+      "label": "Zweiten Ton dazugeben",
+      "none": "Keiner",
+      "octave": "Oktave",
+      "fifth": "Quinte",
+      "third": "Terz",
+      "tritone": "Tritonus",
+      "beat": "Verstimmt"
+    },
+    "together": {
+      "none": {
+        "simple": "Gib einen zweiten Ton dazu. Manche passen gut zusammen, andere reiben sich.",
+        "school": "Zwei Töne klingen angenehm zusammen, wenn ihre Frequenzen ein einfaches Verhältnis bilden.",
+        "advanced": "Was als konsonant gilt, hängt auch von Klangfarbe und Gewohnheit ab; bei einem einfachen Verhältnis fallen viele Teiltöne zusammen."
+      },
+      "octave": {
+        "simple": "Genau doppelt so schnell. Das passt so gut, dass es fast wie ein einziger Ton klingt.",
+        "school": "Verhältnis 2 zu 1. Wir geben beiden Tönen denselben Namen, etwa A und a.",
+        "advanced": "Alle Teiltöne des oberen Tons sind im unteren enthalten."
+      },
+      "fifth": {
+        "simple": "Während einer zweimal schwingt, schwingt der andere dreimal. Das klingt offen und ruhig. Viele Lieder beginnen so.",
+        "school": "Verhältnis 3 zu 2. Die Saiten der Geige sind in Quinten gestimmt.",
+        "advanced": "Auf dem Klavier ist die Quinte 2^(7/12) = 1,498, zwei Hundertstel eines Halbtons zu eng. Nur so lassen sich alle Tonarten auf demselben Instrument spielen."
+      },
+      "third": {
+        "simple": "Vier Schwingungen zu fünf. Damit klingt ein Akkord fröhlich.",
+        "school": "Verhältnis 5 zu 4, die große Terz.",
+        "advanced": "Hier weicht das Klavier deutlich ab: 2^(4/12) = 1,260 statt 1,250, 14 Hundertstel eines Halbtons zu weit."
+      },
+      "tritone": {
+        "simple": "Das reibt sich! Filmmusik nutzt es, wenn es gruselig wird.",
+        "school": "Eine halbe Oktave, Verhältnis etwa 1,414. Es gibt kein einfaches Verhältnis, das Muster der Welle wiederholt sich kaum.",
+        "advanced": "Das Verhältnis ist √2, eine irrationale Zahl: Streng genommen ist die Summe gar nicht periodisch."
+      },
+      "beat": {
+        "simple": "Fast derselbe Ton. Zusammen werden sie immer wieder lauter und leiser. So stimmt man eine Gitarre: bis das Wabern aufhört.",
+        "school": "Die Töne haben 220 und 222,2 Hz. Sie geraten 2,2-mal pro Sekunde in und aus dem Takt, das heißt Schwebung.",
+        "advanced": "sin a + sin b = 2 · sin((a+b)/2) · cos((a−b)/2). Die Lautstärke wechselt mit der Differenz der Frequenzen. Das Bild zeigt hundert Schwingungen statt vier."
+      }
+    },
+    "speed": "Geschwindigkeit der Quelle",
+    "source": {
+      "label": "Geschwindigkeit von",
+      "bicycle": "Fahrrad",
+      "ambulance": "Krankenwagen",
+      "train": "Schnellzug",
+      "airliner": "Verkehrsflugzeug",
+      "fighter": "Kampfjet"
+    },
+    "circles": "Schallkreise um eine Quelle, die mit {speed} km/h nach rechts fährt, mit einem Zuhörer davor und einem dahinter.",
+    "ahead": "Davor zu hören",
+    "behind": "Dahinter zu hören",
+    "nothing": "noch nichts",
+    "siren": "Die Sirene selbst hat {hertz}. Sie fährt mit dem {mach}-Fachen der Schallgeschwindigkeit.",
+    "pass": "Vorbeifahrt anhören",
+    "cone": "Der Kegel öffnet sich um {angle}° nach jeder Seite.",
+    "moving": {
+      "still": {
+        "name": "In Ruhe",
+        "simple": "Die Kreise sind auf allen Seiten gleich. Alle hören denselben Ton.",
+        "school": "Die Wellenlänge ist in alle Richtungen gleich, also auch die Frequenz.",
+        "advanced": "Dasselbe gilt, wenn sich Quelle und Zuhörer in ruhender Luft gleich bewegen."
+      },
+      "moving": {
+        "name": "Vorne höher, hinten tiefer",
+        "simple": "Die Sirene fährt ihrem eigenen Schall hinterher. Vorne drängen sich die Kreise: höherer Ton. Hinten liegen sie weit auseinander: tiefer. Darum macht es iii-ooo, wenn ein Krankenwagen vorbeifährt.",
+        "school": "Das ist der Dopplereffekt. Bei bewegter Quelle gilt f′ = f · c / (c ∓ v). Fledermäuse, Blitzer und Ärzte messen damit Geschwindigkeiten.",
+        "advanced": "Bewegt sich stattdessen der Zuhörer, gilt f′ = f · (c ± v) / c: Das Medium macht einen Unterschied zwischen beiden. Bei Licht im Vakuum gibt es keinen, dort zählt nur die Relativgeschwindigkeit. Die Rotverschiebung der Galaxien ist ähnlich, dort dehnt sich aber der Raum selbst. Der Ton der Vorbeifahrt ist aus der Zeit berechnet, die der Schall zu einem Ort 10 m neben der Straße braucht."
+      },
+      "barrier": {
+        "name": "So schnell wie der Schall",
+        "simple": "Die Quelle reitet genau auf ihrem eigenen Schall. Vorne stauen sich alle Kreise zu einer Wand.",
+        "school": "Bei 20 °C sind das etwa 1.235 km/h. Alle Wellenberge kommen vorne gleichzeitig an.",
+        "advanced": "Die Formel ergibt eine unendliche Frequenz. In Wirklichkeit wird daraus eine Stoßwelle, weil starke Verdichtungen schneller laufen. In großer Höhe, wo es kälter ist, ist der Schall langsamer."
+      },
+      "boom": {
+        "name": "Schneller als der Schall",
+        "simple": "Der Jet ist vor seinem Schall da. Die Kreise bilden hinter ihm einen Kegel. Streift der über dich, hörst du einen Knall. Nicht nur einmal beim Durchbrechen der Schallmauer, sondern überall entlang des Wegs.",
+        "school": "Davor hört niemand etwas. Die Wellenberge summieren sich zu einem Kegel, dem Machkegel. Sein Rand ist der Überschallknall.",
+        "advanced": "Für den halben Winkel gilt sin α = c / v = 1 / Ma. Eine Peitsche knallt aus demselben Grund: Ihre Spitze wird schneller als der Schall."
+      }
+    }
+  }
+}
