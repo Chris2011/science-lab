@@ -47,12 +47,20 @@
       "title": "Säuren und Basen",
       "lead": "Prüfe Flüssigkeiten aus der Küche und tropfe Lauge in eine Säure, bis beide weg sind."
     },
+    "battery": {
+      "title": "Batterien",
+      "lead": "Stell zwei Metalle in ihre Lösungen, sieh den Elektronen beim Laufen zu und lies die Spannung ab."
+    },
     "cell": { "title": "Die Zelle", "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet." },
     "leaf": { "title": "Zoom ins Blatt", "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird." },
     "blood": { "title": "Zoom ins Blut", "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt." },
     "body": {
       "title": "Organe des Körpers",
       "lead": "Schau in einen Menschen hinein und sieh, wohin das Blut beim Ruhen und Rennen fließt."
+    },
+    "nerves": {
+      "title": "Nerven und Gehirn",
+      "lead": "Vom Gehirn bis zu den Toren in einer Nervenzelle, und was es braucht, damit ein Nerv feuert."
     },
     "dna": {
       "title": "DNA",
@@ -76,7 +84,11 @@
       "title": "Licht und Linsen",
       "lead": "Knicke Licht mit Wasser, Glas und Diamant und finde heraus, wie eine Linse ein Bild macht."
     },
-    "circuit": { "title": "Stromkreis", "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen." }
+    "circuit": { "title": "Stromkreis", "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen." },
+    "magnets": {
+      "title": "Magnete und Induktion",
+      "lead": "Sieh das Feld eines Magneten, baue einen aus Strom und mach Strom mit einem Magneten."
+    }
   },
   "quiz": {
     "question": "Frage {number} von {all}",

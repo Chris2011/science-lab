@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Batteries: combine eight metals, change the ions, read the voltage and see which metal dissolves.
+- Nerves and brain: zoom from the brain to the gates in the membrane, and make a nerve fire with the equations of Hodgkin and Huxley.
+- Magnets and induction: field lines and compass needles around a magnet, coil and electromagnet, and current from a moving magnet.
 - Corrected in the topics: 18 places after a check against sources, among them litres of blood, the pH in the stomach, gravity on Jupiter and the number of moons.
 - A third path: the iron in your blood, from the inside of a star through its explosion, the Earth and a plant, and how much of you comes from stars.
 - Corrected in the paths: which muscle the lengths belong to, and that part of the sunlight is reflected.

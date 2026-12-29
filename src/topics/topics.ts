@@ -9,10 +9,12 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'bonding', subject: 'chemistry', path: '/chemistry/build' },
   { id: 'reactions', subject: 'chemistry', path: '/chemistry/reactions' },
   { id: 'acids', subject: 'chemistry', path: '/chemistry/acids' },
+  { id: 'battery', subject: 'chemistry', path: '/chemistry/battery' },
   { id: 'cell', subject: 'biology', path: '/biology/cell' },
   { id: 'leaf', subject: 'biology', path: '/biology/leaf' },
   { id: 'blood', subject: 'biology', path: '/biology/blood' },
   { id: 'body', subject: 'biology', path: '/biology/body' },
+  { id: 'nerves', subject: 'biology', path: '/biology/nerves' },
   { id: 'dna', subject: 'biology', path: '/biology/dna' },
   { id: 'evolution', subject: 'biology', path: '/biology/evolution' },
   { id: 'motion', subject: 'physics', path: '/physics/motion' },
@@ -21,6 +23,7 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'waves', subject: 'physics', path: '/physics/waves' },
   { id: 'light', subject: 'physics', path: '/physics/light' },
   { id: 'circuit', subject: 'physics', path: '/physics/circuit' },
+  { id: 'magnets', subject: 'physics', path: '/physics/magnets' },
 ];
 
 /** Paths lead through several topics of different subjects; `topics` in the order of the way. Each of them links back to the path. */

@@ -34,6 +34,15 @@ describe('app', () => {
     expect(app.text()).not.toMatch(new RegExp(`\\b(${id}|topics|quiz)\\.[a-z]`));
   });
 
+  it.each(TOPICS)('shows every view and choice of $path without missing texts', async ({ id, path }) => {
+    const { app } = await open(path);
+    // a click on the first choice may bring new ones
+    for (let i = 0; i < app.findAll('main input[type="radio"]').length; i++) {
+      await app.findAll('main input[type="radio"]')[i]!.setValue(true);
+      expect(app.text()).not.toMatch(new RegExp(`\\b(${id}|topics|quiz)\\.[a-z]`));
+    }
+  });
+
   it('switches level, language and theme', async () => {
     const { app, settings } = await open('/physics/motion');
     expect(app.text()).toContain('Once the ball has left your hand');
@@ -70,7 +79,7 @@ describe('app', () => {
     // a new visit: only the browser storage is left
     const start = await open('/');
     expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 3 solved');
-    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 18 solved');
+    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 21 solved');
     expect(start.app.get('#physics').text()).not.toContain('Quiz:');
     start.app.unmount();
     expect((await open('/chemistry/inside')).app.text()).toContain('Question 2 of 3');

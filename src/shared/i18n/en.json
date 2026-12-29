@@ -41,10 +41,15 @@
     "bonding": { "title": "Build a molecule", "lead": "Connect atoms until no arm is free, and find out what you have made." },
     "reactions": { "title": "Chemical reactions", "lead": "Atoms never vanish, they only change partners. Make both sides match." },
     "acids": { "title": "Acids and bases", "lead": "Test liquids from the kitchen and drip base into an acid until both are gone." },
+    "battery": { "title": "Batteries", "lead": "Put two metals into their solutions, watch the electrons run and read the voltage." },
     "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
     "leaf": { "title": "Zoom into a leaf", "lead": "From the leaf to the molecule that catches sunlight, and how sugar comes from it." },
     "blood": { "title": "Zoom into blood", "lead": "From the vessel to the iron atom that carries your oxygen." },
     "body": { "title": "Organs of the body", "lead": "Look inside a person and see where the blood goes while resting and running." },
+    "nerves": {
+      "title": "Nerves and brain",
+      "lead": "From the brain down to the gates in a nerve cell, and what it takes to make a nerve fire."
+    },
     "dna": {
       "title": "DNA",
       "lead": "The building plan of life, written with four letters. Change it and watch what the cell makes of it."
@@ -58,7 +63,11 @@
     },
     "waves": { "title": "Waves", "lead": "Dip two fingers into water and see how waves add up and cancel out." },
     "light": { "title": "Light and lenses", "lead": "Bend light with water, glass and diamond, and find out how a lens makes a picture." },
-    "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." }
+    "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." },
+    "magnets": {
+      "title": "Magnets and electricity",
+      "lead": "See the field of a magnet, build one from current, and make current with a magnet."
+    }
   },
   "quiz": {
     "question": "Question {number} of {all}",
