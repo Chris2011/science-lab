@@ -1,0 +1,93 @@
+{
+  "magnets": {
+    "explain": {
+      "simple": "Every magnet has two ends, a north pole and a south pole. Equal ends push each other away, different ones attract. A wire with current is a magnet too, and you can switch it on and off. It also works the other way round: move a magnet near a coil and current flows. That is how almost all power stations make electricity.",
+      "school": "Field lines show where a compass needle would point: outside the magnet from north to south. Current in a coil makes the same field as a bar magnet; an iron core strengthens it. If the magnetic flux through a coil changes, a voltage appears: induction. It grows with the number of turns and with how fast the flux changes.",
+      "advanced": "Outside, a uniformly magnetised rod and a solenoid of the same shape have the same field; the lines here are integrated from the ring currents. Inside a long coil B = μ₀NI/l. Faraday: U = −N dΦ/dt; the minus sign is Lenz's rule, the induced current opposes its cause. The magnetism of iron comes mostly from the spins of its electrons, which line up in domains."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "You saw a bar magnet in half. What do you get?",
+        "a": "Two magnets, each with both poles",
+        "b": "One north pole and one south pole",
+        "c": "Two pieces without magnetism",
+        "why": "The magnetism sits in every single piece, down to the electrons. Nobody has ever found a pole on its own."
+      },
+      "q2": {
+        "ask": "A strong magnet lies still inside a coil. What voltage appears?",
+        "a": "None",
+        "b": "A constant high one",
+        "c": "It depends on the wire",
+        "why": "Only a change of the field makes a voltage. Set the shaking to 0 and look at the curve."
+      },
+      "q3": {
+        "ask": "You turn the current in an electromagnet round. What happens?",
+        "a": "North and south swap",
+        "b": "The magnet switches off",
+        "c": "It gets twice as strong",
+        "why": "The direction of the current decides which end is the north pole. Electric motors use this to keep turning."
+      }
+    },
+    "choose": "What do you want to do?",
+    "view": { "field": "Look at the field", "induction": "Make current" },
+    "scene": "{source} with its magnetic field. Strength at the end: {strength}.",
+    "source": { "label": "Where does the field come from?", "magnet": "Bar magnet", "coil": "Coil", "iron": "Coil with iron" },
+    "current": "Current in the coil",
+    "compasses": "Show compass needles",
+    "atEnd": "at the end of it, {times} times the field of the Earth",
+    "field": {
+      "magnet": {
+        "name": "Bar magnet",
+        "simple": "The lines show the invisible force around the magnet. Where they are close together, it is strong. Switch on the compass needles: their red ends point the way.",
+        "school": "The field lines leave at the north pole, return at the south pole and run back inside: they are always closed. Lines that leave the picture close further out.",
+        "advanced": "Computed for a neodymium magnet 10 cm long and 3 cm thick with a remanence of 1.3 T. Such a big one is dangerous: it can crush fingers. Above roughly 310 to 400 °C neodymium magnets lose their magnetism (Curie temperature)."
+      },
+      "coil": {
+        "name": "A magnet you can switch",
+        "simple": "Current runs round in the copper wire, and the coil becomes a magnet. More current, stronger magnet. Turn the current round, and the ends swap.",
+        "school": "200 turns on 10 cm. The field has the same shape as that of the bar magnet, but it is much weaker. Make the current very small and watch the needles: at some point the Earth wins and they turn north.",
+        "advanced": "In the middle B = μ₀NI / √(l² + d²), so a good 2 mT per ampere. Ørsted noticed in 1820 that a current moves a compass needle. For strong fields without iron you need superconductors: scanners in hospitals reach 1.5 to 7 T."
+      },
+      "iron": {
+        "name": "Electromagnet",
+        "simple": "The iron joins in: the coil turns it into a magnet, about ten times as strong as the coil alone. Switch the current off, and it lets go. Cranes on scrapyards work like this.",
+        "school": "Iron contains tiny areas that are magnetic already, but in all directions. The field of the coil lines them up. Soft iron loses the order when the current stops, steel keeps some of it.",
+        "advanced": "The permeability of soft iron is in the thousands, but in an open core the field of its own ends weakens it: for this shape (as an ellipsoid) only a factor 1/N ≈ 10 remains. A closed core uses far more. At about 2 T iron is saturated."
+      },
+      "off": {
+        "name": "No current, no magnet",
+        "simple": "Without current the coil is just wire. Switch on the needles: they all point north, because the Earth is a magnet too.",
+        "school": "The field of the Earth remains, 30 to 60 millionths of a tesla. It comes from liquid iron that flows deep inside the Earth.",
+        "advanced": "The needles feel only the horizontal part, here 20 µT as in central Europe. The iron is assumed to be perfectly soft; real iron keeps a small remanence."
+      }
+    },
+    "motion": { "label": "How does the magnet move?", "shake": "Shake it through", "spin": "Let it spin" },
+    "frequency": { "shake": "To and fro per second", "spin": "Turns per second" },
+    "turns": "Turns of the coil",
+    "induction": {
+      "scene": "A magnet and a coil with two lamps. {motion}. Highest voltage: {peak}.",
+      "curve": "Voltage of the coil over time. Highest value: {peak} volts.",
+      "peak": "highest voltage",
+      "ago": "{time} ms ago",
+      "now": "now",
+      "rest": {
+        "name": "The magnet rests",
+        "simple": "Nothing moves, so there is no current. No matter how strong the magnet is.",
+        "school": "The flux through the coil is there, but it does not change. Without change no voltage.",
+        "advanced": "dΦ/dt = 0. A transformer therefore works only with alternating current."
+      },
+      "shake": {
+        "name": "Shaken electricity",
+        "simple": "Every time the magnet shoots through, a lamp flashes: red in one direction, blue in the other. Faster means brighter. There are torches that work like this.",
+        "school": "When the magnet enters, the flux grows, when it leaves, the flux shrinks: the voltage changes its sign. In the very middle it is zero for a moment. Each lamp is a light-emitting diode and lets current through in one direction only.",
+        "advanced": "The small neodymium magnet (2 cm long, 1.6 cm thick) counts as a dipole here, all turns as one ring. The height of the pulse grows with the speed, its area does not: ∫U dt = NΔΦ. A connected lamp brakes the magnet, which is where the energy comes from; that is left out here."
+      },
+      "spin": {
+        "name": "A small power station",
+        "simple": "The magnet spins beside the coil, and the current swings to and fro. In a power station steam, water or wind turns a huge magnet. The picture is slowed down.",
+        "school": "The result is alternating voltage in the shape of a sine. In large parts of the world the grid swings 50 times per second, in the Americas mostly 60 times. In 1831 Michael Faraday discovered induction.",
+        "advanced": "Φ = Φ₀ cos ωt gives U = NωΦ₀ sin ωt: twice the speed doubles both frequency and voltage. The picture turns slowly, the values hold for the chosen speed. Real generators guide the flux through iron and use three coils for three-phase current."
+      }
+    }
+  }
+}

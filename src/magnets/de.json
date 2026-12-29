@@ -1,0 +1,93 @@
+{
+  "magnets": {
+    "explain": {
+      "simple": "Jeder Magnet hat zwei Enden, einen Nordpol und einen Südpol. Gleiche Enden stoßen sich ab, verschiedene ziehen sich an. Auch ein Draht mit Strom ist ein Magnet, und den kannst du ein- und ausschalten. Es geht auch umgekehrt: Bewege einen Magneten an einer Spule, und es fließt Strom. So machen fast alle Kraftwerke Strom.",
+      "school": "Feldlinien zeigen, wohin eine Kompassnadel zeigen würde: außerhalb des Magneten von Nord nach Süd. Strom in einer Spule macht das gleiche Feld wie ein Stabmagnet, ein Eisenkern verstärkt es. Ändert sich der magnetische Fluss durch eine Spule, entsteht eine Spannung: Induktion. Sie wächst mit der Zahl der Windungen und damit, wie schnell sich der Fluss ändert.",
+      "advanced": "Außen haben ein gleichmäßig magnetisierter Stab und eine Spule derselben Form das gleiche Feld; die Linien hier sind aus den Ringströmen integriert. In einer langen Spule gilt B = μ₀NI/l. Faraday: U = −N dΦ/dt; das Minus ist die Lenzsche Regel, der induzierte Strom wirkt seiner Ursache entgegen. Der Magnetismus von Eisen kommt vor allem von den Spins seiner Elektronen, die sich in Bezirken ausrichten."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Du sägst einen Stabmagneten in der Mitte durch. Was bekommst du?",
+        "a": "Zwei Magnete, jeder mit beiden Polen",
+        "b": "Einen Nordpol und einen Südpol",
+        "c": "Zwei Stücke ohne Magnetismus",
+        "why": "Der Magnetismus sitzt in jedem einzelnen Stück, bis hinunter zu den Elektronen. Einen Pol allein hat noch niemand gefunden."
+      },
+      "q2": {
+        "ask": "Ein starker Magnet liegt still in einer Spule. Welche Spannung entsteht?",
+        "a": "Keine",
+        "b": "Eine gleichbleibend hohe",
+        "c": "Das hängt vom Draht ab",
+        "why": "Nur eine Änderung des Feldes macht Spannung. Stell das Schütteln auf 0 und sieh dir die Kurve an."
+      },
+      "q3": {
+        "ask": "Du drehst den Strom in einem Elektromagneten um. Was passiert?",
+        "a": "Nord und Süd tauschen",
+        "b": "Der Magnet schaltet sich ab",
+        "c": "Er wird doppelt so stark",
+        "why": "Die Richtung des Stroms bestimmt, welches Ende der Nordpol ist. Elektromotoren nutzen das, um sich weiterzudrehen."
+      }
+    },
+    "choose": "Was willst du tun?",
+    "view": { "field": "Das Feld ansehen", "induction": "Strom machen" },
+    "scene": "{source} mit Magnetfeld. Stärke am Ende: {strength}.",
+    "source": { "label": "Woher kommt das Feld?", "magnet": "Stabmagnet", "coil": "Spule", "iron": "Spule mit Eisen" },
+    "current": "Strom in der Spule",
+    "compasses": "Kompassnadeln zeigen",
+    "atEnd": "an seinem Ende, {times}-mal das Feld der Erde",
+    "field": {
+      "magnet": {
+        "name": "Stabmagnet",
+        "simple": "Die Linien zeigen die unsichtbare Kraft um den Magneten. Wo sie eng liegen, ist sie stark. Schalte die Kompassnadeln ein: Ihre roten Enden zeigen den Weg.",
+        "school": "Die Feldlinien treten am Nordpol aus, am Südpol ein und laufen innen zurück: Sie sind immer geschlossen. Linien, die aus dem Bild laufen, schließen sich weiter draußen.",
+        "advanced": "Berechnet für einen Neodym-Magneten, 10 cm lang und 3 cm dick, mit einer Remanenz von 1,3 T. Ein so großer ist gefährlich: Er kann Finger quetschen. Oberhalb von etwa 310 bis 400 °C verlieren Neodym-Magnete ihren Magnetismus (Curie-Temperatur)."
+      },
+      "coil": {
+        "name": "Ein Magnet zum Schalten",
+        "simple": "Im Kupferdraht läuft Strom im Kreis, und die Spule wird zum Magneten. Mehr Strom, stärkerer Magnet. Dreh den Strom um, und die Enden tauschen.",
+        "school": "200 Windungen auf 10 cm. Das Feld hat die gleiche Form wie das des Stabmagneten, ist aber viel schwächer. Mach den Strom sehr klein und achte auf die Nadeln: Irgendwann gewinnt die Erde, und sie drehen sich nach Norden.",
+        "advanced": "In der Mitte gilt B = μ₀NI / √(l² + d²), also gut 2 mT pro Ampere. Ørsted bemerkte 1820, dass ein Strom eine Kompassnadel bewegt. Für starke Felder ohne Eisen braucht man Supraleiter: Scanner im Krankenhaus erreichen 1,5 bis 7 T."
+      },
+      "iron": {
+        "name": "Elektromagnet",
+        "simple": "Das Eisen macht mit: Die Spule macht es zum Magneten, etwa zehnmal so stark wie die Spule allein. Schalte den Strom aus, und er lässt los. So arbeiten Kräne auf dem Schrottplatz.",
+        "school": "Eisen enthält winzige Bezirke, die schon magnetisch sind, aber in alle Richtungen. Das Feld der Spule richtet sie aus. Weiches Eisen verliert die Ordnung, wenn der Strom aufhört, Stahl behält einen Teil.",
+        "advanced": "Die Permeabilität von Weicheisen liegt in den Tausendern, aber im offenen Kern schwächt ihn das Feld seiner eigenen Enden: Für diese Form (als Ellipsoid) bleibt nur ein Faktor 1/N ≈ 10. Ein geschlossener Kern nutzt weit mehr. Bei etwa 2 T ist Eisen gesättigt."
+      },
+      "off": {
+        "name": "Kein Strom, kein Magnet",
+        "simple": "Ohne Strom ist die Spule nur Draht. Schalte die Nadeln ein: Alle zeigen nach Norden, denn auch die Erde ist ein Magnet.",
+        "school": "Es bleibt das Feld der Erde, 30 bis 60 Millionstel Tesla. Es kommt von flüssigem Eisen, das tief im Inneren der Erde strömt.",
+        "advanced": "Die Nadeln spüren nur den waagerechten Teil, hier 20 µT wie in Mitteleuropa. Das Eisen gilt als ideal weich; echtes Eisen behält eine kleine Remanenz."
+      }
+    },
+    "motion": { "label": "Wie bewegt sich der Magnet?", "shake": "Hindurchschütteln", "spin": "Drehen lassen" },
+    "frequency": { "shake": "Hin und her pro Sekunde", "spin": "Umdrehungen pro Sekunde" },
+    "turns": "Windungen der Spule",
+    "induction": {
+      "scene": "Ein Magnet und eine Spule mit zwei Lampen. {motion}. Höchste Spannung: {peak}.",
+      "curve": "Spannung der Spule im Lauf der Zeit. Höchster Wert: {peak} Volt.",
+      "peak": "höchste Spannung",
+      "ago": "vor {time} ms",
+      "now": "jetzt",
+      "rest": {
+        "name": "Der Magnet ruht",
+        "simple": "Nichts bewegt sich, also gibt es keinen Strom. Egal, wie stark der Magnet ist.",
+        "school": "Der Fluss durch die Spule ist da, aber er ändert sich nicht. Ohne Änderung keine Spannung.",
+        "advanced": "dΦ/dt = 0. Ein Transformator arbeitet deshalb nur mit Wechselstrom."
+      },
+      "shake": {
+        "name": "Geschüttelter Strom",
+        "simple": "Jedes Mal, wenn der Magnet durchsaust, blitzt eine Lampe: rot in die eine Richtung, blau in die andere. Schneller heißt heller. Es gibt Taschenlampen, die so funktionieren.",
+        "school": "Kommt der Magnet hinein, wächst der Fluss, geht er hinaus, schrumpft er: Die Spannung wechselt ihr Vorzeichen. Genau in der Mitte ist sie einen Moment null. Jede Lampe ist eine Leuchtdiode und lässt Strom nur in eine Richtung durch.",
+        "advanced": "Der kleine Neodym-Magnet (2 cm lang, 1,6 cm dick) gilt hier als Dipol, alle Windungen als ein Ring. Die Höhe des Pulses wächst mit dem Tempo, seine Fläche nicht: ∫U dt = NΔΦ. Eine angeschlossene Lampe bremst den Magneten, daher kommt die Energie; das ist hier weggelassen."
+      },
+      "spin": {
+        "name": "Ein kleines Kraftwerk",
+        "simple": "Der Magnet dreht sich neben der Spule, und der Strom schwingt hin und her. Im Kraftwerk drehen Dampf, Wasser oder Wind einen riesigen Magneten. Das Bild ist verlangsamt.",
+        "school": "Es entsteht Wechselspannung in Form eines Sinus. In großen Teilen der Welt schwingt das Netz 50-mal pro Sekunde, in Amerika meist 60-mal. Entdeckt hat die Induktion Michael Faraday 1831.",
+        "advanced": "Aus Φ = Φ₀ cos ωt folgt U = NωΦ₀ sin ωt: Doppeltes Tempo verdoppelt Frequenz und Spannung. Das Bild dreht langsam, die Werte gelten für das gewählte Tempo. Echte Generatoren führen den Fluss durch Eisen und nutzen drei Spulen für Drehstrom."
+      }
+    }
+  }
+}
