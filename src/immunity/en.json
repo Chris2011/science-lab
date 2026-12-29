@@ -1,0 +1,138 @@
+{
+  "immunity": {
+    "explain": {
+      "simple": "Your body has guards. Skin, tears and mucus keep most germs out. If some do get in, scavenger cells are there at once and eat them. Other cells learn what the germ looks like and build antibodies that fit exactly that one. This takes a few days, so you are ill first and then well again. Some of these cells stay and remember. Next time it goes much faster.",
+      "school": "The innate defence works within hours against everything foreign: barriers, scavenger cells, inflammation, fever. The adaptive defence needs 4 to 7 days: B cells make antibodies, T cells kill infected cells and direct the others. Each cell fits only one shape (antigen); the fitting ones multiply. Memory cells remain. A vaccination shows the body the antigen without the illness.",
+      "advanced": "Receptors of B and T cells arise from random recombination of gene segments, and fitting clones are selected and expanded. In the germinal centres B cells improve their antibodies by mutation and selection. The picture is computed from four coupled equations for viruses, innate defence, B cells and antibodies; T cells and interferon are contained only in the rates. It shows the principle, not a particular illness."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why are you usually ill for several days when you meet a germ for the first time?",
+        "a": "The fitting cells have to multiply first",
+        "b": "The scavenger cells are asleep",
+        "c": "Antibodies need sunlight",
+        "why": "At first there are only a few cells that fit this germ. It takes them 4 to 7 days to become enough."
+      },
+      "q2": {
+        "ask": "Why do antibiotics not help against a cold?",
+        "a": "Colds come from viruses, and antibiotics act on bacteria",
+        "b": "A cold is too weak for them",
+        "c": "They only work with fever",
+        "why": "Antibiotics attack parts that only bacteria have, such as their cell wall. Viruses have none of them."
+      },
+      "q3": {
+        "ask": "Someone cannot be vaccinated because of an illness. What protects them?",
+        "a": "If nearly everybody around them is immune, the germ hardly reaches them",
+        "b": "Nothing at all",
+        "c": "Their neighbours' antibodies fly over",
+        "why": "This is herd immunity. Try it with measles and more than 93 % immune people."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "defence": "Viruses in the body", "herd": "Viruses in the town" },
+    "tissue": "Tissue with viruses, scavenger cells and antibodies on day {day}.",
+    "curve": "Amount of viruses and antibodies over 21 days. For the viruses each step upwards is ten times more.",
+    "days": "days",
+    "viruses": "Viruses",
+    "antibodies": "Antibodies",
+    "part": {
+      "virus": "Virus",
+      "phagocyte": "Scavenger cell",
+      "cell": "B cell that makes antibodies",
+      "antibody": "Antibody"
+    },
+    "start": "Let time run",
+    "stop": "Stop",
+    "passed": "Time since the infection",
+    "day": "Day {day}",
+    "cleared": "In this model all viruses are gone after {day} days.",
+    "never": "In this model the viruses do not disappear.",
+    "course": {
+      "label": "Who meets the virus?",
+      "first": "First time",
+      "memory": "Already immune",
+      "innate": "Without antibodies"
+    },
+    "step": {
+      "entry": {
+        "name": "Viruses get in",
+        "simple": "A few viruses have made it into the body. They slip into cells and have themselves copied there.",
+        "school": "Viruses cannot multiply on their own. They force a cell to build new viruses. From a hundred come thousands within a day.",
+        "advanced": "The growth is exponential at first. Everything depends on whether the defence gets the net growth rate below zero before too much tissue is hit."
+      },
+      "innate": {
+        "name": "The scavenger cells arrive",
+        "simple": "The big pale cells eat everything that does not belong here. They slow the viruses down, but there are too many.",
+        "school": "Neutrophils and macrophages do not need to learn anything. Signals call them out of the blood, the place becomes red, warm and swollen. Neutrophils make up about half to two thirds of the white blood cells.",
+        "advanced": "Pattern recognition receptors such as Toll-like receptors recognise structures that many germs share. Infected cells release interferon and warn their neighbours. In the model this lowers the growth rate, but does not make it negative."
+      },
+      "learning": {
+        "name": "The right cells multiply",
+        "simple": "Among millions of different blue cells a few fit this virus. Now they divide again and again. You feel ill, your lymph nodes swell.",
+        "school": "Each B cell has just one kind of receptor. If it fits, the cell divides and becomes plasma cells that make antibodies. This takes 4 to 7 days.",
+        "advanced": "Clonal selection: dendritic cells carry antigen into the lymph node, helper T cells confirm, the clone grows exponentially. This second signal protects against attacks on the own body."
+      },
+      "antibodies": {
+        "name": "Antibodies stick to the viruses",
+        "simple": "The yellow Ys fit exactly onto the spikes of the virus. Now it cannot get into any cell, and the scavenger cells find it easily.",
+        "school": "An antibody is about 10 nm in size and has two identical arms for grasping. It blocks the virus, clumps several together and marks them for the scavenger cells.",
+        "advanced": "Neutralisation, opsonisation and activation of complement. First comes IgM, then after a class switch IgG with a higher affinity. There are five classes: IgA, IgD, IgE, IgG and IgM."
+      },
+      "remembered": {
+        "name": "The body remembers",
+        "simple": "It knows this virus. Antibodies are already there, and the right cells wake up at once. You often do not notice anything.",
+        "school": "Memory cells live for years. They are more numerous than before the first contact and fit better, so the second response comes faster and stronger.",
+        "advanced": "Long-lived plasma cells in the bone marrow keep up the antibody level, memory B and T cells give reserves. Flu viruses change their surface so quickly that this memory fits only partly."
+      },
+      "stuck": {
+        "name": "A stalemate",
+        "simple": "The scavenger cells alone cannot do it. They hold the viruses in check, but do not get rid of them.",
+        "school": "Without adaptive defence even harmless germs become dangerous. That happens with congenital immune defects, or when HIV destroys the helper T cells.",
+        "advanced": "Growth and removal are in balance at a high level. Patients with a lack of antibodies are treated with immunoglobulins from donated blood."
+      },
+      "over": {
+        "name": "The viruses are gone",
+        "simple": "You are well again. Some cells and many antibodies stay on guard. Now choose Already immune and compare.",
+        "school": "Most of the cells die off, a small part stays as memory. The antibody level falls slowly.",
+        "advanced": "The contraction of the clone is as important as its growth, or the inflammation would damage the tissue. How long protection lasts differs widely: for measles it is usually lifelong, against coronaviruses much shorter."
+      }
+    },
+    "vaccination": {
+      "simple": "A vaccination is a drill: the body sees a harmless part of the germ and learns. Later it is Already immune, without having had the illness.",
+      "school": "Vaccines contain weakened or killed germs, only parts of them, or the blueprint for a part (mRNA). In 1796 Edward Jenner used harmless cowpox against smallpox. Since 1980 smallpox is considered eradicated.",
+      "advanced": "The goal is memory without disease. Some vaccines need several doses or an adjuvant. After two doses of the measles vaccine 97 to 99 % of children are protected."
+    },
+    "town": "Town with {count} people, {ill} have fallen ill so far.",
+    "illness": {
+      "label": "Illness",
+      "option": "{name}: one infects about {count}",
+      "measles": "Measles",
+      "mumps": "Mumps",
+      "polio": "Polio",
+      "smallpox": "Smallpox",
+      "influenza": "Seasonal flu"
+    },
+    "share": "People who are immune",
+    "threshold": "The illness dies out if about {share} % are immune.",
+    "person": { "healthy": "can catch it", "immune": "immune", "ill": "ill", "recovered": "were ill" },
+    "herd": {
+      "open": {
+        "name": "It spreads",
+        "simple": "Four people are ill. Each one infects others who are not immune. Let time run and count.",
+        "school": "Each ill person infects more than one other on average, so the number grows. The wave ends only when hardly anybody is left who can catch it.",
+        "advanced": "The effective reproduction number R = R₀ · s is above 1, where s is the share of those susceptible. The final size follows from ln s∞ = −R₀(1 − s∞) if nobody was immune at first."
+      },
+      "safe": {
+        "name": "The chain breaks",
+        "simple": "The ill ones nearly always meet somebody who is immune. After a few people it is over, even for those who are not immune.",
+        "school": "Each ill person now infects fewer than one other. That also protects babies and people who cannot be vaccinated.",
+        "advanced": "R₀ · s is below 1. Small outbreaks still occur by chance, their size varies strongly. Try several runs."
+      },
+      "about": {
+        "simple": "The more easily an illness is passed on, the more people have to be immune. Measles is among the most contagious of all.",
+        "school": "The number at each illness is called R₀: how many one ill person infects if nobody is immune. The share needed is 1 − 1/R₀. For measles that is 92 to 94 %.",
+        "advanced": "Here everybody meets everybody by chance. In reality those not immune often live close together, then outbreaks occur even above the threshold. If a vaccine protects only the share E, 1 − 1/R₀ has to be divided by E. R₀ is the middle of the published ranges, such as 12 to 18 for measles."
+      }
+    }
+  }
+}

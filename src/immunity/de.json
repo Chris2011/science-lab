@@ -1,0 +1,138 @@
+{
+  "immunity": {
+    "explain": {
+      "simple": "Dein Körper hat Wächter. Haut, Tränen und Schleim halten die meisten Keime draußen. Kommen doch welche hinein, sind sofort Fresszellen da und fressen sie. Andere Zellen lernen, wie der Keim aussieht, und bauen Antikörper, die genau zu ihm passen. Das dauert ein paar Tage, darum bist du erst krank und dann wieder gesund. Einige dieser Zellen bleiben und erinnern sich. Beim nächsten Mal geht es viel schneller.",
+      "school": "Die angeborene Abwehr wirkt in Stunden gegen alles Fremde: Barrieren, Fresszellen, Entzündung, Fieber. Die erworbene Abwehr braucht 4 bis 7 Tage: B-Zellen bilden Antikörper, T-Zellen töten befallene Zellen und lenken die anderen. Jede Zelle passt nur zu einer Form (Antigen); die passenden vermehren sich. Gedächtniszellen bleiben. Eine Impfung zeigt dem Körper das Antigen ohne die Krankheit.",
+      "advanced": "Die Rezeptoren der B- und T-Zellen entstehen durch zufälliges Neukombinieren von Genabschnitten, passende Klone werden ausgewählt und vermehrt. In den Keimzentren verbessern B-Zellen ihre Antikörper durch Mutation und Auslese. Das Bild ist aus vier gekoppelten Gleichungen für Viren, angeborene Abwehr, B-Zellen und Antikörper berechnet; T-Zellen und Interferon stecken nur in den Raten. Es zeigt das Prinzip, keine bestimmte Krankheit."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum bist du meist mehrere Tage krank, wenn du einem Keim zum ersten Mal begegnest?",
+        "a": "Die passenden Zellen müssen sich erst vermehren",
+        "b": "Die Fresszellen schlafen",
+        "c": "Antikörper brauchen Sonnenlicht",
+        "why": "Am Anfang gibt es nur wenige Zellen, die zu diesem Keim passen. Sie brauchen 4 bis 7 Tage, bis sie genug sind."
+      },
+      "q2": {
+        "ask": "Warum helfen Antibiotika nicht gegen eine Erkältung?",
+        "a": "Erkältungen kommen von Viren, und Antibiotika wirken auf Bakterien",
+        "b": "Eine Erkältung ist zu schwach dafür",
+        "c": "Sie wirken nur bei Fieber",
+        "why": "Antibiotika greifen Teile an, die nur Bakterien haben, etwa ihre Zellwand. Viren haben davon nichts."
+      },
+      "q3": {
+        "ask": "Jemand kann wegen einer Krankheit nicht geimpft werden. Was schützt diese Person?",
+        "a": "Sind fast alle um sie herum immun, erreicht der Keim sie kaum",
+        "b": "Gar nichts",
+        "c": "Die Antikörper der Nachbarn fliegen herüber",
+        "why": "Das ist Herdenimmunität. Probiere es mit Masern und mehr als 93 % Immunen."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": { "defence": "Viren im Körper", "herd": "Viren in der Stadt" },
+    "tissue": "Gewebe mit Viren, Fresszellen und Antikörpern an Tag {day}.",
+    "curve": "Menge der Viren und Antikörper über 21 Tage. Bei den Viren ist jeder Schritt nach oben zehnmal mehr.",
+    "days": "Tage",
+    "viruses": "Viren",
+    "antibodies": "Antikörper",
+    "part": {
+      "virus": "Virus",
+      "phagocyte": "Fresszelle",
+      "cell": "B-Zelle, die Antikörper bildet",
+      "antibody": "Antikörper"
+    },
+    "start": "Zeit laufen lassen",
+    "stop": "Anhalten",
+    "passed": "Zeit seit der Ansteckung",
+    "day": "Tag {day}",
+    "cleared": "In diesem Modell sind alle Viren nach {day} Tagen weg.",
+    "never": "In diesem Modell verschwinden die Viren nicht.",
+    "course": {
+      "label": "Wer trifft auf das Virus?",
+      "first": "Zum ersten Mal",
+      "memory": "Schon immun",
+      "innate": "Ohne Antikörper"
+    },
+    "step": {
+      "entry": {
+        "name": "Viren dringen ein",
+        "simple": "Ein paar Viren haben es in den Körper geschafft. Sie schlüpfen in Zellen und lassen sich dort kopieren.",
+        "school": "Viren können sich nicht allein vermehren. Sie zwingen eine Zelle, neue Viren zu bauen. Aus hundert werden an einem Tag Tausende.",
+        "advanced": "Das Wachstum ist anfangs exponentiell. Alles hängt davon ab, ob die Abwehr die Netto-Wachstumsrate unter null bringt, bevor zu viel Gewebe befallen ist."
+      },
+      "innate": {
+        "name": "Die Fresszellen kommen",
+        "simple": "Die großen hellen Zellen fressen alles, was nicht hierher gehört. Sie bremsen die Viren, aber es sind zu viele.",
+        "school": "Neutrophile und Makrophagen müssen nichts lernen. Signale rufen sie aus dem Blut, die Stelle wird rot, warm und dick. Neutrophile machen etwa die Hälfte bis zwei Drittel der weißen Blutzellen aus.",
+        "advanced": "Mustererkennungsrezeptoren wie Toll-like-Rezeptoren erkennen Strukturen, die viele Keime gemeinsam haben. Befallene Zellen geben Interferon ab und warnen ihre Nachbarn. Im Modell senkt das die Wachstumsrate, macht sie aber nicht negativ."
+      },
+      "learning": {
+        "name": "Die richtigen Zellen vermehren sich",
+        "simple": "Unter Millionen verschiedener blauer Zellen passen ein paar zu diesem Virus. Jetzt teilen sie sich immer wieder. Du fühlst dich krank, deine Lymphknoten schwellen an.",
+        "school": "Jede B-Zelle hat nur eine Sorte Rezeptor. Passt er, teilt sich die Zelle und wird zu Plasmazellen, die Antikörper bilden. Das dauert 4 bis 7 Tage.",
+        "advanced": "Klonale Selektion: Dendritische Zellen tragen Antigen in den Lymphknoten, T-Helferzellen bestätigen, der Klon wächst exponentiell. Dieses zweite Signal schützt vor Angriffen auf den eigenen Körper."
+      },
+      "antibodies": {
+        "name": "Antikörper heften sich an die Viren",
+        "simple": "Die gelben Ypsilons passen genau auf die Stacheln des Virus. Jetzt kommt es in keine Zelle mehr, und die Fresszellen finden es leicht.",
+        "school": "Ein Antikörper ist etwa 10 nm groß und hat zwei gleiche Arme zum Greifen. Er blockiert das Virus, verklumpt mehrere und markiert sie für die Fresszellen.",
+        "advanced": "Neutralisation, Opsonisierung und Aktivierung des Komplementsystems. Zuerst kommt IgM, nach einem Klassenwechsel IgG mit höherer Affinität. Es gibt fünf Klassen: IgA, IgD, IgE, IgG und IgM."
+      },
+      "remembered": {
+        "name": "Der Körper erinnert sich",
+        "simple": "Er kennt dieses Virus. Antikörper sind schon da, und die richtigen Zellen wachen sofort auf. Oft merkst du gar nichts.",
+        "school": "Gedächtniszellen leben jahrelang. Es sind mehr als vor dem ersten Kontakt, und sie passen besser, darum kommt die zweite Antwort schneller und stärker.",
+        "advanced": "Langlebige Plasmazellen im Knochenmark halten den Antikörperspiegel, B- und T-Gedächtniszellen sind die Reserve. Grippeviren ändern ihre Oberfläche so schnell, dass dieses Gedächtnis nur teilweise passt."
+      },
+      "stuck": {
+        "name": "Ein Patt",
+        "simple": "Die Fresszellen allein schaffen es nicht. Sie halten die Viren in Schach, werden sie aber nicht los.",
+        "school": "Ohne erworbene Abwehr werden selbst harmlose Keime gefährlich. Das passiert bei angeborenen Immundefekten oder wenn HIV die T-Helferzellen zerstört.",
+        "advanced": "Wachstum und Abbau sind auf hohem Niveau im Gleichgewicht. Menschen mit Antikörpermangel behandelt man mit Immunglobulinen aus gespendetem Blut."
+      },
+      "over": {
+        "name": "Die Viren sind weg",
+        "simple": "Du bist wieder gesund. Einige Zellen und viele Antikörper bleiben auf Wache. Wähle jetzt Schon immun und vergleiche.",
+        "school": "Die meisten Zellen sterben ab, ein kleiner Teil bleibt als Gedächtnis. Der Antikörperspiegel sinkt langsam.",
+        "advanced": "Das Schrumpfen des Klons ist so wichtig wie sein Wachstum, sonst würde die Entzündung das Gewebe schädigen. Wie lange der Schutz hält, ist sehr verschieden: bei Masern meist lebenslang, gegen Coronaviren viel kürzer."
+      }
+    },
+    "vaccination": {
+      "simple": "Eine Impfung ist eine Übung: Der Körper sieht einen harmlosen Teil des Keims und lernt. Später ist er Schon immun, ohne die Krankheit gehabt zu haben.",
+      "school": "Impfstoffe enthalten abgeschwächte oder abgetötete Keime, nur Teile davon oder den Bauplan für ein Teil (mRNA). 1796 nutzte Edward Jenner harmlose Kuhpocken gegen Pocken. Seit 1980 gelten die Pocken als ausgerottet.",
+      "advanced": "Ziel ist Gedächtnis ohne Krankheit. Manche Impfstoffe brauchen mehrere Dosen oder einen Wirkverstärker. Nach zwei Dosen Masernimpfung sind 97 bis 99 % der Kinder geschützt."
+    },
+    "town": "Stadt mit {count} Menschen, {ill} sind bisher erkrankt.",
+    "illness": {
+      "label": "Krankheit",
+      "option": "{name}: einer steckt etwa {count} an",
+      "measles": "Masern",
+      "mumps": "Mumps",
+      "polio": "Kinderlähmung",
+      "smallpox": "Pocken",
+      "influenza": "Saisonale Grippe"
+    },
+    "share": "Menschen, die immun sind",
+    "threshold": "Die Krankheit stirbt aus, wenn etwa {share} % immun sind.",
+    "person": { "healthy": "ansteckbar", "immune": "immun", "ill": "krank", "recovered": "waren krank" },
+    "herd": {
+      "open": {
+        "name": "Sie breitet sich aus",
+        "simple": "Vier Menschen sind krank. Jeder steckt andere an, die nicht immun sind. Lass die Zeit laufen und zähle.",
+        "school": "Jeder Kranke steckt im Schnitt mehr als einen anderen an, also wächst die Zahl. Die Welle endet erst, wenn kaum noch jemand ansteckbar ist.",
+        "advanced": "Die effektive Reproduktionszahl R = R₀ · s liegt über 1, s ist der Anteil der Ansteckbaren. Die Endgröße folgt aus ln s∞ = −R₀(1 − s∞), wenn anfangs niemand immun war."
+      },
+      "safe": {
+        "name": "Die Kette reißt",
+        "simple": "Die Kranken treffen fast immer auf Immune. Nach wenigen Menschen ist es vorbei, auch für die, die nicht immun sind.",
+        "school": "Jeder Kranke steckt jetzt weniger als einen anderen an. Das schützt auch Babys und Menschen, die nicht geimpft werden können.",
+        "advanced": "R₀ · s liegt unter 1. Kleine Ausbrüche gibt es trotzdem zufällig, ihre Größe schwankt stark. Probiere mehrere Durchläufe."
+      },
+      "about": {
+        "simple": "Je leichter eine Krankheit übertragen wird, desto mehr Menschen müssen immun sein. Masern gehören zu den ansteckendsten überhaupt.",
+        "school": "Die Zahl bei jeder Krankheit heißt R₀: wie viele ein Kranker ansteckt, wenn niemand immun ist. Der nötige Anteil ist 1 − 1/R₀. Bei Masern sind das 92 bis 94 %.",
+        "advanced": "Hier trifft jeder jeden zufällig. In Wirklichkeit leben nicht Immune oft nah beieinander, dann gibt es auch über der Schwelle Ausbrüche. Schützt ein Impfstoff nur den Anteil E, muss man 1 − 1/R₀ durch E teilen. R₀ ist die Mitte der veröffentlichten Spannen, etwa 12 bis 18 bei Masern."
+      }
+    }
+  }
+}
