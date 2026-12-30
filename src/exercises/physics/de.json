@@ -204,6 +204,56 @@
           "light": "Es schießt nach oben: zu viel Luft."
         }
       }
+    },
+    "insulate": {
+      "ask": {
+        "thickness": "Wie dick muss die Schicht aus {filling} sein, damit die Wand nur {goal} durchlässt?",
+        "filling": "{centimetres} dick: Welches Material ist das erste, das {goal} erreicht, und nichts Besseres?",
+        "watts": "Wie viel Watt verlassen diese Wand von {area}?",
+        "engine": "Wie heiß muss das Feuer sein, damit bestenfalls {goal} seiner Wärme zu Arbeit wird, bei {cold} draußen?",
+        "pump": "Wie warm darf das Wasser sein, damit eine echte Wärmepumpe noch das {goal}-Fache holt, aus {cold} von draußen?"
+      },
+      "pick": "Material",
+      "scene": "Eine Wand von der Seite, links der warme Raum, rechts die kalte Außenwelt.",
+      "value": {
+        "thickness": "Dicke",
+        "watts": "Abfließende Wärme",
+        "engine": "Das Feuer",
+        "pump": "Das Wasser"
+      },
+      "filling": "Material",
+      "thick": "Dicke",
+      "inside": "Innen",
+      "outside": "Außen",
+      "hint": {
+        "1": "Die Wand ist die Schicht plus je eine dünne Luftschicht an beiden Flächen, 0,13 und 0,04 m²K/W. Also 1/U = 0,17 + Dicke / Leitfähigkeit.",
+        "2": "Je dicker die Schicht und je weicher das Material, desto weniger kommt durch. Nimm das erste in der Liste, das gut genug ist.",
+        "3": "Watt = U · Fläche · Temperaturunterschied. Rechne zuerst den U-Wert aus.",
+        "4": "Der beste Anteil ist 1 − T(kalt)/T(warm), beide Temperaturen in Kelvin: 273 zu den Grad dazu.",
+        "5": "Eine echte Pumpe schafft die Hälfte von T(warm)/(T(warm) − T(kalt)) in Kelvin. Stell das nach der warmen Seite um."
+      },
+      "wrong": {
+        "thickness": {
+          "thin": "Zu dünn, die Wand lässt noch zu viel durch.",
+          "thick": "Dicker als nötig."
+        },
+        "filling": {
+          "weak": "Das lässt zu viel durch.",
+          "strong": "Es reicht, aber eines weiter oben in der Liste täte es auch."
+        },
+        "watts": {
+          "low": "Zu wenig Watt.",
+          "high": "Zu viel Watt."
+        },
+        "engine": {
+          "cold": "Zu kalt, das gibt einen kleineren Anteil.",
+          "hot": "Heißer als nötig."
+        },
+        "pump": {
+          "hot": "Zu warm: Die Stufe ist steiler, also fällt die Leistungszahl.",
+          "cold": "Kühler als nötig, die Leistungszahl ist größer als gefragt."
+        }
+      }
     }
   }
 }

@@ -204,6 +204,56 @@
           "light": "It shoots up: too much air."
         }
       }
+    },
+    "insulate": {
+      "ask": {
+        "thickness": "How thick must the layer of {filling} be so that the wall only lets {goal} through?",
+        "filling": "{centimetres} thick: which material is the first that reaches {goal}, and nothing better than that?",
+        "watts": "How many watts leave this wall of {area}?",
+        "engine": "How hot must the fire be so that at best {goal} of its heat becomes work, with {cold} outside?",
+        "pump": "How warm may the water be so that a real heat pump still gains {goal} times, from {cold} outside?"
+      },
+      "pick": "Material",
+      "scene": "A wall from the side, the warm room on the left and the cold outside on the right.",
+      "value": {
+        "thickness": "Thickness",
+        "watts": "Heat leaving",
+        "engine": "The fire",
+        "pump": "The water"
+      },
+      "filling": "Material",
+      "thick": "Thickness",
+      "inside": "Inside",
+      "outside": "Outside",
+      "hint": {
+        "1": "The wall is the layer plus a thin film of air on each face, 0.13 and 0.04 m²K/W. So 1/U = 0.17 + thickness / conductivity.",
+        "2": "The thicker the layer and the softer the material, the less gets through. Take the first in the list that is good enough.",
+        "3": "Watts = U · area · difference in temperature. Work out the U-value first.",
+        "4": "The best share is 1 − T(cold)/T(hot), with both temperatures in kelvin: add 273 to the degrees.",
+        "5": "A real pump reaches half of T(warm)/(T(warm) − T(cold)) in kelvin. Turn that round for the warm side."
+      },
+      "wrong": {
+        "thickness": {
+          "thin": "Too thin, the wall still lets too much through.",
+          "thick": "Thicker than it needs to be."
+        },
+        "filling": {
+          "weak": "That one lets too much through.",
+          "strong": "It is good enough, but one further up the list would do as well."
+        },
+        "watts": {
+          "low": "Too few watts.",
+          "high": "Too many watts."
+        },
+        "engine": {
+          "cold": "Too cold, that gives a smaller share.",
+          "hot": "Hotter than it needs to be."
+        },
+        "pump": {
+          "hot": "Too warm: the step is steeper, so the gain falls.",
+          "cold": "Cooler than it needs to be, the gain is larger than asked."
+        }
+      }
     }
   }
 }
