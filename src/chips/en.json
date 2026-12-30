@@ -1,0 +1,179 @@
+{
+  "chips": {
+    "explain": {
+      "simple": "A computer is built from countless tiny switches. Each one is made of silicon, a material that is neither a conductor nor an insulator until you mix a few foreign atoms into it. With switches you can build yes, no and and, and with enough of those you can add, remember and do everything a computer does.",
+      "school": "Silicon has four outer electrons and binds to four neighbours, so nothing is left over to carry current. Add an atom with five, and one electron is free; add one with three, and a hole is left that moves like a positive charge. Put the two kinds together and you get a junction that lets current through in one direction only. A transistor is a junction with a gate: a small voltage opens or closes a big current.",
+      "advanced": "The band gap of silicon is 1.12 eV, so at room temperature only one atom in about 10¹³ gives up an electron. Doping raises the carriers by many orders and makes conduction controllable. In a junction the carriers of both sides cancel near the border and leave a zone without them, which grows or shrinks with the voltage. In CMOS every gate is a pair of transistors, and NAND alone is enough to build any logic at all."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why is a tiny amount of a foreign atom enough to change silicon?",
+        "a": "Pure silicon has almost no free carriers to begin with",
+        "b": "The foreign atoms are better conductors",
+        "c": "They make the crystal hotter",
+        "why": "In pure silicon only a handful of electrons are free. One foreign atom in a million adds far more than that."
+      },
+      "q2": {
+        "ask": "What does a diode do?",
+        "a": "It lets current pass one way and blocks the other",
+        "b": "It makes current stronger",
+        "c": "It stores current",
+        "why": "In one direction the zone without carriers grows and nothing passes; in the other it shrinks and the current flows."
+      },
+      "q3": {
+        "ask": "Why can every computer be built from NAND gates alone?",
+        "a": "Not, and, or can all be made out of NAND",
+        "b": "NAND is the fastest gate",
+        "c": "NAND uses the least power",
+        "why": "Two inputs tied together give NOT, and from NOT and NAND come AND and OR. From those, everything else."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "crystal": "Silicon with foreign atoms",
+      "diode": "The junction and the LED",
+      "gate": "Switches that count"
+    },
+    "crystalScene": "A grid of silicon atoms with a few foreign ones, and the carriers that move between them.",
+    "kind": {
+      "label": "What is in the silicon?",
+      "pure": "Nothing, pure silicon",
+      "n": "Phosphorus (one electron spare)",
+      "p": "Boron (one electron short)"
+    },
+    "doping": "Foreign atoms",
+    "heat": "Temperature",
+    "added": "Added",
+    "outer": "{count} outer electrons",
+    "electrons": "Free electrons",
+    "holes": "Holes",
+    "conducts": "Conducts better by",
+    "pure": "Pure silicon has",
+    "oneIn": "That is one foreign atom among {count} silicon atoms.",
+    "gap": "An electron needs {volts} eV to get free.",
+    "crystal": {
+      "pure": {
+        "name": "Pure silicon hardly conducts",
+        "simple": "Every atom holds its neighbours by the hand. Nothing is free to move.",
+        "school": "Four outer electrons, four neighbours, all bonds full. Only now and then does the heat shake one loose.",
+        "advanced": "At 27 °C there are about 10¹⁰ free carriers per cm³, against 5 · 10²² atoms. That is one in five thousand billion."
+      },
+      "n": {
+        "name": "One electron too many",
+        "simple": "Phosphorus brings five electrons where four fit. The fifth is free.",
+        "school": "Each phosphorus atom gives one electron to the crystal. That is n-type silicon: the current is carried by electrons.",
+        "advanced": "The extra electron sits just below the conduction band, about 0.045 eV, so at room temperature nearly all of them are free."
+      },
+      "p": {
+        "name": "One electron missing",
+        "simple": "Boron brings only three. Where the fourth is missing, a hole is left.",
+        "school": "The hole moves: a neighbouring electron slips in, and the hole is where that one was. It behaves like a positive charge.",
+        "advanced": "Holes are not particles but the absence of one, and they move more slowly than electrons; that is why n-type silicon conducts a little better."
+      },
+      "hot": {
+        "name": "Heat makes it conduct",
+        "simple": "The warmer it gets, the more electrons shake free by themselves.",
+        "school": "Above about 150 °C the heat makes more carriers than the doping does. Then a chip no longer does what it should.",
+        "advanced": "The intrinsic density grows with exp(−Eg/2kT), so it doubles every few degrees. Chips are built to work up to 125 °C or so."
+      },
+      "about": {
+        "simple": "A chip is made of sand, cleaned until only one foreign atom in a billion is left.",
+        "school": "Silicon for chips is grown as a single crystal, so there are no grain boundaries in it at all.",
+        "advanced": "The numbers come from the mass action law: electrons times holes always gives the same value at one temperature. The picture shows a share of the atoms, not the real amount."
+      }
+    },
+    "junctionPicture": "Two pieces of silicon side by side; between them the zone without carriers.",
+    "curve": "Current over voltage; the dot shows where you are.",
+    "material": {
+      "label": "What is the junction made of?",
+      "silicon": "Silicon",
+      "germanium": "Germanium",
+      "gallium": "Gallium arsenide phosphide (red)",
+      "indium": "Indium gallium nitride (green)",
+      "nitride": "Gallium nitride (blue)"
+    },
+    "voltage": "Voltage",
+    "current": "Current",
+    "opensAt": "Opens at",
+    "bandGap": "Band gap",
+    "sendsOut": "Sends out",
+    "emptyZone": "No carriers here",
+    "diode": {
+      "blocks": {
+        "name": "Nothing gets through",
+        "simple": "The wrong way round, or not enough push. No current.",
+        "school": "The empty zone is wide. Pushed the other way, it gets wider still, and nothing passes.",
+        "advanced": "Only the tiny saturation current flows, from carriers made by the heat. It doubles every ten degrees."
+      },
+      "opens": {
+        "name": "It begins",
+        "simple": "A little current starts to creep through.",
+        "school": "Around the opening voltage the current rises steeply: ten times more for every 60 to 120 mV.",
+        "advanced": "The Shockley equation: I = I₀ · (e^(U/nU_T) − 1), with U_T = 26 mV at room temperature and n between 1 and 2."
+      },
+      "conducts": {
+        "name": "Current flows",
+        "simple": "Now it is open. The current runs.",
+        "school": "Above the opening voltage the diode hardly holds anything back. In a circuit a resistor has to limit the current.",
+        "advanced": "The voltage over it stays near its opening value whatever the current, which is what makes a diode useful for making a steady voltage."
+      },
+      "glows": {
+        "name": "It gives light",
+        "simple": "Every electron that falls into a hole sends out a flash of light.",
+        "school": "In an LED the energy does not become heat but light, and the band gap decides the colour.",
+        "advanced": "Photon energy ≈ the band gap: 1240 eV·nm / Eg gives the wavelength. Silicon cannot do this, because its electrons need a push from the lattice as well."
+      },
+      "about": {
+        "simple": "An LED needs more voltage for blue light than for red. Blue was the hard one to make.",
+        "school": "The curve is the usual diode equation, with the scale set so that each material reaches 10 mA at the voltage it is named for.",
+        "advanced": "Silicon has an indirect gap: an electron needs a lattice vibration to cross it, so it gives heat instead of light. Direct semiconductors such as gallium nitride do not."
+      }
+    },
+    "gatePicture": "A gate with its inputs and its output; a green line carries a one.",
+    "gate": {
+      "label": "Which gate?",
+      "not": "NOT",
+      "nand": "NAND",
+      "nor": "NOR",
+      "and": "AND",
+      "or": "OR",
+      "xor": "XOR"
+    },
+    "out": "Out",
+    "one": "1",
+    "zero": "0",
+    "needsTransistors": "Transistors it takes",
+    "adder": "Adding four bits",
+    "addingCosts": "Transistors for that",
+    "moore": "Transistors on a chip have doubled about every {years} years.",
+    "logic": {
+      "off": {
+        "name": "The output is off",
+        "simple": "With these inputs the gate says no.",
+        "school": "The table beside it shows every case. This row is the one you have set.",
+        "advanced": "A gate is only a rule that turns inputs into an output. Everything a computer does is built from those."
+      },
+      "on": {
+        "name": "The output is on",
+        "simple": "With these inputs the gate says yes.",
+        "school": "Gates can be chained: the output of one is the input of the next. That is how adding works.",
+        "advanced": "A full adder of one bit takes two XOR, two AND and one OR. Four of them in a row add four-bit numbers."
+      },
+      "universal": {
+        "name": "This one is enough on its own",
+        "simple": "From this single kind of gate you can build everything else.",
+        "school": "Tie both inputs together and you get NOT. With NOT in hand, AND and OR follow, and from those everything else.",
+        "advanced": "NAND and NOR are functionally complete. Chips are built from them because in CMOS they take the fewest transistors: four each."
+      },
+      "about": {
+        "simple": "A phone chip holds more than ten billion of these switches.",
+        "school": "Each gate is made of transistors that let current through or block it. In CMOS one pair never conducts at the same time, which saves power.",
+        "advanced": "Moore's law was an observation, not a law of nature, and it has slowed: the numbers here follow the plain doubling every two years and run ahead of real chips in the last years."
+      }
+    },
+    "shortKind": {
+      "n": "n: one spare",
+      "p": "p: one short"
+    }
+  }
+}

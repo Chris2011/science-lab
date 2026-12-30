@@ -1,0 +1,179 @@
+{
+  "chips": {
+    "explain": {
+      "simple": "Ein Computer besteht aus unzähligen winzigen Schaltern. Jeder davon ist aus Silizium, einem Stoff, der weder leitet noch isoliert, bis man ein paar Fremdatome hineinmischt. Mit Schaltern baut man Ja, Nein und Und, und mit genug davon kann man rechnen, sich etwas merken und alles tun, was ein Computer tut.",
+      "school": "Silizium hat vier Außenelektronen und bindet sich an vier Nachbarn, also bleibt nichts übrig, um Strom zu tragen. Gib ein Atom mit fünf dazu, und ein Elektron ist frei; gib eines mit drei dazu, und es bleibt ein Loch, das sich wie eine positive Ladung bewegt. Legt man beide Sorten aneinander, entsteht ein Übergang, der Strom nur in eine Richtung durchlässt. Ein Transistor ist ein Übergang mit einem Tor: Eine kleine Spannung öffnet oder schließt einen großen Strom.",
+      "advanced": "Die Bandlücke von Silizium beträgt 1,12 eV, bei Raumtemperatur gibt also nur etwa eines von 10¹³ Atomen ein Elektron ab. Dotieren hebt die Ladungsträger um viele Größenordnungen und macht die Leitung steuerbar. In einem Übergang heben sich die Träger beider Seiten nahe der Grenze auf und lassen eine Zone ohne sie zurück, die mit der Spannung wächst oder schrumpft. In CMOS ist jedes Gatter ein Transistorpaar, und NAND allein genügt, um jede Logik überhaupt zu bauen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum reicht eine winzige Menge Fremdatome, um Silizium zu ändern?",
+        "a": "Reines Silizium hat von sich aus fast keine freien Träger",
+        "b": "Die Fremdatome leiten besser",
+        "c": "Sie machen den Kristall heißer",
+        "why": "In reinem Silizium sind nur eine Handvoll Elektronen frei. Ein Fremdatom auf eine Million bringt weit mehr davon."
+      },
+      "q2": {
+        "ask": "Was macht eine Diode?",
+        "a": "Sie lässt Strom in eine Richtung durch und sperrt die andere",
+        "b": "Sie macht Strom stärker",
+        "c": "Sie speichert Strom",
+        "why": "In die eine Richtung wächst die Zone ohne Träger, und nichts geht durch; in die andere schrumpft sie, und der Strom fließt."
+      },
+      "q3": {
+        "ask": "Warum lässt sich jeder Computer allein aus NAND-Gattern bauen?",
+        "a": "Nicht, Und und Oder lassen sich alle aus NAND machen",
+        "b": "NAND ist das schnellste Gatter",
+        "c": "NAND braucht am wenigsten Strom",
+        "why": "Beide Eingänge zusammengelegt ergeben NICHT, und aus NICHT und NAND folgen UND und ODER. Daraus alles Weitere."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "crystal": "Silizium mit Fremdatomen",
+      "diode": "Der Übergang und die LED",
+      "gate": "Schalter, die rechnen"
+    },
+    "crystalScene": "Ein Gitter aus Siliziumatomen mit einigen Fremdatomen und den Trägern, die sich dazwischen bewegen.",
+    "kind": {
+      "label": "Was steckt im Silizium?",
+      "pure": "Nichts, reines Silizium",
+      "n": "Phosphor (ein Elektron übrig)",
+      "p": "Bor (ein Elektron zu wenig)"
+    },
+    "doping": "Fremdatome",
+    "heat": "Temperatur",
+    "added": "Zugegeben",
+    "outer": "{count} Außenelektronen",
+    "electrons": "Freie Elektronen",
+    "holes": "Löcher",
+    "conducts": "Leitet besser um",
+    "pure": "Reines Silizium hat",
+    "oneIn": "Das ist ein Fremdatom auf {count} Siliziumatome.",
+    "gap": "Ein Elektron braucht {volts} eV, um frei zu werden.",
+    "crystal": {
+      "pure": {
+        "name": "Reines Silizium leitet kaum",
+        "simple": "Jedes Atom hält seine Nachbarn an der Hand. Nichts kann sich frei bewegen.",
+        "school": "Vier Außenelektronen, vier Nachbarn, alle Bindungen voll. Nur ab und zu rüttelt die Wärme eines los.",
+        "advanced": "Bei 27 °C gibt es etwa 10¹⁰ freie Träger je cm³ gegen 5 · 10²² Atome. Das ist eines auf fünftausend Milliarden."
+      },
+      "n": {
+        "name": "Ein Elektron zu viel",
+        "simple": "Phosphor bringt fünf Elektronen mit, wo vier hinpassen. Das fünfte ist frei.",
+        "school": "Jedes Phosphoratom gibt ein Elektron an den Kristall ab. Das ist n-Silizium: Den Strom tragen Elektronen.",
+        "advanced": "Das zusätzliche Elektron liegt knapp unter dem Leitungsband, etwa 0,045 eV, bei Raumtemperatur sind also fast alle frei."
+      },
+      "p": {
+        "name": "Ein Elektron fehlt",
+        "simple": "Bor bringt nur drei mit. Wo das vierte fehlt, bleibt ein Loch.",
+        "school": "Das Loch wandert: Ein Nachbarelektron rutscht hinein, und das Loch ist dort, wo dieses war. Es verhält sich wie eine positive Ladung.",
+        "advanced": "Löcher sind keine Teilchen, sondern das Fehlen eines, und sie bewegen sich langsamer als Elektronen; darum leitet n-Silizium etwas besser."
+      },
+      "hot": {
+        "name": "Hitze lässt es leiten",
+        "simple": "Je wärmer, desto mehr Elektronen rütteln sich von selbst frei.",
+        "school": "Über etwa 150 °C macht die Wärme mehr Träger als die Dotierung. Dann tut ein Chip nicht mehr, was er soll.",
+        "advanced": "Die Eigendichte wächst mit exp(−Eg/2kT), verdoppelt sich also alle paar Grad. Chips sind für den Betrieb bis etwa 125 °C gebaut."
+      },
+      "about": {
+        "simple": "Ein Chip besteht aus Sand, gereinigt, bis nur noch ein Fremdatom auf eine Milliarde übrig ist.",
+        "school": "Silizium für Chips wird als Einkristall gezogen, darin gibt es überhaupt keine Korngrenzen.",
+        "advanced": "Die Zahlen folgen dem Massenwirkungsgesetz: Elektronen mal Löcher ergibt bei einer Temperatur immer denselben Wert. Das Bild zeigt einen Anteil der Atome, nicht die echte Menge."
+      }
+    },
+    "junctionPicture": "Zwei Stücke Silizium nebeneinander, dazwischen die Zone ohne Träger.",
+    "curve": "Strom über Spannung; der Punkt zeigt, wo du bist.",
+    "material": {
+      "label": "Woraus ist der Übergang?",
+      "silicon": "Silizium",
+      "germanium": "Germanium",
+      "gallium": "Galliumarsenidphosphid (rot)",
+      "indium": "Indiumgalliumnitrid (grün)",
+      "nitride": "Galliumnitrid (blau)"
+    },
+    "voltage": "Spannung",
+    "current": "Strom",
+    "opensAt": "Öffnet bei",
+    "bandGap": "Bandlücke",
+    "sendsOut": "Sendet aus",
+    "emptyZone": "Hier keine Träger",
+    "diode": {
+      "blocks": {
+        "name": "Nichts kommt durch",
+        "simple": "Falsch herum oder zu wenig Druck. Kein Strom.",
+        "school": "Die leere Zone ist breit. Andersherum gepolt wird sie noch breiter, und nichts geht durch.",
+        "advanced": "Nur der winzige Sperrstrom fließt, aus Trägern, die die Wärme macht. Er verdoppelt sich alle zehn Grad."
+      },
+      "opens": {
+        "name": "Es geht los",
+        "simple": "Ein wenig Strom kriecht hindurch.",
+        "school": "Um die Öffnungsspannung steigt der Strom steil: zehnmal mehr je 60 bis 120 mV.",
+        "advanced": "Die Shockley-Gleichung: I = I₀ · (e^(U/nU_T) − 1), mit U_T = 26 mV bei Raumtemperatur und n zwischen 1 und 2."
+      },
+      "conducts": {
+        "name": "Strom fließt",
+        "simple": "Jetzt ist sie offen. Der Strom läuft.",
+        "school": "Über der Öffnungsspannung hält die Diode kaum noch etwas zurück. In einer Schaltung muss ein Widerstand den Strom begrenzen.",
+        "advanced": "Die Spannung über ihr bleibt fast unabhängig vom Strom nahe dem Öffnungswert, und genau das macht Dioden für feste Spannungen nützlich."
+      },
+      "glows": {
+        "name": "Sie leuchtet",
+        "simple": "Jedes Elektron, das in ein Loch fällt, sendet einen Lichtblitz aus.",
+        "school": "In einer LED wird die Energie nicht zu Wärme, sondern zu Licht, und die Bandlücke bestimmt die Farbe.",
+        "advanced": "Photonenenergie ≈ Bandlücke: 1240 eV·nm / Eg ergibt die Wellenlänge. Silizium kann das nicht, weil seine Elektronen zusätzlich einen Stoß vom Gitter brauchen."
+      },
+      "about": {
+        "simple": "Eine LED braucht für Blau mehr Spannung als für Rot. Blau war das Schwierige.",
+        "school": "Die Kurve ist die übliche Diodengleichung, so skaliert, dass jedes Material bei seiner Nennspannung 10 mA erreicht.",
+        "advanced": "Silizium hat eine indirekte Lücke: Ein Elektron braucht eine Gitterschwingung, um sie zu überqueren, und gibt darum Wärme statt Licht ab. Direkte Halbleiter wie Galliumnitrid nicht."
+      }
+    },
+    "gatePicture": "Ein Gatter mit Eingängen und Ausgang; eine grüne Leitung trägt eine Eins.",
+    "gate": {
+      "label": "Welches Gatter?",
+      "not": "NICHT",
+      "nand": "NAND",
+      "nor": "NOR",
+      "and": "UND",
+      "or": "ODER",
+      "xor": "XOR"
+    },
+    "out": "Aus",
+    "one": "1",
+    "zero": "0",
+    "needsTransistors": "Nötige Transistoren",
+    "adder": "Vier Bit addieren",
+    "addingCosts": "Transistoren dafür",
+    "moore": "Die Zahl der Transistoren auf einem Chip hat sich etwa alle {years} Jahre verdoppelt.",
+    "logic": {
+      "off": {
+        "name": "Der Ausgang ist aus",
+        "simple": "Mit diesen Eingängen sagt das Gatter Nein.",
+        "school": "Die Tabelle daneben zeigt jeden Fall. Diese Zeile ist die, die du eingestellt hast.",
+        "advanced": "Ein Gatter ist nur eine Regel, die aus Eingängen einen Ausgang macht. Alles, was ein Computer tut, ist daraus gebaut."
+      },
+      "on": {
+        "name": "Der Ausgang ist an",
+        "simple": "Mit diesen Eingängen sagt das Gatter Ja.",
+        "school": "Gatter lassen sich verketten: Der Ausgang des einen ist der Eingang des nächsten. So funktioniert das Addieren.",
+        "advanced": "Ein Volladdierer für ein Bit braucht zwei XOR, zwei UND und ein ODER. Vier davon hintereinander addieren Vier-Bit-Zahlen."
+      },
+      "universal": {
+        "name": "Dieses genügt allein",
+        "simple": "Aus dieser einen Gattersorte lässt sich alles andere bauen.",
+        "school": "Lege beide Eingänge zusammen, und du hast NICHT. Mit NICHT folgen UND und ODER, und daraus alles Weitere.",
+        "advanced": "NAND und NOR sind funktional vollständig. Chips bauen darauf, weil sie in CMOS die wenigsten Transistoren brauchen: je vier."
+      },
+      "about": {
+        "simple": "Ein Handy-Chip enthält mehr als zehn Milliarden dieser Schalter.",
+        "school": "Jedes Gatter besteht aus Transistoren, die Strom durchlassen oder sperren. In CMOS leitet ein Paar nie gleichzeitig, das spart Strom.",
+        "advanced": "Das Mooresche Gesetz war eine Beobachtung, kein Naturgesetz, und es hat sich verlangsamt: Die Zahlen hier folgen der glatten Verdopplung alle zwei Jahre und laufen den echten Chips der letzten Jahre voraus."
+      }
+    },
+    "shortKind": {
+      "n": "n: eines übrig",
+      "p": "p: eines fehlt"
+    }
+  }
+}
