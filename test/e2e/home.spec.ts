@@ -74,6 +74,7 @@ for (const path of [
   '/biology/division',
   '/biology/dna',
   '/biology/heredity',
+  '/biology/ecosystems',
   '/physics/motion',
   '/physics/energy',
   '/physics/planets',

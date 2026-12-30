@@ -30,6 +30,7 @@ export const router = createRouter({
     { path: '/biology/dna', name: 'dna', component: () => import('@/dna/DnaPage.vue') },
     { path: '/biology/heredity', name: 'heredity', component: () => import('@/heredity/HeredityPage.vue') },
     { path: '/biology/evolution', name: 'evolution', component: () => import('@/evolution/EvolutionPage.vue') },
+    { path: '/biology/ecosystems', name: 'ecosystems', component: () => import('@/ecosystems/EcosystemsPage.vue') },
     { path: '/physics/motion', name: 'motion', component: () => import('@/motion/MotionPage.vue') },
     { path: '/physics/energy', name: 'energy', component: () => import('@/energy/EnergyPage.vue') },
     { path: '/physics/planets', name: 'planets', component: () => import('@/planets/PlanetsPage.vue') },

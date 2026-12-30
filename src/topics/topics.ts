@@ -25,6 +25,7 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'dna', subject: 'biology', path: '/biology/dna' },
   { id: 'heredity', subject: 'biology', path: '/biology/heredity' },
   { id: 'evolution', subject: 'biology', path: '/biology/evolution' },
+  { id: 'ecosystems', subject: 'biology', path: '/biology/ecosystems' },
   { id: 'motion', subject: 'physics', path: '/physics/motion' },
   { id: 'energy', subject: 'physics', path: '/physics/energy' },
   { id: 'planets', subject: 'physics', path: '/physics/planets' },
@@ -45,7 +46,7 @@ export const PATHS: { id: string; path: string; topics: string[] }[] = [
   { id: 'stardust', path: '/paths/stardust', topics: ['light', 'elements', 'energy', 'planets', 'reactions', 'leaf', 'blood'] },
 ];
 
-/** Kinds of exercises; `topic` is where one can read up on it, if there is one. */
+/** Kinds of exercises; `topic` is where one can read up on it. */
 export const EXERCISES = [
   { id: 'build', subject: 'chemistry', topic: 'bonding', path: '/exercises/build' },
   { id: 'balance', subject: 'chemistry', topic: 'reactions', path: '/exercises/balance' },
@@ -56,7 +57,7 @@ export const EXERCISES = [
   { id: 'breed', subject: 'biology', topic: 'heredity', path: '/exercises/breed' },
   { id: 'family', subject: 'biology', topic: 'heredity', path: '/exercises/family' },
   { id: 'divide', subject: 'biology', topic: 'division', path: '/exercises/divide' },
-  { id: 'web', subject: 'biology', topic: null, path: '/exercises/web' },
+  { id: 'web', subject: 'biology', topic: 'ecosystems', path: '/exercises/web' },
   { id: 'aim', subject: 'physics', topic: 'motion', path: '/exercises/aim' },
   { id: 'wire', subject: 'physics', topic: 'circuit', path: '/exercises/wire' },
   { id: 'lens', subject: 'physics', topic: 'light', path: '/exercises/lens' },

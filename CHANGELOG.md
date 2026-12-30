@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Ecosystems: take the foxes from a living meadow and watch hares and grass, compare pyramids of energy and mass, and see nutrients go round until the fungi stop working. The exercise with the food web now links to it.
 - Exercises without end, five for each subject. Chemistry: build a molecule, balance an equation, mix a solution, build a battery, build an atom. Biology: write a gene, choose parents, solve a family tree, divide a cell, balance a food web. Physics: hit a target, set a circuit, steer light, reach an orbit, date a sample. Each has five levels, new tasks are generated every time, and three solved in a row lead to the next level.
 - Solutions and crystals: watch water pull five substances apart, heat until everything dissolves, grow a crystal slowly or in a hurry, and put a blood cell into salt water.
 - Cell division: go through mitosis and meiosis step by step, shuffle chromosomes, let a pair get stuck, and see tissue with a wound, a tumour and a treatment.
