@@ -1,0 +1,155 @@
+{
+  "quantum": {
+    "explain": {
+      "simple": "Very small things do not behave like marbles. An electron can go through two openings at once, as a wave does, but on the screen it makes only one dot. Nobody can say in advance where the next dot will be. We only know where many of them land.",
+      "school": "Light and matter are both: they spread like waves and arrive in single portions. The wave tells how likely a particle is found at each place. If you find out which way it takes, the wave pattern is gone.",
+      "advanced": "The state is a complex wave function ψ, and ∣ψ∣² is the probability density (Born). Amplitudes of indistinguishable paths are added before squaring. Position and momentum cannot both be sharp: σₓ · σₚ ≥ ħ/2 (Heisenberg 1927)."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Single electrons fly through two slits, one after the other. What do you see after many of them?",
+        "a": "Many stripes, although each one makes only one dot",
+        "b": "Exactly two stripes behind the slits",
+        "c": "Nothing, single electrons cannot be seen",
+        "why": "Each electron goes through both slits as a wave and interferes with itself. The stripes appear only when many dots have come together."
+      },
+      "q2": {
+        "ask": "Red light does not knock any electrons out of zinc. What helps?",
+        "a": "Light with a shorter wavelength, such as ultraviolet",
+        "b": "Much brighter red light",
+        "c": "Waiting longer",
+        "why": "One photon frees one electron, or none. What matters is the energy of the single photon, not how many there are."
+      },
+      "q3": {
+        "ask": "What happens in tunnelling?",
+        "a": "A particle appears behind a barrier although its energy is too small to get over it",
+        "b": "It drills a hole into the barrier",
+        "c": "It borrows a run-up and jumps over",
+        "why": "The wave fades inside the barrier but does not end at once. If the barrier is thin, something is left over behind it."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "slits": "Double slit", "photo": "Portions of light", "tunnel": "Tunnel effect" },
+    "slitsScene": "A source sends particles through a wall with two slits to a screen. Every hit stays as a dot, and slowly a pattern of stripes appears.",
+    "hitsChart": "Bars show how many particles have hit each place of the screen, the line shows the calculated distribution.",
+    "hits": "{count} particles have arrived. Yellow line: calculated in advance.",
+    "particle": {
+      "label": "What flies",
+      "light": {
+        "name": "Light",
+        "simple": "Light arrives in tiny portions, called photons.",
+        "school": "Thomas Young showed around 1800 with two openings that light is a wave. If you dim it very much, you see single hits all the same.",
+        "advanced": "Visible light has 380 to 750 nm, so slits a fraction of a millimetre apart are enough: stripe spacing Δy = λ · L / d."
+      },
+      "electron": {
+        "name": "Electrons",
+        "simple": "Electrons are building blocks of all atoms. They too make stripes!",
+        "school": "The wavelength follows from the momentum: λ = h / p. The faster, the shorter. In electron microscopes one uses this: shorter waves show finer details.",
+        "advanced": "De Broglie 1924. At 50 keV λ is about 5 pm, a hundred thousand times shorter than for light. Single electrons were shown by Merli, Missiroli and Pozzi in 1974."
+      },
+      "molecule": {
+        "name": "Large molecules",
+        "simple": "It even works with whole molecules made of hundreds of atoms. With a football it does not: its wave is far too short.",
+        "school": "The heavier, the shorter the wave and the more difficult the experiment. Collisions with air already count as \"looking\", so it needs an excellent vacuum.",
+        "advanced": "In 2019 molecules of up to 2000 atoms and 25 000 Da interfered. Collisions and heat radiation carry away information about the path (decoherence)."
+      }
+    },
+    "open": { "label": "Open slits", "both": "Both", "one": "Only one" },
+    "watch": "Watch which slit they take",
+    "rate": "Particles",
+    "perSecond": "{count} per second",
+    "gap": "Distance of the slits (model)",
+    "length": "Wavelength (model)",
+    "outcome": {
+      "both": {
+        "name": "Stripes",
+        "simple": "Set it to 1 per second: the dots seem to fall at random. Speed it up, and stripes appear! Where a dark stripe is, no particle ever lands, although it would with only one slit open.",
+        "school": "Each particle travels as a wave through both slits. Behind them both parts overlap: where crest meets crest it is bright, where crest meets trough it stays empty. A greater distance between the slits makes the stripes narrower.",
+        "advanced": "P(x) ∝ ∣ψ₁ + ψ₂∣² = sinc²(πbx/λL) · cos²(πdx/λL). The dots are drawn from exactly this distribution. The rings show only the crests, with a wavelength that is not to scale."
+      },
+      "one": {
+        "name": "One broad spot",
+        "simple": "With only one slit there are no stripes. The particles spread out in one broad spot.",
+        "school": "There is only one path, so nothing can overlap with a second one. The spot is wider than the slit, since waves bend at narrow openings.",
+        "advanced": "Diffraction at the single slit, sinc². Narrower slit, wider spot: this is the uncertainty relation at work."
+      },
+      "watched": {
+        "name": "Watched: the stripes are gone",
+        "simple": "As soon as something notices which slit the particle takes, the stripes disappear! Now it behaves like a ball.",
+        "school": "It has nothing to do with a human being looking. It is enough that the path leaves a trace somewhere. To see it, something has to touch the particle, for instance light.",
+        "advanced": "The path is entangled with the detector; the cross term 2 Re(ψ₁*ψ₂) vanishes, ∣ψ₁∣² + ∣ψ₂∣² remains. How this becomes one single result is still debated: Schrödinger's cat of 1935 makes fun of that."
+      }
+    },
+    "photoScene": "Coloured photons fly onto a metal plate. If they have enough energy, yellow electrons fly out of it.",
+    "metal": { "label": "Metal", "caesium": "Caesium", "potassium": "Potassium", "zinc": "Zinc", "copper": "Copper" },
+    "color": "Wavelength of the light",
+    "band": { "uv": "ultraviolet", "visible": "visible" },
+    "amount": "Photons",
+    "bar": { "photon": "Energy of one photon", "work": "Needed to free an electron", "kept": "Left over for flying (at most)" },
+    "photo": {
+      "held": {
+        "name": "Nothing comes out",
+        "simple": "Each portion of light is too weak. It does not help to send more of them. Try another colour!",
+        "school": "One photon always gives its energy to one electron. If that is not enough to free it, nothing happens, however bright the light is. For this metal you need {limit} nm or less.",
+        "advanced": "E = h · c / λ is below the work function W. Limit: λ = hc / W = {limit} nm. That two photons act at once happens only with extremely intense laser light."
+      },
+      "freed": {
+        "name": "Electrons fly out",
+        "simple": "Every portion of light now has enough strength to knock out an electron. More light: more electrons. Bluer light: faster electrons.",
+        "school": "What the photon has too much becomes energy of motion. The fastest electrons reach about {speed} km/s here. More light only frees more of them, but does not make them faster.",
+        "advanced": "K = h · ν − W (Einstein 1905, Nobel Prize for 1921). Limit here: {limit} nm. In reality only a small part of the photons frees an electron; the model lets each one succeed."
+      }
+    },
+    "photoUse": {
+      "simple": "Solar cells and cameras use light portions in a similar way.",
+      "school": "That is also why ultraviolet gives you sunburn and a red lamp does not: only its portions are strong enough to damage molecules in the skin.",
+      "advanced": "In solar cells and camera sensors the electron stays inside the semiconductor: there the band gap takes the place of the work function. Real work functions depend on the surface: zinc 3.6 to 4.9 eV, copper 4.5 to 5.1 eV."
+    },
+    "tunnelScene": "The wave of an electron winds like a corkscrew towards a red barrier, fades inside it and goes on smaller behind it.",
+    "energy": "Energy of the electron",
+    "height": "Height of the barrier",
+    "width": "Width of the barrier",
+    "passes": "Gets through:",
+    "oneOf": "about one electron in {count}",
+    "wall": {
+      "through": {
+        "name": "Some get through",
+        "simple": "A ball without enough momentum always rolls back from a hill. An electron sometimes simply appears on the other side! The thinner the wall, the more often.",
+        "school": "Inside the wall the wave gets smaller and smaller, but it does not stop abruptly. What is left over behind the wall gives the chance of finding the electron there.",
+        "advanced": "T = 1 / (1 + V₀² sinh²(κa) / 4E(V₀ − E)) with κ = √(2m(V₀ − E)) / ħ. In front of the wall the incoming and the reflected wave overlap, that is why the corkscrew is squashed there."
+      },
+      "thick": {
+        "name": "Hardly any gets through",
+        "simple": "The wall is too thick or too high. Behind it the wave is so tiny that you cannot see it any more.",
+        "school": "Each additional bit of thickness divides the chance by the same factor. So tunnelling is only noticeable over distances about as large as atoms.",
+        "advanced": "For κa ≫ 1, T ≈ 16 (E/V₀)(1 − E/V₀) e^(−2κa). At 4 eV missing, 0.1 nm more reduce it by nearly a factor of eight."
+      },
+      "over": {
+        "name": "More than enough energy",
+        "simple": "The electron could fly over it. A ball would always make it. The electron nevertheless sometimes turns round!",
+        "school": "Waves are partly reflected wherever something changes, like light at a window pane. For certain widths everything gets through.",
+        "advanced": "For E > V₀ sinh becomes sin: T = 1 as soon as a multiple of half a wavelength fits into the barrier (resonance), as with an anti-reflection coating."
+      }
+    },
+    "use": {
+      "sun": {
+        "name": "Why the sun shines",
+        "simple": "In the sun hydrogen nuclei repel each other. Without tunnelling they would hardly ever come together, and it would be dark.",
+        "school": "The sun is actually too cold for fusion: the nuclei are too slow to overcome the repulsion. A few tunnel through.",
+        "advanced": "Fusion takes place around the Gamow peak, where the falling number of fast nuclei meets the rising chance of tunnelling. Alpha decay is the same in reverse."
+      },
+      "microscope": {
+        "name": "Seeing atoms",
+        "simple": "A very fine tip travels over a surface without touching it. The electrons that jump across reveal every single atom.",
+        "school": "In the scanning tunnelling microscope the current drops to about a tenth when the tip is only 0.1 nm further away. So it feels the smallest bumps.",
+        "advanced": "Resolution better than 0.1 nm sideways and 0.01 nm in height. Binnig and Rohrer received the Nobel Prize in 1986 for it."
+      },
+      "memory": {
+        "name": "In your USB stick",
+        "simple": "In memory cards electrons are sent through a thin wall and remain locked up behind it. That is how your photos are kept.",
+        "school": "Flash memory: a voltage makes the insulating layer thinner for the electrons, they tunnel in. Without voltage they stay there for years.",
+        "advanced": "Fowler-Nordheim tunnelling through an oxide a few nanometres thick. In transistors that are too small, the same effect is a nuisance as leakage current."
+      }
+    }
+  }
+}

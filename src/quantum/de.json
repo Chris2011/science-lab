@@ -1,0 +1,155 @@
+{
+  "quantum": {
+    "explain": {
+      "simple": "Sehr kleine Dinge verhalten sich nicht wie Murmeln. Ein Elektron kann wie eine Welle durch zwei Öffnungen zugleich gehen, macht auf dem Schirm aber nur einen Punkt. Niemand kann vorhersagen, wo der nächste Punkt sein wird. Wir wissen nur, wo viele davon landen.",
+      "school": "Licht und Materie sind beides: Sie breiten sich wie Wellen aus und kommen in einzelnen Portionen an. Die Welle sagt, wie wahrscheinlich man ein Teilchen an jedem Ort findet. Findet man heraus, welchen Weg es nimmt, ist das Wellenmuster weg.",
+      "advanced": "Der Zustand ist eine komplexe Wellenfunktion ψ, und ∣ψ∣² ist die Wahrscheinlichkeitsdichte (Born). Amplituden ununterscheidbarer Wege werden vor dem Quadrieren addiert. Ort und Impuls können nicht beide scharf sein: σₓ · σₚ ≥ ħ/2 (Heisenberg 1927)."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Einzelne Elektronen fliegen nacheinander durch zwei Spalte. Was siehst du nach vielen davon?",
+        "a": "Viele Streifen, obwohl jedes nur einen Punkt macht",
+        "b": "Genau zwei Streifen hinter den Spalten",
+        "c": "Nichts, einzelne Elektronen kann man nicht sehen",
+        "why": "Jedes Elektron geht als Welle durch beide Spalte und überlagert sich mit sich selbst. Die Streifen erscheinen erst, wenn viele Punkte zusammengekommen sind."
+      },
+      "q2": {
+        "ask": "Rotes Licht schlägt keine Elektronen aus Zink. Was hilft?",
+        "a": "Licht mit kürzerer Wellenlänge, etwa ultraviolettes",
+        "b": "Viel helleres rotes Licht",
+        "c": "Länger warten",
+        "why": "Ein Photon befreit ein Elektron oder keins. Es zählt die Energie des einzelnen Photons, nicht wie viele es sind."
+      },
+      "q3": {
+        "ask": "Was passiert beim Tunneln?",
+        "a": "Ein Teilchen taucht hinter einer Barriere auf, obwohl seine Energie nicht reicht, um hinüberzukommen",
+        "b": "Es bohrt ein Loch in die Barriere",
+        "c": "Es nimmt Anlauf und springt darüber",
+        "why": "Die Welle klingt in der Barriere ab, endet aber nicht sofort. Ist die Barriere dünn, bleibt dahinter etwas übrig."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": { "slits": "Doppelspalt", "photo": "Lichtportionen", "tunnel": "Tunneleffekt" },
+    "slitsScene": "Eine Quelle schickt Teilchen durch eine Wand mit zwei Spalten auf einen Schirm. Jeder Treffer bleibt als Punkt, und langsam entsteht ein Streifenmuster.",
+    "hitsChart": "Balken zeigen, wie viele Teilchen jede Stelle des Schirms getroffen haben, die Linie zeigt die berechnete Verteilung.",
+    "hits": "{count} Teilchen sind angekommen. Gelbe Linie: vorausberechnet.",
+    "particle": {
+      "label": "Was fliegt",
+      "light": {
+        "name": "Licht",
+        "simple": "Licht kommt in winzigen Portionen an, den Photonen.",
+        "school": "Thomas Young zeigte um 1800 mit zwei Öffnungen, dass Licht eine Welle ist. Dunkelt man es sehr stark ab, sieht man trotzdem einzelne Treffer.",
+        "advanced": "Sichtbares Licht hat 380 bis 750 nm, Spalte im Abstand von Bruchteilen eines Millimeters reichen also: Streifenabstand Δy = λ · L / d."
+      },
+      "electron": {
+        "name": "Elektronen",
+        "simple": "Elektronen sind Bausteine aller Atome. Auch sie machen Streifen!",
+        "school": "Die Wellenlänge folgt aus dem Impuls: λ = h / p. Je schneller, desto kürzer. Elektronenmikroskope nutzen das: Kürzere Wellen zeigen feinere Details.",
+        "advanced": "De Broglie 1924. Bei 50 keV ist λ etwa 5 pm, hunderttausendmal kürzer als bei Licht. Einzelne Elektronen zeigten Merli, Missiroli und Pozzi 1974."
+      },
+      "molecule": {
+        "name": "Große Moleküle",
+        "simple": "Es klappt sogar mit ganzen Molekülen aus Hunderten Atomen. Mit einem Fußball nicht: Seine Welle ist viel zu kurz.",
+        "school": "Je schwerer, desto kürzer die Welle und desto schwieriger der Versuch. Schon Stöße mit Luft zählen als „Hinschauen“, darum braucht man ein sehr gutes Vakuum.",
+        "advanced": "2019 interferierten Moleküle aus bis zu 2000 Atomen mit 25 000 Da. Stöße und Wärmestrahlung tragen Information über den Weg fort (Dekohärenz)."
+      }
+    },
+    "open": { "label": "Offene Spalte", "both": "Beide", "one": "Nur einer" },
+    "watch": "Nachsehen, durch welchen Spalt sie gehen",
+    "rate": "Teilchen",
+    "perSecond": "{count} pro Sekunde",
+    "gap": "Abstand der Spalte (Modell)",
+    "length": "Wellenlänge (Modell)",
+    "outcome": {
+      "both": {
+        "name": "Streifen",
+        "simple": "Stell auf 1 pro Sekunde: Die Punkte scheinen zufällig zu fallen. Mach es schneller, und es erscheinen Streifen! Wo ein dunkler Streifen ist, landet nie ein Teilchen, obwohl es das bei nur einem offenen Spalt täte.",
+        "school": "Jedes Teilchen läuft als Welle durch beide Spalte. Dahinter überlagern sich beide Teile: Wo Berg auf Berg trifft, ist es hell, wo Berg auf Tal trifft, bleibt es leer. Ein größerer Spaltabstand macht die Streifen schmaler.",
+        "advanced": "P(x) ∝ ∣ψ₁ + ψ₂∣² = sinc²(πbx/λL) · cos²(πdx/λL). Die Punkte werden aus genau dieser Verteilung gezogen. Die Ringe zeigen nur die Wellenberge, mit einer Wellenlänge, die nicht maßstäblich ist."
+      },
+      "one": {
+        "name": "Ein breiter Fleck",
+        "simple": "Mit nur einem Spalt gibt es keine Streifen. Die Teilchen verteilen sich auf einen breiten Fleck.",
+        "school": "Es gibt nur einen Weg, also kann sich nichts mit einem zweiten überlagern. Der Fleck ist breiter als der Spalt, weil Wellen an engen Öffnungen gebeugt werden.",
+        "advanced": "Beugung am Einzelspalt, sinc². Engerer Spalt, breiterer Fleck: Hier wirkt die Unschärferelation."
+      },
+      "watched": {
+        "name": "Beobachtet: Die Streifen sind weg",
+        "simple": "Sobald irgendetwas bemerkt, durch welchen Spalt das Teilchen geht, verschwinden die Streifen! Jetzt verhält es sich wie eine Kugel.",
+        "school": "Mit einem Menschen, der hinschaut, hat das nichts zu tun. Es genügt, dass der Weg irgendwo eine Spur hinterlässt. Um ihn zu sehen, muss etwas das Teilchen berühren, zum Beispiel Licht.",
+        "advanced": "Der Weg ist mit dem Detektor verschränkt; der gemischte Term 2 Re(ψ₁*ψ₂) verschwindet, ∣ψ₁∣² + ∣ψ₂∣² bleibt. Wie daraus ein einziges Ergebnis wird, ist bis heute umstritten: Schrödingers Katze von 1935 spottet darüber."
+      }
+    },
+    "photoScene": "Farbige Photonen fliegen auf eine Metallplatte. Haben sie genug Energie, fliegen gelbe Elektronen heraus.",
+    "metal": { "label": "Metall", "caesium": "Cäsium", "potassium": "Kalium", "zinc": "Zink", "copper": "Kupfer" },
+    "color": "Wellenlänge des Lichts",
+    "band": { "uv": "ultraviolett", "visible": "sichtbar" },
+    "amount": "Photonen",
+    "bar": { "photon": "Energie eines Photons", "work": "Nötig, um ein Elektron zu befreien", "kept": "Bleibt zum Fliegen (höchstens)" },
+    "photo": {
+      "held": {
+        "name": "Nichts kommt heraus",
+        "simple": "Jede Lichtportion ist zu schwach. Es hilft nicht, mehr davon zu schicken. Probier eine andere Farbe!",
+        "school": "Ein Photon gibt seine Energie immer an ein Elektron. Reicht das nicht, um es zu befreien, passiert nichts, egal wie hell das Licht ist. Für dieses Metall brauchst du {limit} nm oder weniger.",
+        "advanced": "E = h · c / λ liegt unter der Austrittsarbeit W. Grenze: λ = hc / W = {limit} nm. Dass zwei Photonen zugleich wirken, kommt nur bei extrem starkem Laserlicht vor."
+      },
+      "freed": {
+        "name": "Elektronen fliegen heraus",
+        "simple": "Jede Lichtportion ist jetzt stark genug, um ein Elektron herauszuschlagen. Mehr Licht: mehr Elektronen. Blaueres Licht: schnellere Elektronen.",
+        "school": "Was das Photon zu viel hat, wird Bewegungsenergie. Die schnellsten Elektronen erreichen hier etwa {speed} km/s. Mehr Licht befreit nur mehr davon, macht sie aber nicht schneller.",
+        "advanced": "K = h · ν − W (Einstein 1905, Nobelpreis für 1921). Grenze hier: {limit} nm. In Wirklichkeit befreit nur ein kleiner Teil der Photonen ein Elektron; im Modell gelingt es jedem."
+      }
+    },
+    "photoUse": {
+      "simple": "Solarzellen und Kameras nutzen Lichtportionen auf ähnliche Weise.",
+      "school": "Darum gibt Ultraviolett auch Sonnenbrand und eine rote Lampe nicht: Nur seine Portionen sind stark genug, um Moleküle in der Haut zu beschädigen.",
+      "advanced": "In Solarzellen und Kamerasensoren bleibt das Elektron im Halbleiter: Dort tritt die Bandlücke an die Stelle der Austrittsarbeit. Echte Austrittsarbeiten hängen von der Oberfläche ab: Zink 3,6 bis 4,9 eV, Kupfer 4,5 bis 5,1 eV."
+    },
+    "tunnelScene": "Die Welle eines Elektrons windet sich wie ein Korkenzieher auf eine rote Barriere zu, klingt darin ab und läuft dahinter kleiner weiter.",
+    "energy": "Energie des Elektrons",
+    "height": "Höhe der Barriere",
+    "width": "Breite der Barriere",
+    "passes": "Kommt durch:",
+    "oneOf": "etwa eines von {count} Elektronen",
+    "wall": {
+      "through": {
+        "name": "Einige kommen durch",
+        "simple": "Eine Kugel ohne genug Schwung rollt vom Hügel immer zurück. Ein Elektron taucht manchmal einfach auf der anderen Seite auf! Je dünner die Wand, desto öfter.",
+        "school": "In der Wand wird die Welle immer kleiner, hört aber nicht schlagartig auf. Was hinter der Wand übrig ist, gibt die Chance an, das Elektron dort zu finden.",
+        "advanced": "T = 1 / (1 + V₀² sinh²(κa) / 4E(V₀ − E)) mit κ = √(2m(V₀ − E)) / ħ. Vor der Wand überlagern sich ankommende und zurückgeworfene Welle, darum ist der Korkenzieher dort platt gedrückt."
+      },
+      "thick": {
+        "name": "Kaum eines kommt durch",
+        "simple": "Die Wand ist zu dick oder zu hoch. Dahinter ist die Welle so winzig, dass man sie nicht mehr sieht.",
+        "school": "Jedes weitere Stück Dicke teilt die Chance durch denselben Faktor. Darum merkt man das Tunneln nur über Strecken, die etwa so groß wie Atome sind.",
+        "advanced": "Für κa ≫ 1 gilt T ≈ 16 (E/V₀)(1 − E/V₀) e^(−2κa). Fehlen 4 eV, senken 0,1 nm mehr sie fast auf ein Achtel."
+      },
+      "over": {
+        "name": "Mehr als genug Energie",
+        "simple": "Das Elektron könnte darüberfliegen. Eine Kugel würde es immer schaffen. Das Elektron kehrt trotzdem manchmal um!",
+        "school": "Wellen werden überall teilweise zurückgeworfen, wo sich etwas ändert, wie Licht an einer Fensterscheibe. Bei bestimmten Breiten kommt alles durch.",
+        "advanced": "Für E > V₀ wird aus sinh ein sin: T = 1, sobald ein Vielfaches der halben Wellenlänge in die Barriere passt (Resonanz), wie bei einer entspiegelten Brille."
+      }
+    },
+    "use": {
+      "sun": {
+        "name": "Warum die Sonne scheint",
+        "simple": "In der Sonne stoßen sich Wasserstoffkerne ab. Ohne Tunneln kämen sie fast nie zusammen, und es wäre dunkel.",
+        "school": "Eigentlich ist die Sonne zu kalt für die Fusion: Die Kerne sind zu langsam, um die Abstoßung zu überwinden. Einige wenige tunneln hindurch.",
+        "advanced": "Die Fusion läuft um den Gamow-Peak ab, wo die sinkende Zahl schneller Kerne auf die steigende Tunnelchance trifft. Der Alphazerfall ist dasselbe rückwärts."
+      },
+      "microscope": {
+        "name": "Atome sehen",
+        "simple": "Eine sehr feine Spitze fährt über eine Oberfläche, ohne sie zu berühren. Die Elektronen, die hinüberspringen, verraten jedes einzelne Atom.",
+        "school": "Beim Rastertunnelmikroskop sinkt der Strom auf etwa ein Zehntel, wenn die Spitze nur 0,1 nm weiter weg ist. So ertastet es die kleinsten Unebenheiten.",
+        "advanced": "Auflösung besser als 0,1 nm seitlich und 0,01 nm in der Höhe. Binnig und Rohrer bekamen dafür 1986 den Nobelpreis."
+      },
+      "memory": {
+        "name": "In deinem USB-Stick",
+        "simple": "In Speicherkarten schickt man Elektronen durch eine dünne Wand, und sie bleiben dahinter eingesperrt. So werden deine Fotos aufbewahrt.",
+        "school": "Flash-Speicher: Eine Spannung macht die isolierende Schicht für die Elektronen dünner, sie tunneln hinein. Ohne Spannung bleiben sie jahrelang dort.",
+        "advanced": "Fowler-Nordheim-Tunneln durch ein wenige Nanometer dickes Oxid. In zu kleinen Transistoren stört derselbe Effekt als Leckstrom."
+      }
+    }
+  }
+}
