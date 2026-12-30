@@ -48,6 +48,10 @@
       "title": "Carbon and plastics",
       "lead": "Lengthen chains from natural gas to plastic, and compare diamond with pencil lead."
     },
+    "solutions": {
+      "title": "Solutions and crystals",
+      "lead": "Watch water pull salt apart ion by ion, grow crystals and find out why sea water makes you thirsty."
+    },
     "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
     "leaf": { "title": "Zoom into a leaf", "lead": "From the leaf to the molecule that catches sunlight, and how sugar comes from it." },
     "blood": { "title": "Zoom into blood", "lead": "From the vessel to the iron atom that carries your oxygen." },
@@ -60,6 +64,10 @@
     "protein": {
       "title": "From gene to protein",
       "lead": "Watch the cell copy a gene and build a chain from it, and change single letters."
+    },
+    "division": {
+      "title": "Cell division",
+      "lead": "Follow chromosomes through mitosis and meiosis, shuffle them and see what happens when the brakes of a cell fail."
     },
     "dna": {
       "title": "DNA",
@@ -76,6 +84,10 @@
     "waves": { "title": "Waves", "lead": "Dip two fingers into water and see how waves add up and cancel out." },
     "sound": { "title": "Sound and tones", "lead": "See how air swings, mix sounds and hear a siren drive past." },
     "relativity": { "title": "Relativity", "lead": "Fly almost as fast as light, and see how heavy things bend space." },
+    "quantum": {
+      "title": "Quantum physics",
+      "lead": "Send particles one by one through two slits, knock electrons out with light and let them pass through walls."
+    },
     "light": { "title": "Light and lenses", "lead": "Bend light with water, glass and diamond, and find out how a lens makes a picture." },
     "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." },
     "magnets": {

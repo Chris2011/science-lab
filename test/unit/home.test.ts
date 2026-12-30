@@ -81,7 +81,7 @@ describe('app', () => {
     // a new visit: only the browser storage is left
     const start = await open('/');
     expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 3 solved');
-    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 30 solved');
+    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 33 solved');
     expect(start.app.get('#physics').text()).not.toContain('Quiz:');
     start.app.unmount();
     expect((await open('/chemistry/inside')).app.text()).toContain('Question 2 of 3');

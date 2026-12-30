@@ -57,6 +57,10 @@
       "title": "Kohlenstoff und Kunststoffe",
       "lead": "Verlängere Ketten von Erdgas bis Plastik und vergleiche Diamant mit Bleistiftmine."
     },
+    "solutions": {
+      "title": "Lösungen und Kristalle",
+      "lead": "Sieh zu, wie Wasser Salz Ion für Ion auseinanderzieht, züchte Kristalle und finde heraus, warum Meerwasser durstig macht."
+    },
     "cell": { "title": "Die Zelle", "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet." },
     "leaf": { "title": "Zoom ins Blatt", "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird." },
     "blood": { "title": "Zoom ins Blut", "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt." },
@@ -72,6 +76,10 @@
     "protein": {
       "title": "Vom Gen zum Protein",
       "lead": "Sieh zu, wie die Zelle ein Gen kopiert und daraus eine Kette baut, und ändere einzelne Buchstaben."
+    },
+    "division": {
+      "title": "Zellteilung",
+      "lead": "Folge Chromosomen durch Mitose und Meiose, mische sie und sieh, was passiert, wenn die Bremsen einer Zelle versagen."
     },
     "dna": {
       "title": "DNA",
@@ -99,6 +107,10 @@
     "relativity": {
       "title": "Relativitätstheorie",
       "lead": "Flieg fast so schnell wie Licht und sieh, wie schwere Dinge den Raum krümmen."
+    },
+    "quantum": {
+      "title": "Quantenphysik",
+      "lead": "Schick Teilchen einzeln durch zwei Spalte, schlag mit Licht Elektronen heraus und lass sie durch Wände gehen."
     },
     "light": {
       "title": "Licht und Linsen",

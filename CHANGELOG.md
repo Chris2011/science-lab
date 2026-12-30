@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Solutions and crystals: watch water pull five substances apart, heat until everything dissolves, grow a crystal slowly or in a hurry, and put a blood cell into salt water.
+- Cell division: go through mitosis and meiosis step by step, shuffle chromosomes, let a pair get stuck, and see tissue with a wound, a tumour and a treatment.
+- Quantum physics: particles one by one through two slits with or without a detector, light that knocks electrons out of four metals, and the wave of an electron that tunnels through a barrier.
 - Carbon and plastics: lengthen a chain from methane to wax and see it melt or boil, build five plastics link by link, and compare diamond, graphite, graphene, nanotube and buckyball.
 - From gene to protein: watch the copy being written and the ribosome building the start of beta-globin, change single letters and see what happens to the chain, and let a chain fold or come apart in the heat.
 - Relativity: a light clock flying past, journeys to the stars with the time on board and on Earth, and light passing the Earth, the Sun, a neutron star or a black hole in truly curved space.

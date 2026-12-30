@@ -17,9 +17,9 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/home/` | The start page |
 | `src/settings/` | App settings (level, language, theme) |
 | `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz`, and the solved questions (`progress.ts`, browser storage only) |
-| `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/`, `src/acids/`, `src/battery/`, `src/states/`, `src/rates/`, `src/carbon/` | Chemistry |
-| `src/cell/`, `src/leaf/`, `src/blood/`, `src/body/`, `src/nerves/`, `src/immunity/`, `src/dna/`, `src/protein/`, `src/heredity/`, `src/evolution/` | Biology |
-| `src/motion/`, `src/planets/`, `src/waves/`, `src/light/`, `src/energy/`, `src/circuit/`, `src/magnets/`, `src/radioactivity/`, `src/sound/`, `src/relativity/` | Physics |
+| `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/`, `src/acids/`, `src/battery/`, `src/states/`, `src/rates/`, `src/carbon/`, `src/solutions/` | Chemistry |
+| `src/cell/`, `src/leaf/`, `src/blood/`, `src/body/`, `src/nerves/`, `src/immunity/`, `src/dna/`, `src/protein/`, `src/division/`, `src/heredity/`, `src/evolution/` | Biology |
+| `src/motion/`, `src/planets/`, `src/waves/`, `src/light/`, `src/energy/`, `src/circuit/`, `src/magnets/`, `src/radioactivity/`, `src/sound/`, `src/relativity/`, `src/quantum/` | Physics |
 | `src/paths/` | Paths through several subjects, listed in `PATHS` in `src/topics/topics.ts`; their stations reuse the models of the topics. `PathView.vue` shows the stations of any path; a new path gets its own folder such as `breath/` or `stardust/` |
 | `src/shared/` | Generic code only: `errors.ts` and the folders below |
 | `src/shared/ui/` | The `Sl*` UI library, imported from `@/shared/ui` |

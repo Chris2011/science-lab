@@ -61,11 +61,17 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Chemistry: carbon and plastics
 - [x] Biology: from gene to protein
 - [x] Physics: relativity
+- [x] Chemistry: solutions and crystals
+- [x] Biology: cell division
+- [x] Physics: quantum physics
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Quantum physics: hits are drawn from the calculated distribution, and the tunnelling wave is the exact solution, so picture and numbers always agree.
+- 2026-12-30: Cell division: three pairs of chromosomes instead of 23, so that everyone can follow each of them; the tissue is a model without measured rates.
+- 2026-12-30: Solutions and crystals: crystals grow by counting neighbours; that alone makes slow ones smooth and fast ones rough.
 - 2026-12-29: Relativity: light paths and the depth of the funnel are computed with the Schwarzschild metric, nothing is exaggerated.
 - 2026-12-29: From gene to protein: uses the genetic code of the DNA topic with the real start of the beta-globin gene; folding is a bead model.
 - 2026-12-29: Carbon and plastics: chains, plastics and lattices are built from bond lengths and angles, no stored models.
