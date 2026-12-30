@@ -3,6 +3,7 @@ import { useI18n } from 'vue-i18n';
 import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import MoleculePicture from '@/molecules/MoleculePicture.vue';
 import { SlButton } from '@/shared/ui';
+import StateBadge from './StateBadge.vue';
 import { type Substance, unitOf } from './substances';
 
 const { substances } = defineProps<{ substances: Substance[] }>();
@@ -33,6 +34,7 @@ function picture(substance: Substance) {
           <span class="font-bold">{{ t(`substance.${substance.id}.name`) }}</span>
           <ChemicalFormula class="text-sm opacity-80" :formula="substance.formula" />
         </span>
+        <StateBadge :substance="substance" />
       </SlButton>
     </li>
   </ul>
