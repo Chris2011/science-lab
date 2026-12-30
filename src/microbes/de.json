@@ -182,6 +182,10 @@
         "school": "Die Anteile sind runde Zahlen für die übliche Anwendung; wie gut es wirkt, hängt von der Zeit und vom Erreger ab.",
         "advanced": "Alles hier sind Größenordnungen, keine Messwerte: Seife und Kochen wurden unzählige Male geprüft, aber immer an bestimmten Mikroben unter bestimmten Bedingungen."
       }
+    },
+    "bugInside": {
+      "bacterium": "ein Bakterium",
+      "virus": "ein Virus"
     }
   }
 }

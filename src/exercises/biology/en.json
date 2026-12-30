@@ -250,6 +250,59 @@
         "low": "The sugar fell below 70 mg/dl. That is too much insulin.",
         "high": "At the end the sugar is still above 180 mg/dl. That is not enough."
       }
+    },
+    "culture": {
+      "ask": {
+        "count": "How many cells are in the dish after {time}?",
+        "time": "How long does the dish take to get from {from} to {to} cells?",
+        "drug": "How much medicine does it take so that after five hours fewer cells are left than at the start?",
+        "spread": "One cell is infected. How many viruses are there {rounds}?",
+        "way": "Which of these gets rid of {bug} best?"
+      },
+      "pick": "What do you do?",
+      "value": {
+        "count": "Cells",
+        "time": "Time",
+        "drug": "Medicine",
+        "spread": "Viruses"
+      },
+      "start": "Cells at the start",
+      "doubles": "They double every",
+      "room": "The dish holds",
+      "burst": "Each cell sets free",
+      "hint": {
+        "1": "Each 20 minutes doubles the number. Ten doublings are about a thousandfold, so three powers of ten.",
+        "2": "Only the stretch between the two counts. A hundredfold is about seven doublings, so a bit over two hours.",
+        "3": "At the amount that stops them nothing grows, but the cells stay. For the count to fall it takes more than that.",
+        "4": "An antibiotic only hits bacteria. Of the ones that work on both, boiling leaves the fewest.",
+        "5": "Each round multiplies by 200, so the power of ten grows by about 2.3 every time."
+      },
+      "wrong": {
+        "count": {
+          "low": "Too few. Mind that the dish starts slowly and then runs away.",
+          "high": "Too many. The dish cannot hold more than a billion."
+        },
+        "time": {
+          "short": "Too short.",
+          "long": "Too long."
+        },
+        "drug": {
+          "low": "That only holds them; the dish is not smaller.",
+          "high": "More than it takes."
+        },
+        "way": {
+          "useless": "That does nothing to this kind.",
+          "other": "That works, but something else leaves fewer behind."
+        },
+        "spread": {
+          "low": "Too few.",
+          "high": "Too many."
+        }
+      },
+      "rounds": {
+        "one": "After one round",
+        "many": "After {rounds} rounds"
+      }
     }
   }
 }

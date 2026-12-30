@@ -250,6 +250,59 @@
         "low": "Der Zucker fiel unter 70 mg/dl. Das ist zu viel Insulin.",
         "high": "Am Ende liegt der Zucker noch über 180 mg/dl. Das ist zu wenig."
       }
+    },
+    "culture": {
+      "ask": {
+        "count": "Wie viele Zellen sind nach {time} in der Schale?",
+        "time": "Wie lange braucht die Schale von {from} bis {to} Zellen?",
+        "drug": "Wie viel Mittel braucht es, damit nach fünf Stunden weniger Zellen übrig sind als am Anfang?",
+        "spread": "Eine Zelle ist infiziert. Wie viele Viren sind es {rounds}?",
+        "way": "Womit wird man {bug} am besten los?"
+      },
+      "pick": "Was tust du?",
+      "value": {
+        "count": "Zellen",
+        "time": "Zeit",
+        "drug": "Mittel",
+        "spread": "Viren"
+      },
+      "start": "Zellen am Anfang",
+      "doubles": "Sie verdoppeln sich alle",
+      "room": "Die Schale fasst",
+      "burst": "Jede Zelle setzt frei",
+      "hint": {
+        "1": "Alle 20 Minuten verdoppelt sich die Zahl. Zehn Verdopplungen sind etwa das Tausendfache, also drei Zehnerpotenzen.",
+        "2": "Nur der Abschnitt zwischen beiden zählt. Das Hundertfache sind etwa sieben Verdopplungen, also gut zwei Stunden.",
+        "3": "Bei der Menge, die sie stoppt, wächst nichts, aber die Zellen bleiben. Damit die Zahl fällt, braucht es mehr.",
+        "4": "Ein Antibiotikum trifft nur Bakterien. Von denen, die bei beiden wirken, lässt Abkochen am wenigsten übrig.",
+        "5": "Jede Runde mal 200, die Zehnerpotenz wächst also jedes Mal um etwa 2,3."
+      },
+      "wrong": {
+        "count": {
+          "low": "Zu wenige. Denk daran, dass die Schale langsam anläuft und dann davonrennt.",
+          "high": "Zu viele. Mehr als eine Milliarde fasst die Schale nicht."
+        },
+        "time": {
+          "short": "Zu kurz.",
+          "long": "Zu lang."
+        },
+        "drug": {
+          "low": "Das hält sie nur auf; die Schale wird nicht kleiner.",
+          "high": "Mehr als nötig."
+        },
+        "way": {
+          "useless": "Das richtet bei dieser Art nichts aus.",
+          "other": "Das wirkt, aber etwas anderes lässt weniger übrig."
+        },
+        "spread": {
+          "low": "Zu wenige.",
+          "high": "Zu viele."
+        }
+      },
+      "rounds": {
+        "one": "nach einer Runde",
+        "many": "nach {rounds} Runden"
+      }
     }
   }
 }

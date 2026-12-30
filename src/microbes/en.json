@@ -182,6 +182,10 @@
         "school": "The shares are round numbers for the usual way of using each one; how well it works depends on the time and the thing.",
         "advanced": "Everything here is an order of magnitude, not a measured value: soap and boiling were tested countless times, but always on particular microbes under particular conditions."
       }
+    },
+    "bugInside": {
+      "bacterium": "bacteria",
+      "virus": "a virus"
     }
   }
 }
