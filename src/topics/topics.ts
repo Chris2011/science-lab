@@ -15,6 +15,7 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'carbon', subject: 'chemistry', path: '/chemistry/carbon' },
   { id: 'solutions', subject: 'chemistry', path: '/chemistry/solutions' },
   { id: 'equilibrium', subject: 'chemistry', path: '/chemistry/equilibrium' },
+  { id: 'metals', subject: 'chemistry', path: '/chemistry/metals' },
   { id: 'cell', subject: 'biology', path: '/biology/cell' },
   { id: 'leaf', subject: 'biology', path: '/biology/leaf' },
   { id: 'blood', subject: 'biology', path: '/biology/blood' },
@@ -28,6 +29,7 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'heredity', subject: 'biology', path: '/biology/heredity' },
   { id: 'evolution', subject: 'biology', path: '/biology/evolution' },
   { id: 'ecosystems', subject: 'biology', path: '/biology/ecosystems' },
+  { id: 'hormones', subject: 'biology', path: '/biology/hormones' },
   { id: 'motion', subject: 'physics', path: '/physics/motion' },
   { id: 'energy', subject: 'physics', path: '/physics/energy' },
   { id: 'pressure', subject: 'physics', path: '/physics/pressure' },
@@ -40,6 +42,7 @@ export const TOPICS: { id: string; subject: Subject; path: string }[] = [
   { id: 'circuit', subject: 'physics', path: '/physics/circuit' },
   { id: 'magnets', subject: 'physics', path: '/physics/magnets' },
   { id: 'radioactivity', subject: 'physics', path: '/physics/radioactivity' },
+  { id: 'heat', subject: 'physics', path: '/physics/heat' },
 ];
 
 /** Paths lead through several topics of different subjects; `topics` in the order of the way. Each of them links back to the path. */

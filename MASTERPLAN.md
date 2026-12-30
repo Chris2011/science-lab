@@ -68,6 +68,9 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Chemistry: chemical equilibrium
 - [x] Biology: senses
 - [x] Physics: pressure and buoyancy
+- [x] Chemistry: metals and alloys
+- [x] Biology: hormones
+- [x] Physics: heat
 
 ### Phase 5 – practise
 
@@ -79,6 +82,9 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Heat: the wall adds up conduction, circling air and radiation and gives a U-value as in building practice; the box of particles is an ideal gas without collisions, so every position can be computed at any time, which is what lets time run backwards.
+- 2026-12-30: Hormones: blood sugar follows the equations of Topp and others, the thyroid uses the measured log-linear rule between thyroxine and TSH.
+- 2026-12-30: Metals and alloys: measured yield and tensile strengths, the way between them is drawn; rust follows the classes of ISO 9223 and the time law of ISO 9224.
 - 2026-12-30: Exercises on equilibrium, senses and pressure. They use the models of the topics; the patches in the colour exercise are calculated back from the answers of the cones, so equal answers always look equal.
 - 2026-12-30: Figures without a source looked up: all but the bond lengths of plastic side groups have one now, ten texts were corrected (list in CONTRIBUTING.md).
 - 2026-12-30: Pressure and buoyancy: the air around the wing is the exact solution for flow without friction, the lift numbers follow a small four-seater; the whirls after the stall are only drawn.

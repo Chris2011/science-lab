@@ -8,9 +8,22 @@
     "darkTheme": "Dunkles Design",
     "lightTheme": "Helles Design"
   },
-  "nav": { "label": "Fächer", "language": "Sprache", "skip": "Zum Inhalt springen" },
-  "level": { "label": "Wie tief sollen die Erklärungen gehen?", "simple": "Einfach", "school": "Schule", "advanced": "Vertieft" },
-  "subjects": { "chemistry": "Chemie", "biology": "Biologie", "physics": "Physik" },
+  "nav": {
+    "label": "Fächer",
+    "language": "Sprache",
+    "skip": "Zum Inhalt springen"
+  },
+  "level": {
+    "label": "Wie tief sollen die Erklärungen gehen?",
+    "simple": "Einfach",
+    "school": "Schule",
+    "advanced": "Vertieft"
+  },
+  "subjects": {
+    "chemistry": "Chemie",
+    "biology": "Biologie",
+    "physics": "Physik"
+  },
   "topics": {
     "onPath": "Dieses Thema gehört zu einem Pfad:",
     "breath": {
@@ -64,7 +77,10 @@
       "title": "Orbitale",
       "lead": "Wo sind die Elektronen wirklich? Sieh dir ihre Wolken an und fülle ein Atom Elektron für Elektron."
     },
-    "bonding": { "title": "Moleküle bauen", "lead": "Verbinde Atome, bis kein Arm mehr frei ist, und finde heraus, was du gebaut hast." },
+    "bonding": {
+      "title": "Moleküle bauen",
+      "lead": "Verbinde Atome, bis kein Arm mehr frei ist, und finde heraus, was du gebaut hast."
+    },
     "reactions": {
       "title": "Chemische Reaktionen",
       "lead": "Atome verschwinden nie, sie wechseln nur die Partner. Bring beide Seiten ins Gleichgewicht."
@@ -77,8 +93,14 @@
       "title": "Batterien",
       "lead": "Stell zwei Metalle in ihre Lösungen, sieh den Elektronen beim Laufen zu und lies die Spannung ab."
     },
-    "states": { "title": "Aggregatzustände", "lead": "Erhitze und drücke Wasser und Trockeneis und sieh, was die Moleküle machen." },
-    "rates": { "title": "Reaktionstempo", "lead": "Lass Teilchen zusammenstoßen und finde heraus, was eine Reaktion schnell macht." },
+    "states": {
+      "title": "Aggregatzustände",
+      "lead": "Erhitze und drücke Wasser und Trockeneis und sieh, was die Moleküle machen."
+    },
+    "rates": {
+      "title": "Reaktionstempo",
+      "lead": "Lass Teilchen zusammenstoßen und finde heraus, was eine Reaktion schnell macht."
+    },
     "carbon": {
       "title": "Kohlenstoff und Kunststoffe",
       "lead": "Verlängere Ketten von Erdgas bis Plastik und vergleiche Diamant mit Bleistiftmine."
@@ -87,9 +109,18 @@
       "title": "Lösungen und Kristalle",
       "lead": "Sieh zu, wie Wasser Salz Ion für Ion auseinanderzieht, züchte Kristalle und finde heraus, warum Meerwasser durstig macht."
     },
-    "cell": { "title": "Die Zelle", "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet." },
-    "leaf": { "title": "Zoom ins Blatt", "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird." },
-    "blood": { "title": "Zoom ins Blut", "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt." },
+    "cell": {
+      "title": "Die Zelle",
+      "lead": "Alles Lebendige besteht aus Zellen. Öffne eine und schau, was darin arbeitet."
+    },
+    "leaf": {
+      "title": "Zoom ins Blatt",
+      "lead": "Vom Blatt bis zu dem Molekül, das Sonnenlicht einfängt, und wie daraus Zucker wird."
+    },
+    "blood": {
+      "title": "Zoom ins Blut",
+      "lead": "Vom Gefäß bis zu dem Eisenatom, das deinen Sauerstoff trägt."
+    },
     "body": {
       "title": "Organe des Körpers",
       "lead": "Schau in einen Menschen hinein und sieh, wohin das Blut beim Ruhen und Rennen fließt."
@@ -98,7 +129,10 @@
       "title": "Nerven und Gehirn",
       "lead": "Vom Gehirn bis zu den Toren in einer Nervenzelle, und was es braucht, damit ein Nerv feuert."
     },
-    "immunity": { "title": "Immunsystem", "lead": "Sieh zu, wie der Körper Viren abwehrt, und wann eine ganze Stadt geschützt ist." },
+    "immunity": {
+      "title": "Immunsystem",
+      "lead": "Sieh zu, wie der Körper Viren abwehrt, und wann eine ganze Stadt geschützt ist."
+    },
     "protein": {
       "title": "Vom Gen zum Protein",
       "lead": "Sieh zu, wie die Zelle ein Gen kopiert und daraus eine Kette baut, und ändere einzelne Buchstaben."
@@ -139,13 +173,22 @@
       "title": "Werfen und Fallen",
       "lead": "Wirf einen Ball auf der Erde, dem Mond oder dem Jupiter und vergleiche die Bahnen."
     },
-    "energy": { "title": "Energie", "lead": "Lass eine Kugel rollen und sieh zu, wie aus Höhe Tempo und aus Tempo Wärme wird." },
+    "energy": {
+      "title": "Energie",
+      "lead": "Lass eine Kugel rollen und sieh zu, wie aus Höhe Tempo und aus Tempo Wärme wird."
+    },
     "planets": {
       "title": "Planeten und Schwerkraft",
       "lead": "Sieh, wo die Planeten heute stehen, und starte dann einen eigenen: Bleibt er oder fliegt er davon?"
     },
-    "waves": { "title": "Wellen", "lead": "Tauche zwei Finger ins Wasser und sieh, wie sich Wellen verstärken und auslöschen." },
-    "sound": { "title": "Schall und Töne", "lead": "Sieh, wie Luft schwingt, mische Klänge und höre eine Sirene vorbeifahren." },
+    "waves": {
+      "title": "Wellen",
+      "lead": "Tauche zwei Finger ins Wasser und sieh, wie sich Wellen verstärken und auslöschen."
+    },
+    "sound": {
+      "title": "Schall und Töne",
+      "lead": "Sieh, wie Luft schwingt, mische Klänge und höre eine Sirene vorbeifahren."
+    },
     "relativity": {
       "title": "Relativitätstheorie",
       "lead": "Flieg fast so schnell wie Licht und sieh, wie schwere Dinge den Raum krümmen."
@@ -158,12 +201,30 @@
       "title": "Licht und Linsen",
       "lead": "Knicke Licht mit Wasser, Glas und Diamant und finde heraus, wie eine Linse ein Bild macht."
     },
-    "circuit": { "title": "Stromkreis", "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen." },
+    "circuit": {
+      "title": "Stromkreis",
+      "lead": "Dreh die Spannung hoch und beobachte, was Elektronen und Lampen machen."
+    },
     "magnets": {
       "title": "Magnete und Induktion",
       "lead": "Sieh das Feld eines Magneten, baue einen aus Strom und mach Strom mit einem Magneten."
     },
-    "radioactivity": { "title": "Radioaktivität", "lead": "Lass Kerne zerfallen und finde heraus, was ihre Strahlung aufhält." }
+    "radioactivity": {
+      "title": "Radioaktivität",
+      "lead": "Lass Kerne zerfallen und finde heraus, was ihre Strahlung aufhält."
+    },
+    "metals": {
+      "title": "Metalle und Legierungen",
+      "lead": "Biege Metalle, bis sie reißen, gewinne Eisen aus dem Erz im Hochofen und sieh zu, wie Rost einen Träger frisst."
+    },
+    "hormones": {
+      "title": "Hormone",
+      "lead": "Verfolge den Blutzucker durch eine Mahlzeit, sieh, welcher Bote in welches Schloss passt, und bring eine Schilddrüse ins Lot."
+    },
+    "heat": {
+      "title": "Wärme",
+      "lead": "Schick Wärme durch Wände, teile sie im Motor in Arbeit und Abwärme und sieh, warum sie nur eine Richtung kennt."
+    }
   },
   "quiz": {
     "question": "Frage {number} von {all}",

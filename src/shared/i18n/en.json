@@ -8,9 +8,22 @@
     "darkTheme": "Dark theme",
     "lightTheme": "Light theme"
   },
-  "nav": { "label": "Subjects", "language": "Language", "skip": "Skip to the content" },
-  "level": { "label": "How deep should the explanations go?", "simple": "Simple", "school": "School", "advanced": "Advanced" },
-  "subjects": { "chemistry": "Chemistry", "biology": "Biology", "physics": "Physics" },
+  "nav": {
+    "label": "Subjects",
+    "language": "Language",
+    "skip": "Skip to the content"
+  },
+  "level": {
+    "label": "How deep should the explanations go?",
+    "simple": "Simple",
+    "school": "School",
+    "advanced": "Advanced"
+  },
+  "subjects": {
+    "chemistry": "Chemistry",
+    "biology": "Biology",
+    "physics": "Physics"
+  },
   "topics": {
     "onPath": "This topic is part of a path:",
     "breath": {
@@ -64,12 +77,30 @@
       "title": "Orbitals",
       "lead": "Where are the electrons really? Look at their clouds and fill an atom electron by electron."
     },
-    "bonding": { "title": "Build a molecule", "lead": "Connect atoms until no arm is free, and find out what you have made." },
-    "reactions": { "title": "Chemical reactions", "lead": "Atoms never vanish, they only change partners. Make both sides match." },
-    "acids": { "title": "Acids and bases", "lead": "Test liquids from the kitchen and drip base into an acid until both are gone." },
-    "battery": { "title": "Batteries", "lead": "Put two metals into their solutions, watch the electrons run and read the voltage." },
-    "states": { "title": "States of matter", "lead": "Heat and squeeze water and dry ice, and watch how the molecules behave." },
-    "rates": { "title": "Reaction speed", "lead": "Let particles bump into each other and find out what makes a reaction fast." },
+    "bonding": {
+      "title": "Build a molecule",
+      "lead": "Connect atoms until no arm is free, and find out what you have made."
+    },
+    "reactions": {
+      "title": "Chemical reactions",
+      "lead": "Atoms never vanish, they only change partners. Make both sides match."
+    },
+    "acids": {
+      "title": "Acids and bases",
+      "lead": "Test liquids from the kitchen and drip base into an acid until both are gone."
+    },
+    "battery": {
+      "title": "Batteries",
+      "lead": "Put two metals into their solutions, watch the electrons run and read the voltage."
+    },
+    "states": {
+      "title": "States of matter",
+      "lead": "Heat and squeeze water and dry ice, and watch how the molecules behave."
+    },
+    "rates": {
+      "title": "Reaction speed",
+      "lead": "Let particles bump into each other and find out what makes a reaction fast."
+    },
     "carbon": {
       "title": "Carbon and plastics",
       "lead": "Lengthen chains from natural gas to plastic, and compare diamond with pencil lead."
@@ -78,15 +109,30 @@
       "title": "Solutions and crystals",
       "lead": "Watch water pull salt apart ion by ion, grow crystals and find out why sea water makes you thirsty."
     },
-    "cell": { "title": "The cell", "lead": "Every living thing is built from cells. Open one and see what works inside." },
-    "leaf": { "title": "Zoom into a leaf", "lead": "From the leaf to the molecule that catches sunlight, and how sugar comes from it." },
-    "blood": { "title": "Zoom into blood", "lead": "From the vessel to the iron atom that carries your oxygen." },
-    "body": { "title": "Organs of the body", "lead": "Look inside a person and see where the blood goes while resting and running." },
+    "cell": {
+      "title": "The cell",
+      "lead": "Every living thing is built from cells. Open one and see what works inside."
+    },
+    "leaf": {
+      "title": "Zoom into a leaf",
+      "lead": "From the leaf to the molecule that catches sunlight, and how sugar comes from it."
+    },
+    "blood": {
+      "title": "Zoom into blood",
+      "lead": "From the vessel to the iron atom that carries your oxygen."
+    },
+    "body": {
+      "title": "Organs of the body",
+      "lead": "Look inside a person and see where the blood goes while resting and running."
+    },
     "nerves": {
       "title": "Nerves and brain",
       "lead": "From the brain down to the gates in a nerve cell, and what it takes to make a nerve fire."
     },
-    "immunity": { "title": "Immune system", "lead": "Watch the body fight off viruses, and see when a whole town is protected." },
+    "immunity": {
+      "title": "Immune system",
+      "lead": "Watch the body fight off viruses, and see when a whole town is protected."
+    },
     "protein": {
       "title": "From gene to protein",
       "lead": "Watch the cell copy a gene and build a chain from it, and change single letters."
@@ -115,28 +161,70 @@
       "title": "DNA",
       "lead": "The building plan of life, written with four letters. Change it and watch what the cell makes of it."
     },
-    "heredity": { "title": "Heredity", "lead": "Cross peas, count the offspring and see what children can get from their parents." },
-    "evolution": { "title": "Evolution", "lead": "Let beetles live in a world with birds and watch their colour change over generations." },
-    "motion": { "title": "Throwing and falling", "lead": "Throw a ball on Earth, the Moon or Jupiter and compare the paths." },
-    "energy": { "title": "Energy", "lead": "Let a ball roll and watch how height becomes speed and speed becomes heat." },
+    "heredity": {
+      "title": "Heredity",
+      "lead": "Cross peas, count the offspring and see what children can get from their parents."
+    },
+    "evolution": {
+      "title": "Evolution",
+      "lead": "Let beetles live in a world with birds and watch their colour change over generations."
+    },
+    "motion": {
+      "title": "Throwing and falling",
+      "lead": "Throw a ball on Earth, the Moon or Jupiter and compare the paths."
+    },
+    "energy": {
+      "title": "Energy",
+      "lead": "Let a ball roll and watch how height becomes speed and speed becomes heat."
+    },
     "planets": {
       "title": "Planets and gravity",
       "lead": "See where the planets are today, then launch one of your own and find out whether it stays."
     },
-    "waves": { "title": "Waves", "lead": "Dip two fingers into water and see how waves add up and cancel out." },
-    "sound": { "title": "Sound and tones", "lead": "See how air swings, mix sounds and hear a siren drive past." },
-    "relativity": { "title": "Relativity", "lead": "Fly almost as fast as light, and see how heavy things bend space." },
+    "waves": {
+      "title": "Waves",
+      "lead": "Dip two fingers into water and see how waves add up and cancel out."
+    },
+    "sound": {
+      "title": "Sound and tones",
+      "lead": "See how air swings, mix sounds and hear a siren drive past."
+    },
+    "relativity": {
+      "title": "Relativity",
+      "lead": "Fly almost as fast as light, and see how heavy things bend space."
+    },
     "quantum": {
       "title": "Quantum physics",
       "lead": "Send particles one by one through two slits, knock electrons out with light and let them pass through walls."
     },
-    "light": { "title": "Light and lenses", "lead": "Bend light with water, glass and diamond, and find out how a lens makes a picture." },
-    "circuit": { "title": "Electric circuit", "lead": "Turn up the voltage and watch what the electrons and the lamps do." },
+    "light": {
+      "title": "Light and lenses",
+      "lead": "Bend light with water, glass and diamond, and find out how a lens makes a picture."
+    },
+    "circuit": {
+      "title": "Electric circuit",
+      "lead": "Turn up the voltage and watch what the electrons and the lamps do."
+    },
     "magnets": {
       "title": "Magnets and electricity",
       "lead": "See the field of a magnet, build one from current, and make current with a magnet."
     },
-    "radioactivity": { "title": "Radioactivity", "lead": "Let nuclei decay and find out what stops their radiation." }
+    "radioactivity": {
+      "title": "Radioactivity",
+      "lead": "Let nuclei decay and find out what stops their radiation."
+    },
+    "metals": {
+      "title": "Metals and alloys",
+      "lead": "Bend metals until they tear, win iron from its ore in a blast furnace, and watch rust eat a beam."
+    },
+    "hormones": {
+      "title": "Hormones",
+      "lead": "Follow blood sugar through a meal, see which messenger fits which lock, and get a thyroid back in balance."
+    },
+    "heat": {
+      "title": "Heat",
+      "lead": "Send heat through walls, split it into work and waste in an engine, and see why it only ever goes one way."
+    }
   },
   "quiz": {
     "question": "Question {number} of {all}",

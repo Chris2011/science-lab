@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Metals and alloys: pull bars of seven metals until they slip, harden and tear, ride the ore down a blast furnace, and let rust eat a beam with paint or zinc on it.
+- Hormones: follow blood sugar through meals, injections and a run in three bodies, see which messenger docks outside and which goes in, and bring a thyroid back into balance.
+- Heat: send heat through walls from concrete to a silvered vacuum, split it into work and waste in an engine or a heat pump, and watch particles spread and never come back.
 - Three more kinds of exercises: bring a gas that changes colour into balance, match a colour for eyes with three or two kinds of cones, and hollow out blocks, build rafts, test a crown and lift weights from the sea.
 - Corrected figures after checking sources: boiling point at 5,500 m, cabin pressure, onset of radiation sickness, dose of a dental X-ray, chloroplasts per cell, cracking of long chains, gypsum in Naica, oxide in flash memory, RNA–DNA pairs, attempts for the ammonia catalyst.
 - Chemical equilibrium: squeeze, heat and refill a gas that changes colour, look for the best heat and pressure for ammonia, and open, shake and close a bottle of soda.
