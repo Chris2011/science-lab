@@ -68,8 +68,14 @@
       }
     },
     "battery": {
-      "ask": { "cell": "Build a cell with {voltage}", "pack": "Build a battery with {voltage} in all" },
-      "minus": { "left": "The minus pole has to be on the left.", "right": "The minus pole has to be on the right." },
+      "ask": {
+        "cell": "Build a cell with {voltage}",
+        "pack": "Build a battery with {voltage} in all"
+      },
+      "minus": {
+        "left": "The minus pole has to be on the left.",
+        "right": "The minus pole has to be on the right."
+      },
       "scene": "Two beakers with a metal in each, a salt bridge and a wire with a lamp. One cell of the battery is shown.",
       "cells": "Cells in a row",
       "meter": "Voltage in all",
@@ -86,7 +92,10 @@
       }
     },
     "atom": {
-      "ask": { "parts": "Build this particle:", "orbitals": "Fill the orbitals of" },
+      "ask": {
+        "parts": "Build this particle:",
+        "orbitals": "Fill the orbitals of"
+      },
       "number": "Atomic number: {number}",
       "protons": "Protons",
       "neutrons": "Neutrons",
@@ -111,6 +120,33 @@
         "electrons": "The number of electrons is not right. Look at the charge.",
         "sum": "The number of electrons in all is not right.",
         "order": "The sum is right, but the electrons are in the wrong orbitals."
+      }
+    },
+    "shift": {
+      "ask": {
+        "1": "Set the temperature: {pairs} pairs in balance",
+        "2": "Set the room for the gas: {pairs} pairs in balance",
+        "3": "The gas is now at {to} instead of {from}. Change the room so that there are {pairs} pairs again",
+        "4": "Fill in the right amount: {pairs} pairs in balance",
+        "5": "Set room and amount: {pairs} pairs and {singles} single ones"
+      },
+      "scene": "A flask with a piston from the side, with single particles and pairs",
+      "filled": "Particles of NO₂ in all, a pair counts as two",
+      "halves": "NO₂ filled in",
+      "ratio": "singles² / pairs in balance",
+      "last": "The flask as it was in balance last.",
+      "live": "The flask in balance.",
+      "hint": {
+        "1": "Heat splits the pairs, cold lets them form.",
+        "2": "In balance singles² / pairs has the value on the right; it grows with the room. From the goal you know both numbers: singles = all − 2 · pairs. Move the slider until the value fits.",
+        "3": "Heat splits pairs, squeezing brings them together. At the same number of pairs singles² / pairs must have the same value as before the change.",
+        "4": "singles² = value · pairs gives the single ones. Then all = singles + 2 · pairs.",
+        "5": "The amount follows at once: all = singles + 2 · pairs. Then set the room so that singles² / pairs has the value of the goal."
+      },
+      "wrong": {
+        "few": "Balance is reached, but there are too few pairs. One pair beside the goal still counts.",
+        "many": "Balance is reached, but there are too many pairs. One pair beside the goal still counts.",
+        "singles": "The pairs are right, but not the single ones. Up to 3 beside the goal count."
       }
     }
   }

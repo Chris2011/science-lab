@@ -68,8 +68,14 @@
       }
     },
     "battery": {
-      "ask": { "cell": "Baue eine Zelle mit {voltage}", "pack": "Baue eine Batterie mit insgesamt {voltage}" },
-      "minus": { "left": "Der Minuspol muss links sein.", "right": "Der Minuspol muss rechts sein." },
+      "ask": {
+        "cell": "Baue eine Zelle mit {voltage}",
+        "pack": "Baue eine Batterie mit insgesamt {voltage}"
+      },
+      "minus": {
+        "left": "Der Minuspol muss links sein.",
+        "right": "Der Minuspol muss rechts sein."
+      },
       "scene": "Zwei Bechergläser mit je einem Metall, eine Salzbrücke und ein Draht mit Lampe. Gezeigt ist eine Zelle der Batterie.",
       "cells": "Zellen hintereinander",
       "meter": "Spannung insgesamt",
@@ -86,7 +92,10 @@
       }
     },
     "atom": {
-      "ask": { "parts": "Baue dieses Teilchen:", "orbitals": "Fülle die Orbitale von" },
+      "ask": {
+        "parts": "Baue dieses Teilchen:",
+        "orbitals": "Fülle die Orbitale von"
+      },
       "number": "Ordnungszahl: {number}",
       "protons": "Protonen",
       "neutrons": "Neutronen",
@@ -111,6 +120,33 @@
         "electrons": "Die Zahl der Elektronen stimmt nicht. Schau auf die Ladung.",
         "sum": "Die Zahl der Elektronen insgesamt stimmt nicht.",
         "order": "Die Summe stimmt, aber die Elektronen sitzen in den falschen Orbitalen."
+      }
+    },
+    "shift": {
+      "ask": {
+        "1": "Stell die Temperatur ein: {pairs} Paare im Gleichgewicht",
+        "2": "Stell den Platz für das Gas ein: {pairs} Paare im Gleichgewicht",
+        "3": "Das Gas hat jetzt {to} statt {from}. Ändere den Platz, bis es wieder {pairs} Paare sind",
+        "4": "Füll die richtige Menge ein: {pairs} Paare im Gleichgewicht",
+        "5": "Stell Platz und Menge ein: {pairs} Paare und {singles} einzelne"
+      },
+      "scene": "Ein Gefäß mit Kolben von der Seite, darin einzelne Teilchen und Paare",
+      "filled": "NO₂-Teilchen insgesamt, ein Paar zählt doppelt",
+      "halves": "Eingefülltes NO₂",
+      "ratio": "Einzelne² / Paare im Gleichgewicht",
+      "last": "So war das Gefäß zuletzt im Gleichgewicht.",
+      "live": "Das Gefäß im Gleichgewicht.",
+      "hint": {
+        "1": "Wärme spaltet die Paare, in der Kälte bilden sie sich.",
+        "2": "Im Gleichgewicht hat Einzelne² / Paare den Wert rechts; er wächst mit dem Platz. Aus dem Ziel kennst du beide Zahlen: Einzelne = alle − 2 · Paare. Schieb den Regler, bis der Wert passt.",
+        "3": "Wärme spaltet Paare, Zusammendrücken bringt sie zusammen. Bei gleich vielen Paaren muss Einzelne² / Paare denselben Wert haben wie vor der Änderung.",
+        "4": "Einzelne² = Wert · Paare liefert die einzelnen. Dann ist alle = Einzelne + 2 · Paare.",
+        "5": "Die Menge folgt sofort: alle = Einzelne + 2 · Paare. Stell dann den Platz so ein, dass Einzelne² / Paare den Wert des Ziels hat."
+      },
+      "wrong": {
+        "few": "Das Gleichgewicht ist erreicht, aber es sind zu wenige Paare. Ein Paar daneben zählt noch.",
+        "many": "Das Gleichgewicht ist erreicht, aber es sind zu viele Paare. Ein Paar daneben zählt noch.",
+        "singles": "Die Paare stimmen, die einzelnen nicht. Bis zu 3 daneben zählen."
       }
     }
   }
