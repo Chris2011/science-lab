@@ -9,7 +9,7 @@ import { registerTexts } from '@/shared/i18n/i18n';
 import { seededRandom } from '@/shared/random';
 import { SlSelect } from '@/shared/ui';
 import { checkBreed, childrenOf, type Choice, type GeneId, GENES, looksOf, makeBreed, startOf } from './breed';
-import type { Level, TaskView } from './exercises';
+import type { Level, TaskView } from '../exercises';
 
 const { level, seed } = defineProps<{ level: Level; seed: number }>();
 registerTexts({ en: heredityEn, de: heredityDe });

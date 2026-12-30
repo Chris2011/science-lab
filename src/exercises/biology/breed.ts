@@ -12,7 +12,7 @@ import {
   sharesOf,
   squareOf,
 } from '@/heredity/cross';
-import { type Level, pick, type Random, type Verdict, whole } from './exercises';
+import { type Level, pick, type Random, type Verdict, whole } from '../exercises';
 
 export const GENES = { colour: COLOUR_PAIRS, shape: SHAPE_PAIRS, blood: BLOOD_PAIRS } as const satisfies Record<
   string,

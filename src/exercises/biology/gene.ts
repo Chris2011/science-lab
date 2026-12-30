@@ -1,5 +1,5 @@
 import { type Base, BASES, partnerOf, translate } from '@/dna/dna';
-import { type Level, pick, type Random, type Verdict, whole } from './exercises';
+import { type Level, pick, type Random, type Verdict, whole } from '../exercises';
 
 export type GeneTask =
   /** Write the letters that belong opposite of the given strand. */

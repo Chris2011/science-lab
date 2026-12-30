@@ -8,7 +8,7 @@ import dnaEn from '@/dna/en.json';
 import { registerTexts } from '@/shared/i18n/i18n';
 import { seededRandom } from '@/shared/random';
 import { SlButton } from '@/shared/ui';
-import type { Level, TaskView } from './exercises';
+import type { Level, TaskView } from '../exercises';
 import { checkGene, makeGene, waysToWrite } from './gene';
 
 const { level, seed } = defineProps<{ level: Level; seed: number }>();

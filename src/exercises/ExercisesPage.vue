@@ -8,12 +8,12 @@ import { SlAlert, SlButton, SlChoice } from '@/shared/ui';
 import { type ExerciseId, EXERCISES, TOPICS } from '@/topics/topics';
 import AimTask from './AimTask.vue';
 import BalanceTask from './chemistry/BalanceTask.vue';
-import BreedTask from './BreedTask.vue';
+import BreedTask from './biology/BreedTask.vue';
 import BuildTask from './chemistry/BuildTask.vue';
 import de from './de.json';
 import en from './en.json';
 import { LEVELS, type TaskView } from './exercises';
-import GeneTask from './GeneTask.vue';
+import GeneTask from './biology/GeneTask.vue';
 import { ROW, useTraining } from './progress';
 import WireTask from './WireTask.vue';
 
