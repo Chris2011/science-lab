@@ -1,0 +1,209 @@
+{
+  "metals": {
+    "explain": {
+      "simple": "Metalle bestehen aus winzigen Kugeln in ordentlichen Reihen, und ihre äußeren Elektronen laufen frei dazwischen umher. Darum glänzen sie, leiten Strom und Wärme und lassen sich schmieden, statt zu zersplittern.",
+      "school": "Im Metall sitzen die Atome in einem Gitter und teilen sich eine Wolke freier Elektronen. Die Bindung hat keine Richtung, also können Schichten übereinander gleiten: Metalle sind verformbar. Fremdatome versperren dieses Gleiten, darum sind Legierungen wie Messing oder Stahl härter als das reine Metall.",
+      "advanced": "Das Gleiten läuft entlang von Gitterebenen und beginnt an Versetzungen, weshalb echte Metalle bei einem Tausendstel der Kraft nachgeben, die ein perfektes Gitter bräuchte. Alles, was eine Versetzung behindert, härtet: andere Atome, Korngrenzen, andere Versetzungen. Eisen gewinnt man, indem Kohlenmonoxid dem Erz den Sauerstoff nimmt, und verliert es wieder an die Korrosion, bei der Eisen Elektronen an Sauerstoff abgibt."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum kann man ein Metall biegen, ohne dass es bricht?",
+        "a": "Seine Atomschichten gleiten übereinander",
+        "b": "Metalle sind innen flüssig",
+        "c": "Die Atome dehnen sich wie Gummi",
+        "why": "Die Bindung hält in jede Richtung, also ist eine verschobene Schicht genauso gebunden wie vorher."
+      },
+      "q2": {
+        "ask": "Warum ist Messing härter als reines Kupfer?",
+        "a": "Zinkatome stehen dort im Weg, wo die Schichten gleiten",
+        "b": "Zink ist ein sehr hartes Metall",
+        "c": "Messing hat schwerere Atome",
+        "why": "Alles, was das Gleiten behindert, härtet das Metall. Derselbe Trick macht aus Eisen Stahl."
+      },
+      "q3": {
+        "ask": "Was macht das Zink auf einem Stahlträger, wenn es zerkratzt ist?",
+        "a": "Es wird anstelle des Eisens aufgefressen",
+        "b": "Es schließt den Kratzer wieder",
+        "c": "Nichts, das Eisen rostet wie immer",
+        "why": "Zink gibt seine Elektronen bereitwilliger ab, wird also zuerst angegriffen, und das Eisen bleibt weiter geschützt."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "bend": "Biegen und Reißen",
+      "furnace": "Eisen aus dem Erz",
+      "rust": "Rost und Schutz"
+    },
+    "latticeScene": "Reihen von Metallatomen von der Seite. Ziehen dehnt sie, und über der Fließgrenze rutschen ganze Reihen.",
+    "metal": {
+      "label": "Welches Metall?",
+      "aluminium": "Aluminium, weich",
+      "copper": "Kupfer, weich",
+      "iron": "Eisen, rein",
+      "brass": "Messing (Kupfer und Zink)",
+      "steel": "Stahl, weich",
+      "hardSteel": "Stahl, gehärtet",
+      "aircraft": "Aluminiumlegierung für Flugzeuge"
+    },
+    "atom": {
+      "metal": "Atome des Metalls",
+      "foreign": "Fremdatome"
+    },
+    "load": "Zug",
+    "letGo": "Loslassen",
+    "newBar": "Neuer Stab",
+    "gives": "Gibt nach ab",
+    "tears": "Reißt bei",
+    "slipped": "Dauerhaft gerutscht",
+    "carries": "Ein Draht mit 1 cm² trägt",
+    "bend": {
+      "rest": {
+        "name": "Der Stab ruht",
+        "simple": "Noch zieht nichts. Die Atome sitzen in ordentlichen Reihen.",
+        "school": "Ohne Last hat das Gitter seine Ruheform. Zieh daran und sieh, wann es von selbst zurückkommt.",
+        "advanced": "Die Abstände sind die des Gitters. Das Bild zeigt eine Ebene; ein echter Kristall ist ein Stapel solcher Ebenen in drei Richtungen."
+      },
+      "springs": {
+        "name": "Er federt zurück",
+        "simple": "Ziehen und loslassen: Der Stab ist wie vorher. Wie eine Feder.",
+        "school": "Unter der Fließgrenze ist die Verformung elastisch. Die Atome rücken ein wenig aus ihrem Platz und werden zurückgezogen.",
+        "advanced": "Hier sind Spannung und Dehnung proportional (Hooke): Der Modul eines Metalls liegt bei zig bis hunderten GPa. Das Bild übertreibt die Dehnung stark."
+      },
+      "slips": {
+        "name": "Die Schichten rutschen",
+        "simple": "Jetzt bleibt der Stab länger, als er war. Das merkst du, wenn ein Draht gebogen bleibt.",
+        "school": "Über der Fließgrenze ist die Verformung plastisch. Atomschichten gleiten übereinander und bleiben, wo sie hingerutscht sind.",
+        "advanced": "Das Gleiten läuft entlang der dichtest gepackten Ebenen und wird von Versetzungen getragen, die sich Schritt für Schritt bewegen, wie eine Falte durch einen Teppich."
+      },
+      "hard": {
+        "name": "Er ist härter geworden",
+        "simple": "Nach dem Biegen bewegt derselbe Zug den Stab nicht mehr. Er ist fester geworden.",
+        "school": "Kaltverfestigung: Die gerutschten Schichten sind voller Knoten, die weiteres Gleiten blockieren. Darum bricht ein hin- und hergebogener Draht am Ende.",
+        "advanced": "Versetzungen kommen sich gegenseitig in die Quere und ihre Dichte steigt steil an. Glühen macht das rückgängig: Die Atome ordnen sich neu und das Metall ist wieder weich."
+      },
+      "torn": {
+        "name": "Gerissen",
+        "simple": "Zu viel. Der Stab ist in zwei Teilen.",
+        "school": "Die Zugfestigkeit ist überschritten. Davor wird ein weiches Metall an einer Stelle dünn (Einschnürung); spröde Metalle brechen ohne Vorwarnung.",
+        "advanced": "An Einschlüssen wachsen Hohlräume und wachsen zu einem Riss zusammen. Die Bruchspannung liegt weit unter der Bindungsfestigkeit, weil der Riss die Spannung an seiner Spitze bündelt."
+      },
+      "about": {
+        "simple": "Ein MPa ist das Gewicht von 10 kg auf einem Quadratzentimeter. Der Stab hier ist einen Quadratzentimeter dick.",
+        "school": "Lasten gibt man als Spannung an: Kraft je Fläche, in MPa (N/mm²). So lassen sich dünner Draht und dicker Träger vergleichen.",
+        "advanced": "Die Werte gelten für weiche, geglühte Metalle, außer bei gehärtetem Stahl und der Flugzeuglegierung. Fließgrenze und Reißen sind gemessen, der Weg dazwischen ist nur gezeichnet."
+      }
+    },
+    "furnaceScene": "Ein Hochofen von der Seite. Erz fällt nach unten, wird heißer und verliert seinen Sauerstoff.",
+    "way": "Weg nach unten",
+    "heat": "Temperatur",
+    "ore": "Worin das Eisen steckt",
+    "oxygen": "Sauerstoffatome auf 12 Eisenatome",
+    "stage": {
+      "top": {
+        "name": "Ganz oben: Erz kommt hinein",
+        "simple": "Hier werden Erz, Koks und Kalk eingefüllt. Das Erz ist Rost: Eisen mit Sauerstoff.",
+        "school": "Die Beschickung kommt mit etwa 200 °C an. Heißes Gas von unten trocknet und wärmt sie auf ihrem Weg nach unten.",
+        "advanced": "Der Ofen arbeitet im Gegenstrom: Gas von unten trifft auf Erz von oben, so wird die Wärme mehrfach genutzt."
+      },
+      "magnetite": {
+        "name": "Der erste Sauerstoff geht",
+        "simple": "Es wird wärmer. Das Gas von unten nimmt dem Erz den ersten Sauerstoff.",
+        "school": "Zwischen 200 und 700 °C nimmt Kohlenmonoxid Sauerstoff weg: 3 Fe₂O₃ + CO → 2 Fe₃O₄ + CO₂.",
+        "advanced": "Das ist die indirekte Reduktion: Das Gas macht die Arbeit, nicht der glühende Koks. Sie läuft weit unter dem Schmelzpunkt im Festen ab."
+      },
+      "wustite": {
+        "name": "Weiter unten geht mehr",
+        "simple": "Jetzt hat das Erz ein Drittel seines Sauerstoffs verloren.",
+        "school": "Bei etwa 850 °C folgt der nächste Schritt: Fe₃O₄ + CO → 3 FeO + CO₂.",
+        "advanced": "Wüstit ist nur über 570 °C stabil. Welches Oxid wo vorliegt, folgt aus dem Verhältnis von CO und CO₂ im Gas."
+      },
+      "iron": {
+        "name": "Endlich Eisen",
+        "simple": "Hier entsteht Eisen. Aus grauen Brocken wird glänzendes Metall.",
+        "school": "Bis etwa 1.200 °C geht der letzte Sauerstoff: FeO + CO → Fe + CO₂. Der Kalk nimmt den Sand als Schlacke heraus.",
+        "advanced": "Über 1.000 °C trifft das Kohlendioxid auf Koks und wird wieder zu CO (Boudouard). Das hält das Gas aufnahmefähig und kostet Wärme."
+      },
+      "nozzles": {
+        "name": "Die heißeste Stelle",
+        "simple": "Hier wird Luft eingeblasen. Der Koks verbrennt, und es wird heißer als irgendwo sonst.",
+        "school": "Heiße Luft mit 900 bis 1.300 °C kommt durch die Düsen herein. Der Koks verbrennt zu Kohlenmonoxid, und 2.000 °C und mehr werden erreicht.",
+        "advanced": "Nur ein Teil des Koks verbrennt für die Wärme; der Rest ist Reduktionsmittel und der Kohlenstoff, der ins Eisen geht."
+      },
+      "hearth": {
+        "name": "Eisen und Schlacke laufen ab",
+        "simple": "Unten sammelt sich flüssiges Eisen, darauf schwimmt die leichtere Schlacke.",
+        "school": "Das Eisen aus dem Ofen hat etwa 4 % Kohlenstoff und ist spröde. Später wird Sauerstoff hindurchgeblasen, der den Kohlenstoff auf den Wert von Stahl herunterbrennt.",
+        "advanced": "Kohlenstoff senkt den Schmelzpunkt des Eisens von 1.538 °C auf etwa 1.150 °C, erst dadurch funktioniert der Ofen bei diesen Temperaturen."
+      },
+      "about": {
+        "simple": "Ein Hochofen ist so hoch wie ein Wohnblock und läuft jahrelang, ohne je auszugehen.",
+        "school": "Der Ofen liefert Tausende Tonnen am Tag. Eine Tonne Eisen auf diesem Weg setzt rund zwei Tonnen Kohlendioxid frei.",
+        "advanced": "Neue Anlagen reduzieren das Erz stattdessen mit Wasserstoff, dabei entsteht Wasser statt Kohlendioxid. Die Temperaturen und Stufen hier folgen dem üblichen Lehrbuchbild des Ofens."
+      }
+    },
+    "beamScene": "Ein Stahlträger. Sein Überzug wird dünner, und blanker Stahl setzt Rost an, der abplatzt.",
+    "place": {
+      "label": "Wo steht der Träger?",
+      "indoors": "Drinnen, trocken",
+      "country": "Auf dem Land",
+      "city": "In einer Stadt",
+      "coast": "An der Küste",
+      "surf": "In der Brandung"
+    },
+    "coat": {
+      "label": "Was schützt ihn?",
+      "none": "Nichts",
+      "paint": "Lack mit Kratzer",
+      "zinc": "Feuerverzinkt"
+    },
+    "years": "{count} Jahre",
+    "eaten": "Abgetragener Stahl",
+    "zincLeft": "Zink übrig",
+    "zincLasts": "Zink hält etwa",
+    "zincAtStart": "Zink am Anfang",
+    "rust": {
+      "fresh": {
+        "name": "Ganz neu",
+        "simple": "Der Träger glänzt noch. Dreh die Jahre weiter und sieh zu.",
+        "school": "Noch ist nichts passiert. Wie schnell es geht, hängt von der Luft und vom Schutz ab.",
+        "advanced": "Trockene Luft allein tut nichts: Rost braucht Wasser und Sauerstoff, und Salz oder Säure machen ihn viel schneller."
+      },
+      "dry": {
+        "name": "Trockene Luft, nichts passiert",
+        "simple": "Drinnen kann Stahl ein Leben lang liegen, ohne zu rosten.",
+        "school": "Ohne Wasserfilm auf der Oberfläche gibt es keinen Rost. Drinnen ist die Luft dafür meist zu trocken.",
+        "advanced": "Das ist Korrosivitätsklasse C1: weniger als 1,3 µm im Jahr. Unter etwa 60 % Luftfeuchte passiert kaum etwas."
+      },
+      "bare": {
+        "name": "Blanker Stahl rostet",
+        "simple": "Braune Schuppen wachsen und fallen ab, und darunter geht es weiter.",
+        "school": "Rost braucht viel mehr Platz als der Stahl, aus dem er entstand, also sprengt er ab und legt frischen Stahl frei.",
+        "advanced": "Eisen gibt Elektronen an Sauerstoff ab, das Wasser leitet sie. Rost ist keine dichte Haut, anders als das Oxid auf Aluminium, darum hört der Angriff nie auf."
+      },
+      "scratch": {
+        "name": "Lack mit Kratzer",
+        "simple": "Wo der Lack heil ist, passiert nichts, aber am Kratzer kriecht der Rost darunter.",
+        "school": "Lack hält nur Wasser und Sauerstoff ab. An einer Fehlstelle beginnt der Angriff und hebt den Lack von unten an.",
+        "advanced": "Die kleine blanke Stelle ist die Anode, die große lackierte Fläche die Kathode, also bündelt sich der Angriff auf den Kratzer und frisst tief."
+      },
+      "guarded": {
+        "name": "Das Zink hält her",
+        "simple": "Das Zink lässt sich auffressen, damit das Eisen darunter heil bleibt.",
+        "school": "Zink ist das unedlere Metall, gibt seine Elektronen also zuerst ab. Das schützt den Stahl sogar am Kratzer (kathodischer Schutz).",
+        "advanced": "Zink bildet eine Carbonatschicht, die es bremst; das Metall darunter bleibt auf dem Potential des Zinks, etwa 0,5 V unter dem des Eisens."
+      },
+      "usedUp": {
+        "name": "Das Zink ist weg",
+        "simple": "Jetzt schützt nichts mehr, und der Stahl rostet.",
+        "school": "Ist der Überzug aufgefressen, legt blanker Stahl los. Verzinkte Teile werden vorher neu beschichtet.",
+        "advanced": "Die Haltbarkeit geht fast proportional zur Dicke, darum geben Verzinker die Lebensdauer als Dicke geteilt durch den Jahresabtrag an."
+      },
+      "about": {
+        "simple": "Ein Mikrometer ist ein Tausendstel Millimeter. Ein Haar ist etwa 70 davon dick.",
+        "school": "Die Jahresabträge stammen aus den weltweit gemessenen Klassen der ISO 9223. Der Träger ist mit 85 µm verzinkt, wie es die Norm verlangt.",
+        "advanced": "Der Stahlabtrag folgt Abtrag = erstes Jahr · Jahre^0,523 aus ISO 9224, die bis 20 Jahre gilt; danach geht es mit der erreichten Rate weiter. Beim Zink wird mit der Rate des ersten Jahres gerechnet, wie Verzinker es tun."
+      }
+    },
+    "yearsLabel": "Vergangene Jahre"
+  }
+}

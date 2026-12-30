@@ -1,0 +1,209 @@
+{
+  "metals": {
+    "explain": {
+      "simple": "Metals are made of tiny balls stacked in neat rows, with their outer electrons running freely between them. That is why they shine, carry current and heat, and can be hammered into shape instead of shattering.",
+      "school": "In a metal the atoms sit in a lattice and share a cloud of free electrons. The bond is not tied to a direction, so layers can slide over each other: metals are ductile. Foreign atoms block that sliding, which is why alloys such as brass or steel are harder than the pure metal.",
+      "advanced": "Sliding happens along lattice planes and starts at dislocations, which is why real metals give way at a thousandth of the force the perfect lattice would need. Everything that hinders a dislocation makes the metal harder: other atoms, grain boundaries, other dislocations. Iron is won by reducing its ore with carbon monoxide and lost again to corrosion, where iron gives electrons to oxygen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why can you bend a metal without breaking it?",
+        "a": "Its layers of atoms slide over each other",
+        "b": "Metals are liquid inside",
+        "c": "The atoms stretch like rubber",
+        "why": "The bond holds in every direction, so a layer that has slipped is bound just as before."
+      },
+      "q2": {
+        "ask": "Why is brass harder than pure copper?",
+        "a": "Zinc atoms are in the way where the layers slide",
+        "b": "Zinc is a very hard metal",
+        "c": "Brass has heavier atoms",
+        "why": "Anything that hinders sliding makes the metal harder. The same trick turns iron into steel."
+      },
+      "q3": {
+        "ask": "What does the zinc on a steel beam do once it is scratched?",
+        "a": "It is eaten instead of the iron",
+        "b": "It closes the scratch again",
+        "c": "Nothing, the iron rusts as always",
+        "why": "Zinc gives its electrons away more readily, so it is attacked first and the iron keeps on being protected."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "bend": "Bending and tearing",
+      "furnace": "Iron from the ore",
+      "rust": "Rust and protection"
+    },
+    "latticeScene": "Rows of metal atoms from the side. Pulling stretches them, and above the yield point whole rows slip.",
+    "metal": {
+      "label": "Which metal?",
+      "aluminium": "Aluminium, soft",
+      "copper": "Copper, soft",
+      "iron": "Iron, pure",
+      "brass": "Brass (copper and zinc)",
+      "steel": "Steel, mild",
+      "hardSteel": "Steel, hardened",
+      "aircraft": "Aluminium alloy for aircraft"
+    },
+    "atom": {
+      "metal": "Atoms of the metal",
+      "foreign": "Foreign atoms"
+    },
+    "load": "Pull",
+    "letGo": "Let go",
+    "newBar": "New bar",
+    "gives": "Gives way above",
+    "tears": "Tears at",
+    "slipped": "Slipped for good",
+    "carries": "A wire of 1 cm² carries",
+    "bend": {
+      "rest": {
+        "name": "The bar is at rest",
+        "simple": "Nothing pulls yet. The atoms sit in neat rows.",
+        "school": "Without a load the lattice is in its resting shape. Pull on it and see when it comes back by itself.",
+        "advanced": "The distances are those of the lattice. The picture shows one plane; a real crystal is a stack of such planes in three directions."
+      },
+      "springs": {
+        "name": "It springs back",
+        "simple": "Pull and let go: the bar is as it was. Like a spring.",
+        "school": "Below the yield point the deformation is elastic. The atoms move a little out of place and are pulled back.",
+        "advanced": "Here stress and strain run in proportion (Hooke): the modulus of a metal is tens to hundreds of GPa. The picture exaggerates the stretching greatly."
+      },
+      "slips": {
+        "name": "The layers slip",
+        "simple": "Now the bar stays longer than it was. You can feel that when a wire stays bent.",
+        "school": "Above the yield point the deformation is plastic. Layers of atoms slide over one another and stay where they went.",
+        "advanced": "Sliding runs along the closest-packed planes and is carried by dislocations, which move one step at a time, like a wrinkle through a carpet."
+      },
+      "hard": {
+        "name": "It has become harder",
+        "simple": "After bending, the same pull no longer moves the bar. It has grown stronger.",
+        "school": "Work hardening: the slipped layers are full of knots that block further sliding. That is why a wire bent to and fro finally breaks.",
+        "advanced": "Dislocations get in each other's way and their density rises steeply. Annealing undoes it: the atoms rearrange and the metal is soft again."
+      },
+      "torn": {
+        "name": "Torn",
+        "simple": "Too much. The bar is in two pieces.",
+        "school": "The ultimate tensile strength has been passed. Before that, a soft metal gets thin in one place (necking); brittle metals break without warning.",
+        "advanced": "Voids grow at inclusions and join into a crack. The breaking stress is far below the strength of the bond, because the crack concentrates the stress at its tip."
+      },
+      "about": {
+        "simple": "One MPa is the weight of 10 kg on a square centimetre. The bar here is one square centimetre thick.",
+        "school": "Loads are given as stress: force per area, in MPa (N/mm²). That way a thin wire and a thick beam can be compared.",
+        "advanced": "The values are for soft, annealed metals, except for hardened steel and the aircraft alloy. Yield and tearing are measured, the way between them is only drawn."
+      }
+    },
+    "furnaceScene": "A blast furnace from the side. Ore falls down, gets hotter and loses its oxygen.",
+    "way": "Way down the furnace",
+    "heat": "Temperature",
+    "ore": "What the iron is in",
+    "oxygen": "Oxygen atoms for 12 iron atoms",
+    "stage": {
+      "top": {
+        "name": "At the top: ore goes in",
+        "simple": "Ore, coke and limestone are tipped in here. The ore is rust: iron with oxygen.",
+        "school": "The charge enters at about 200 °C. Hot gas from below dries it and warms it on its way down.",
+        "advanced": "The furnace works against the stream: gas rising from the bottom meets ore going down, so the heat is used several times."
+      },
+      "magnetite": {
+        "name": "First oxygen goes",
+        "simple": "It gets warmer. The gas from below takes the first oxygen out of the ore.",
+        "school": "Between 200 and 700 °C carbon monoxide takes oxygen away: 3 Fe₂O₃ + CO → 2 Fe₃O₄ + CO₂.",
+        "advanced": "This is the indirect reduction: the gas does the work, not the glowing coke. It happens well below the melting point, in the solid."
+      },
+      "wustite": {
+        "name": "Further down, more goes",
+        "simple": "Now the ore has lost a third of its oxygen.",
+        "school": "At about 850 °C the next step follows: Fe₃O₄ + CO → 3 FeO + CO₂.",
+        "advanced": "Wüstite is stable only above 570 °C. Which oxide exists where follows from the ratio of CO and CO₂ in the gas."
+      },
+      "iron": {
+        "name": "Iron at last",
+        "simple": "Here iron is born. Grey lumps become shiny metal.",
+        "school": "Up to about 1,200 °C the last oxygen goes: FeO + CO → Fe + CO₂. Limestone takes the sand out as slag.",
+        "advanced": "Above 1,000 °C the carbon dioxide meets coke and becomes CO again (Boudouard). That keeps the gas able to take oxygen, and costs heat."
+      },
+      "nozzles": {
+        "name": "The hottest place",
+        "simple": "Here air is blown in. The coke burns and it gets hotter than anywhere else.",
+        "school": "Hot air of 900 to 1,300 °C comes in through the tuyeres. The coke burns to carbon monoxide, and 2,000 °C and more are reached.",
+        "advanced": "Only part of the coke is burnt for heat; the rest is the reducing agent and the carbon that goes into the iron."
+      },
+      "hearth": {
+        "name": "Iron and slag run out",
+        "simple": "At the bottom liquid iron collects, with the lighter slag floating on it.",
+        "school": "The iron from the furnace holds about 4 % carbon and is brittle. Oxygen is blown through it later to burn the carbon down to the value steel needs.",
+        "advanced": "Carbon lowers the melting point of iron from 1,538 °C to about 1,150 °C, which is why the furnace works at all at these temperatures."
+      },
+      "about": {
+        "simple": "A blast furnace is as tall as a block of flats and runs for years without ever going out.",
+        "school": "The furnace turns out thousands of tonnes a day. Making a tonne of iron this way releases roughly two tonnes of carbon dioxide.",
+        "advanced": "New plants reduce the ore with hydrogen instead, which gives water in place of carbon dioxide. The heat and the stages here follow the usual textbook picture of the furnace."
+      }
+    },
+    "beamScene": "A steel beam. Its coat wears away, and bare steel grows rust that flakes off.",
+    "place": {
+      "label": "Where does the beam stand?",
+      "indoors": "Indoors, dry",
+      "country": "In the country",
+      "city": "In a city",
+      "coast": "At the coast",
+      "surf": "In the surf"
+    },
+    "coat": {
+      "label": "What protects it?",
+      "none": "Nothing",
+      "paint": "Paint with a scratch",
+      "zinc": "Hot-dip galvanised"
+    },
+    "years": "{count} years",
+    "eaten": "Steel eaten away",
+    "zincLeft": "Zinc left",
+    "zincLasts": "Zinc lasts about",
+    "zincAtStart": "Zinc at the start",
+    "rust": {
+      "fresh": {
+        "name": "Brand new",
+        "simple": "The beam is still shiny. Move the years on and watch.",
+        "school": "Nothing has happened yet. How fast it goes depends on the air and the protection.",
+        "advanced": "Dry air alone does nothing: rust needs water and oxygen, and salt or acid makes it much faster."
+      },
+      "dry": {
+        "name": "Dry air, nothing happens",
+        "simple": "Indoors steel can lie for a lifetime without rusting.",
+        "school": "Without a film of water on the surface there is no rust. Indoors the air is usually too dry for one.",
+        "advanced": "That is corrosivity class C1: less than 1.3 µm a year. Below about 60 % air humidity hardly anything happens."
+      },
+      "bare": {
+        "name": "Bare steel rusts",
+        "simple": "Brown flakes grow and fall off, and underneath it goes on.",
+        "school": "Rust takes up far more room than the steel it came from, so it bursts off and leaves fresh steel open to the air.",
+        "advanced": "Iron gives electrons to oxygen; the water carries them. Rust is not a tight skin, unlike the oxide on aluminium, which is why the attack never stops."
+      },
+      "scratch": {
+        "name": "Paint with a scratch",
+        "simple": "Where the paint is whole nothing happens, but at the scratch rust creeps under it.",
+        "school": "Paint only keeps water and oxygen out. At a flaw the attack starts and lifts the paint from below.",
+        "advanced": "The small bare spot is the anode and the large painted area is the cathode, so the attack concentrates on the scratch and eats deep."
+      },
+      "guarded": {
+        "name": "The zinc takes it",
+        "simple": "The zinc lets itself be eaten so that the iron underneath stays whole.",
+        "school": "Zinc is the more reactive metal, so it gives its electrons first. That protects the steel even at a scratch (cathodic protection).",
+        "advanced": "Zinc builds a layer of carbonate that slows it down; the metal underneath stays at the zinc's potential, about 0.5 V below iron's."
+      },
+      "usedUp": {
+        "name": "The zinc is gone",
+        "simple": "Now there is nothing left to protect, and the steel rusts.",
+        "school": "After the coat has been eaten, bare steel starts in. Galvanised parts are painted again before it comes to this.",
+        "advanced": "How long it lasts goes nearly in proportion to the thickness, which is why galvanisers give the life as thickness divided by the yearly loss."
+      },
+      "about": {
+        "simple": "One micrometre is a thousandth of a millimetre. A hair is about 70 of them thick.",
+        "school": "The yearly losses come from the classes of ISO 9223, which are measured all over the world. The beam is 85 µm galvanised, as the standard asks.",
+        "advanced": "Steel loss follows loss = first year · years^0.523 from ISO 9224, which is given up to 20 years; after that it goes on at the rate it has reached. For zinc the first year's rate is used, as galvanisers reckon."
+      }
+    },
+    "yearsLabel": "Years gone by"
+  }
+}
