@@ -1,0 +1,159 @@
+{
+  "solutions": {
+    "explain": {
+      "simple": "Salz verschwindet nicht im Wasser. Wassermoleküle ziehen es Stück für Stück auseinander und umringen jedes Stück. Ist alles Wasser beschäftigt, bleibt der Rest am Boden. Geht das Wasser weg oder wird es kalt, finden die Stücke wieder zueinander und werden ein Kristall.",
+      "school": "Wassermoleküle haben eine leicht negative Seite (Sauerstoff) und eine leicht positive (Wasserstoff). Damit ziehen sie Ionen aus dem Kristall und hüllen sie ein (Hydratation). Ab einer bestimmten Menge kehren pro Sekunde so viele Ionen zum Kristall zurück, wie ihn verlassen: Die Lösung ist gesättigt.",
+      "advanced": "Ob sich etwas löst, entscheidet ΔG = ΔH − TΔS: Gitterenergie gegen Hydratationsenergie, dazu der Gewinn an Unordnung. Nimmt das Lösen Wärme auf, löst sich heiß mehr (KNO₃); gibt es Wärme ab, löst sich weniger (Ca(OH)₂), wie es das Prinzip von Le Chatelier verlangt."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Am Boden eines Glases liegt viel Salz, und es löst sich nichts mehr. Was tun die Ionen?",
+        "a": "Sie verlassen den Kristall weiter und kommen zurück, jede Sekunde gleich viele",
+        "b": "Sie stehen still",
+        "c": "Sie sind zu Wasser geworden",
+        "why": "Es ist ein geschäftiges Gleichgewicht. Beobachte den Kristall: Ständig lösen sich einzelne Kugeln, andere nehmen ihren Platz ein."
+      },
+      "q2": {
+        "ask": "Wie bekommst du große, klare Kristalle?",
+        "a": "Indem du die Lösung sehr langsam abkühlen oder verdunsten lässt",
+        "b": "Indem du sie so schnell wie möglich kühlst",
+        "c": "Indem du kräftig rührst",
+        "why": "Langsam findet jedes Teilchen einen Platz, an dem viele Nachbarn es halten. In Eile bleiben sie kleben, wo sie landen."
+      },
+      "q3": {
+        "ask": "Warum löscht Meerwasser den Durst nicht?",
+        "a": "Es ist salziger als deine Zellen und zieht Wasser aus ihnen",
+        "b": "Es ist zu kalt",
+        "c": "Es enthält kein Wasser",
+        "why": "Wasser wandert dorthin, wo mehr gelöst ist. Um das Salz loszuwerden, braucht dein Körper mehr Wasser, als du getrunken hast."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": { "dissolve": "Auflösen", "grow": "Kristall züchten", "osmosis": "Zelle im Salzwasser" },
+    "dissolveScene": "Ein Glas Wasser mit einem Kristall am Boden. Teilchen verlassen ihn, werden von Wassermolekülen umringt und schwimmen umher, andere kommen zurück.",
+    "curve": "Wie viel Gramm sich in 100 ml Wasser lösen, gegen die Temperatur. Der Punkt zeigt die Menge im Glas.",
+    "added": "In 100 ml Wasser gegeben",
+    "temperature": "Temperatur des Wassers",
+    "water": "Wasser um die Teilchen zeigen",
+    "dissolved": "Gelöst",
+    "solid": "Noch fest",
+    "full": "Das Wasser ist voll (gesättigt). Erhitze es oder nimm weniger.",
+    "room": "Alles ist gelöst, und es würde noch mehr hineinpassen.",
+    "substance": {
+      "label": "Stoff",
+      "salt": {
+        "name": "Kochsalz",
+        "simple": "Ob heiß oder kalt: Es löst sich immer etwa gleich viel, grob sieben Teelöffel in einem Glas.",
+        "school": "NaCl zerfällt in Na⁺ (violett) und Cl⁻ (grün). Weil das Lösen kaum Wärme braucht, ist die Kurve fast flach. Um Salz aus dem Meer zu gewinnen, lässt man das Wasser darum verdunsten, statt es abzukühlen.",
+        "advanced": "ΔH = +3,9 kJ/mol. Salz senkt auch den Gefrierpunkt: ΔT = i · K · b mit i = 2 und K = 1,86 K·kg/mol, bestenfalls bis −21 °C bei 23 % Salz. Dafür ist Streusalz da."
+      },
+      "saltpetre": {
+        "name": "Salpeter",
+        "simple": "Hier hilft Wärme gewaltig: In kochendem Wasser löst sich achtzehnmal so viel wie in Eiswasser. Kühlt es ab, wachsen lange Nadeln.",
+        "school": "Kaliumnitrat, KNO₃. Das Lösen nimmt Wärme auf, das Wasser wird spürbar kälter. Wegen der steilen Kurve lässt es sich gut reinigen: heiß lösen, abkühlen lassen, und reine Kristalle fallen aus.",
+        "advanced": "13 g bei 0 °C, 246 g bei 100 °C. Löst man bei 80 °C 169 g und kühlt auf 20 °C, kristallisieren etwa 137 g, während Verunreinigungen gelöst bleiben (Umkristallisieren)."
+      },
+      "vitriol": {
+        "name": "Kupfersulfat",
+        "simple": "Es macht blaues Wasser und herrlich blaue Kristalle. Es ist aber giftig und schadet Wassertieren: nicht in den Abfluss gießen.",
+        "school": "Cu²⁺ und SO₄²⁻. Das Blau kommt von Kupferionen, die von Wasser umringt sind. Treibt man das Wasser durch Erhitzen aus, wird das Pulver weiß; mit einem Tropfen Wasser ist es wieder blau.",
+        "advanced": "CuSO₄·5 H₂O: Vier Wassermoleküle hängen am Kupfer, das fünfte über Wasserstoffbrücken am Sulfat. Die Mengen hier gelten für das Hydrat."
+      },
+      "sugar": {
+        "name": "Zucker",
+        "simple": "Unglaublich: In ein Glas passt doppelt so viel Zucker wie Wasser. Daraus wird Sirup. An einem Faden wächst Kandis.",
+        "school": "Zucker besteht aus Molekülen, nicht aus Ionen. Sie bleiben ganz und halten sich mit ihren vielen OH-Gruppen am Wasser fest. Zuckerwasser leitet darum keinen Strom.",
+        "advanced": "Saccharose, 2,0 g pro ml Wasser bei 20 °C. Solche Lösungen lassen sich stark übersättigen, weil der zähe Sirup die Moleküle am Ordnen hindert: Honig und Marmelade nutzen das."
+      },
+      "lime": {
+        "name": "Löschkalk",
+        "simple": "Der Sonderling: Je heißer, desto weniger löst sich! Und überhaupt nur eine winzige Prise.",
+        "school": "Calciumhydroxid, Ca(OH)₂. Das Lösen gibt Wärme ab, Erhitzen behindert es also. Klares Kalkwasser wird mit Kohlendioxid trüb: Damit weist man das Gas im Atem nach.",
+        "advanced": "0,19 g bei 0 °C, nur 0,07 g bei 100 °C. Das Modell zeigt beide Sorten gleich oft; in Wirklichkeit kommen zwei OH⁻ auf jedes Ca²⁺. Kesselkalk verhält sich ähnlich, darum setzt er sich am Heizstab ab."
+      }
+    },
+    "growScene": "Ein Kristall aus kleinen Würfeln, an den sich Teilchen für Teilchen anlagert.",
+    "haste": "Tempo der Abkühlung",
+    "newSeed": "Neuer Kristall",
+    "blocks": "Teilchen im Kristall",
+    "smooth": "Glätte (100 % ist ein perfekter Würfel)",
+    "pace": {
+      "slow": {
+        "name": "Ganz langsam",
+        "simple": "Jedes Teilchen hat Zeit, einen guten Platz zu finden. Schicht um Schicht wird fertig, und es entstehen glatte Flächen und scharfe Ecken.",
+        "school": "Ein Teilchen auf einer glatten Fläche wird nur von einem Nachbarn gehalten und geht bald wieder. In einer Ecke hat es drei und bleibt. So wird eine Schicht fertig, bevor die nächste beginnt.",
+        "advanced": "Geringe Übersättigung: Wachstum durch Keimbildung von Schichten und an Stufen (Kossel und Stranski). Engpass ist der Beginn einer neuen Schicht; echten Kristallen helfen Schraubenversetzungen, die eine nie endende Stufe liefern."
+      },
+      "middle": {
+        "name": "Mäßig",
+        "simple": "Es geht schneller, aber neue Schichten beginnen, bevor die alten fertig sind. Die Flächen werden holprig.",
+        "school": "Je stärker die Lösung übersättigt ist, desto öfter bleibt ein Teilchen auch an einem ungünstigen Platz.",
+        "advanced": "Auf jeder Fläche wachsen viele Inseln zugleich. Wasser und Fremdstoffe werden eingeschlossen: Darum sieht Haushaltssalz unter der Lupe oft trüb aus."
+      },
+      "fast": {
+        "name": "In Eile",
+        "simple": "Alles klebt, wo es landet. Heraus kommt ein Klumpen ohne schöne Flächen.",
+        "school": "Stark übersättigt: Jeder Platz ist gut genug. In einem Glas entstehen dann viele winzige Kristalle auf einmal statt eines großen.",
+        "advanced": "Kinetische Aufrauung. Wird zudem der Nachschub durch Diffusion zum Engpass, eilen Spitzen voraus und es bilden sich Äste (Dendriten). Das zeigt das Modell nicht, weil die Teilchen hier jeden Platz gleich gut erreichen."
+      }
+    },
+    "example": {
+      "cave": {
+        "name": "Riesen im Bergwerk",
+        "simple": "In einer Höhle in Mexiko gibt es Kristalle, so lang wie ein Bus! Sie hatten sehr viel Zeit zum Wachsen.",
+        "school": "Im Bergwerk von Naica wuchsen Gipskristalle bis 11,4 m Länge und etwa 12 Tonnen Gewicht in heißem Wasser, das immer nur knapp übersättigt war.",
+        "advanced": "Der Gips (CaSO₄·2 H₂O) stammt aus Anhydrit, das sich unter etwa 58 °C etwas besser löst. Die Temperatur blieb Hunderttausende Jahre knapp darunter, darum entstanden kaum neue Keime."
+      },
+      "snow": {
+        "name": "Schneeflocken",
+        "simple": "Auch Schneeflocken sind Kristalle. Sie haben immer sechs Arme, weil Wassermoleküle im Eis Sechsecke bilden.",
+        "school": "Je nach Temperatur und Feuchte entstehen Plättchen, Nadeln oder Sterne. Sie wachsen aus Dampf, nicht aus flüssigem Wasser.",
+        "advanced": "Nakaya ordnete die Formen in den 1930er-Jahren im Labor. Um −15 °C und in sehr feuchter Luft wachsen die verzweigten Sterne, weil die Ecken in frischeren Dampf hineinragen."
+      },
+      "heat": {
+        "name": "Wärme auf Knopfdruck",
+        "simple": "In Handwärmern ist eine klare Flüssigkeit. Knickst du das Metallplättchen, schießen Kristalle hindurch, und es wird warm.",
+        "school": "Das Kissen enthält eine stark übersättigte Lösung von Natriumacetat. Der Knick liefert einen ersten Keim. Beim Kristallisieren wird die Wärme frei, die du vorher beim Auskochen hineingesteckt hast.",
+        "advanced": "Das Trihydrat schmilzt bei 58 °C und gibt etwa 264 bis 289 kJ/kg ab. Unterkühlt bleibt es monatelang flüssig, weil der erste Keim so unwahrscheinlich ist."
+      }
+    },
+    "osmosisScene": "Ein rotes Blutkörperchen in Wasser mit mehr oder weniger Salz. Wasser geht durch seine Membran, und die Zelle schwillt oder schrumpft.",
+    "putInto": "Leg die Zelle in:",
+    "liquid": { "pure": "Reines Wasser", "drip": "Kochsalz-Infusion", "sea": "Meerwasser" },
+    "saltAround": "Salz um die Zelle",
+    "volume": "Volumen der Zelle",
+    "pressure": "Osmotischer Druck außen",
+    "freshCell": "Frische Zelle",
+    "cell": {
+      "balanced": {
+        "name": "Im Gleichgewicht",
+        "simple": "Innen und außen ist es gleich salzig. Der Zelle geht es gut, sie behält ihre Form.",
+        "school": "Wasser geht weiter durch die Membran, aber in beide Richtungen gleich viel. Infusionen im Krankenhaus enthalten darum 0,9 % Salz.",
+        "advanced": "Isoton: 0,90 % NaCl, rechnerisch 308 mOsm/l, wirksam etwa 286, Blut hat etwa 285 bis 290 mOsm/l."
+      },
+      "swells": {
+        "name": "Die Zelle schwillt",
+        "simple": "Innen ist es salziger als außen. Wasser strömt hinein, und die Zelle wird prall.",
+        "school": "Die Membran lässt Wasser durch, aber kein Salz. Nur das Wasser kann den Unterschied also ausgleichen: Es fließt dorthin, wo mehr gelöst ist. Das ist Osmose.",
+        "advanced": "Das Wasser folgt seinem chemischen Potential, meist durch Kanäle (Aquaporine). Volumen nach Ponder: V = 0,4 + 0,6 · 0,9 / c, der feste Anteil ist gerundet."
+      },
+      "bursts": {
+        "name": "Die Zelle ist geplatzt",
+        "simple": "Es ist zu viel Wasser hineingeströmt. Die Haut konnte sich nicht weiter dehnen. Genauso platzen Kirschen im Regen.",
+        "school": "Blutzellen haben keine feste Wand. Pflanzenzellen schon: Sie werden nur prall und drücken dagegen. Darum wird Salat im Wasser knackig.",
+        "advanced": "Hämolyse. Die Scheibe wird erst zur Kugel mit gleicher Oberfläche; mehr als etwa 2 bis 4 % kann sich die Membran nicht dehnen. Die Grenze ist hier beim 1,65-fachen Volumen gesetzt."
+      },
+      "shrinks": {
+        "name": "Die Zelle schrumpelt",
+        "simple": "Außen ist es salziger. Das Wasser verlässt die Zelle, sie wird klein und stachelig.",
+        "school": "Genauso zieht Salz Wasser aus Gurken und schützt Fleisch vor dem Verderben: Bakterien trocknen darin aus. Zucker in der Marmelade tut dasselbe.",
+        "advanced": "Hyperton, die Zellen werden zu Echinozyten. Meerwasser mit etwa 1000 mOsm/l ist mehr als dreimal so konzentriert wie Blut; so salzigen Urin können unsere Nieren nicht machen."
+      }
+    },
+    "reverse": {
+      "simple": "Mit einer starken Pumpe kann man Wasser auch rückwärts durch so eine Haut pressen. So wird aus Meerwasser Trinkwasser.",
+      "school": "Umkehrosmose: Meerwasser hat einen osmotischen Druck von etwa 27 bar. Presst man stärker, geht nur Wasser durch die Membran, und das Salz bleibt zurück.",
+      "advanced": "Π = i · c · R · T, hier für 25 °C gerechnet, als wäre die Lösung verdünnt; bei viel Salz ist der Wert also etwas zu hoch. Echte Anlagen nutzen 40 bis 82 bar für Meerwasser."
+    }
+  }
+}

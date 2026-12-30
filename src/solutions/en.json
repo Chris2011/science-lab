@@ -1,0 +1,159 @@
+{
+  "solutions": {
+    "explain": {
+      "simple": "Salt does not disappear in water. Water molecules pull it apart piece by piece and surround every piece. When all the water is busy, the rest stays at the bottom. If the water leaves or gets cold, the pieces find each other again and become a crystal.",
+      "school": "Water molecules have a slightly negative side (oxygen) and a slightly positive one (hydrogen). With these they pull ions out of the crystal and wrap them up (hydration). At a certain amount as many ions return to the crystal per second as leave it: the solution is saturated.",
+      "advanced": "Whether something dissolves is decided by ΔG = ΔH − TΔS: lattice energy against hydration energy, plus the gain in disorder. If dissolving takes up heat, more dissolves when it is hot (KNO₃); if it gives off heat, less does (Ca(OH)₂), as Le Chatelier's principle demands."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A lot of salt lies at the bottom of a glass and no more dissolves. What do the ions do?",
+        "a": "They keep leaving the crystal and coming back, equally many each second",
+        "b": "They stand still",
+        "c": "They have turned into water",
+        "why": "The balance is a busy one. Watch the crystal: single balls leave all the time, others take their place."
+      },
+      "q2": {
+        "ask": "How do you get large, clear crystals?",
+        "a": "By letting the solution cool or evaporate very slowly",
+        "b": "By cooling it as fast as possible",
+        "c": "By stirring hard",
+        "why": "Slowly, each particle finds a place where many neighbours hold it. In a hurry they stay wherever they land."
+      },
+      "q3": {
+        "ask": "Why does sea water not quench your thirst?",
+        "a": "It is saltier than your cells and draws water out of them",
+        "b": "It is too cold",
+        "c": "It contains no water",
+        "why": "Water moves to where more is dissolved. To get rid of the salt your body needs more water than you drank."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "dissolve": "Dissolve", "grow": "Grow a crystal", "osmosis": "Cell in salt water" },
+    "dissolveScene": "A glass of water with a crystal at the bottom. Particles leave it, are surrounded by water molecules and swim around, others come back.",
+    "curve": "How many grams dissolve in 100 ml of water, against the temperature. The dot shows the amount in the glass.",
+    "added": "Put into 100 ml of water",
+    "temperature": "Temperature of the water",
+    "water": "Show the water around the particles",
+    "dissolved": "Dissolved",
+    "solid": "Still solid",
+    "full": "The water is full (saturated). Heat it or take less.",
+    "room": "Everything is dissolved, and more would fit in.",
+    "substance": {
+      "label": "Substance",
+      "salt": {
+        "name": "Table salt",
+        "simple": "Hot or cold: about the same amount always dissolves, roughly seven teaspoons in a glass.",
+        "school": "NaCl breaks up into Na⁺ (violet) and Cl⁻ (green). As dissolving needs hardly any heat, the curve is almost flat. To get salt from the sea you therefore let the water evaporate instead of cooling it.",
+        "advanced": "ΔH = +3.9 kJ/mol. Salt also lowers the freezing point: ΔT = i · K · b with i = 2 and K = 1.86 K·kg/mol, at best to −21 °C with 23 % salt. That is what grit salt is for."
+      },
+      "saltpetre": {
+        "name": "Saltpetre",
+        "simple": "Here heat helps enormously: in boiling water eighteen times as much dissolves as in ice water. If you let it cool, long needles grow.",
+        "school": "Potassium nitrate, KNO₃. Dissolving takes up heat, the water gets noticeably colder. Because of the steep curve it can be cleaned well: dissolve it hot, let it cool, and pure crystals fall out.",
+        "advanced": "13 g at 0 °C, 246 g at 100 °C. If 169 g are dissolved at 80 °C and cooled to 20 °C, about 137 g crystallise, while impurities stay in solution (recrystallisation)."
+      },
+      "vitriol": {
+        "name": "Copper sulfate",
+        "simple": "It makes blue water and wonderful blue crystals. But it is poisonous and harmful to water animals: do not pour it down the drain.",
+        "school": "Cu²⁺ and SO₄²⁻. The blue comes from copper ions surrounded by water. If you drive out the water by heating, the powder turns white; with a drop of water it is blue again.",
+        "advanced": "CuSO₄·5 H₂O: four water molecules are bound to the copper, the fifth to sulfate through hydrogen bonds. The amounts here refer to the hydrate."
+      },
+      "sugar": {
+        "name": "Sugar",
+        "simple": "Unbelievable: twice as much sugar as water fits into a glass. It becomes syrup. On a string rock candy grows from it.",
+        "school": "Sugar consists of molecules, not of ions. They remain whole and hold on to the water with their many OH groups. So sugar water does not conduct electricity.",
+        "advanced": "Sucrose, 2.0 g per ml of water at 20 °C. Such solutions can be strongly oversaturated, as the thick syrup hinders the molecules from ordering themselves: honey and jam make use of this."
+      },
+      "lime": {
+        "name": "Slaked lime",
+        "simple": "The odd one out: the hotter, the less dissolves! And only a tiny pinch at all.",
+        "school": "Calcium hydroxide, Ca(OH)₂. Dissolving gives off heat, so heating hinders it. Clear lime water turns cloudy with carbon dioxide: with it you can detect the gas in your breath.",
+        "advanced": "0.19 g at 0 °C, only 0.07 g at 100 °C. The model shows both kinds in equal numbers; in reality there are two OH⁻ for each Ca²⁺. Limescale behaves similarly, which is why it settles on the heating rod."
+      }
+    },
+    "growScene": "A crystal made of small cubes to which particle after particle attaches.",
+    "haste": "Speed of cooling",
+    "newSeed": "New crystal",
+    "blocks": "Particles in the crystal",
+    "smooth": "Smoothness (100 % is a perfect cube)",
+    "pace": {
+      "slow": {
+        "name": "Very slowly",
+        "simple": "Every particle has time to find a good place. Layer upon layer is completed, and flat faces and sharp corners are created.",
+        "school": "A particle that sits on a flat face is held by only one neighbour and soon leaves again. In a corner it has three and stays. So a layer is completed before the next one begins.",
+        "advanced": "Low supersaturation: growth by nucleation of layers and at steps (Kossel and Stranski). The start of a new layer is the bottleneck; in real crystals screw dislocations help, which provide a step that never ends."
+      },
+      "middle": {
+        "name": "Moderately",
+        "simple": "It goes faster, but new layers begin before the old ones are complete. The faces become bumpy.",
+        "school": "The more the solution is oversaturated, the more often a particle also stays in an unfavourable place.",
+        "advanced": "Many islands grow at the same time on each face. Water and foreign substances are enclosed: this is why household salt under a magnifying glass often looks cloudy."
+      },
+      "fast": {
+        "name": "In a hurry",
+        "simple": "Everything sticks where it lands. The result is a lump without beautiful faces.",
+        "school": "Strongly oversaturated: every place is good enough. In a glass many tiny crystals are created at once instead of one large one.",
+        "advanced": "Kinetic roughening. If in addition the supply through diffusion becomes the bottleneck, tips grow ahead and branches are formed (dendrites). The model does not show that, because the particles reach every place equally well here."
+      }
+    },
+    "example": {
+      "cave": {
+        "name": "Giants in a mine",
+        "simple": "In a cave in Mexico there are crystals as long as a bus! They had a very long time to grow.",
+        "school": "In the mine of Naica gypsum crystals up to 11.4 m long and about 12 tonnes in weight grew in hot water, always only just oversaturated.",
+        "advanced": "The gypsum (CaSO₄·2 H₂O) comes from anhydrite, which dissolves slightly better below about 58 °C. The temperature stayed just below for hundreds of thousands of years, therefore hardly any new seeds were formed."
+      },
+      "snow": {
+        "name": "Snowflakes",
+        "simple": "Snowflakes are crystals too. They always have six arms, because water molecules in ice form hexagons.",
+        "school": "Depending on temperature and moisture, plates, needles or stars are created. They grow from vapour, not from liquid water.",
+        "advanced": "Nakaya sorted the shapes in the 1930s in the laboratory. Around −15 °C and in very moist air the branched stars grow, since the corners reach out into fresher vapour."
+      },
+      "heat": {
+        "name": "Heat at the click of a button",
+        "simple": "Hand warmers contain a clear liquid. If you click the metal plate, crystals shoot through it and it gets warm.",
+        "school": "The pad holds a strongly oversaturated solution of sodium acetate. The click provides a first seed. When crystallising, the heat is released that you put in earlier when boiling it.",
+        "advanced": "The trihydrate melts at 58 °C and gives off about 264 to 289 kJ/kg. Supercooled, it stays liquid for months, because the first seed is so unlikely."
+      }
+    },
+    "osmosisScene": "A red blood cell in water with more or less salt. Water passes through its membrane, and the cell swells or shrinks.",
+    "putInto": "Put the cell into:",
+    "liquid": { "pure": "Pure water", "drip": "Saline drip", "sea": "Sea water" },
+    "saltAround": "Salt around the cell",
+    "volume": "Volume of the cell",
+    "pressure": "Osmotic pressure outside",
+    "freshCell": "Fresh cell",
+    "cell": {
+      "balanced": {
+        "name": "In balance",
+        "simple": "Inside and outside are equally salty. The cell feels well and keeps its shape.",
+        "school": "Water still passes through the membrane, but equally much in both directions. Drips in hospital therefore contain 0.9 % salt.",
+        "advanced": "Isotonic: 0.90 % NaCl, nominally 308 mOsm/l, in effect about 286, blood has about 285 to 290 mOsm/l."
+      },
+      "swells": {
+        "name": "The cell swells",
+        "simple": "Inside it is saltier than outside. Water moves in, and the cell becomes plump.",
+        "school": "The membrane lets water through, but no salt. So only the water can even out the difference: it flows to where more is dissolved. This is osmosis.",
+        "advanced": "The water follows its chemical potential, mostly through channels (aquaporins). Volume after Ponder: V = 0.4 + 0.6 · 0.9 / c, the fixed share is rounded."
+      },
+      "bursts": {
+        "name": "The cell has burst",
+        "simple": "Too much water has flowed in. The skin could not stretch any further. Cherries burst in the rain in the same way.",
+        "school": "Blood cells have no firm wall. Plant cells do: they only become firm and press against it. That is why lettuce gets crisp in water.",
+        "advanced": "Haemolysis. The disc first becomes a ball with the same surface; more than about 2 to 4 % the membrane cannot stretch. The limit is set here at 1.65 times the volume."
+      },
+      "shrinks": {
+        "name": "The cell shrivels",
+        "simple": "Outside it is saltier. The water leaves the cell, and it becomes small and spiky.",
+        "school": "In the same way salt draws water out of cucumbers and keeps meat from going off: bacteria dry out in it. Sugar in jam does the same.",
+        "advanced": "Hypertonic, the cells become echinocytes. Sea water with about 1000 mOsm/l is more than three times as concentrated as blood; our kidneys cannot make urine that salty."
+      }
+    },
+    "reverse": {
+      "simple": "With a strong pump you can also press water backwards through such a skin. This is how drinking water is made from the sea.",
+      "school": "Reverse osmosis: sea water has an osmotic pressure of about 27 bar. If you press harder, only water passes through the membrane and the salt stays behind.",
+      "advanced": "Π = i · c · R · T, calculated here for 25 °C as if the solution were dilute, so the value is slightly too high for a lot of salt. Real plants use 40 to 82 bar for sea water."
+    }
+  }
+}
