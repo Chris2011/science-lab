@@ -78,6 +78,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Figures without a source looked up: all but the bond lengths of plastic side groups have one now, ten texts were corrected (list in CONTRIBUTING.md).
 - 2026-12-30: Pressure and buoyancy: the air around the wing is the exact solution for flow without friction, the lift numbers follow a small four-seater; the whirls after the stall are only drawn.
 - 2026-12-30: Senses: colours come from computed cone curves, so red and green lamps really excite the cones like yellow light; which hair cells die from noise is drawn by chance.
 - 2026-12-30: Chemical equilibrium: the gas reaches its balance by single particles that meet and part, not by moving towards a computed number.

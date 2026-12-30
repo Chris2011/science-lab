@@ -12,23 +12,23 @@ npm install
 npm run dev
 ```
 
-| Script | Does |
-| --- | --- |
-| `npm run dev` | dev server |
-| `npm run build` | type check + production build into `dist/` |
-| `npm run typecheck` | `vue-tsc --noEmit` |
-| `npm run lint` / `lint:fix` | oxlint |
-| `npm run format` / `format:check` | oxfmt on `src/` and `test/` |
-| `npm run test` / `test:watch` | Vitest unit tests |
-| `npm run test:e2e` | Playwright browser tests (installed Chrome; `PW_CHANNEL=chromium` for Playwright's own) |
-| `npm run storybook` | the UI library in Storybook |
-| `npm run wiki:lint` | checks `docs/llm-wiki/` |
-| `npm run desktop` / `desktop:build` | the desktop app in development / installers in `src-tauri/target/release/bundle/` |
-| `npm run desktop:icons` | all app icons from `public/icon.svg` |
-| `npm run android:init` / `ios:init` | once: creates the native projects in `src-tauri/gen/` (commit them) |
-| `npm run android:dev` / `android:build` | Android app on a device or emulator / APK and AAB |
-| `npm run ios:dev` / `ios:build` | iOS app in the simulator or on a device / IPA (Mac only) |
-| `npm run docker:build` / `docker:up` | the production image / it running on http://localhost:8080 |
+| Script                                  | Does                                                                                    |
+| --------------------------------------- | --------------------------------------------------------------------------------------- |
+| `npm run dev`                           | dev server                                                                              |
+| `npm run build`                         | type check + production build into `dist/`                                              |
+| `npm run typecheck`                     | `vue-tsc --noEmit`                                                                      |
+| `npm run lint` / `lint:fix`             | oxlint                                                                                  |
+| `npm run format` / `format:check`       | oxfmt on `src/` and `test/`                                                             |
+| `npm run test` / `test:watch`           | Vitest unit tests                                                                       |
+| `npm run test:e2e`                      | Playwright browser tests (installed Chrome; `PW_CHANNEL=chromium` for Playwright's own) |
+| `npm run storybook`                     | the UI library in Storybook                                                             |
+| `npm run wiki:lint`                     | checks `docs/llm-wiki/`                                                                 |
+| `npm run desktop` / `desktop:build`     | the desktop app in development / installers in `src-tauri/target/release/bundle/`       |
+| `npm run desktop:icons`                 | all app icons from `public/icon.svg`                                                    |
+| `npm run android:init` / `ios:init`     | once: creates the native projects in `src-tauri/gen/` (commit them)                     |
+| `npm run android:dev` / `android:build` | Android app on a device or emulator / APK and AAB                                       |
+| `npm run ios:dev` / `ios:build`         | iOS app in the simulator or on a device / IPA (Mac only)                                |
+| `npm run docker:build` / `docker:up`    | the production image / it running on http://localhost:8080                              |
 
 ## Structure: package by feature
 
@@ -78,9 +78,6 @@ Figures in the texts of the 18 topics, checked on 2026-12-28. Wikipedia articles
 - Biology: OpenStax Anatomy and Physiology 2e, 18.1 (blood), 19.1 (heart), 23.4 (stomach), 25.5 (kidneys), OpenStax Biology 2e, 4.2 and 5.1 (cells, membrane), Wikipedia (Vacuole, Turgor pressure, Flagellum, Epidermis, Photorespiration, Calvin cycle, Chlorophyll, Red blood cell, Hemoglobin, Human brain, Liver, Pulmonary alveolus, Skeletal muscle, DNA).
 - Physics: NASA fact sheets (planets; Jupiter's 23.1 m/s² is the acceleration at the equator at 1 bar), Wikipedia (Mercury, Venus, Neptune, Uranus, Olympus Mons, Rings of Saturn, Refractive index, Dioptre, Opticks, Snell's window, Drift velocity, Incandescent light bulb, Tennis ball).
 - Calculated: gravity at 400 km, length of years, the pH values of the titration, share of split water molecules, Brewster and limit angles, reflected share of glass, Jupiter's share of the mass, warming of the rolling ball.
-- No source found yet for solutions, cell division and quantum physics: water molecules around an ion (about six), volume at which a blood cell bursts and its fixed part (0.4), temperature below which gypsum dissolves better than anhydrite (58 °C), cells dividing per second in the body, share of the chemotherapy's hits, thickness of the oxide in flash memory.
-- No source found yet for carbon, proteins and relativity: temperature at which C–C bonds break (400 °C), band gap of diamond, bond lengths of side groups in plastics, letters of the beta-globin gene after the start, loss of the A in codon 7 as a cause of thalassaemia, length of the RNA–DNA pairing, 20 years on board to the Galactic Centre at 1 g, optical clocks and height; speed of transcription, the Hafele–Keating figures, the LHC protons and the depth of the funnel only from a page summary.
-- No source found yet: chloroplasts per palisade cell, brain glucose per day, sublimation of caffeine and graphite, vapour pressure of propane at 20 °C, heat of solution of salt, enthalpies of water and ammonia as given, neutral pH at 60 °C, pH in the thylakoids, 0.4 Å of the iron in haem, energy of evaporating sweat on skin (2.26 kJ/g is for boiling water), error of the JPL orbits (page not reachable). They are textbook values as far as known.
 
 Figures of the topics added on 2026-12-29:
 
@@ -104,10 +101,26 @@ Figures of the topics added on 2026-12-29:
 - Senses: Wikipedia (Cone cell, Rod cell, Color blindness, Blind spot (vision), Cochlea, Hair cell, Greenwood function), Govardovskii template for visual pigments, colours without one kind of cone after Viénot, Brettel and Mollon 1999. Chosen, not measured: strength of the lamps, shape of the travelling wave, damage by noise. Sources disagree on the number of rods (92 or 120 million).
 - Pressure and buoyancy: Wikipedia (Density, Barometric formula, Challenger Deep, Iceberg, Magdeburg hemispheres, Freediving, Lift (force), Lift coefficient, Cessna 172). Chosen: fall of the lift after the stall, damping of the bobbing block.
 - Exercises: the food web is a simplified model, its appetites, litters and yearly growth are chosen, not measured. Dating assumes that nothing got in or out of the sample.
-- No source found yet for ecosystems: lifetime of algae in the sea, four to five levels as the usual length of food chains, formation of peat.
-- No source found yet for equilibrium, senses and pressure: number of Mittasch's mixtures, matrix for eyes without M cones, frequency range of speech, nerve fibres of octopuses, boiling point at 5,500 m, height that cabin pressure corresponds to, lift coefficient with flaps, height above which the body no longer recovers.
-- No source found yet for the exercises: the list of isotopes and usual ion charges for building atoms.
 - Calculated: fields and field lines, gain by the iron core, induced voltages, voltages at other concentrations, times of the signals.
-- No source found yet for states, heredity and radioactivity: pressure on Everest (33.7 kPa) and dental X-ray (5–10 µSv) only from a search summary; attenuation of beta rays; age limit of carbon dating; threshold of radiation sickness; weighting factor 20 for alpha; enzyme of the wrinkled pea.
-- No source found yet for reaction speed, immune system and sound: temperature at which proteins lose their shape, how long protection lasts, how far air swings in speech, twice as loud for 10 dB, ultrasound in medicine, frequencies of infrasound sources, whip.
-- No source found yet: horizontal part of the Earth's field (20 µT), saturation of iron (2 T), permeability of soft iron, 31 pairs of spinal nerves, how speed depends on the thickness of a fibre.
+
+Figures that had no source at first, checked on 2026-12-30:
+
+- Water and ions: six water molecules around most ions ([Metal ions in aqueous solution](https://en.wikipedia.org/wiki/Metal_ions_in_aqueous_solution)), heat of solution of salt +3.87 kJ/mol ([Enthalpy change of solution](https://en.wikipedia.org/wiki/Enthalpy_change_of_solution)), enthalpies of water, salt and ammonia ([Standard enthalpy of formation](https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation), [Haber–Bosch process](https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process)), neutral point at 60 °C between the values for 50 and 75 °C ([Self-ionization of water](https://en.wikipedia.org/wiki/Self-ionization_of_water)).
+- Gypsum and anhydrite: 58 °C is the value used for Naica, [Voigt and Freyer 2023](https://www.frontiersin.org/articles/10.3389/fnuen.2023.1208582/full) get 42 ± 1 °C.
+- Carbon: crude oil cracks above 370 to 380 °C ([Vacuum distillation](https://en.wikipedia.org/wiki/Vacuum_distillation)), diamond 5.5 eV ([Band gap](https://en.wikipedia.org/wiki/Band_gap)), graphite 3642 °C ([Carbon](https://en.wikipedia.org/wiki/Carbon)), caffeine 178 °C ([data page](<https://en.wikipedia.org/wiki/Caffeine_(data_page)>)), propane 8.53 bar at 21.1 °C ([Propane](https://en.wikipedia.org/wiki/Propane)), 8.4 bar at 20 °C calculated from the [NIST](https://webbook.nist.gov/cgi/cbook.cgi?ID=C74986&Units=SI&Mask=4) coefficients.
+- Ammonia: about 10,000 attempts ([Alwin Mittasch](https://en.wikipedia.org/wiki/Alwin_Mittasch)).
+- Isotopes and ions: [stable isotopes](https://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes), [Oxidation state](https://en.wikipedia.org/wiki/Oxidation_state). Cu⁺, Ti²⁺, V²⁺, V³⁺ and Cr²⁺ exist, but are not the most common ones.
+- Blood: a red cell of 90 fL can swell to a ball of 150 fL ([Red blood cell](https://en.wikipedia.org/wiki/Red_blood_cell)), iron 0.4 Å out of the plane ([BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=104201); others measured 0.2 to 0.56 Å). The part of the cell without free water is given as [0.41 to 0.48](https://www.sciencedirect.com/science/article/abs/pii/S0011224008000898), measured dry about 0.3; the model uses 0.4.
+- Cells: 330 billion new cells a day, almost 4 million a second ([Sender and Milo 2021](https://www.nature.com/articles/s41591-020-01182-9)), chemotherapy ([Chemotherapy](https://en.wikipedia.org/wiki/Chemotherapy)).
+- Proteins: 8 pairs of RNA and DNA, 10 to 100 letters per second ([RNA polymerase](https://en.wikipedia.org/wiki/RNA_polymerase)), loss of the A in codon 7, called codon 6 in the old numbering ([HbVar](<https://globin.bx.psu.edu/html/huisman/thals/beta/Codon.6.(-A)..GAG(Glu)-@G-G.html>)), start of the gene ([LOVD](https://databases.lovd.nl/shared/refseq/HBB_NM_000518.4_codingDNA.html)), proteins melt between 30 and 90 °C ([Meltome atlas](https://plantae.org/meltome-atlas-revealing-protein-thermal-stability-across-the-tree-of-life-nature-methods/)).
+- Peas: starch-branching enzyme ([John Innes Centre](https://www.jic.ac.uk/research-impact/molecules-from-nature/impact/peas/the-history-of-pea-research-at-the-john-innes-centre/unravelling-the-riddle-of-round-and-wrinkled-pea-seeds-2/)). Brain: about 120 g of glucose a day (Stryer, Biochemistry, from a search summary).
+- Leaves and seas: chloroplasts per cell ([BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107029), mesophyll in general), pH 4 inside the thylakoids ([Thylakoid](https://en.wikipedia.org/wiki/Thylakoid)), algae turn over in 2 to 6 days ([BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102947), Field and others 1998), length of food chains ([Food chain](https://en.wikipedia.org/wiki/Food_chain)), peat ([Peat](https://en.wikipedia.org/wiki/Peat), [FAO](https://www.fao.org/4/x5872e/x5872e05.htm)).
+- Immune system: lifelong after measles ([Measles](https://en.wikipedia.org/wiki/Measles)), coronaviruses often again after 12 months ([Edridge 2020](https://pubmed.ncbi.nlm.nih.gov/32929268/)), memory cells for decades ([Memory B cell](https://en.wikipedia.org/wiki/Memory_B_cell)).
+- Nerves: 31 pairs ([Spinal nerve](https://en.wikipedia.org/wiki/Spinal_nerve)), speed and thickness ([Action potential](https://en.wikipedia.org/wiki/Action_potential)).
+- Hearing and seeing: speech 125 to 4,000 Hz ([StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK578179/), [speech banana](https://learn.helenkeller.org/mod/page/view.php?id=2696)), 10 dB twice as loud ([Sone](https://en.wikipedia.org/wiki/Sone)), [Medical ultrasound](https://en.wikipedia.org/wiki/Medical_ultrasound), [Infrasound](https://en.wikipedia.org/wiki/Infrasound), [Whip](https://en.wikipedia.org/wiki/Whip), octopus eyes ([Cephalopod eye](https://en.wikipedia.org/wiki/Cephalopod_eye)), matrix without M cones ([libDaltonLens](https://github.com/DaltonLens/libDaltonLens/blob/master/libDaltonLens.c)). Calculated: air swings by about 10 nm at 60 dB and 1,000 Hz.
+- Radiation: factor 20 ([Equivalent dose](https://en.wikipedia.org/wiki/Equivalent_dose)), 0.7 Gy and first signs from 0.35 Gy ([Acute radiation syndrome](https://en.wikipedia.org/wiki/Acute_radiation_syndrome)), 50,000 years ([Radiocarbon dating](https://en.wikipedia.org/wiki/Radiocarbon_dating)), beta rays 17/E^1.14 ([Ilten, page 183](https://arxiv.org/pdf/1009.1698), after Evans), one dental image 1 to 8 µSv ([IAEA](https://www.iaea.org/resources/rpop/health-professionals/dentistry/radiation-doses), from a search summary).
+- Magnets: 20 µT ([Erdmagnetfeld](https://de.wikipedia.org/wiki/Erdmagnetfeld)), 1.6 to 2.2 T ([Saturation](<https://en.wikipedia.org/wiki/Saturation_(magnetic)>)), permeability of iron up to 5,000 ([Permeability](<https://en.wikipedia.org/wiki/Permeability_(electromagnetism)>)).
+- Relativity: 20 years to the centre ([Baez](https://math.ucr.edu/home/baez/physics/Relativity/SR/Rocket/rocket.html)), clocks and 1 mm ([Bothwell 2022](https://www.nature.com/articles/s41586-021-04349-7)), [Hafele–Keating](https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment), [Large Hadron Collider](https://en.wikipedia.org/wiki/Large_Hadron_Collider), funnel ([Schwarzschild metric](https://en.wikipedia.org/wiki/Schwarzschild_metric)). Orbits: [JPL](https://ssd.jpl.nasa.gov/planets/approx_pos.html), at worst 600 arcseconds for Saturn.
+- Flying and height: lift coefficients of 3.0 to 3.2 with flaps ([Mason, table 1](https://archive.aoe.vt.edu/mason/Mason_f/ConfigAeroHiLift.pdf)), [Cabin pressurization](https://en.wikipedia.org/wiki/Cabin_pressurization), [Death zone](https://en.wikipedia.org/wiki/Death_zone), 337 mbar on the summit ([Mount Everest](https://en.wikipedia.org/wiki/Mount_Everest)), water boils at 81.3 °C at 50 kPa ([TLV](https://www.tlv.com/en-gb/steam-info/steam-theory/steam-basics/how-to-read-a-steam-table)), sweat 2.4 kJ/g calculated with the formula in [Latent heat](https://en.wikipedia.org/wiki/Latent_heat).
+- Flash memory: 6 nm ([arXiv](https://arxiv.org/pdf/1508.02590)) to 12 nm ([patent](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6229176)), from search summaries.
+- Still without a source: bond lengths of the side groups in plastics (Wikipedia only has 1.76 Å for carbon and chlorine in general).

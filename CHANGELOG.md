@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Corrected figures after checking sources: boiling point at 5,500 m, cabin pressure, onset of radiation sickness, dose of a dental X-ray, chloroplasts per cell, cracking of long chains, gypsum in Naica, oxide in flash memory, RNA–DNA pairs, attempts for the ammonia catalyst.
 - Chemical equilibrium: squeeze, heat and refill a gas that changes colour, look for the best heat and pressure for ammonia, and open, shake and close a bottle of soda.
 - Senses: light on a piece of the retina with three kinds of cones, mixing colours like a screen, night vision and missing cones; tones on the rolled-up inner ear and damage from noise; a test of your own blind spot.
 - Pressure and buoyancy: blocks of seven materials in three liquids, solid or hollow; a balloon from the deepest trench to the height of airliners; air flowing around a wing until it stalls.
