@@ -1,0 +1,117 @@
+{
+  "exercises": {
+    "build": {
+      "ask": "Build a molecule:",
+      "groups": "Number of OH groups on carbon: exactly {count}.",
+      "now": "So far:",
+      "free": "free arms: {count}",
+      "hint": {
+        "1": "Begin with the atom that has the most arms. In the end no arm may be free.",
+        "2": "First connect the carbon atoms, then the others. Hydrogen always comes last.",
+        "3": "Too few hydrogens for all the arms? Then somewhere there is a double or triple bond: choose an atom and press \"Stronger bond\".",
+        "4": "An OH group is an oxygen with a hydrogen on one side and carbon on the other. If no OH group is wanted, oxygen sits between two carbons or hangs on with a double bond.",
+        "5": "Without double bonds, carbon chains have 2 · C + 2 hydrogens, plus 1 for each N and minus 1 for each Cl. For every two that are missing there is one extra bond."
+      },
+      "wrong": {
+        "formula": "That is a different formula. Compare the number of each kind of atom.",
+        "free": "The atoms are right, but some arms are still free. Make bonds stronger.",
+        "groups": "The formula is right, but the number of OH groups is not. The same atoms can be connected in another way."
+      }
+    },
+    "balance": {
+      "ask": "Balance the equation with the smallest whole numbers",
+      "becomes": "becomes",
+      "less": "One less {formula}",
+      "more": "One more {formula}",
+      "atoms": "Atoms",
+      "before": "Before",
+      "after": "After",
+      "alone": "From this level on you count the atoms yourself.",
+      "hint": {
+        "1": "Oxygen and chlorine come in pairs. If the other side has an odd number, double it first.",
+        "2": "Start with the element that occurs in only one substance on each side. Leave the pure element until last.",
+        "3": "Each gas molecule takes one oxygen away from the ore. When burning: first carbon, then hydrogen, oxygen last.",
+        "4": "First bring the oxygen on both sides to the same number, then the metals. When burning: do not forget the oxygen that is already inside.",
+        "5": "Order: carbon, sulfur, hydrogen, oxygen. If you need half an O₂ molecule, double all the numbers."
+      },
+      "wrong": {
+        "open": "Not balanced yet: at least one element occurs unequally often on the two sides.",
+        "multiple": "Balanced, but all numbers can still be divided by the same number."
+      }
+    },
+    "mix": {
+      "ask": {
+        "1": "Add water until the pH is {ph}",
+        "2": "Dilute with water until the pH is {ph}",
+        "3": "Neutralise the liquid exactly: pH {ph}",
+        "4": "Pour in enough to reach pH {ph}",
+        "5": "Mix a buffer with pH {ph}"
+      },
+      "scene": "Beaker, the meter shows pH {ph}",
+      "inside": "In the beaker",
+      "pour": "You can add",
+      "water": "Water",
+      "base": "Sodium hydroxide solution",
+      "added": "Added so far",
+      "now": "The meter shows",
+      "last": "Measured last",
+      "hint": {
+        "1": "Ten times as much liquid moves the pH one step towards 7. So add nine times as much water as there is acid.",
+        "2": "pH = −log₁₀ c for acids and 14 + log₁₀ c for bases. Work out the concentration you need, then the volume: c · V stays the same.",
+        "3": "At the end, acid and base must be equal in amount: c₁ · V₁ = c₂ · V₂.",
+        "4": "Subtract the amounts (c · V) from each other. What is left over is shared by the whole volume: c = remainder / (V₁ + V₂). The pH follows from that.",
+        "5": "Acetic acid has pKa = 4.76. pH = pKa + log₁₀(used up / still there). When half of the acid is used up, the pH is exactly the pKa."
+      },
+      "wrong": {
+        "low": "The pH is still too low, so the liquid is too acidic.",
+        "high": "The pH is too high now, so the liquid is not acidic enough."
+      }
+    },
+    "battery": {
+      "ask": { "cell": "Build a cell with {voltage}", "pack": "Build a battery with {voltage} in all" },
+      "minus": { "left": "The minus pole has to be on the left.", "right": "The minus pole has to be on the right." },
+      "scene": "Two beakers with a metal in each, a salt bridge and a wire with a lamp. One cell of the battery is shown.",
+      "cells": "Cells in a row",
+      "meter": "Voltage in all",
+      "hint": {
+        "1": "The number behind each metal says how strongly it holds on to electrons. The voltage is the difference between the two numbers.",
+        "2": "The voltage is the larger number minus the smaller one. The metal with the smaller number gives electrons away and is the minus pole.",
+        "3": "Each step to a tenth of the ions lowers the number of the metal by 0.059 V divided by the charge of the ion (Ag 1, Al 3, all others 2).",
+        "4": "Voltages of cells in a row add up. Divide the wanted voltage by 2, 3, 4 … and look for a pair of metals with this difference.",
+        "5": "First find the number of cells and the metal that come close. Then make the fine adjustment with the ions: 0.059 V / charge for each power of ten, times the number of cells."
+      },
+      "wrong": {
+        "voltage": "The voltage does not fit yet. Up to 0.01 V beside it counts.",
+        "poles": "The voltage fits, but plus and minus are the wrong way round."
+      }
+    },
+    "atom": {
+      "ask": { "parts": "Build this particle:", "orbitals": "Fill the orbitals of" },
+      "number": "Atomic number: {number}",
+      "protons": "Protons",
+      "neutrons": "Neutrons",
+      "electrons": "Electrons",
+      "scene": "Atom with {protons} protons, {neutrons} neutrons and {electrons} electrons",
+      "built": "Built: {name}, mass number {mass}, charge {charge}",
+      "energy": "Energy: the higher up, the more",
+      "less": "One electron less in {name}",
+      "more": "One electron more in {name}",
+      "inside": "{name}: {count} electrons",
+      "sum": "Electrons in all: {count}",
+      "hint": {
+        "1": "The atomic number is the number of protons. The small number at the top is protons and neutrons together. A neutral atom has as many electrons as protons.",
+        "2": "Neutrons = mass number − atomic number. Atoms of one element with different numbers of neutrons are called isotopes.",
+        "3": "⁺ means that electrons are missing, ⁻ that there are too many. Protons and neutrons do not change when an ion forms.",
+        "4": "Fill from the bottom up. s holds 2, p holds 6, d holds 10. Two exceptions: chromium and copper move one electron from 4s to 3d.",
+        "5": "Start with the neutral atom. Metals lose the electrons of the outermost shell first, so 4s goes before 3d. Negative ions fill up to the next noble gas."
+      },
+      "wrong": {
+        "protons": "The number of protons is not right. Look at the atomic number.",
+        "neutrons": "The number of neutrons is not right. Look at the mass number.",
+        "electrons": "The number of electrons is not right. Look at the charge.",
+        "sum": "The number of electrons in all is not right.",
+        "order": "The sum is right, but the electrons are in the wrong orbitals."
+      }
+    }
+  }
+}

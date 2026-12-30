@@ -1,0 +1,117 @@
+{
+  "exercises": {
+    "build": {
+      "ask": "Baue ein Molekül:",
+      "groups": "Zahl der OH-Gruppen am Kohlenstoff: genau {count}.",
+      "now": "Bisher:",
+      "free": "freie Arme: {count}",
+      "hint": {
+        "1": "Beginne mit dem Atom, das die meisten Arme hat. Am Ende darf kein Arm frei sein.",
+        "2": "Verbinde zuerst die Kohlenstoffatome, dann die anderen. Wasserstoff kommt immer zuletzt.",
+        "3": "Zu wenig Wasserstoff für alle Arme? Dann steckt irgendwo eine Doppel- oder Dreifachbindung: Wähle ein Atom und drücke „Stärkere Bindung“.",
+        "4": "Eine OH-Gruppe ist ein Sauerstoff mit Wasserstoff auf der einen und Kohlenstoff auf der anderen Seite. Ist keine gewünscht, sitzt der Sauerstoff zwischen zwei Kohlenstoffen oder hängt mit einer Doppelbindung.",
+        "5": "Ohne Doppelbindungen haben Kohlenstoffketten 2 · C + 2 Wasserstoffe, dazu 1 für jedes N und 1 weniger für jedes Cl. Für je zwei fehlende gibt es eine zusätzliche Bindung."
+      },
+      "wrong": {
+        "formula": "Das ist eine andere Formel. Vergleiche die Zahl jeder Atomsorte.",
+        "free": "Die Atome stimmen, aber es sind noch Arme frei. Verstärke Bindungen.",
+        "groups": "Die Formel stimmt, die Zahl der OH-Gruppen nicht. Dieselben Atome lassen sich auch anders verbinden."
+      }
+    },
+    "balance": {
+      "ask": "Gleiche die Gleichung mit den kleinsten ganzen Zahlen aus",
+      "becomes": "wird zu",
+      "less": "Ein {formula} weniger",
+      "more": "Ein {formula} mehr",
+      "atoms": "Atome",
+      "before": "Vorher",
+      "after": "Nachher",
+      "alone": "Ab dieser Stufe zählst du die Atome selbst.",
+      "hint": {
+        "1": "Sauerstoff und Chlor kommen paarweise. Steht auf der anderen Seite eine ungerade Zahl, verdopple sie zuerst.",
+        "2": "Beginne mit dem Element, das auf jeder Seite nur in einem Stoff vorkommt. Das reine Element kommt zuletzt.",
+        "3": "Jedes Gasmolekül nimmt dem Erz einen Sauerstoff weg. Beim Verbrennen: erst Kohlenstoff, dann Wasserstoff, zuletzt Sauerstoff.",
+        "4": "Bring zuerst den Sauerstoff auf beiden Seiten auf dieselbe Zahl, dann die Metalle. Beim Verbrennen: Vergiss den Sauerstoff nicht, der schon drin ist.",
+        "5": "Reihenfolge: Kohlenstoff, Schwefel, Wasserstoff, Sauerstoff. Brauchst du ein halbes O₂-Molekül, verdopple alle Zahlen."
+      },
+      "wrong": {
+        "open": "Noch nicht ausgeglichen: Mindestens ein Element kommt auf beiden Seiten verschieden oft vor.",
+        "multiple": "Ausgeglichen, aber alle Zahlen lassen sich noch durch dieselbe Zahl teilen."
+      }
+    },
+    "mix": {
+      "ask": {
+        "1": "Gib Wasser dazu, bis der pH-Wert {ph} ist",
+        "2": "Verdünne mit Wasser, bis der pH-Wert {ph} ist",
+        "3": "Neutralisiere die Flüssigkeit genau: pH {ph}",
+        "4": "Gieße so viel dazu, dass pH {ph} entsteht",
+        "5": "Mische einen Puffer mit pH {ph}"
+      },
+      "scene": "Becherglas, das Messgerät zeigt pH {ph}",
+      "inside": "Im Becherglas",
+      "pour": "Du kannst dazugeben",
+      "water": "Wasser",
+      "base": "Natronlauge",
+      "added": "Bisher dazugegeben",
+      "now": "Das Messgerät zeigt",
+      "last": "Zuletzt gemessen",
+      "hint": {
+        "1": "Zehnmal so viel Flüssigkeit verschiebt den pH-Wert um eine Stufe in Richtung 7. Gib also neunmal so viel Wasser dazu, wie Säure da ist.",
+        "2": "pH = −log₁₀ c bei Säuren und 14 + log₁₀ c bei Laugen. Rechne die nötige Konzentration aus, dann das Volumen: c · V bleibt gleich.",
+        "3": "Am Ende müssen Säure und Lauge gleich viel sein: c₁ · V₁ = c₂ · V₂.",
+        "4": "Zieh die Mengen (c · V) voneinander ab. Was übrig bleibt, verteilt sich auf das ganze Volumen: c = Rest / (V₁ + V₂). Daraus folgt der pH-Wert.",
+        "5": "Essigsäure hat pKs = 4,76. pH = pKs + log₁₀(verbraucht / noch da). Ist die Hälfte der Säure verbraucht, ist der pH-Wert genau der pKs."
+      },
+      "wrong": {
+        "low": "Der pH-Wert ist noch zu niedrig, die Flüssigkeit also zu sauer.",
+        "high": "Der pH-Wert ist jetzt zu hoch, die Flüssigkeit also nicht sauer genug."
+      }
+    },
+    "battery": {
+      "ask": { "cell": "Baue eine Zelle mit {voltage}", "pack": "Baue eine Batterie mit insgesamt {voltage}" },
+      "minus": { "left": "Der Minuspol muss links sein.", "right": "Der Minuspol muss rechts sein." },
+      "scene": "Zwei Bechergläser mit je einem Metall, eine Salzbrücke und ein Draht mit Lampe. Gezeigt ist eine Zelle der Batterie.",
+      "cells": "Zellen hintereinander",
+      "meter": "Spannung insgesamt",
+      "hint": {
+        "1": "Die Zahl hinter jedem Metall sagt, wie stark es Elektronen festhält. Die Spannung ist der Unterschied der beiden Zahlen.",
+        "2": "Die Spannung ist die größere Zahl minus die kleinere. Das Metall mit der kleineren Zahl gibt Elektronen ab und ist der Minuspol.",
+        "3": "Jeder Schritt auf ein Zehntel der Ionen senkt die Zahl des Metalls um 0,059 V geteilt durch die Ladung des Ions (Ag 1, Al 3, alle anderen 2).",
+        "4": "Die Spannungen von Zellen hintereinander addieren sich. Teile die gesuchte Spannung durch 2, 3, 4 … und such ein Metallpaar mit diesem Unterschied.",
+        "5": "Such erst die Zahl der Zellen und das Metall, die nahe herankommen. Dann kommt die Feinarbeit mit den Ionen: 0,059 V / Ladung je Zehnerpotenz, mal die Zahl der Zellen."
+      },
+      "wrong": {
+        "voltage": "Die Spannung passt noch nicht. Bis 0,01 V daneben zählt.",
+        "poles": "Die Spannung passt, aber Plus und Minus sind vertauscht."
+      }
+    },
+    "atom": {
+      "ask": { "parts": "Baue dieses Teilchen:", "orbitals": "Fülle die Orbitale von" },
+      "number": "Ordnungszahl: {number}",
+      "protons": "Protonen",
+      "neutrons": "Neutronen",
+      "electrons": "Elektronen",
+      "scene": "Atom mit {protons} Protonen, {neutrons} Neutronen und {electrons} Elektronen",
+      "built": "Gebaut: {name}, Massenzahl {mass}, Ladung {charge}",
+      "energy": "Energie: je weiter oben, desto mehr",
+      "less": "Ein Elektron weniger in {name}",
+      "more": "Ein Elektron mehr in {name}",
+      "inside": "{name}: {count} Elektronen",
+      "sum": "Elektronen insgesamt: {count}",
+      "hint": {
+        "1": "Die Ordnungszahl ist die Zahl der Protonen. Die kleine Zahl oben sind Protonen und Neutronen zusammen. Ein neutrales Atom hat so viele Elektronen wie Protonen.",
+        "2": "Neutronen = Massenzahl − Ordnungszahl. Atome eines Elements mit verschieden vielen Neutronen heißen Isotope.",
+        "3": "⁺ heißt, dass Elektronen fehlen, ⁻, dass es zu viele sind. Protonen und Neutronen ändern sich nicht, wenn ein Ion entsteht.",
+        "4": "Fülle von unten nach oben. In s passen 2, in p 6, in d 10. Zwei Ausnahmen: Chrom und Kupfer verschieben ein Elektron von 4s nach 3d.",
+        "5": "Beginne mit dem neutralen Atom. Metalle verlieren zuerst die Elektronen der äußersten Schale, also 4s vor 3d. Negative Ionen füllen bis zum nächsten Edelgas auf."
+      },
+      "wrong": {
+        "protons": "Die Zahl der Protonen stimmt nicht. Schau auf die Ordnungszahl.",
+        "neutrons": "Die Zahl der Neutronen stimmt nicht. Schau auf die Massenzahl.",
+        "electrons": "Die Zahl der Elektronen stimmt nicht. Schau auf die Ladung.",
+        "sum": "Die Zahl der Elektronen insgesamt stimmt nicht.",
+        "order": "Die Summe stimmt, aber die Elektronen sitzen in den falschen Orbitalen."
+      }
+    }
+  }
+}
