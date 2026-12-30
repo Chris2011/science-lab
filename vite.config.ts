@@ -13,8 +13,19 @@ export default defineConfig({
       manifest: {
         name: 'Science Lab',
         short_name: 'Science Lab',
-        description: 'Learn physics, chemistry and biology by looking inside things: zoom from everyday substances down to atoms, at every level.',
-        icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml' }],
+        description:
+          'Learn physics, chemistry and biology by looking inside things: zoom from everyday substances down to atoms, at every level.',
+        start_url: '/',
+        display: 'standalone',
+        // the colours of the science-lab-dark theme, so the app does not flash white while it starts
+        background_color: '#131a2b',
+        theme_color: '#14389b',
+        icons: [
+          { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+          { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
       },
     }),
   ],
