@@ -3,15 +3,22 @@ import { computed } from 'vue';
 import type { Flight, Point } from './throwing';
 
 /** The current flight up to `step`, with the finished ones behind it, all at the same scale. */
-const { flight, step, earlier, label } = defineProps<{ flight: Flight; step: number; earlier: Flight[]; label: string }>();
+const { flight, step, earlier, goal, label } = defineProps<{
+  flight: Flight;
+  step: number;
+  earlier: Flight[];
+  /** A place on the ground to hit, and perhaps a wall on the way. */
+  goal?: { distance: number; reach: number; wall?: { x: number; height: number } };
+  label: string;
+}>();
 
 const WIDTH = 160;
 const HEIGHT = 80;
 const GROUND = 8;
 const scale = computed(() => {
   const all = [flight, ...earlier];
-  const farthest = Math.max(10, ...all.map((f) => f.distance));
-  const highest = Math.max(5, ...all.map((f) => f.height));
+  const farthest = Math.max(10, goal ? goal.distance * 1.1 : 0, ...all.map((f) => f.distance));
+  const highest = Math.max(5, (goal?.wall?.height ?? 0) * 1.2, ...all.map((f) => f.height));
   return Math.min((WIDTH - 14) / farthest, (HEIGHT - GROUND - 8) / highest);
 });
 const place = ({ x, y }: Point) => ({ x: 6 + x * scale.value, y: HEIGHT - GROUND - 1.6 - y * scale.value });
@@ -43,6 +50,24 @@ const marks = computed(() => {
       <rect :x="mark.x - 0.15" :y="HEIGHT - GROUND" width="0.3" height="1.5" />
       <text :x="mark.x" :y="HEIGHT - 2.4" font-size="3.6" text-anchor="middle">{{ mark.meters }} m</text>
     </g>
+    <template v-if="goal">
+      <rect
+        :x="6 + (goal.distance - goal.reach) * scale"
+        :y="HEIGHT - GROUND - 0.8"
+        :width="2 * goal.reach * scale"
+        height="1.6"
+        class="fill-success"
+      />
+      <path :d="`M${6 + goal.distance * scale} ${HEIGHT - GROUND}v-8l5 2-5 2`" class="fill-success stroke-success" stroke-width="0.5" />
+      <rect
+        v-if="goal.wall"
+        :x="6 + goal.wall.x * scale - 0.7"
+        :y="HEIGHT - GROUND - goal.wall.height * scale"
+        width="1.4"
+        :height="goal.wall.height * scale"
+        class="fill-error"
+      />
+    </template>
     <polyline
       v-for="(old, i) in earlier"
       :key="i"
