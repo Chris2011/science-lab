@@ -99,6 +99,8 @@ Figures of the topics added on 2026-12-29:
 - Solutions and crystals: Wikipedia (Solubility table, Sucrose, Enthalpy change of solution, Freezing-point depression, Osmosis, Osmotic pressure, Tonicity, Saline, Reverse osmosis, Seawater, Naica Mine, Snowflake, Sodium acetate). Values for potassium nitrate, table salt and sucrose come from a search summary of the table.
 - Cell division: Wikipedia (Cell cycle, Mitosis, Meiosis, Nondisjunction, Down syndrome, P53, Hayflick limit, Cell cycle checkpoint, List of organisms by chromosome count).
 - Quantum physics: Wikipedia (Double-slit experiment, Matter wave, Photoelectric effect, Work function, Quantum tunnelling, Rectangular potential barrier, Scanning tunneling microscope, Uncertainty principle, Schrödinger's cat); constants from CODATA.
+- Exercises: the food web is a simplified model, its appetites, litters and yearly growth are chosen, not measured. Dating assumes that nothing got in or out of the sample.
+- No source found yet for the exercises: the list of isotopes and usual ion charges for building atoms.
 - Calculated: fields and field lines, gain by the iron core, induced voltages, voltages at other concentrations, times of the signals.
 - No source found yet for states, heredity and radioactivity: pressure on Everest (33.7 kPa) and dental X-ray (5–10 µSv) only from a search summary; attenuation of beta rays; age limit of carbon dating; threshold of radiation sickness; weighting factor 20 for alpha; enzyme of the wrinkled pea.
 - No source found yet for reaction speed, immune system and sound: temperature at which proteins lose their shape, how long protection lasts, how far air swings in speech, twice as loud for 10 dB, ultrasound in medicine, frequencies of infrasound sources, whip.

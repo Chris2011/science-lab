@@ -15,7 +15,7 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/app/` | Bootstrap and `styles.css`; `src/app/startApp.ts` only wires (no logic) |
 | `src/app/router.ts` | The routes; each page lives in its feature folder and loads on demand |
 | `src/home/` | The start page |
-| `src/exercises/` | Generated exercises: one generator with its check and one view per kind |
+| `src/exercises/` | Generated exercises, one folder per subject: one generator with its check and one view per kind |
 | `src/settings/` | App settings (level, language, theme) |
 | `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz`, and the solved questions (`progress.ts`, browser storage only) |
 | `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/`, `src/acids/`, `src/battery/`, `src/states/`, `src/rates/`, `src/carbon/`, `src/solutions/` | Chemistry |
