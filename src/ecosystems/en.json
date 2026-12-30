@@ -1,0 +1,186 @@
+{
+  "ecosystems": {
+    "explain": {
+      "simple": "Plants catch the light of the sun. Hares eat plants, foxes eat hares. When something dies, fungi and bacteria take it apart, and plants grow from it again. Everyone needs the others. That is why a meadow changes when only one kind disappears.",
+      "school": "An ecosystem consists of living things and their surroundings: producers (plants), consumers (animals) and decomposers (fungi, bacteria). Energy flows through once, from the light to heat. Matter goes round in a circle. A kind that holds many others in place is called a keystone species: where sea otters were hunted, sea urchins multiplied and grazed away forests of kelp.",
+      "advanced": "Two limits shape food webs: only about a tenth of the energy reaches the next level, and nutrients have to be returned. Control works from below (light, nutrients) and from above (hunters). Along the Aleutian Islands, comparing islands with and without sea otters showed such a cascade; at San Nicolas Island in California it was much weaker. How strongly a kind acts depends on the place."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "All foxes disappear from a meadow. What happens first?",
+        "a": "The hares multiply and the grass gets short",
+        "b": "The grass grows taller",
+        "c": "Nothing, hares do not need foxes",
+        "why": "Nobody hunts the hares any more, so more of them graze. Only then does their food run short. Try it in the meadow."
+      },
+      "q2": {
+        "ask": "Why are there so few big hunters?",
+        "a": "Little energy is left at the end of the food chain",
+        "b": "They sleep most of the time",
+        "c": "They need more sunlight than plants",
+        "why": "Each level gives off most of its energy as heat or leaves it behind as dead matter. At the top hardly anything is left."
+      },
+      "q3": {
+        "ask": "What would happen without fungi and bacteria?",
+        "a": "Dead matter would pile up and plants would run out of nutrients",
+        "b": "Plants would grow faster",
+        "c": "The sun would shine more weakly",
+        "why": "The nutrients would remain locked in leaves and dead animals. Only decomposers bring them back into the soil."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "meadow": "The meadow",
+      "pyramid": "Energy and mass",
+      "cycle": "The cycle of matter"
+    },
+    "meadowScene": "A round meadow with grass, hares and foxes. The grass gets taller or shorter, animals come and go.",
+    "curves": "Curves: grass, hares and foxes over the last {years} years",
+    "lastYears": "last {years} years",
+    "thinLine": "thin line: balance",
+    "kind": {
+      "grass": "Grass on the meadow",
+      "hares": "Hares",
+      "foxes": "Foxes"
+    },
+    "action": {
+      "noFoxes": "Take away the foxes",
+      "foxes": "Release two foxes",
+      "hares": "Release ten hares",
+      "drought": "Two dry years",
+      "restart": "Start again"
+    },
+    "meadow": {
+      "balance": {
+        "name": "All in balance",
+        "simple": "The hares eat as much as grows back. The foxes catch as many hares as are born. Disturb the meadow and see what happens!",
+        "school": "Births and losses cancel each other out for each kind, so the numbers stay the same although animals are born and die all the time.",
+        "advanced": "This is a stable fixed point: all three rates of change are zero, and small disturbances die away. The grass, which can only grow up to a limit, provides the damping."
+      },
+      "swing": {
+        "name": "Up and down",
+        "simple": "Many hares feed many foxes. Then the hares get fewer and the foxes go hungry. After that the hares can recover.",
+        "school": "The curve of the hunters follows the curve of their prey, a little later. The swings get smaller until the balance is reached again.",
+        "advanced": "The hunters lag behind because their numbers depend on past catches. In Lotka and Volterra's equations the swings go on for ever; here the limited grass damps them."
+      },
+      "drought": {
+        "name": "Dry years",
+        "simple": "Hardly any grass grows. First the hares go hungry, then the foxes.",
+        "school": "The disturbance starts at the bottom and moves up: less grass, fewer hares, fewer foxes. Each level feels it later than the one before.",
+        "advanced": "Control from below: the growth rate of the grass drops to a fifth. In balance the number of hares here is set by the foxes, so the lack first shows in the grass and in the foxes' numbers."
+      },
+      "boom": {
+        "name": "Hares everywhere",
+        "simple": "No fox hunts any more. The hares multiply, and the grass gets shorter and shorter.",
+        "school": "Without hunters only the food limits the hares. Their number shoots up beyond what the meadow can feed.",
+        "advanced": "Control from above is gone. The hares head for a new balance in which hunger alone stops them, and overshoot it at first."
+      },
+      "bare": {
+        "name": "The meadow is grazed bare",
+        "simple": "Too many hares, too little grass. Many go hungry. Release foxes and watch the grass come back!",
+        "school": "More hares live here than before, but on short grass, and always close to hunger. If foxes return, the plants recover: hunters protect plants without eating any.",
+        "advanced": "The new balance has more grazers and far fewer plants. Such an effect across two levels is called a trophic cascade."
+      },
+      "empty": {
+        "name": "No hares left",
+        "simple": "Nobody eats the grass now, and foxes find nothing. Release some hares.",
+        "school": "When a kind has disappeared, it does not come back by itself. It has to migrate from elsewhere.",
+        "advanced": "In small populations chance decides as well: bad winters, illness, too few mates. In the model a kind is gone as soon as less than half an animal remains."
+      },
+      "about": {
+        "simple": "This meadow is much simpler than a real one. Real hares have many enemies and foxes also eat mice and berries.",
+        "school": "The rates are chosen so that the swings are easy to see, they are not measured. In the north of Canada, hares and lynx swing in a similar way: there are peaks about every ten years.",
+        "advanced": "Three coupled differential equations: logistic growth of the grass, consumption in proportion to both partners, no saturation. With saturated hunters, more food can even make the balance unstable (paradox of enrichment). The fur records of the Hudson's Bay Company show swings of hare and lynx; besides hunters, winter food plays a part there."
+      }
+    },
+    "choosePyramid": "Which pyramid?",
+    "pyramidScene": "Slabs stacked from plants at the bottom to the top hunters. The larger the area, the larger the value.",
+    "area": "The area of a slab stands for its value.",
+    "share": "The next level keeps",
+    "whereTo": "Where the energy goes",
+    "way": {
+      "heat": "heat",
+      "dead": "decomposers",
+      "eaten": "eaten"
+    },
+    "level": {
+      "producers": "Plants",
+      "grazers": "Plant eaters",
+      "hunters": "Hunters",
+      "top": "Top hunters"
+    },
+    "seaLevel": {
+      "producers": "Tiny algae",
+      "grazers": "Tiny animals",
+      "hunters": "Hunters",
+      "top": "Top hunters"
+    },
+    "pyramid": {
+      "energy": {
+        "unit": "kcal per m² and year",
+        "name": "Energy in a spring",
+        "simple": "Plants catch a lot of energy. Each level uses most of it for living, and it leaves as warmth. So only a little is left for the next one.",
+        "school": "Measured in Silver Springs, a spring in Florida. More than half of what a level takes in is given off as heat. What is left goes to decomposers or is eaten. From the plants' production, 14 % end up as new body of the plant eaters.",
+        "advanced": "The classic energy budget by Howard Odum from 1957. The balance adds up at each level: intake = respiration + dead matter + eaten. An energy pyramid can never stand on its head, as every transfer gives off heat. How much is lost depends on the animals: warm-blooded ones turn far less of their food into body mass than cold-blooded ones."
+      },
+      "biomass": {
+        "unit": "g dry mass per m²",
+        "name": "Mass in the spring",
+        "simple": "If you dried and weighed everything on one square metre, the plants would weigh the most by far. Then come the plant eaters, then the hunters.",
+        "school": "Biomass is what is there at one moment, without water. In Silver Springs there are about 22 g of plants for each gram of plant eater.",
+        "advanced": "Biomass is a stock, production is a flow. The two are connected by the turnover: production divided by biomass. That is why the steps here differ from those of the energy."
+      },
+      "sea": {
+        "unit": "g dry mass per m²",
+        "name": "Upside down in the sea",
+        "simple": "In the English Channel the tiny animals weigh more than the algae they eat! It works because the algae grow back so quickly.",
+        "school": "The algae live only for days and are eaten all the time. At any moment there are few, but over the year far more grows than the animals weigh.",
+        "advanced": "Inverted biomass pyramid: 4 g of phytoplankton carry 21 g of zooplankton. The turnover of the algae is so high that their production is nevertheless larger. The energy pyramid of the same water stands upright."
+      },
+      "rule": {
+        "unit": "of 1,000 parts",
+        "name": "Rule of thumb",
+        "simple": "About a tenth gets to the next level. Of 1,000 parts one is left at the top. Move the slider!",
+        "school": "As a rule of thumb, 10 % arrive at the next level; measured values are mostly between 5 and 20 %. That is why food chains rarely have more than four or five levels, and why the same field feeds more people with plants than with meat.",
+        "advanced": "The share is the product of three: how much is eaten, how much of that is digested and how much of that becomes new body. After n steps the share to the power of n is left. That limits the length of food chains."
+      }
+    },
+    "cycleScene": "A cut through the ground with a plant, a hare, dead leaves and mushrooms. Yellow balls wander between them.",
+    "ball": "Each ball is a bit of nutrient, such as nitrogen or phosphorus.",
+    "decomposers": "Fungi and bacteria at work",
+    "harvest": "Harvest the plants",
+    "fertilise": "Fertilise",
+    "place": {
+      "soil": "In the soil",
+      "plants": "In plants",
+      "animals": "In animals",
+      "dead": "In dead leaves and dung",
+      "gone": "Taken away"
+    },
+    "cycle": {
+      "turning": {
+        "name": "The circle turns",
+        "simple": "The plant takes nutrients from the soil. Some go to the hare. In the end everything lands on the ground, and fungi and bacteria turn it into soil again.",
+        "school": "Nutrients are not used up, they only change their place. No new balls are added, and yet plants can grow again and again.",
+        "advanced": "Pools and flows: in balance as much flows into each pool as out of it. How much lies in a pool depends on how long the particles stay there."
+      },
+      "stuck": {
+        "name": "The circle is broken",
+        "simple": "Nobody takes the dead leaves apart. They pile up, and the plant finds nothing in the soil any more.",
+        "school": "Plants can only take up small dissolved particles such as nitrate or phosphate. Without decomposers the nutrients remain locked in dead matter.",
+        "advanced": "Decomposers release enzymes, break up large molecules and set free ammonium and phosphate (mineralisation). Where it is cold, wet and short of oxygen this is slow in nature too: that is how peat forms."
+      },
+      "poor": {
+        "name": "The soil becomes poor",
+        "simple": "With the harvest the nutrients leave the field. Less and less grows back until you fertilise.",
+        "school": "Each harvest takes nutrients away that would otherwise fall to the ground. Farmers replace them with manure, compost or mineral fertiliser.",
+        "advanced": "Harvest opens the cycle. Nitrogen can also come from the air: bacteria, for example in the roots of clover, bind it, and industry does so with the Haber-Bosch process. Phosphorus has no such supply from the air and comes mostly from mined rock."
+      },
+      "about": {
+        "simple": "The sun's energy is different: it is gone once it has become warmth. That is why the sun has to keep shining.",
+        "school": "Matter goes round, energy flows through: that is the most important difference in an ecosystem. Most of what plants build is never eaten alive and goes straight to the decomposers.",
+        "advanced": "The chances of moving on are chosen, not measured. Losses by washing out or as gas and new supply from rock are left out. Real cycles are never quite closed."
+      }
+    }
+  }
+}

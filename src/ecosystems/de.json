@@ -1,0 +1,186 @@
+{
+  "ecosystems": {
+    "explain": {
+      "simple": "Pflanzen fangen das Licht der Sonne ein. Hasen fressen Pflanzen, Füchse fressen Hasen. Wenn etwas stirbt, zerlegen es Pilze und Bakterien, und daraus wachsen wieder Pflanzen. Jeder braucht die anderen. Darum verändert sich eine Wiese, wenn nur eine Art verschwindet.",
+      "school": "Zu einem Ökosystem gehören Lebewesen und ihre Umgebung: Produzenten (Pflanzen), Konsumenten (Tiere) und Destruenten (Pilze, Bakterien). Energie fließt einmal hindurch, vom Licht zur Wärme. Stoffe laufen im Kreis. Eine Art, an der viele andere hängen, heißt Schlüsselart: Wo Seeotter gejagt wurden, vermehrten sich Seeigel und fraßen ganze Tangwälder ab.",
+      "advanced": "Zwei Grenzen prägen Nahrungsnetze: Nur etwa ein Zehntel der Energie erreicht die nächste Stufe, und Nährstoffe müssen zurückkommen. Gesteuert wird von unten (Licht, Nährstoffe) und von oben (Jäger). Auf den Aleuten zeigte der Vergleich von Inseln mit und ohne Seeotter eine solche Kaskade; an der Insel San Nicolas in Kalifornien war sie viel schwächer. Wie stark eine Art wirkt, hängt vom Ort ab."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Alle Füchse verschwinden von einer Wiese. Was passiert zuerst?",
+        "a": "Die Hasen vermehren sich, und das Gras wird kurz",
+        "b": "Das Gras wächst höher",
+        "c": "Nichts, Hasen brauchen keine Füchse",
+        "why": "Niemand jagt mehr die Hasen, also fressen mehr von ihnen. Erst danach wird ihr Futter knapp. Probier es auf der Wiese aus."
+      },
+      "q2": {
+        "ask": "Warum gibt es so wenige große Jäger?",
+        "a": "Am Ende der Nahrungskette ist nur noch wenig Energie übrig",
+        "b": "Sie schlafen die meiste Zeit",
+        "c": "Sie brauchen mehr Sonnenlicht als Pflanzen",
+        "why": "Jede Stufe gibt den größten Teil ihrer Energie als Wärme ab oder hinterlässt ihn als totes Material. Ganz oben bleibt kaum etwas."
+      },
+      "q3": {
+        "ask": "Was wäre ohne Pilze und Bakterien?",
+        "a": "Totes würde sich stapeln, und den Pflanzen gingen die Nährstoffe aus",
+        "b": "Pflanzen würden schneller wachsen",
+        "c": "Die Sonne würde schwächer scheinen",
+        "why": "Die Nährstoffe blieben in Laub und toten Tieren gefangen. Erst die Zersetzer bringen sie zurück in den Boden."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "meadow": "Die Wiese",
+      "pyramid": "Energie und Masse",
+      "cycle": "Der Kreislauf der Stoffe"
+    },
+    "meadowScene": "Eine runde Wiese mit Gras, Hasen und Füchsen. Das Gras wird höher oder kürzer, Tiere kommen und gehen.",
+    "curves": "Kurven: Gras, Hasen und Füchse in den letzten {years} Jahren",
+    "lastYears": "letzte {years} Jahre",
+    "thinLine": "dünne Linie: Gleichgewicht",
+    "kind": {
+      "grass": "Gras auf der Wiese",
+      "hares": "Hasen",
+      "foxes": "Füchse"
+    },
+    "action": {
+      "noFoxes": "Füchse wegnehmen",
+      "foxes": "Zwei Füchse aussetzen",
+      "hares": "Zehn Hasen aussetzen",
+      "drought": "Zwei trockene Jahre",
+      "restart": "Von vorn"
+    },
+    "meadow": {
+      "balance": {
+        "name": "Alles im Gleichgewicht",
+        "simple": "Die Hasen fressen so viel, wie nachwächst. Die Füchse fangen so viele Hasen, wie geboren werden. Stör die Wiese und sieh, was passiert!",
+        "school": "Bei jeder Art heben sich Geburten und Verluste auf. Darum bleiben die Zahlen gleich, obwohl ständig Tiere geboren werden und sterben.",
+        "advanced": "Das ist ein stabiler Fixpunkt: Alle drei Änderungsraten sind null, und kleine Störungen klingen ab. Die Dämpfung kommt vom Gras, das nur bis zu einer Grenze wachsen kann."
+      },
+      "swing": {
+        "name": "Auf und ab",
+        "simple": "Viele Hasen ernähren viele Füchse. Dann werden die Hasen weniger, und die Füchse hungern. Danach können sich die Hasen erholen.",
+        "school": "Die Kurve der Jäger folgt der Kurve ihrer Beute, etwas später. Die Schwankungen werden kleiner, bis das Gleichgewicht wieder erreicht ist.",
+        "advanced": "Die Jäger hinken hinterher, weil ihre Zahl von früherer Beute abhängt. In den Gleichungen von Lotka und Volterra schwingt es ewig weiter; hier dämpft das begrenzte Gras."
+      },
+      "drought": {
+        "name": "Trockene Jahre",
+        "simple": "Es wächst kaum noch Gras. Erst hungern die Hasen, dann die Füchse.",
+        "school": "Die Störung beginnt unten und wandert nach oben: weniger Gras, weniger Hasen, weniger Füchse. Jede Stufe spürt sie später als die davor.",
+        "advanced": "Steuerung von unten: Die Wachstumsrate des Grases sinkt auf ein Fünftel. Im Gleichgewicht bestimmen hier die Füchse die Zahl der Hasen, darum zeigt sich der Mangel zuerst am Gras und an der Zahl der Füchse."
+      },
+      "boom": {
+        "name": "Hasen überall",
+        "simple": "Kein Fuchs jagt mehr. Die Hasen vermehren sich, und das Gras wird immer kürzer.",
+        "school": "Ohne Jäger begrenzt nur noch das Futter die Hasen. Ihre Zahl schießt über das hinaus, was die Wiese ernähren kann.",
+        "advanced": "Die Steuerung von oben fehlt. Die Hasen streben einem neuen Gleichgewicht zu, in dem nur der Hunger sie bremst, und schießen zuerst darüber hinaus."
+      },
+      "bare": {
+        "name": "Die Wiese ist kahl gefressen",
+        "simple": "Zu viele Hasen, zu wenig Gras. Viele hungern. Setz Füchse aus und sieh zu, wie das Gras wiederkommt!",
+        "school": "Hier leben mehr Hasen als vorher, aber auf kurzem Gras und immer nah am Hunger. Kommen Füchse zurück, erholen sich die Pflanzen: Jäger schützen Pflanzen, ohne sie zu fressen.",
+        "advanced": "Das neue Gleichgewicht hat mehr Pflanzenfresser und viel weniger Pflanzen. So eine Wirkung über zwei Stufen heißt trophische Kaskade."
+      },
+      "empty": {
+        "name": "Keine Hasen mehr",
+        "simple": "Jetzt frisst niemand das Gras, und Füchse finden nichts. Setz ein paar Hasen aus.",
+        "school": "Ist eine Art verschwunden, kommt sie nicht von selbst wieder. Sie muss von anderswo einwandern.",
+        "advanced": "Bei wenigen Tieren entscheidet auch der Zufall: harte Winter, Krankheiten, zu wenige Partner. Im Modell ist eine Art weg, sobald weniger als ein halbes Tier übrig ist."
+      },
+      "about": {
+        "simple": "Diese Wiese ist viel einfacher als eine echte. Echte Hasen haben viele Feinde, und Füchse fressen auch Mäuse und Beeren.",
+        "school": "Die Raten sind so gewählt, dass man die Schwankungen gut sieht, sie sind nicht gemessen. Im Norden Kanadas schwanken Hasen und Luchse ähnlich: Etwa alle zehn Jahre gibt es besonders viele.",
+        "advanced": "Drei gekoppelte Differentialgleichungen: logistisches Wachstum des Grases, Verbrauch proportional zu beiden Partnern, keine Sättigung. Mit satten Jägern kann mehr Futter das Gleichgewicht sogar instabil machen (Paradox der Anreicherung). Die Pelzlisten der Hudson's Bay Company zeigen Schwankungen von Hase und Luchs; neben den Jägern spielt dort das Winterfutter mit."
+      }
+    },
+    "choosePyramid": "Welche Pyramide?",
+    "pyramidScene": "Gestapelte Platten, unten die Pflanzen, oben die Spitzenjäger. Je größer die Fläche, desto größer der Wert.",
+    "area": "Die Fläche einer Platte steht für ihren Wert.",
+    "share": "So viel behält die nächste Stufe",
+    "whereTo": "Wohin die Energie geht",
+    "way": {
+      "heat": "Wärme",
+      "dead": "Zersetzer",
+      "eaten": "gefressen"
+    },
+    "level": {
+      "producers": "Pflanzen",
+      "grazers": "Pflanzenfresser",
+      "hunters": "Jäger",
+      "top": "Spitzenjäger"
+    },
+    "seaLevel": {
+      "producers": "Winzige Algen",
+      "grazers": "Winzige Tiere",
+      "hunters": "Jäger",
+      "top": "Spitzenjäger"
+    },
+    "pyramid": {
+      "energy": {
+        "unit": "kcal pro m² und Jahr",
+        "name": "Energie in einer Quelle",
+        "simple": "Pflanzen fangen viel Energie ein. Jede Stufe braucht das meiste davon zum Leben, und es geht als Wärme weg. Für die nächste bleibt darum nur wenig.",
+        "school": "Gemessen in Silver Springs, einer Quelle in Florida. Mehr als die Hälfte von dem, was eine Stufe aufnimmt, gibt sie als Wärme ab. Der Rest geht an Zersetzer oder wird gefressen. Von dem, was die Pflanzen aufbauen, werden 14 % zu neuem Körper der Pflanzenfresser.",
+        "advanced": "Die klassische Energiebilanz von Howard Odum aus dem Jahr 1957. Sie geht auf jeder Stufe auf: Aufnahme = Atmung + totes Material + Gefressenes. Eine Energiepyramide kann nie auf dem Kopf stehen, denn jede Übertragung gibt Wärme ab. Wie viel verloren geht, hängt von den Tieren ab: Warmblüter machen aus ihrem Futter viel weniger Körpermasse als Kaltblüter."
+      },
+      "biomass": {
+        "unit": "g Trockenmasse pro m²",
+        "name": "Masse in der Quelle",
+        "simple": "Würdest du alles auf einem Quadratmeter trocknen und wiegen, wären die Pflanzen bei Weitem am schwersten. Dann kommen die Pflanzenfresser, dann die Jäger.",
+        "school": "Biomasse ist das, was in einem Moment da ist, ohne Wasser. In Silver Springs kommen auf jedes Gramm Pflanzenfresser etwa 22 g Pflanzen.",
+        "advanced": "Biomasse ist ein Bestand, Produktion ein Fluss. Beide verbindet der Umsatz: Produktion geteilt durch Biomasse. Darum sind die Stufen hier anders als bei der Energie."
+      },
+      "sea": {
+        "unit": "g Trockenmasse pro m²",
+        "name": "Kopfüber im Meer",
+        "simple": "Im Ärmelkanal wiegen die winzigen Tiere mehr als die Algen, die sie fressen! Das klappt, weil die Algen so schnell nachwachsen.",
+        "school": "Die Algen leben nur Tage und werden ständig gefressen. In jedem Moment sind es wenige, aber übers Jahr wächst viel mehr, als die Tiere wiegen.",
+        "advanced": "Umgekehrte Biomassepyramide: 4 g Phytoplankton tragen 21 g Zooplankton. Der Umsatz der Algen ist so hoch, dass ihre Produktion trotzdem größer ist. Die Energiepyramide desselben Wassers steht aufrecht."
+      },
+      "rule": {
+        "unit": "von 1.000 Teilen",
+        "name": "Faustregel",
+        "simple": "Etwa ein Zehntel kommt in die nächste Stufe. Von 1.000 Teilen bleibt ganz oben einer. Schieb den Regler!",
+        "school": "Als Faustregel kommen 10 % in der nächsten Stufe an; gemessen werden meist 5 bis 20 %. Darum haben Nahrungsketten selten mehr als vier oder fünf Stufen, und darum ernährt derselbe Acker mit Pflanzen mehr Menschen als mit Fleisch.",
+        "advanced": "Der Anteil ist ein Produkt aus dreien: wie viel gefressen wird, wie viel davon verdaut wird und wie viel davon neuer Körper wird. Nach n Schritten bleibt der Anteil hoch n übrig. Das begrenzt die Länge von Nahrungsketten."
+      }
+    },
+    "cycleScene": "Ein Schnitt durch den Boden mit Pflanze, Hase, Laub und Pilzen. Gelbe Kugeln wandern dazwischen.",
+    "ball": "Jede Kugel ist ein bisschen Nährstoff, zum Beispiel Stickstoff oder Phosphor.",
+    "decomposers": "Pilze und Bakterien arbeiten",
+    "harvest": "Pflanzen ernten",
+    "fertilise": "Düngen",
+    "place": {
+      "soil": "Im Boden",
+      "plants": "In Pflanzen",
+      "animals": "In Tieren",
+      "dead": "In Laub und Kot",
+      "gone": "Weggebracht"
+    },
+    "cycle": {
+      "turning": {
+        "name": "Der Kreis läuft",
+        "simple": "Die Pflanze holt Nährstoffe aus dem Boden. Ein Teil geht an den Hasen. Am Ende landet alles am Boden, und Pilze und Bakterien machen daraus wieder Erde.",
+        "school": "Nährstoffe werden nicht verbraucht, sie wechseln nur den Ort. Es kommen keine neuen Kugeln dazu, und trotzdem können immer wieder Pflanzen wachsen.",
+        "advanced": "Speicher und Flüsse: Im Gleichgewicht fließt in jeden Speicher so viel hinein wie heraus. Wie viel in einem Speicher liegt, hängt davon ab, wie lange die Teilchen dort bleiben."
+      },
+      "stuck": {
+        "name": "Der Kreis ist unterbrochen",
+        "simple": "Niemand zerlegt das Laub. Es stapelt sich, und die Pflanze findet nichts mehr im Boden.",
+        "school": "Pflanzen können nur kleine gelöste Teilchen aufnehmen, etwa Nitrat oder Phosphat. Ohne Zersetzer bleiben die Nährstoffe im toten Material gefangen.",
+        "advanced": "Zersetzer geben Enzyme ab, spalten große Moleküle und setzen Ammonium und Phosphat frei (Mineralisierung). Wo es kalt, nass und arm an Sauerstoff ist, geht das auch in der Natur langsam: So entsteht Torf."
+      },
+      "poor": {
+        "name": "Der Boden wird arm",
+        "simple": "Mit der Ernte verlassen die Nährstoffe das Feld. Es wächst immer weniger nach, bis du düngst.",
+        "school": "Jede Ernte nimmt Nährstoffe mit, die sonst zu Boden fallen würden. Landwirte ersetzen sie mit Mist, Kompost oder Mineraldünger.",
+        "advanced": "Die Ernte öffnet den Kreislauf. Stickstoff kann auch aus der Luft kommen: Bakterien binden ihn, zum Beispiel in den Wurzeln von Klee, und die Industrie tut es mit dem Haber-Bosch-Verfahren. Phosphor hat keinen solchen Nachschub aus der Luft und stammt meist aus abgebautem Gestein."
+      },
+      "about": {
+        "simple": "Mit der Energie der Sonne ist es anders: Ist sie einmal Wärme geworden, ist sie weg. Darum muss die Sonne immer weiter scheinen.",
+        "school": "Stoffe laufen im Kreis, Energie fließt hindurch: Das ist der wichtigste Unterschied in einem Ökosystem. Das meiste, was Pflanzen aufbauen, wird nie lebend gefressen und geht gleich an die Zersetzer.",
+        "advanced": "Die Chancen für jeden Schritt sind gewählt, nicht gemessen. Verluste durch Auswaschen oder als Gas und Nachschub aus Gestein fehlen. Echte Kreisläufe sind nie ganz geschlossen."
+      }
+    }
+  }
+}
