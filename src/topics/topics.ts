@@ -45,13 +45,22 @@ export const PATHS: { id: string; path: string; topics: string[] }[] = [
   { id: 'stardust', path: '/paths/stardust', topics: ['light', 'elements', 'energy', 'planets', 'reactions', 'leaf', 'blood'] },
 ];
 
-/** Kinds of exercises; `topic` is where one can read up on it. */
+/** Kinds of exercises; `topic` is where one can read up on it, if there is one. */
 export const EXERCISES = [
-  { id: 'build', topic: 'bonding', path: '/exercises/build' },
-  { id: 'balance', topic: 'reactions', path: '/exercises/balance' },
-  { id: 'gene', topic: 'dna', path: '/exercises/gene' },
-  { id: 'breed', topic: 'heredity', path: '/exercises/breed' },
-  { id: 'aim', topic: 'motion', path: '/exercises/aim' },
-  { id: 'wire', topic: 'circuit', path: '/exercises/wire' },
+  { id: 'build', subject: 'chemistry', topic: 'bonding', path: '/exercises/build' },
+  { id: 'balance', subject: 'chemistry', topic: 'reactions', path: '/exercises/balance' },
+  { id: 'mix', subject: 'chemistry', topic: 'acids', path: '/exercises/mix' },
+  { id: 'battery', subject: 'chemistry', topic: 'battery', path: '/exercises/battery' },
+  { id: 'atom', subject: 'chemistry', topic: 'orbitals', path: '/exercises/atom' },
+  { id: 'gene', subject: 'biology', topic: 'dna', path: '/exercises/gene' },
+  { id: 'breed', subject: 'biology', topic: 'heredity', path: '/exercises/breed' },
+  { id: 'family', subject: 'biology', topic: 'heredity', path: '/exercises/family' },
+  { id: 'divide', subject: 'biology', topic: 'division', path: '/exercises/divide' },
+  { id: 'web', subject: 'biology', topic: null, path: '/exercises/web' },
+  { id: 'aim', subject: 'physics', topic: 'motion', path: '/exercises/aim' },
+  { id: 'wire', subject: 'physics', topic: 'circuit', path: '/exercises/wire' },
+  { id: 'lens', subject: 'physics', topic: 'light', path: '/exercises/lens' },
+  { id: 'orbit', subject: 'physics', topic: 'planets', path: '/exercises/orbit' },
+  { id: 'date', subject: 'physics', topic: 'radioactivity', path: '/exercises/date' },
 ] as const;
 export type ExerciseId = (typeof EXERCISES)[number]['id'];

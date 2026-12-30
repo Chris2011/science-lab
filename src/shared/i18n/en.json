@@ -38,7 +38,16 @@
       "gene": "Write a gene",
       "breed": "Choose parents",
       "aim": "Hit the target",
-      "wire": "Set a circuit"
+      "wire": "Set a circuit",
+      "mix": "Mix a solution",
+      "battery": "Build a battery",
+      "atom": "Build an atom",
+      "family": "Solve a family tree",
+      "divide": "Divide a cell",
+      "web": "Balance a food web",
+      "lens": "Guide light",
+      "orbit": "Reach an orbit",
+      "date": "Date a find"
     },
     "substances": {
       "title": "Look inside things",

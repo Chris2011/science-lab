@@ -38,7 +38,16 @@
       "gene": "Gen schreiben",
       "breed": "Eltern wählen",
       "aim": "Ziel treffen",
-      "wire": "Stromkreis einstellen"
+      "wire": "Stromkreis einstellen",
+      "mix": "Lösung mischen",
+      "battery": "Batterie bauen",
+      "atom": "Atom bauen",
+      "family": "Stammbaum lösen",
+      "divide": "Zelle teilen",
+      "web": "Nahrungsnetz ausgleichen",
+      "lens": "Licht lenken",
+      "orbit": "Umlaufbahn treffen",
+      "date": "Probe datieren"
     },
     "substances": {
       "title": "In Dinge hineinschauen",

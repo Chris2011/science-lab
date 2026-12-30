@@ -37,7 +37,9 @@ describe('exercises page', () => {
         .get('input')
         .setValue(true);
       await press('Hint');
-      expect(app.text()).not.toMatch(/\b(exercises|topics|dna|heredity|motion|circuit|bonding|element)\.[a-z]/);
+      expect(app.text()).not.toMatch(
+        /\b(exercises|topics|dna|heredity|motion|circuit|bonding|element|acids|battery|division|planets|radioactivity)\.[a-z]/,
+      );
       await press('Show a solution');
       expect(app.text()).toContain('This is one way to solve it');
       expect(app.text()).not.toMatch(/\bexercises\.[a-z]/);
