@@ -56,15 +56,18 @@ export const EXERCISES = [
   { id: 'mix', subject: 'chemistry', topic: 'acids', path: '/exercises/mix' },
   { id: 'battery', subject: 'chemistry', topic: 'battery', path: '/exercises/battery' },
   { id: 'atom', subject: 'chemistry', topic: 'orbitals', path: '/exercises/atom' },
+  { id: 'shift', subject: 'chemistry', topic: 'equilibrium', path: '/exercises/shift' },
   { id: 'gene', subject: 'biology', topic: 'dna', path: '/exercises/gene' },
   { id: 'breed', subject: 'biology', topic: 'heredity', path: '/exercises/breed' },
   { id: 'family', subject: 'biology', topic: 'heredity', path: '/exercises/family' },
   { id: 'divide', subject: 'biology', topic: 'division', path: '/exercises/divide' },
   { id: 'web', subject: 'biology', topic: 'ecosystems', path: '/exercises/web' },
+  { id: 'match', subject: 'biology', topic: 'senses', path: '/exercises/match' },
   { id: 'aim', subject: 'physics', topic: 'motion', path: '/exercises/aim' },
   { id: 'wire', subject: 'physics', topic: 'circuit', path: '/exercises/wire' },
   { id: 'lens', subject: 'physics', topic: 'light', path: '/exercises/lens' },
   { id: 'orbit', subject: 'physics', topic: 'planets', path: '/exercises/orbit' },
   { id: 'date', subject: 'physics', topic: 'radioactivity', path: '/exercises/date' },
+  { id: 'float', subject: 'physics', topic: 'pressure', path: '/exercises/float' },
 ] as const;
 export type ExerciseId = (typeof EXERCISES)[number]['id'];

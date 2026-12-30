@@ -4,12 +4,13 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Three more kinds of exercises: bring a gas that changes colour into balance, match a colour for eyes with three or two kinds of cones, and hollow out blocks, build rafts, test a crown and lift weights from the sea.
 - Corrected figures after checking sources: boiling point at 5,500 m, cabin pressure, onset of radiation sickness, dose of a dental X-ray, chloroplasts per cell, cracking of long chains, gypsum in Naica, oxide in flash memory, RNA–DNA pairs, attempts for the ammonia catalyst.
 - Chemical equilibrium: squeeze, heat and refill a gas that changes colour, look for the best heat and pressure for ammonia, and open, shake and close a bottle of soda.
 - Senses: light on a piece of the retina with three kinds of cones, mixing colours like a screen, night vision and missing cones; tones on the rolled-up inner ear and damage from noise; a test of your own blind spot.
 - Pressure and buoyancy: blocks of seven materials in three liquids, solid or hollow; a balloon from the deepest trench to the height of airliners; air flowing around a wing until it stalls.
 - Ecosystems: take the foxes from a living meadow and watch hares and grass, compare pyramids of energy and mass, and see nutrients go round until the fungi stop working. The exercise with the food web now links to it.
-- Exercises without end, five for each subject. Chemistry: build a molecule, balance an equation, mix a solution, build a battery, build an atom. Biology: write a gene, choose parents, solve a family tree, divide a cell, balance a food web. Physics: hit a target, set a circuit, steer light, reach an orbit, date a sample. Each has five levels, new tasks are generated every time, and three solved in a row lead to the next level.
+- Exercises without end, at first five for each subject. Chemistry: build a molecule, balance an equation, mix a solution, build a battery, build an atom. Biology: write a gene, choose parents, solve a family tree, divide a cell, balance a food web. Physics: hit a target, set a circuit, steer light, reach an orbit, date a sample. Each has five levels, new tasks are generated every time, and three solved in a row lead to the next level.
 - Solutions and crystals: watch water pull five substances apart, heat until everything dissolves, grow a crystal slowly or in a hurry, and put a blood cell into salt water.
 - Cell division: go through mitosis and meiosis step by step, shuffle chromosomes, let a pair get stuck, and see tissue with a wound, a tumour and a treatment.
 - Quantum physics: particles one by one through two slits with or without a detector, light that knocks electrons out of four metals, and the wave of an electron that tunnels through a barrier.

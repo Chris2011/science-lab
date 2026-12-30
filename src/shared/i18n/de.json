@@ -47,7 +47,10 @@
       "web": "Nahrungsnetz ausgleichen",
       "lens": "Licht lenken",
       "orbit": "Umlaufbahn treffen",
-      "date": "Probe datieren"
+      "date": "Probe datieren",
+      "shift": "Gas ins Gleichgewicht bringen",
+      "match": "Farbe treffen",
+      "float": "Schwimmen und heben"
     },
     "substances": {
       "title": "In Dinge hineinschauen",

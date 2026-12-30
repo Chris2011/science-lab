@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import { checkDivide, checkFault, makeDivide, OUTSIDE } from '@/exercises/biology/divide';
 import { checkGenes, checkKinds, KINDS, makeFamily, type Person, placesOf, possibleGenes } from '@/exercises/biology/family';
+import { answerTo, checkMatch, conesOf, lampsFor, LENGTHS, makeMatch } from '@/exercises/biology/match';
 import { checkWeb, makeWeb, run, scaleOf } from '@/exercises/biology/web';
 import { checkOrbitals, checkParts, electronsIn, makeAtom, MOST, ROOM } from '@/exercises/chemistry/atom';
 import { checkBattery, makeBattery, measure } from '@/exercises/chemistry/battery';
 import { checkMix, makeMix, NOTHING, phIn } from '@/exercises/chemistry/mix';
+import { balanceOf, checkShift, makeShift, RANGE as FLASK } from '@/exercises/chemistry/shift';
 import { type Level, LEVELS } from '@/exercises/exercises';
 import { checkDate, makeDate, MOST_HALVES } from '@/exercises/physics/date';
+import { checkFloat, type FloatTask, makeFloat, outcomeOf, RANGE as SPAN } from '@/exercises/physics/float';
 import { checkLens, makeLens, pictureIn, RANGE, screenOf } from '@/exercises/physics/lens';
 import { checkOrbit, makeOrbit, SPEED, STAR } from '@/exercises/physics/orbit';
 import { seededRandom } from '@/shared/random';
@@ -103,6 +106,34 @@ describe('more exercises can always be solved and are not solved from the start'
       expect(task.solution.halves).toBeLessThanOrEqual(MOST_HALVES);
     });
   });
+  it('shift', () => {
+    many(makeShift, (task) => {
+      expect(checkShift(task, task.solution)).toBe('right');
+      expect(checkShift(task, task.start)).not.toBe('right');
+      for (const knob of ['celsius', 'room', 'halves'] as const) {
+        expect(task.solution[knob]).toBeGreaterThanOrEqual(FLASK[knob][0]);
+        expect(task.solution[knob]).toBeLessThanOrEqual(FLASK[knob][1]);
+      }
+    });
+  });
+  it('match', () => {
+    many(makeMatch, (task, level) => {
+      expect(checkMatch(task, task.solution)).toBe('right');
+      expect(checkMatch(task, task.start)).not.toBe('right');
+      expect(conesOf(task.eye)).toHaveLength(level === 5 ? 2 : 3);
+      if (task.solution.kind === 'single') {
+        expect(task.solution.length >= LENGTHS.min && task.solution.length <= LENGTHS.max).toBe(true);
+      }
+    });
+  });
+  it('float', () => {
+    many(makeFloat, (task) => {
+      expect(checkFloat(task, task.solution)).toBe('right');
+      expect(checkFloat(task, task.start)).not.toBe('right');
+      const { min, max } = SPAN[task.job.mode];
+      expect(task.solution >= min && task.solution <= max).toBe(true);
+    });
+  });
 });
 
 it('dilutes, neutralises and buffers as in the textbook', () => {
@@ -111,6 +142,29 @@ it('dilutes, neutralises and buffers as in the textbook', () => {
   expect(phIn({ liquid, otherStrength: 0.05 }, { water: 0, other: 20 })).toBeCloseTo(7, 2);
   expect(phIn({ liquid: { ...liquid, acid: 'acetic' }, otherStrength: 0.1 }, { water: 0, other: 5 })).toBeCloseTo(4.76, 1);
   expect(phIn({ liquid: { ...liquid, first: 'base' }, otherStrength: 0.1 }, { water: 0, other: 0 })).toBeCloseTo(13, 2);
+});
+
+it('squeezing pairs the gas, warming splits it', () => {
+  const filling = { celsius: 60, room: 100, halves: 140 };
+  const { pairs, singles } = balanceOf(filling);
+  expect(pairs * 2 + singles).toBe(140);
+  expect(balanceOf({ ...filling, room: 40 }).pairs).toBeGreaterThan(pairs);
+  expect(balanceOf({ ...filling, celsius: 90 }).pairs).toBeLessThan(pairs);
+});
+
+it('finds the lamps for given answers of the cones', () => {
+  const answers = (['long', 'middle', 'short'] as const).map((cone) => answerTo(cone, { kind: 'screen', lamps: [30, 60, 20] }));
+  lampsFor(answers as unknown as [number, number, number]).forEach((lamp, i) => expect(lamp).toBeCloseTo([30, 60, 20][i]!, 1));
+});
+
+it('calculates rafts and lifting bags', () => {
+  const raft: FloatTask = { job: { mode: 'raft', material: 'pine', fluid: 'water', below: 100, load: 62.7 }, start: 20, solution: 100 };
+  expect(outcomeOf(raft, 100)).toBeCloseTo(100, 5);
+  expect(checkFloat(raft, 50)).toBe('raft.heavy');
+  // 100 kg of iron push 12.7 l of water aside and need 84.9 l of air at about twice the pressure
+  const lift: FloatTask = { job: { mode: 'lift', material: 'iron', load: 100, depth: 10 }, start: 20, solution: 170 };
+  expect(checkFloat(lift, 170)).toBe('right');
+  expect(checkFloat(lift, 85)).toBe('lift.heavy');
 });
 
 it('adds up the cells of a battery', () => {

@@ -12,6 +12,7 @@ import DivideTask from './biology/DivideTask.vue';
 import biologyEn from './biology/en.json';
 import FamilyTask from './biology/FamilyTask.vue';
 import GeneTask from './biology/GeneTask.vue';
+import MatchTask from './biology/MatchTask.vue';
 import WebTask from './biology/WebTask.vue';
 import AtomTask from './chemistry/AtomTask.vue';
 import BalanceTask from './chemistry/BalanceTask.vue';
@@ -20,6 +21,7 @@ import BuildTask from './chemistry/BuildTask.vue';
 import chemistryDe from './chemistry/de.json';
 import chemistryEn from './chemistry/en.json';
 import MixTask from './chemistry/MixTask.vue';
+import ShiftTask from './chemistry/ShiftTask.vue';
 import de from './de.json';
 import en from './en.json';
 import { LEVELS, type TaskView } from './exercises';
@@ -27,6 +29,7 @@ import AimTask from './physics/AimTask.vue';
 import DateTask from './physics/DateTask.vue';
 import physicsDe from './physics/de.json';
 import physicsEn from './physics/en.json';
+import FloatTask from './physics/FloatTask.vue';
 import LensTask from './physics/LensTask.vue';
 import OrbitTask from './physics/OrbitTask.vue';
 import WireTask from './physics/WireTask.vue';
@@ -47,16 +50,19 @@ const TASKS: Record<ExerciseId, Component> = {
   mix: MixTask,
   battery: BatteryTask,
   atom: AtomTask,
+  shift: ShiftTask,
   gene: GeneTask,
   breed: BreedTask,
   family: FamilyTask,
   divide: DivideTask,
   web: WebTask,
+  match: MatchTask,
   aim: AimTask,
   wire: WireTask,
   lens: LensTask,
   orbit: OrbitTask,
   date: DateTask,
+  float: FloatTask,
 };
 /** Here a check is an experiment that can be repeated after the task is solved: `exercises.<kind>.run`. */
 const RUNS: ExerciseId[] = ['web', 'aim', 'orbit'];

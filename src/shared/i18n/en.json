@@ -47,7 +47,10 @@
       "web": "Balance a food web",
       "lens": "Guide light",
       "orbit": "Reach an orbit",
-      "date": "Date a find"
+      "date": "Date a find",
+      "shift": "Balance a gas",
+      "match": "Match a colour",
+      "float": "Float and lift"
     },
     "substances": {
       "title": "Look inside things",
