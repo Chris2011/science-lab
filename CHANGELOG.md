@@ -4,6 +4,10 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Looking inside things holds 90 substances now instead of 20: food, medicines, the body's own, household, fuels, plastics and six more metals, each with its shape from PubChem.
+- The list can be searched, filtered by first letter and by what the substance is at room temperature, and it comes in pages.
+- Every substance now shows itself in a glass at a temperature you set: ice, liquid, boiling with bubbles and vapour rising out. Substances that never are a liquid, such as dry ice and caffeine, go straight from solid to gas.
+- Corrected: caffeine and acetylene sublimate, so their melting and boiling point are the same one; at exactly the melting or boiling point both forms are now shown side by side instead of only the warmer one.
 - Offline mode works on the published site again: the app registers its service worker itself, and skips it on a page that GitHub Pages answered with 404.
 - The app is published on GitHub Pages: every push to the main branch puts the newest build online.
 
