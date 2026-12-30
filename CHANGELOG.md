@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Three more kinds of exercises: read the zones, the air and the colours of a flame, count bacteria and viruses and pick what gets rid of them, and work out doping, voltages, gates and sums for a chip.
 - Fire and burning: tap through the zones of a candle flame and change the air it gets, find the mixture that burns in the fire triangle, and colour a flame with seven salts, with or without blue glass.
 - Bacteria and viruses: grow a dish for ten hours and watch a medicine pick out the tough ones, follow a virus from landing to bursting, and compare soap, heat, antibiotics and a vaccination.
 - Semiconductors and computers: put phosphorus or boron into silicon, open a diode until an LED lights up, and switch gates until they add.

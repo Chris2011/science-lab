@@ -81,11 +81,13 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Nine more kinds, five for each subject
 - [x] One more for each subject: equilibrium, senses, pressure
 - [x] One more for each subject: metals, hormones, heat
+- [x] One more for each subject: fire, microbes, chips
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Exercises on fire, microbes and chips. The air and the medicine tasks look for their answer the way the learner does, by walking the slider; the salt task only offers choices whose own lines lie far from the one asked for.
 - 2026-12-30: Semiconductors: the carriers follow the mass action law and the real band gap, the diode the Shockley equation scaled so that each material reaches 10 mA at its own voltage; the adder is built from single bits.
 - 2026-12-30: Bacteria and viruses: growth with lag, log and a full dish, and resistance that is there before the medicine and only gets its chance from it; the phage follows the times of the one-step growth experiment.
 - 2026-12-30: Fire: the zones of the flame are drawn from measured temperatures, the windows and ignition temperatures are measured, and how fiercely a mixture burns is only drawn from its distance to the best one.

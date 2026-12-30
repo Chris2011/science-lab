@@ -66,7 +66,10 @@
       "float": "Schwimmen und heben",
       "alloy": "Das richtige Metall wählen",
       "dose": "Die Dosis finden",
-      "insulate": "Dämmen und Wärme nutzen"
+      "insulate": "Dämmen und Wärme nutzen",
+      "burn": "Eine Flamme lesen",
+      "culture": "Mikroben zählen",
+      "chip": "Mit Silizium bauen"
     },
     "substances": {
       "title": "In Dinge hineinschauen",

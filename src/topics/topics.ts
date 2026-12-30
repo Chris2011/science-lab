@@ -62,6 +62,7 @@ export const EXERCISES = [
   { id: 'mix', subject: 'chemistry', topic: 'acids', path: '/exercises/mix' },
   { id: 'battery', subject: 'chemistry', topic: 'battery', path: '/exercises/battery' },
   { id: 'atom', subject: 'chemistry', topic: 'orbitals', path: '/exercises/atom' },
+  { id: 'burn', subject: 'chemistry', topic: 'fire', path: '/exercises/burn' },
   { id: 'alloy', subject: 'chemistry', topic: 'metals', path: '/exercises/alloy' },
   { id: 'shift', subject: 'chemistry', topic: 'equilibrium', path: '/exercises/shift' },
   { id: 'gene', subject: 'biology', topic: 'dna', path: '/exercises/gene' },
@@ -69,6 +70,7 @@ export const EXERCISES = [
   { id: 'family', subject: 'biology', topic: 'heredity', path: '/exercises/family' },
   { id: 'divide', subject: 'biology', topic: 'division', path: '/exercises/divide' },
   { id: 'web', subject: 'biology', topic: 'ecosystems', path: '/exercises/web' },
+  { id: 'culture', subject: 'biology', topic: 'microbes', path: '/exercises/culture' },
   { id: 'dose', subject: 'biology', topic: 'hormones', path: '/exercises/dose' },
   { id: 'match', subject: 'biology', topic: 'senses', path: '/exercises/match' },
   { id: 'aim', subject: 'physics', topic: 'motion', path: '/exercises/aim' },
@@ -78,5 +80,6 @@ export const EXERCISES = [
   { id: 'date', subject: 'physics', topic: 'radioactivity', path: '/exercises/date' },
   { id: 'float', subject: 'physics', topic: 'pressure', path: '/exercises/float' },
   { id: 'insulate', subject: 'physics', topic: 'heat', path: '/exercises/insulate' },
+  { id: 'chip', subject: 'physics', topic: 'chips', path: '/exercises/chip' },
 ] as const;
 export type ExerciseId = (typeof EXERCISES)[number]['id'];
