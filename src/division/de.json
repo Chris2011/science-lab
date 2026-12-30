@@ -1,0 +1,194 @@
+{
+  "division": {
+    "explain": {
+      "simple": "Du hast als eine einzige Zelle angefangen. Sie teilte sich, und wieder, und wieder. Vor jeder Teilung kopiert die Zelle ihre Baupläne, damit beide neuen Zellen alles bekommen. Nur Ei- und Samenzellen sind anders: Sie bekommen bloß die Hälfte, denn die andere kommt vom anderen Elternteil.",
+      "school": "Bei der Mitose werden aus einer Zelle mit 46 Chromosomen zwei mit je 46 und denselben Genen. Bei der Meiose werden aus einer Zelle mit 46 vier mit je 23, und jede ist anders: Stücke werden getauscht, und der Zufall entscheidet, welches Chromosom eines Paares wohin geht.",
+      "advanced": "Vor jeder Teilung wird die DNA in der S-Phase kopiert. Kontrollpunkte vor dem Kopieren, vor der Mitose und vor dem Trennen der Hälften halten den Zyklus an, wenn etwas nicht stimmt. Fehlen Proteine wie p53, teilen sich auch beschädigte Zellen weiter. Mehr als die Hälfte aller menschlichen Krebserkrankungen hat p53 verloren."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Eine Hautzelle mit 46 Chromosomen teilt sich. Wie viele hat jede neue Zelle?",
+        "a": "46",
+        "b": "23",
+        "c": "92",
+        "why": "Die Chromosomen wurden vorher kopiert. Jede neue Zelle bekommt eine Hälfte jedes Chromosoms, also wieder einen vollen Satz."
+      },
+      "q2": {
+        "ask": "Warum sind Geschwister verschieden, obwohl sie dieselben Eltern haben?",
+        "a": "In jeder Ei- und Samenzelle werden die Chromosomen neu gemischt",
+        "b": "Weil sie an verschiedenen Tagen geboren sind",
+        "c": "Die Gene der Mutter ändern sich mit jedem Kind",
+        "why": "Für jedes der 23 Paare entscheidet der Zufall, dazu werden Stücke getauscht. Drück auf „Noch einmal“ und vergleiche die vier Zellen."
+      },
+      "q3": {
+        "ask": "Was macht eine Krebszelle gefährlich?",
+        "a": "Sie teilt sich weiter, obwohl sie aufhören sollte",
+        "b": "Sie ist größer als alle anderen",
+        "c": "Sie kommt von außen wie ein Virus",
+        "why": "Gesunde Zellen hören auf, wenn kein Platz mehr ist. Krebszellen haben diese Bremse durch Änderungen in ihren Genen verloren."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": { "mitosis": "Zwei gleiche Zellen", "meiosis": "Ei- und Samenzellen", "tissue": "Gewebe und Krebs" },
+    "stage": "Schritt",
+    "back": "Zurück",
+    "next": "Weiter",
+    "mother": "von der Mutter",
+    "father": "vom Vater",
+    "mitosisScene": "Eine Zelle in Teilung mit drei Chromosomenpaaren, die sich in der Mitte aufreihen und auseinandergezogen werden.",
+    "why": {
+      "simple": "In deinem Körper teilen sich jede Sekunde Millionen Zellen, zum Beispiel in der Haut und im Blut. Hier siehst du drei Chromosomenpaare statt 23, damit du ihnen folgen kannst.",
+      "school": "Die Mitose dient Wachstum und Ersatz. Bakterien teilen sich einfacher, sie haben keinen Zellkern. Menschen haben 46 Chromosomen, Hunde 78, Erbsen 14 und eine Ameisenart nur 2.",
+      "advanced": "Die Teilung selbst dauert nur etwa ein Zehntel des Zyklus; der Rest ist Interphase (G₁, S, G₂). Normale menschliche Zellen hören nach etwa 40 bis 60 Teilungen auf (Hayflick-Grenze), weil die Enden der Chromosomen, die Telomere, kürzer werden."
+    },
+    "mitosis": {
+      "copied": {
+        "name": "Alles ist kopiert",
+        "simple": "Im Zellkern liegen die Baupläne als lockere Fäden herum. Jeder ist schon kopiert, darum sind sie doppelt.",
+        "school": "Interphase. Die DNA ist locker, damit sie gelesen werden kann. In der S-Phase wurde jedes Chromosom verdoppelt; die beiden Hälften (Chromatiden) hängen in der Mitte zusammen.",
+        "advanced": "Späte Interphase (G₂). Ringe aus Cohesin halten die Schwesterchromatiden zusammen. Die Haftstelle ist das Zentromer."
+      },
+      "packing": {
+        "name": "Einpacken",
+        "simple": "Die Fäden rollen sich zu kurzen, dicken Päckchen auf. So verheddern sie sich nicht. Der Zellkern öffnet sich.",
+        "school": "Prophase. Jetzt sieht man im Mikroskop die typische X-Form. Die Hülle des Zellkerns zerfällt in Bläschen.",
+        "advanced": "Condensin legt die DNA in Schleifen. In der Prometaphase greifen die Fäden der Spindel (Mikrotubuli) an den Kinetochoren der Zentromere an."
+      },
+      "lineUp": {
+        "name": "Aufstellen in der Mitte",
+        "simple": "Fäden von links und rechts ziehen an den Päckchen, bis alle genau in der Mitte stehen.",
+        "school": "Metaphase. Jedes Chromosom hängt an beiden Seiten. Erst wenn das für alle stimmt, geht es weiter.",
+        "advanced": "Der Spindelkontrollpunkt wartet auf das letzte Kinetochor ohne Zugspannung. Ein einziges genügt, um alles anzuhalten."
+      },
+      "apart": {
+        "name": "Auseinanderziehen",
+        "simple": "Jetzt! Jedes Doppelpäckchen teilt sich, und die Hälften werden auf entgegengesetzte Seiten gezogen.",
+        "school": "Anaphase. Die Arme hängen hinterher, weil der Faden in der Mitte zieht. Beide Seiten bekommen genau das Gleiche.",
+        "advanced": "Der APC/C lässt Securin abbauen, Separase schneidet das Cohesin. Die Mikrotubuli verkürzen sich am Kinetochor und am Pol, und die Zelle streckt sich."
+      },
+      "nuclei": {
+        "name": "Zwei Zellkerne",
+        "simple": "Um jede Gruppe bildet sich eine neue Hülle. Die Zelle schnürt sich in der Mitte ein.",
+        "school": "Telophase. Die Chromosomen werden wieder locker. Bei Tierzellen zieht sich ein Ring zusammen, bei Pflanzen wächst eine neue Wand dazwischen.",
+        "advanced": "Der Ring aus Aktin und Myosin schnürt die Zelle ein (Zytokinese). Bei Pflanzen verschmelzen Vesikel zur Zellplatte."
+      },
+      "cells": {
+        "name": "Zwei neue Zellen",
+        "simple": "Fertig: zwei Zellen, jede mit allen Bauplänen. Beide können wachsen und sich wieder teilen.",
+        "school": "Vergleiche: In jeder Zelle drei orange und drei blaue Fäden, wie am Anfang, aber einfach statt doppelt.",
+        "advanced": "G₁-Phase, Chromosomen aus einem Chromatid. Viele Zellen verlassen den Zyklus jetzt (G₀) und übernehmen eine Aufgabe, Nervenzellen meist für immer."
+      }
+    },
+    "meiosisScene": "Eine Zelle mit drei Chromosomenpaaren, die sich zweimal in vier Zellen mit halb so vielen Chromosomen teilt.",
+    "results": "Die vier Zellen am Ende",
+    "chromosomes": "{count} Chromosomen",
+    "again": "Noch einmal",
+    "stuck": "Ein Paar bleibt hängen",
+    "mixing": {
+      "simple": "Drück auf „Noch einmal“: Die vier Zellen werden jedes Mal anders. Darum sind keine zwei Kinder derselben Eltern gleich, außer eineiige Zwillinge.",
+      "school": "Bei drei Paaren gibt es 8 Verteilungen, bei unseren 23 Paaren {all}. Mit dem Austausch von Stücken wird es praktisch endlos.",
+      "advanced": "2²³ = {all} Kombinationen ohne Crossing-over. Im Mittel gibt es ein bis zwei Austausche pro Chromosom, in Eizellen mehr als in Samenzellen. Das Modell tauscht an einer festen Stelle und nur bei 8 von 10 Paaren."
+    },
+    "mistake": {
+      "simple": "Manchmal trennt sich ein Paar nicht. Dann haben zwei Zellen eins zu viel und zwei eins zu wenig. Aus den meisten dieser Zellen entsteht kein Kind.",
+      "school": "Wird eine Eizelle mit zwei Chromosomen 21 befruchtet, hat das Kind drei: Down-Syndrom, weltweit etwa 1 von 1000 Geburten. Das Risiko steigt mit dem Alter der Mutter.",
+      "advanced": "Nondisjunction, hier in der Meiose I. Die Eizellen einer Frau warten seit vor ihrer Geburt in der Prophase I, jahrzehntelang; dabei geht Cohesin verloren. Das Risiko für Trisomie 21 liegt mit 20 unter 0,1 %, mit 45 bei etwa 3 %."
+    },
+    "meiosis": {
+      "copied": {
+        "name": "Alles ist kopiert",
+        "simple": "Es beginnt wie immer: Jeder Bauplan ist zweimal da, einmal von der Mutter, einmal vom Vater, und jeder wurde kopiert.",
+        "school": "46 Chromosomen: 23 von der Mutter, 23 vom Vater. Die Partner eines Paares tragen dieselben Gene, aber oft in verschiedenen Versionen.",
+        "advanced": "Prämeiotische S-Phase. Bei Männern geschieht das ab der Pubertät ständig, bei Frauen schon vor der Geburt."
+      },
+      "pairing": {
+        "name": "Partner finden sich",
+        "simple": "Jetzt passiert etwas Besonderes: Die Partner von Mutter und Vater legen sich nebeneinander und tauschen Stücke!",
+        "school": "Prophase I. Die homologen Chromosomen paaren sich. Benachbarte Hälften überkreuzen sich und tauschen Enden aus (Crossing-over). So entstehen gemischte Chromosomen.",
+        "advanced": "Spo11 schneidet beide Stränge der DNA; die Reparatur nutzt den Partner als Vorlage. Mindestens ein Austausch pro Paar ist nötig, um die Paare bis zur Trennung zusammenzuhalten."
+      },
+      "pairsLineUp": {
+        "name": "Paare in der Mitte",
+        "simple": "Die Paare stehen in der Mitte. Wer links steht und wer rechts, ist reiner Zufall.",
+        "school": "Metaphase I. Jedes Paar richtet sich unabhängig von den anderen aus: Darum werden Merkmale auf verschiedenen Chromosomen unabhängig vererbt.",
+        "advanced": "Hier hat Mendels Unabhängigkeitsregel ihre Ursache. Beide Schwesterkinetochore zeigen zum selben Pol, anders als bei der Mitose."
+      },
+      "pairsApart": {
+        "name": "Erste Teilung",
+        "simple": "Die Partner verabschieden sich. Jede Seite bekommt einen von jedem Paar, noch doppelt.",
+        "school": "Anaphase I. Hier wird die Zahl halbiert. Bei der Mitose würden sich die Hälften trennen, hier trennen sich ganze Chromosomen.",
+        "advanced": "Cohesin wird nur an den Armen geschnitten; am Zentromer schützt es Shugoshin bis zur zweiten Teilung."
+      },
+      "two": {
+        "name": "Zwei Zellen",
+        "simple": "Zwei Zellen, jede mit der Hälfte der Chromosomen. Sie sind aber noch doppelt, also braucht es noch eine Teilung.",
+        "school": "Jede Zelle hat einen Partner von jedem Paar. Vor der zweiten Teilung wird nicht kopiert.",
+        "advanced": "Haploid, aber mit je zwei Chromatiden (1n, 2c). Bei Eizellen ist die Teilung extrem ungleich: Eine wird zum winzigen Polkörperchen."
+      },
+      "lineUp": {
+        "name": "Noch einmal aufstellen",
+        "simple": "In beiden Zellen stellen sich die Päckchen noch einmal in der Mitte auf.",
+        "school": "Metaphase II, wie bei der Mitose, aber mit der halben Zahl.",
+        "advanced": "Menschliche Eizellen halten hier an und beenden die Teilung erst, wenn eine Samenzelle eindringt."
+      },
+      "apart": {
+        "name": "Zweite Teilung",
+        "simple": "Jetzt trennen sich auch die Hälften.",
+        "school": "Anaphase II. Weil Stücke getauscht wurden, sind die Hälften nicht mehr gleich.",
+        "advanced": "Nun schneidet Separase auch das Cohesin am Zentromer, denn Shugoshin ist weg."
+      },
+      "four": {
+        "name": "Vier verschiedene Zellen",
+        "simple": "Vier Zellen, jede mit einem halben Satz, und keine wie die andere. Trifft eine davon auf eine Zelle des anderen Elternteils, beginnt ein neuer Mensch.",
+        "school": "Bei Männern werden alle vier zu Samenzellen. Bei Frauen wird nur eine zur Eizelle, sie behält fast alle Vorräte.",
+        "advanced": "Haploid mit je einem Chromatid (1n, 1c). Bei der Befruchtung werden aus 23 + 23 wieder 46; ohne diese Halbierung verdoppelte sich die Zahl mit jeder Generation."
+      }
+    },
+    "tissueScene": "Gewebe aus runden Zellen. Gesunde füllen die Fläche und hören auf, veränderte türmen sich auf.",
+    "action": {
+      "wound": "Wunde machen",
+      "mutate": "Bremse einer Zelle zerstören",
+      "treat": "Mittel gegen Zellen in Teilung",
+      "restart": "Neu beginnen"
+    },
+    "healthy": "Gesunde Zellen",
+    "mutant": "Zellen ohne Bremse",
+    "situation": {
+      "growing": {
+        "name": "Das Gewebe wächst",
+        "simple": "Die Zellen am Rand haben Platz, also teilen sie sich. In der Mitte ist es ruhig.",
+        "school": "In einer Wunde ist es genauso: Verletzte Nachbarn und Blutplättchen senden Wachstumssignale, und die Ränder schließen sich.",
+        "advanced": "Wachstumsfaktoren wie EGF und PDGF holen Zellen aus G₀ zurück in den Zyklus, über den Restriktionspunkt in G₁ hinweg."
+      },
+      "full": {
+        "name": "Voll: Alle hören auf",
+        "simple": "Es ist kein Platz mehr, und alle Zellen hören auf, sich zu teilen. Mach eine Wunde: Sofort fangen sie wieder an.",
+        "school": "Kontakthemmung: Zellen, die sich ringsum berühren, hören auf. In Wirklichkeit sterben weiter einzelne Zellen und werden ersetzt.",
+        "advanced": "Kontakte über Cadherine und der Hippo-Weg halten YAP aus dem Kern fern; Hemmstoffe wie p21 und p27 halten den Zyklus an."
+      },
+      "tumour": {
+        "name": "Ein Tumor wächst",
+        "simple": "Die roten Zellen hören nicht mehr. Sie teilen sich weiter, klettern übereinander und verdrängen die gesunden.",
+        "school": "Für den Anfang reicht eine beschädigte Zelle, meist müssen aber mehrere Gene verändert sein: Das Gaspedal klemmt, und die Bremsen versagen. Das dauert Jahre, darum ist Krebs im Alter häufiger.",
+        "advanced": "Onkogene (etwa RAS) und verlorene Tumorsuppressoren (etwa TP53, RB1). Bösartig wird der Tumor erst, wenn Zellen in anderes Gewebe einwachsen und Metastasen bilden; das zeigt das Modell nicht."
+      },
+      "treated": {
+        "name": "Behandelt, aber nicht alle sind weg",
+        "simple": "Das Mittel hat die meisten roten Zellen erwischt, einige haben überlebt. Sie wachsen weiter. Darum muss man mehrmals behandeln.",
+        "school": "Eine Chemotherapie trifft Zellen, die sich gerade teilen. Das trifft auch gesunde, die sich oft teilen: Haare, Darm, Blut. Daher kommen die Nebenwirkungen.",
+        "advanced": "Jeder Zyklus tötet einen bestimmten Anteil, keine bestimmte Zahl (Log-Kill). Überlebende können resistent sein, darum kombiniert man mehrere Mittel."
+      },
+      "cured": {
+        "name": "Keine rote Zelle mehr",
+        "simple": "Alle roten Zellen sind weg, und die gesunden schließen die Lücken.",
+        "school": "Je früher man Krebs findet, desto weniger Zellen muss man treffen. Dafür sind Vorsorgeuntersuchungen da.",
+        "advanced": "In Wirklichkeit sieht man einzelne übrige Zellen nicht. Man spricht darum von Remission und kontrolliert weiter."
+      }
+    },
+    "brakes": {
+      "simple": "Fast immer hält der Körper beschädigte Zellen selbst auf: Sie reparieren sich, oder sie schalten sich ab.",
+      "school": "Kontrollpunkte prüfen, ob die DNA heil ist. Lässt sie sich nicht reparieren, tötet sich die Zelle selbst (Apoptose). Rauchen und UV-Licht verursachen mehr Schäden, als sich reparieren lassen.",
+      "advanced": "Das Modell ist nur ein Bild: eine Schicht mit 271 Plätzen, eine feste Chance zur Teilung und Mutanten, die auch nach oben wachsen. Raten und Anteile sind nicht gemessen."
+    }
+  }
+}

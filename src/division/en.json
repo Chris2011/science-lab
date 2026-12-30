@@ -1,0 +1,194 @@
+{
+  "division": {
+    "explain": {
+      "simple": "You began as a single cell. It divided, and again, and again. Before each division the cell copies its building plans, so that both new cells get everything. Only egg and sperm cells are different: they get just half, because the other half comes from the other parent.",
+      "school": "In mitosis one cell with 46 chromosomes becomes two with 46 each, with the same genes. In meiosis one cell with 46 becomes four with 23 each, and each is different: pieces are exchanged, and chance decides which chromosome of a pair goes where.",
+      "advanced": "Before each division the DNA is copied in the S phase. Checkpoints before copying, before mitosis and before separating the halves stop the cycle if something is wrong. If proteins such as p53 are missing, cells with damage keep dividing. More than half of all human cancers have lost p53."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A skin cell with 46 chromosomes divides. How many does each new cell have?",
+        "a": "46",
+        "b": "23",
+        "c": "92",
+        "why": "The chromosomes were copied before. Each new cell gets one half of every chromosome, that is again a full set."
+      },
+      "q2": {
+        "ask": "Why are brothers and sisters different although they have the same parents?",
+        "a": "In every egg and sperm cell the chromosomes are mixed anew",
+        "b": "Because they were born on different days",
+        "c": "The mother's genes change with every child",
+        "why": "Chance decides for each of the 23 pairs, and pieces are exchanged as well. Press \"Once more\" and compare the four cells."
+      },
+      "q3": {
+        "ask": "What makes a cancer cell dangerous?",
+        "a": "It keeps dividing although it should stop",
+        "b": "It is bigger than all the others",
+        "c": "It comes from outside, like a virus",
+        "why": "Healthy cells stop when there is no more room. Cancer cells have lost this brake through changes in their genes."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": { "mitosis": "Two equal cells", "meiosis": "Egg and sperm cells", "tissue": "Tissue and cancer" },
+    "stage": "Stage",
+    "back": "Back",
+    "next": "Next",
+    "mother": "from the mother",
+    "father": "from the father",
+    "mitosisScene": "A dividing cell with three pairs of chromosomes that line up in the middle and are pulled apart.",
+    "why": {
+      "simple": "In your body millions of cells divide every second, for example in the skin and in the blood. Here you see three pairs of chromosomes instead of 23, so you can follow them.",
+      "school": "Mitosis is for growth and replacement. Bacteria divide more simply, as they have no nucleus. Humans have 46 chromosomes, dogs 78, peas 14, and one ant species only 2.",
+      "advanced": "The division itself takes only about a tenth of the cycle; the rest is interphase (G₁, S, G₂). Normal human cells stop after about 40 to 60 divisions (Hayflick limit), because the ends of the chromosomes, the telomeres, get shorter."
+    },
+    "mitosis": {
+      "copied": {
+        "name": "Everything is copied",
+        "simple": "In the nucleus the building plans lie around as loose threads. Each one has already been copied, therefore they are double.",
+        "school": "Interphase. The DNA is loose, so that it can be read. In the S phase each chromosome was doubled; the two halves (chromatids) hang together in the middle.",
+        "advanced": "Late interphase (G₂). Rings of cohesin hold the sister chromatids together. The point of attachment is the centromere."
+      },
+      "packing": {
+        "name": "Packing up",
+        "simple": "The threads roll up into short, thick packets. This way they do not get tangled. The nucleus opens.",
+        "school": "Prophase. Now you can see the typical X shape in the microscope. The envelope of the nucleus breaks up into bubbles.",
+        "advanced": "Condensin folds the DNA into loops. In prometaphase the threads of the spindle (microtubules) grip the kinetochores at the centromeres."
+      },
+      "lineUp": {
+        "name": "Lining up in the middle",
+        "simple": "Threads from left and right pull at the packets until all of them stand exactly in the middle.",
+        "school": "Metaphase. Each chromosome is attached to both sides. Only when that is true for all of them does it go on.",
+        "advanced": "The spindle checkpoint waits for the last kinetochore that is not under tension. A single one is enough to stop everything."
+      },
+      "apart": {
+        "name": "Pulling apart",
+        "simple": "Now! Each double packet splits, and the halves are pulled to opposite sides.",
+        "school": "Anaphase. The arms trail behind, since the thread pulls at the middle. Both sides get exactly the same.",
+        "advanced": "The APC/C has the securin broken down, separase cuts the cohesin. The microtubules shorten at the kinetochore and at the pole, and the cell stretches."
+      },
+      "nuclei": {
+        "name": "Two nuclei",
+        "simple": "Around each group a new envelope is formed. The cell is pinched in the middle.",
+        "school": "Telophase. The chromosomes become loose again. In animal cells a ring tightens, in plants a new wall grows in between.",
+        "advanced": "The ring of actin and myosin constricts the cell (cytokinesis). In plants vesicles fuse to form the cell plate."
+      },
+      "cells": {
+        "name": "Two new cells",
+        "simple": "Done: two cells, each with all the building plans. Both can grow and divide again.",
+        "school": "Compare: three orange and three blue threads in each cell, just like at the beginning, but single instead of double.",
+        "advanced": "G₁ phase, chromosomes of one chromatid. Many cells leave the cycle now (G₀) and take on a task, nerve cells mostly for ever."
+      }
+    },
+    "meiosisScene": "A cell with three pairs of chromosomes that divides twice into four cells, each with half as many chromosomes.",
+    "results": "The four cells at the end",
+    "chromosomes": "{count} chromosomes",
+    "again": "Once more",
+    "stuck": "A pair gets stuck",
+    "mixing": {
+      "simple": "Press \"Once more\": the four cells come out differently each time. That is why no two children of the same parents are the same, except identical twins.",
+      "school": "With three pairs there are 8 ways to distribute them, with our 23 pairs {all}. With the exchange of pieces it becomes practically endless.",
+      "advanced": "2²³ = {all} combinations without crossing over. On average there are one or two exchanges per chromosome, more in egg cells than in sperm cells. The model exchanges at one fixed place and only in 8 of 10 pairs."
+    },
+    "mistake": {
+      "simple": "Sometimes a pair does not separate. Then two cells have one too many and two have one too few. Most of these cells do not develop into a child.",
+      "school": "If an egg cell with two chromosomes 21 is fertilised, the child has three: Down syndrome, about 1 in 1000 births worldwide. The risk rises with the mother's age.",
+      "advanced": "Nondisjunction, here in meiosis I. The egg cells of a woman wait in prophase I since before her birth, for decades; in this time cohesin is lost. The risk of trisomy 21 is below 0.1 % at 20 and about 3 % at 45."
+    },
+    "meiosis": {
+      "copied": {
+        "name": "Everything is copied",
+        "simple": "It begins as always: every building plan is there twice, one from the mother, one from the father, and each has been copied.",
+        "school": "46 chromosomes: 23 from the mother, 23 from the father. The partners of a pair carry the same genes, but often in different versions.",
+        "advanced": "Premeiotic S phase. In men this happens all the time from puberty, in women already before birth."
+      },
+      "pairing": {
+        "name": "Partners find each other",
+        "simple": "Now something special happens: the partners from mother and father lie down side by side and swap pieces!",
+        "school": "Prophase I. The homologous chromosomes pair up. Neighbouring halves cross and exchange ends (crossing over). Mixed chromosomes are created.",
+        "advanced": "Spo11 cuts both strands of the DNA; the repair uses the partner as a template. At least one exchange per pair is needed to hold the pairs together until they separate."
+      },
+      "pairsLineUp": {
+        "name": "Pairs in the middle",
+        "simple": "The pairs stand in the middle. Who stands left and who right is pure chance.",
+        "school": "Metaphase I. Each pair is oriented independently of the others: this is why features on different chromosomes are inherited independently.",
+        "advanced": "Mendel's law of independent assortment has its cause here. Both sister kinetochores point to the same pole, unlike in mitosis."
+      },
+      "pairsApart": {
+        "name": "First division",
+        "simple": "The partners say goodbye. Each side gets one of each pair, still double.",
+        "school": "Anaphase I. Here the number is halved. In mitosis the halves would separate, here whole chromosomes do.",
+        "advanced": "Cohesin is cut only on the arms; at the centromere shugoshin protects it until the second division."
+      },
+      "two": {
+        "name": "Two cells",
+        "simple": "Two cells, each with half of the chromosomes. But they are still double, so one more division is needed.",
+        "school": "Each cell has one of each pair. There is no copying before the second division.",
+        "advanced": "Haploid, but with two chromatids each (1n, 2c). In egg cells the division is extremely unequal: one becomes the tiny polar body."
+      },
+      "lineUp": {
+        "name": "Lining up again",
+        "simple": "In both cells the packets line up in the middle once more.",
+        "school": "Metaphase II, like in mitosis, but with half the number.",
+        "advanced": "Human egg cells stop here and only finish the division when a sperm cell enters."
+      },
+      "apart": {
+        "name": "Second division",
+        "simple": "Now the halves separate too.",
+        "school": "Anaphase II. As pieces have been exchanged, the halves are no longer equal.",
+        "advanced": "Now separase also cuts the cohesin at the centromere, as shugoshin is gone."
+      },
+      "four": {
+        "name": "Four different cells",
+        "simple": "Four cells, each with half a set, and none like the other. If one of them meets a cell of the other parent, a new human being begins.",
+        "school": "In men all four become sperm cells. In women only one becomes an egg cell, it keeps almost all the supplies.",
+        "advanced": "Haploid with one chromatid each (1n, 1c). On fertilisation 23 + 23 make 46 again; without this halving the number would double with each generation."
+      }
+    },
+    "tissueScene": "Tissue made of round cells. Healthy ones fill the area and stop, changed ones pile up.",
+    "action": {
+      "wound": "Make a wound",
+      "mutate": "Damage the brake of a cell",
+      "treat": "Drug against dividing cells",
+      "restart": "Start again"
+    },
+    "healthy": "Healthy cells",
+    "mutant": "Cells without a brake",
+    "situation": {
+      "growing": {
+        "name": "The tissue grows",
+        "simple": "The cells at the edge have room, so they divide. In the middle it is quiet.",
+        "school": "In a wound it is the same: injured neighbours and blood platelets send out growth signals, and the edges close.",
+        "advanced": "Growth factors such as EGF and PDGF bring cells from G₀ back into the cycle, past the restriction point in G₁."
+      },
+      "full": {
+        "name": "Full: everyone stops",
+        "simple": "There is no more room, and all cells stop dividing. Make a wound: they start again at once.",
+        "school": "Contact inhibition: cells that touch on all sides stop. In reality single cells still die and are replaced.",
+        "advanced": "Contacts through cadherins and the Hippo pathway keep YAP out of the nucleus; inhibitors such as p21 and p27 hold the cycle."
+      },
+      "tumour": {
+        "name": "A tumour is growing",
+        "simple": "The red cells no longer listen. They keep dividing, climb over each other and push away the healthy ones.",
+        "school": "A single damaged cell is enough for a start, but mostly several genes have to be changed: the accelerator is stuck and the brakes fail. That takes years, so cancer is more common in old age.",
+        "advanced": "Oncogenes (such as RAS) and lost tumour suppressors (such as TP53, RB1). The tumour becomes malignant only when cells grow into other tissue and form metastases; the model does not show this."
+      },
+      "treated": {
+        "name": "Treated, but not all are gone",
+        "simple": "The drug has caught most red cells, but some survived. They go on growing. So one has to treat several times.",
+        "school": "Chemotherapy hits cells that are dividing. This also hits healthy ones that divide often: hair, gut, blood. That is where the side effects come from.",
+        "advanced": "Each cycle kills a certain share, not a certain number (log kill). Survivors may be resistant, therefore several drugs are combined."
+      },
+      "cured": {
+        "name": "No red cell left",
+        "simple": "All red cells are gone, and the healthy ones close the gaps.",
+        "school": "The earlier cancer is found, the fewer cells have to be hit. This is what check-ups are for.",
+        "advanced": "In reality you cannot see single remaining cells. Thus one speaks of remission and keeps checking."
+      }
+    },
+    "brakes": {
+      "simple": "The body almost always stops damaged cells itself: they repair themselves, or they switch themselves off.",
+      "school": "Checkpoints test whether the DNA is whole. If it cannot be repaired, the cell kills itself (apoptosis). Smoking and UV light cause more damage than can be repaired.",
+      "advanced": "The model is only a picture: a layer of 271 places, a fixed chance to divide, and mutants that also grow upwards. Rates and shares are not measured."
+    }
+  }
+}
