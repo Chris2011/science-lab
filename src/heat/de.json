@@ -1,0 +1,205 @@
+{
+  "heat": {
+    "explain": {
+      "simple": "Wärme ist das Zittern der winzigen Teile, aus denen alles besteht. Sie geht immer von warm nach kalt, von selbst nie andersherum. Mit dem richtigen Material hältst du sie auf, und mit einer Maschine nutzt du sie unterwegs.",
+      "school": "Wärme fließt entlang eines Temperaturunterschieds, durch Leitung, durch strömende Luft oder Wasser und durch Strahlung. Eine Maschine kann einen Teil davon in Arbeit verwandeln, und eine Wärmepumpe trägt sie gegen die Richtung, wenn man Arbeit hineinsteckt. Was nie von selbst passiert: dass Warmes auf Kosten von Kaltem noch wärmer wird.",
+      "advanced": "Der erste Hauptsatz zählt die Energie, der zweite gibt die Richtung: Die Entropie sinkt in einem abgeschlossenen System nie. Das setzt die Grenze für jede Maschine, 1 − T(kalt)/T(warm), und für die beste Leistungszahl einer Wärmepumpe. Die Richtung steckt nicht in den Bewegungsgesetzen, die rückwärts genauso laufen, sondern im Abzählen: Es gibt überwältigend mehr Arten, gemischt zu sein, als sortiert."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum hält eine Thermoskanne den Tee warm?",
+        "a": "Ohne Luft gibt es keine Leitung, und das Silber stoppt die Strahlung",
+        "b": "Das Vakuum ist kalt und hält die Wärme fest",
+        "c": "Glas lässt Wärme gar nicht durch",
+        "why": "Zwei Transportwege sind auf einmal abgeschnitten. Was bleibt, geht durch Hals und Verschluss."
+      },
+      "q2": {
+        "ask": "Warum kann keine Maschine ihre ganze Wärme in Arbeit verwandeln?",
+        "a": "Sie muss immer einen Teil an die kalte Seite weitergeben",
+        "b": "Reibung frisst genau den Rest",
+        "c": "Maschinen sind einfach noch nicht gut genug",
+        "why": "Wärme kann nur auf ihrem Weg von warm nach kalt Arbeit leisten. Was an der kalten Seite ankommt, ist für Arbeit verloren."
+      },
+      "q3": {
+        "ask": "Warum sammeln sich die Teilchen nie wieder in einer Hälfte?",
+        "a": "Es ist möglich, aber so unwahrscheinlich, dass es nie passiert",
+        "b": "Ein Gesetz verbietet es",
+        "c": "Sie stoßen sich gegenseitig ab",
+        "why": "Es gibt weit mehr Arten, verteilt zu sein, als versammelt. Bei hundert Teilchen ist die Chance kleiner als eins zu einer Milliarde Milliarden Milliarden."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "wall": "Durch die Wand",
+      "engine": "Motor und Wärmepumpe",
+      "disorder": "Warum nur eine Richtung"
+    },
+    "wallScene": "Eine Wand von der Seite: links der warme Raum, rechts die kalte Außenwelt, dazwischen Punkte für die Wärme.",
+    "filling": {
+      "label": "Woraus besteht die Wand?",
+      "concrete": "Beton",
+      "glass": "Glas",
+      "brick": "Ziegel",
+      "wood": "Holz",
+      "wool": "Mineralwolle",
+      "air": "Ein Luftspalt",
+      "vacuum": "Ein Spalt ohne alles",
+      "mirror": "Nichts, mit versilberten Flächen"
+    },
+    "thickness": "Dicke",
+    "inside": "Innen",
+    "outside": "Außen",
+    "uValue": "Lässt durch",
+    "flow": "Abfließende Wärme",
+    "innerFace": "Die Innenfläche hat",
+    "way": {
+      "conduction": "Von Atom zu Atom weitergegeben",
+      "convection": "Von strömender Luft getragen",
+      "radiation": "Als Strahlung geschickt"
+    },
+    "wallState": {
+      "even": {
+        "name": "Nichts bewegt sich",
+        "simple": "Innen und außen sind gleich warm, also geht keine Wärme irgendwohin.",
+        "school": "Ohne Temperaturunterschied gibt es keinen Fluss. Wärme braucht ein Gefälle, wie Wasser.",
+        "advanced": "Im Gleichgewicht strahlen beide Seiten weiter aufeinander, in jede Richtung gleich viel."
+      },
+      "solid": {
+        "name": "Geradewegs durchs Material",
+        "simple": "In einer massiven Wand wird das Zittern von Atom zu Atom weitergereicht.",
+        "school": "Wärmeleitung: Jede Schicht bringt die nächste zum Zittern. Stein und Glas geben das viel besser weiter als Holz.",
+        "advanced": "Der Fluss ist die Leitfähigkeit mal dem Temperaturgefälle. In Metallen tragen die freien Elektronen das meiste, darum leiten sie so viel besser."
+      },
+      "wool": {
+        "name": "In der Wolle gefangen",
+        "simple": "Die Wolle selbst trägt kaum Wärme. Es dämmt die Luft, die zwischen ihren Fasern stillsteht.",
+        "school": "Dämmstoffe bestehen fast nur aus Luft, aufgeteilt in Kammern, die zu klein zum Zirkulieren sind.",
+        "advanced": "Stehende Luft leitet mit etwa 0,025 W/(m·K), die Fasern etwas mehr. Darunter kommt man nur mit einem Vakuum."
+      },
+      "air": {
+        "name": "Die Luft kreist",
+        "simple": "Warme Luft steigt an der warmen Seite auf und sinkt an der kalten, so trägt sie Wärme hinüber.",
+        "school": "Im Luftspalt übernimmt die Konvektion. Darum dämmt ein breiter Spalt kaum besser als ein schmaler.",
+        "advanced": "Unter etwa 1 cm steht die Luft still und leitet nur. Darüber fängt sie an zu kreisen, deshalb hält man den Spalt im Fenster nahe dieser Größe."
+      },
+      "vacuum": {
+        "name": "Nichts mehr zum Tragen",
+        "simple": "Nimm die Luft weg, und Leitung und Kreisen hören auf. Nur die Strahlung bleibt.",
+        "school": "Jede warme Fläche strahlt. Das ist es, was einen leeren Spalt noch überquert, und bei Zimmertemperatur ist das einiges.",
+        "advanced": "Der Fluss geht mit der vierten Potenz der Temperatur und hängt davon ab, wie gut beide Flächen strahlen; bei gewöhnlichen Oberflächen sind das etwa 4 W/(m²·K) nahe Zimmertemperatur."
+      },
+      "mirror": {
+        "name": "Auch die Strahlung kommt zurück",
+        "simple": "Versilberte Flächen werfen die Strahlung zurück. Jetzt kommt fast nichts mehr durch.",
+        "school": "Eine blanke Metallfläche strahlt kaum und spiegelt fast alles. Das ist der Trick der Thermoskanne.",
+        "advanced": "Der Emissionsgrad von Silber liegt bei etwa 0,02 gegen 0,9 bei gewöhnlichen Oberflächen, das senkt den Austausch rund um das Fünfzigfache."
+      },
+      "about": {
+        "simple": "Ein Quadratmeter Wand und 20 Grad Unterschied: Die Zahl sagt dir, wie viel Watt dort hinausgehen.",
+        "school": "Der U-Wert sagt, wie viel Watt bei einem Grad Unterschied durch einen Quadratmeter gehen. Eine neue Außenwand liegt unter 0,25.",
+        "advanced": "Die dünnen Luftschichten an beiden Flächen sind mit 0,13 und 0,04 m²K/W angesetzt. Die Leitfähigkeiten sind übliche Bauwerte, der Spiegel ist als Silber gerechnet."
+      }
+    },
+    "flowPicture": "Ein breiter Wärmestrom von der heißen Seite teilt sich in Arbeit und den Strom zur kalten Seite.",
+    "mode": {
+      "label": "Was ist es?",
+      "engine": "Ein Motor",
+      "pump": "Eine Wärmepumpe"
+    },
+    "hotSide": {
+      "engine": "Wärme kommt herein mit",
+      "pump": "Wärme wird abgegeben bei"
+    },
+    "coldSide": {
+      "engine": "Abwärme geht hinaus mit",
+      "pump": "Wärme wird geholt bei"
+    },
+    "side": {
+      "hot": "Wärme aus dem Feuer, {heat}",
+      "cold": "In die Umgebung, {heat}",
+      "inside": "In den Raum, {heat}",
+      "outside": "Von draußen, {heat}"
+    },
+    "work": "Arbeit",
+    "noDifference": "Kein Unterschied, nichts zu holen",
+    "best": "Bestenfalls als Arbeit",
+    "lost": "Muss an die kalte Seite",
+    "gain": "Wärme je Einheit Arbeit",
+    "realGain": "Eine echte Wärmepumpe schafft etwa",
+    "engineState": {
+      "even": {
+        "name": "Nichts zu holen",
+        "simple": "Beide Seiten sind gleich warm. Ein Motor braucht einen Unterschied.",
+        "school": "Ohne Temperaturgefälle fließt keine Wärme, und es lässt sich keine Arbeit daraus ziehen.",
+        "advanced": "Der Wirkungsgrad 1 − T(kalt)/T(warm) ist hier null. Das ist der Wärmetod im Kleinen: Energie ist da, aber unbrauchbar."
+      },
+      "weak": {
+        "name": "Wenig wird zu Arbeit",
+        "simple": "Das Feuer ist nicht heiß genug. Der größte Teil der Wärme zieht ungenutzt ab.",
+        "school": "Je kühler die heiße Seite, desto kleiner der Anteil, der Arbeit werden kann. Dampfmaschinen mussten das meiste ziehen lassen.",
+        "advanced": "Bei 150 °C gegen 20 °C schafft selbst die perfekte Maschine nur 30 %. Darum nutzt man solche Abwärme lieber zum Heizen."
+      },
+      "strong": {
+        "name": "Ein guter Teil wird Arbeit",
+        "simple": "Heißes Feuer, kalte Umgebung: Jetzt lässt sich viel nutzen.",
+        "school": "Je heißer die eine und je kälter die andere Seite, desto mehr Arbeit. Kraftwerke fahren darum so heiß, wie ihre Werkstoffe es zulassen.",
+        "advanced": "Gasturbinen erreichen 1.300 °C an den Schaufeln; mit der Dampfstufe dahinter kommt ein Kraftwerk auf etwa 64 %. Der Wert hier ist das Beste nach Carnot, das keine echte Maschine erreicht."
+      },
+      "easy": {
+        "name": "Billig geheizt",
+        "simple": "Draußen ist es fast so warm wie im Raum, also kostet das Hineintragen wenig Arbeit.",
+        "school": "Eine Wärmepumpe macht keine Wärme, sie trägt sie. Je kleiner die Stufe, desto mehr trägt sie für dieselbe Arbeit.",
+        "advanced": "Die Leistungszahl ist T(warm)/(T(warm) − T(kalt)). Darum schlägt eine Fußbodenheizung mit 35 °C Heizkörper mit 55 °C."
+      },
+      "steep": {
+        "name": "Eine steile Stufe",
+        "simple": "Draußen ist es kalt, und der Raum soll warm sein. Das kostet viel mehr Arbeit.",
+        "school": "Jedes Grad mehr Unterschied senkt die Leistungszahl. In strenger Kälte arbeitet eine Wärmepumpe am härtesten.",
+        "advanced": "Erdreich oder Wasser bleiben im Winter viel wärmer als die Luft, darum halten solche Anlagen ihre Leistungszahl auch bei Kälte."
+      },
+      "about": {
+        "simple": "Oben kommen hundert Einheiten Wärme herein. Der grüne Teil ist das, was du nutzen kannst.",
+        "school": "Gezeigt ist jeweils das Beste, was die Natur erlaubt, für 100 Einheiten Wärme. Echte Maschinen bleiben deutlich darunter.",
+        "advanced": "Die Carnot-Grenze folgt aus dem zweiten Hauptsatz und hängt nur von den beiden Temperaturen in Kelvin ab. Echte Wärmepumpen erreichen etwa die Hälfte der idealen Leistungszahl; Motoren verlieren durch Reibung, Zeit und Wärme unterwegs."
+      }
+    },
+    "boxScene": "Eine Kiste mit einer Wand in der Mitte. Die Teilchen fliegen und prallen ab, und verteilen sich, sobald die Wand offen ist.",
+    "open": "Wand öffnen",
+    "back": "Zeit rückwärts laufen lassen",
+    "again": "Neu anfangen",
+    "onLeft": "Links",
+    "ways": "Arten, so zu liegen",
+    "chance": "Chance, dass alle links sind",
+    "disorderState": {
+      "closed": {
+        "name": "Alle auf einer Seite",
+        "simple": "Jedes Teilchen ist links. Die Wand hält sie dort.",
+        "school": "Ein sortierter Anfang. Besonders ist daran nur, dass ihn jemand herstellen musste.",
+        "advanced": "Die Teilchen stoßen hier nicht aneinander, jedes fliegt also seine feste Bahn; alles Weitere kommt vom Abzählen, nicht von Reibung."
+      },
+      "spreading": {
+        "name": "Sie verteilen sich",
+        "simple": "Öffne die Wand, und sie gehen überallhin. Niemand schiebt sie.",
+        "school": "Jedes Teilchen fliegt geradeaus weiter und prallt an den Wänden ab. Das allein reicht; keine Kraft treibt sie nach rechts.",
+        "advanced": "Jede einzelne Bahn ist umkehrbar, und doch breitet sich das Gas aus. Die Richtung kommt vom Anfang, der einer von sehr wenigen sortierten war."
+      },
+      "mixed": {
+        "name": "Gleichmäßig gemischt",
+        "simple": "Jetzt sind beide Hälften etwa gleich voll, und dabei bleibt es.",
+        "school": "Halb und halb ist kein einzelner Zustand, sondern die mit Abstand größte Gruppe von Zuständen. Darum findet man das Gas dort.",
+        "advanced": "Die Zahl der Arten hat bei halb und halb eine scharfe Spitze: Bei 120 Teilchen ist die Mitte etwa 10³⁵-mal eine einzelne Anordnung."
+      },
+      "back": {
+        "name": "Die Zeit läuft rückwärts",
+        "simple": "Jedes Teilchen fliegt seinen Weg zurück, und sie sammeln sich wieder.",
+        "school": "Nichts in den Bewegungsgesetzen verbietet das. Es ist nur so unwahrscheinlich, dass es von selbst nie vorkommt.",
+        "advanced": "Das ist Loschmidts Einwand. Die Antwort: Der umgekehrte Zustand ist einer von verschwindend wenigen, man kann ihn von Hand herstellen, aber nie zufällig antreffen."
+      },
+      "about": {
+        "simple": "Bei hundert Teilchen gibt es kein Zurück. In einem Atemzug Luft sind es weit mehr als eine Milliarde Milliarden.",
+        "school": "Wärme geht in eine Richtung, weil Unordnung überwältigend wahrscheinlicher ist als Ordnung, nicht weil eine Kraft den Rückweg verbietet.",
+        "advanced": "Entropie ist der Logarithmus der Zahl der Arten, mal der Boltzmann-Konstante. Das Modell ist ein ideales Gas ohne Stöße, darum lässt sich jede Position zu jeder Zeit berechnen, vorwärts wie rückwärts."
+      }
+    }
+  }
+}

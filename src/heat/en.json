@@ -1,0 +1,205 @@
+{
+  "heat": {
+    "explain": {
+      "simple": "Heat is the trembling of the tiny parts everything is made of. It always goes from warm to cold, never by itself the other way round. You can hold it back with the right material, and with a machine you can use it on its way.",
+      "school": "Heat flows along a difference in temperature, by conduction, by moving air or water, and by radiation. A machine can turn part of it into work, and a heat pump can carry it the wrong way if work is put in. What never happens by itself is a warm thing getting warmer at the expense of a cold one.",
+      "advanced": "The first law counts energy, the second gives the direction: entropy never falls in a closed system. That sets the best an engine can do, 1 − T(cold)/T(hot), and the best gain of a heat pump. The direction is not in the laws of motion, which run backwards just as well, but in counting: there are vastly more ways to be mixed than to be sorted."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why does a vacuum flask keep tea warm?",
+        "a": "Without air there is no conduction, and the silver stops the radiation",
+        "b": "The vacuum is cold and keeps the heat in",
+        "c": "Glass does not let heat through at all",
+        "why": "Two ways of transport are cut off at once. What is left goes through the neck and the stopper."
+      },
+      "q2": {
+        "ask": "Why can no engine turn all of its heat into work?",
+        "a": "It always has to pass some heat on to the cold side",
+        "b": "Friction eats exactly the rest",
+        "c": "Engines are simply not good enough yet",
+        "why": "Heat can only do work on its way from warm to cold. What arrives at the cold side is gone for work."
+      },
+      "q3": {
+        "ask": "Why do the particles never gather in one half again?",
+        "a": "It is possible, but so unlikely that it never happens",
+        "b": "A law forbids it",
+        "c": "They push each other apart",
+        "why": "There are far more ways to be spread out than to be gathered. With a hundred particles the chance is less than one in a billion billion billion."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "wall": "Through the wall",
+      "engine": "Engine and heat pump",
+      "disorder": "Why only one way"
+    },
+    "wallScene": "A wall from the side: the warm room on the left, the cold outside on the right, and dots for the heat going through.",
+    "filling": {
+      "label": "What is the wall made of?",
+      "concrete": "Concrete",
+      "glass": "Glass",
+      "brick": "Brick",
+      "wood": "Wood",
+      "wool": "Mineral wool",
+      "air": "A gap of air",
+      "vacuum": "A gap with nothing in it",
+      "mirror": "Nothing, with silvered faces"
+    },
+    "thickness": "Thickness",
+    "inside": "Inside",
+    "outside": "Outside",
+    "uValue": "Lets through",
+    "flow": "Heat flowing out",
+    "innerFace": "The inner face is at",
+    "way": {
+      "conduction": "Passed on from atom to atom",
+      "convection": "Carried by moving air",
+      "radiation": "Sent as radiation"
+    },
+    "wallState": {
+      "even": {
+        "name": "Nothing moves",
+        "simple": "Inside and outside are equally warm, so no heat goes anywhere.",
+        "school": "Without a difference in temperature there is no flow. Heat needs a slope, like water.",
+        "advanced": "In equilibrium both sides still send radiation at each other, just as much in each direction."
+      },
+      "solid": {
+        "name": "Straight through the material",
+        "simple": "In a solid wall the trembling is passed on from atom to atom.",
+        "school": "Conduction: each layer sets the next one trembling. Stone and glass pass it on much better than wood.",
+        "advanced": "The flow is the conductivity times the slope of the temperature. In metals the free electrons carry most of it, which is why they conduct so much better."
+      },
+      "wool": {
+        "name": "Caught in the wool",
+        "simple": "The wool itself hardly carries heat. What insulates is the air held still between its threads.",
+        "school": "Insulating materials are mostly air, split into chambers so small that nothing can circle in them.",
+        "advanced": "Still air conducts at about 0.025 W/(m·K), the threads a little more. Below that nothing gets without a vacuum."
+      },
+      "air": {
+        "name": "The air circles",
+        "simple": "Warm air rises on the warm side and sinks on the cold one, so it carries heat over.",
+        "school": "In a gap of air convection takes over. That is why a wide gap insulates hardly better than a narrow one.",
+        "advanced": "Below about 1 cm the air stays still and only conducts. Above that it starts to circle, so the gap in a window is kept near that size."
+      },
+      "vacuum": {
+        "name": "Nothing left to carry it",
+        "simple": "Take the air out and conduction and circling stop. Only the radiation is left.",
+        "school": "Every warm surface radiates. That is what still crosses an empty gap, and it is a lot at room temperature.",
+        "advanced": "The flow goes with the fourth power of the temperature and depends on how well both faces radiate; for ordinary surfaces that is about 4 W/(m²·K) near room temperature."
+      },
+      "mirror": {
+        "name": "Even the radiation is turned back",
+        "simple": "Silvered faces throw the radiation back. Now almost nothing gets through.",
+        "school": "A shiny metal face hardly radiates and reflects nearly everything. That is the trick of the vacuum flask.",
+        "advanced": "Emissivity of silver is about 0.02 against 0.9 for ordinary surfaces, which cuts the exchange roughly fiftyfold."
+      },
+      "about": {
+        "simple": "A square metre of wall and a difference of 20 degrees: the number tells you how many watts leak out of it.",
+        "school": "The U-value says how many watts go through a square metre at one degree of difference. A new outer wall is below 0.25.",
+        "advanced": "The thin layers of still air on both faces are counted as 0.13 and 0.04 m²K/W. Conductivities are usual building values; the mirror is taken as silver."
+      }
+    },
+    "flowPicture": "A wide stream of heat from the hot side splits into work and the stream to the cold side.",
+    "mode": {
+      "label": "What is it?",
+      "engine": "An engine",
+      "pump": "A heat pump"
+    },
+    "hotSide": {
+      "engine": "Heat comes in at",
+      "pump": "Heat is delivered at"
+    },
+    "coldSide": {
+      "engine": "Waste heat goes out at",
+      "pump": "Heat is taken from"
+    },
+    "side": {
+      "hot": "Heat from the fire, {heat}",
+      "cold": "Into the surroundings, {heat}",
+      "inside": "Into the room, {heat}",
+      "outside": "From outside, {heat}"
+    },
+    "work": "Work",
+    "noDifference": "No difference, nothing to use",
+    "best": "Best share as work",
+    "lost": "Must go to the cold side",
+    "gain": "Heat for each unit of work",
+    "realGain": "A real heat pump reaches about",
+    "engineState": {
+      "even": {
+        "name": "Nothing to use",
+        "simple": "Both sides are equally warm. An engine needs a difference.",
+        "school": "Without a slope in temperature no heat flows, and no work can be taken from it.",
+        "advanced": "The efficiency 1 − T(cold)/T(hot) is zero here. This is the heat death in small: energy is there, but it is useless."
+      },
+      "weak": {
+        "name": "Little comes out as work",
+        "simple": "The fire is not hot enough. Most of the heat leaves unused.",
+        "school": "The colder the hot side, the smaller the share that can become work. Steam engines had to let most of it go.",
+        "advanced": "At 150 °C against 20 °C even the perfect machine gets only 30 %. That is why waste heat is used for heating instead."
+      },
+      "strong": {
+        "name": "A good share as work",
+        "simple": "Hot fire, cold surroundings: now a large part can be used.",
+        "school": "The hotter the one side and the colder the other, the more work. Power plants therefore run as hot as their materials allow.",
+        "advanced": "Gas turbines reach 1,300 °C at the blades; with the steam stage behind them a plant gets to about 64 %. The best here is the Carnot value, which no real machine reaches."
+      },
+      "easy": {
+        "name": "Cheap heating",
+        "simple": "The outside is nearly as warm as the room, so moving heat in costs little work.",
+        "school": "A heat pump does not make heat, it carries it. The smaller the step, the more it moves for the same work.",
+        "advanced": "The gain is T(warm)/(T(warm) − T(cold)). That is why floor heating at 35 °C beats radiators at 55 °C."
+      },
+      "steep": {
+        "name": "A steep step",
+        "simple": "It is cold outside and the room should be warm. That costs much more work.",
+        "school": "Every degree more of difference lowers the gain. In deep cold a heat pump works hardest.",
+        "advanced": "A ground or water source stays much warmer than the air in winter, which is why those systems hold their gain when it is cold."
+      },
+      "about": {
+        "simple": "One hundred units of heat come in at the top. The green part is what you can use.",
+        "school": "Everything shown is the best that nature allows, for 100 units of heat. Real machines stay well below it.",
+        "advanced": "The Carnot limit follows from the second law and depends only on the two temperatures in kelvin. Real heat pumps reach about half of the ideal gain; engines fall short through friction, time and heat lost on the way."
+      }
+    },
+    "boxScene": "A box with a wall in the middle. The particles fly and bounce, and spread once the wall is open.",
+    "open": "Open the wall",
+    "back": "Let time run backwards",
+    "again": "Start again",
+    "onLeft": "On the left",
+    "ways": "Ways to lie like this",
+    "chance": "Chance that all are left",
+    "disorderState": {
+      "closed": {
+        "name": "All on one side",
+        "simple": "Every particle is on the left. The wall holds them there.",
+        "school": "A sorted start. Nothing is special about it, except that someone had to set it up.",
+        "advanced": "The particles do not hit each other here, so each one flies its own fixed path; everything that follows comes from counting, not from friction."
+      },
+      "spreading": {
+        "name": "They spread out",
+        "simple": "Open the wall and they go everywhere. Nobody pushes them.",
+        "school": "Each particle flies straight on and bounces off the walls. That alone is enough; no force drives them to the right.",
+        "advanced": "Each single path is reversible, and yet the gas spreads. The direction comes from the start, which was one of very few sorted ones."
+      },
+      "mixed": {
+        "name": "Evenly mixed",
+        "simple": "Now both halves are about equally full, and it stays that way.",
+        "school": "Half and half is not one state but by far the largest group of states. That is why the gas is found there.",
+        "advanced": "The number of ways peaks sharply at half and half: for 120 particles the middle is about 10³⁵ times one single arrangement."
+      },
+      "back": {
+        "name": "Time runs backwards",
+        "simple": "Every particle flies back the way it came, and they gather again.",
+        "school": "Nothing in the laws of motion forbids this. It is only so unlikely that it never happens by itself.",
+        "advanced": "This is Loschmidt's objection. The answer is that the reversed state is one of vanishingly few, so you can run it backwards by hand but never meet it by chance."
+      },
+      "about": {
+        "simple": "With a hundred particles there is no coming back. In a breath of air there are far more than a billion billion.",
+        "school": "Heat goes one way because disorder is overwhelmingly more likely than order, not because a force forbids the way back.",
+        "advanced": "Entropy is the logarithm of the number of ways, times the Boltzmann constant. The model is an ideal gas without collisions, so every position can be computed at any time, forwards and backwards."
+      }
+    }
+  }
+}
