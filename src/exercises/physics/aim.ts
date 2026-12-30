@@ -1,5 +1,5 @@
 import { type Flight, flightOf, type Throw, type WorldId, WORLDS } from '@/motion/throwing';
-import { type Level, pick, type Random, type Verdict, whole } from './exercises';
+import { type Level, pick, type Random, type Verdict, whole } from '../exercises';
 
 export const [SLOWEST, FASTEST] = [5, 40];
 export const [FLATTEST, STEEPEST] = [15, 80];

@@ -10,7 +10,7 @@ import { registerTexts } from '@/shared/i18n/i18n';
 import { seededRandom } from '@/shared/random';
 import { SlRange } from '@/shared/ui';
 import { checkAim, FASTEST, FLATTEST, makeAim, SLOWEST, STEEPEST } from './aim';
-import type { Level, TaskView } from './exercises';
+import type { Level, TaskView } from '../exercises';
 
 const { level, seed } = defineProps<{ level: Level; seed: number }>();
 registerTexts({ en: motionEn, de: motionDe });

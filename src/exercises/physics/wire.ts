@@ -1,5 +1,5 @@
 import { type Circuit, type Solution, solve } from '@/circuit/circuit';
-import { type Level, pick, type Random, type Verdict, whole } from './exercises';
+import { type Level, pick, type Random, type Verdict, whole } from '../exercises';
 
 /** What can be measured: total current, or voltage and power of one lamp. */
 export const MEASURES = {

@@ -8,7 +8,7 @@ import circuitEn from '@/circuit/en.json';
 import { registerTexts } from '@/shared/i18n/i18n';
 import { seededRandom } from '@/shared/random';
 import { SlChoice, SlRange } from '@/shared/ui';
-import type { Level, TaskView } from './exercises';
+import type { Level, TaskView } from '../exercises';
 import { checkWire, makeWire, type MeasureId, MEASURES } from './wire';
 
 const { level, seed } = defineProps<{ level: Level; seed: number }>();

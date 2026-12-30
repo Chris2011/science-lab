@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { allFreeArms, type Draft, MAX_ATOMS } from '@/bonding/draft';
 import { elementOf } from '@/elements/elements';
-import { checkAim, FASTEST, FLATTEST, makeAim, SLOWEST, STEEPEST } from '@/exercises/aim';
+import { checkAim, FASTEST, FLATTEST, makeAim, SLOWEST, STEEPEST } from '@/exercises/physics/aim';
 import { makeBalance, MOST } from '@/exercises/chemistry/balance';
 import { checkBreed, makeBreed, startOf } from '@/exercises/biology/breed';
 import { checkBuild, hydroxylsOf, makeBuild } from '@/exercises/chemistry/build';
 import { type Level, LEVELS } from '@/exercises/exercises';
 import { checkGene, makeGene, waysToWrite } from '@/exercises/biology/gene';
-import { checkWire, makeWire } from '@/exercises/wire';
+import { checkWire, makeWire } from '@/exercises/physics/wire';
 import { flightOf } from '@/motion/throwing';
 import { atomsIn, resultOf } from '@/reactions/reactions';
 import { seededRandom } from '@/shared/random';

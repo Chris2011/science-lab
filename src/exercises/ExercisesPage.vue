@@ -6,7 +6,7 @@ import NotFoundPage from '@/home/NotFoundPage.vue';
 import { registerTexts } from '@/shared/i18n/i18n';
 import { SlAlert, SlButton, SlChoice } from '@/shared/ui';
 import { type ExerciseId, EXERCISES, TOPICS } from '@/topics/topics';
-import AimTask from './AimTask.vue';
+import AimTask from './physics/AimTask.vue';
 import BalanceTask from './chemistry/BalanceTask.vue';
 import BreedTask from './biology/BreedTask.vue';
 import BuildTask from './chemistry/BuildTask.vue';
@@ -15,7 +15,7 @@ import en from './en.json';
 import { LEVELS, type TaskView } from './exercises';
 import GeneTask from './biology/GeneTask.vue';
 import { ROW, useTraining } from './progress';
-import WireTask from './WireTask.vue';
+import WireTask from './physics/WireTask.vue';
 
 registerTexts({ en, de });
 const { id = 'build' } = defineProps<{ id?: string }>();
