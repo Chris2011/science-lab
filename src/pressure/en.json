@@ -1,0 +1,214 @@
+{
+  "pressure": {
+    "explain": {
+      "simple": "Air and water have weight, and they press on you from all sides. The deeper you dive, the more water lies above you and the harder it presses. It presses a bit harder from below than from above. That is why things float.",
+      "school": "Pressure is force per area. In liquids and gases it acts in all directions and grows with depth: p = ρ · g · h. The difference between bottom and top gives the buoyancy. It is as large as the weight of the displaced water or air (Archimedes).",
+      "advanced": "Archimedes' principle follows from integrating the pressure over the surface: F = ρ · g · V. In moving air pressure and speed are linked (Bernoulli: p + ½ρv² is constant along a streamline without friction). A wing uses both descriptions: pressure difference and downward deflected air are the same force, seen in two ways."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why does a steel ship float, but a steel nail sinks?",
+        "a": "The ship is hollow and displaces much more water",
+        "b": "The ship is lighter than the nail",
+        "c": "Large things always float",
+        "why": "What counts is the average density with all the air inside. If it is below that of water, the ship floats."
+      },
+      "q2": {
+        "ask": "How much greater is the pressure 10 metres under water than at the surface?",
+        "a": "About twice as great",
+        "b": "Ten times as great",
+        "c": "Equally great",
+        "why": "The air already presses with 1 bar. 10 metres of water add another one, as much as the whole atmosphere above it."
+      },
+      "q3": {
+        "ask": "What happens if a wing is tilted too steeply?",
+        "a": "The air breaks away and the lift collapses",
+        "b": "The plane climbs faster and faster",
+        "c": "Nothing, the angle does not matter",
+        "why": "This is called a stall. The pilot has to lower the nose so that the air follows the wing again."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "float": "Floating and sinking",
+      "depth": "From the deep sea to the sky",
+      "wing": "The wing"
+    },
+    "floatScene": "A tank with a block in it. A red arrow shows its weight, a green one the buoyancy.",
+    "option": "{name}, {density} kg/m³",
+    "material": {
+      "label": "What is the block made of?",
+      "cork": "Cork",
+      "pine": "Pine wood",
+      "oak": "Oak wood",
+      "ice": "Ice",
+      "aluminium": "Aluminium",
+      "iron": "Iron",
+      "gold": "Gold"
+    },
+    "fluid": {
+      "label": "What is in the tank?",
+      "water": "Fresh water",
+      "sea": "Sea water",
+      "mercury": "Mercury"
+    },
+    "hollow": "Hollow inside",
+    "density": "Average density",
+    "weight": "Weight",
+    "buoyancy": "Buoyancy",
+    "below": "Below the surface",
+    "float": {
+      "sinks": {
+        "name": "It sinks",
+        "simple": "The block is too heavy for its size. Make it hollow and see from when on it floats!",
+        "school": "The block displaces less weight of water than it weighs itself. In the water it does become lighter: the buoyancy still carries part of it.",
+        "advanced": "Net force (ρ(block) − ρ(fluid)) · g · V. By weighing something in air and in water one can determine its density; that is how Archimedes is said to have tested a crown."
+      },
+      "ship": {
+        "name": "Now it is a ship",
+        "simple": "The material would sink, but with air inside the block is light enough. That is how ships work.",
+        "school": "The average of metal and air is below the density of the liquid. If water runs in, the average rises and the ship sinks.",
+        "advanced": "A submarine changes its average density with tanks that it fills with water or air. Hovering is unstable: deeper down the hull is squeezed a little, displaces less and sinks on."
+      },
+      "deep": {
+        "name": "It floats, but low",
+        "simple": "Most of it is under water. With an iceberg it is the same: you only see the tip.",
+        "school": "The block sinks in until the displaced liquid weighs as much as it does. Of an iceberg about nine tenths are under water. In sea water everything floats a little higher.",
+        "advanced": "Share below = ρ(block) / ρ(fluid), no matter what shape. When floating ice melts in fresh water, the level stays the same, because the ice had displaced exactly its own weight."
+      },
+      "high": {
+        "name": "It floats high",
+        "simple": "The block is very light for its size. It takes only a bit of water to carry it.",
+        "school": "A small part under water is enough to displace as much weight as the block has. If you push it under completely, a strong force drives it up.",
+        "advanced": "In mercury even iron floats, with about 58 % below the surface. Do not try this: its vapour is poisonous."
+      },
+      "about": {
+        "simple": "The block is as big as a carton of milk: one litre. One litre of water weighs one kilogram.",
+        "school": "The arrows show the forces on a block of one litre. While it bobs, the green arrow changes with the part that is under water.",
+        "advanced": "The lengths of the arrows follow the cube root of the force, otherwise gold would leave the picture. The bobbing is computed with a rough damping; surface tension is left out."
+      }
+    },
+    "depthScene": "A closed balloon under water or in the air. Cones around it show how hard the surroundings press.",
+    "height": "Where are you?",
+    "surface": "at sea level",
+    "under": "{metres} m deep",
+    "up": "{metres} m high",
+    "pressure": "Pressure",
+    "onNail": "Load on 1 cm², as big as a fingernail",
+    "balloon": "Size of the balloon",
+    "zone": {
+      "trench": {
+        "name": "In the deepest trench",
+        "simple": "Down here it presses on a fingernail as heavily as a small car. And yet animals live here!",
+        "school": "The deepest point of the sea, the Challenger Deep, is about 10,935 m deep. More than 1,000 bar were measured there. Animals withstand it because they contain no air: water inside presses back.",
+        "advanced": "The calculation gives about 1,100 bar, 1,127 were measured: under this pressure water itself gets a few percent denser, which is left out here."
+      },
+      "deepSea": {
+        "name": "Deep sea",
+        "simple": "It is dark here and cold. No diver gets here without a hard shell, but whales do.",
+        "school": "Below about 200 m there is not enough light for plants. Submarines need thick round hulls, because a sphere spreads the pressure best.",
+        "advanced": "The balloon follows Boyle's law pV = constant. At several hundred bar real air deviates clearly, as its particles take up room themselves."
+      },
+      "freedive": {
+        "name": "Only for the very best",
+        "simple": "People have dived down here on a single breath. Their lungs were squeezed very small.",
+        "school": "Divers with ordinary air become drunk from the nitrogen around here. The free diving record with a weight sled is 214 m.",
+        "advanced": "The lungs shrink less than Boyle would suggest, because blood shifts into the chest. At greater depth divers breathe mixtures with helium."
+      },
+      "scuba": {
+        "name": "Diving with a tank",
+        "simple": "A diver sees corals here. Coming up, they must never hold their breath: the air in the lungs expands!",
+        "school": "Every 10 m another bar is added. Nitrogen dissolves in the blood; if one comes up too quickly, it forms bubbles as in an opened bottle of soda.",
+        "advanced": "Henry's law makes the dissolved amount proportional to the pressure. The largest relative change happens near the surface: from 10 m to 0 the volume of a gas doubles."
+      },
+      "pool": {
+        "name": "In the swimming pool",
+        "simple": "Your ears already feel the pressure here. Hold your nose and blow gently, then it stops.",
+        "school": "Two metres of water press on the ear drum with an additional 0.2 bar. That is as much as you would lose in the air on a climb of nearly 2,000 m.",
+        "advanced": "Only the depth counts, not the amount of water: in a thin pipe the pressure is the same as in a lake (hydrostatic paradox)."
+      },
+      "beach": {
+        "name": "At sea level",
+        "simple": "The air above you presses on every fingernail with about one kilogram. You do not notice, because you press back from inside.",
+        "school": "The air pressure is on average 1,013 hPa. In 1654 Otto von Guericke pumped two half spheres of about 50 cm empty; 30 horses could hardly pull them apart, only the air pressed them together.",
+        "advanced": "Above every square metre there are about 10 tonnes of air. A pump can suck up water by no more than about 10 m, because it is the air that pushes it."
+      },
+      "hill": {
+        "name": "In the hills",
+        "simple": "It presses a bit less already. Your ears pop on the way up.",
+        "school": "Near the ground the pressure falls by about 12 hPa per 100 m. That is how an altimeter works, and your phone can count floors.",
+        "advanced": "dp/dh = −ρ · g: as air becomes thinner with less pressure, the curve is not a straight line but roughly an exponential."
+      },
+      "mountain": {
+        "name": "High in the mountains",
+        "simple": "The air is thin. You breathe faster and get out of breath sooner.",
+        "school": "The share of oxygen is the same, 21 %, but there are fewer particles in every breath. The body makes more red blood cells within weeks.",
+        "advanced": "At 5,500 m the pressure is half as great. Water boils there at about 82 °C, because the vapour pressure reaches the outside pressure earlier."
+      },
+      "summit": {
+        "name": "On the highest peaks",
+        "simple": "Hardly anybody can live up here. Most climbers breathe from bottles.",
+        "school": "On Mount Everest, 8,849 m high, the pressure is only about a third. Above about 8,000 m the body no longer recovers, not even at rest.",
+        "advanced": "The standard atmosphere assumes 6.5 K less per kilometre. Over the Himalayas the air is warmer than that and the pressure a little higher, which may be just enough to climb without oxygen."
+      },
+      "plane": {
+        "name": "Where airliners fly",
+        "simple": "Outside the air is far too thin and very cold. That is why air is pumped into the cabin.",
+        "school": "In the cabin the pressure is kept as at about 2,000 to 2,400 m. A closed yoghurt pot bulges there.",
+        "advanced": "At 11 km the pressure is 0.23 bar and it is −56 °C. The pressure difference to the cabin pushes on every square metre of the hull like several tonnes."
+      }
+    },
+    "depth": {
+      "simple": "The balloon always contains the same amount of air. The surroundings squeeze it or let it grow.",
+      "school": "In water the pressure rises evenly, by 1 bar every 10 m. In air it falls more and more slowly, because air can be squeezed and is densest at the bottom.",
+      "advanced": "Water: constant density of 1,025 kg/m³. Air: international standard atmosphere up to 11 km. Balloon: ideal gas at constant temperature, the rubber does not count."
+    },
+    "wingScene": "A cut through a wing. Dots of air flow past it from left to right, above it faster than below.",
+    "air": {
+      "slow": "slower, higher pressure",
+      "normal": "as fast as outside",
+      "fast": "faster, lower pressure"
+    },
+    "angle": "Tilt of the wing",
+    "speed": "Speed",
+    "lift": "Lift",
+    "planeWeight": "Weight of the plane",
+    "wing": {
+      "stall": {
+        "name": "The air breaks away",
+        "simple": "Too steep! Above the wing the air only whirls. The lift collapses, and a slow plane drops.",
+        "school": "Above about 15° the air no longer follows the upper side. The cure: nose down, gain speed.",
+        "advanced": "The boundary layer runs against rising pressure, loses its momentum and separates. The angle at which it happens hardly depends on the speed; the whirls in the picture are drawn, not computed."
+      },
+      "level": {
+        "name": "It flies level",
+        "simple": "The wing carries exactly the weight of the plane. Slower needs more tilt, faster needs less.",
+        "school": "Lift and weight are equal. That can be done with many combinations: slowly with a large angle or fast with a small one.",
+        "advanced": "L = ½ · ρ · v² · S · C_L. At twice the speed a quarter of the lift coefficient is enough. In the thin air up high a plane has to fly faster."
+      },
+      "climb": {
+        "name": "More lift than needed",
+        "simple": "The wing pulls harder than the weight. The plane curves upwards.",
+        "school": "The surplus accelerates the plane upwards. Pilots then lower the nose a little, or they fly a turn that needs more lift.",
+        "advanced": "In a turn with 60° bank a plane needs twice the lift. In steady climb, however, lift is no larger than the weight; there the engine provides the additional energy."
+      },
+      "sink": {
+        "name": "Not enough lift",
+        "simple": "The wing carries less than the weight. Fly faster or tilt it more!",
+        "school": "At take-off a plane rolls until the speed is high enough. Doubling the speed quadruples the lift.",
+        "advanced": "For landing, flaps increase curvature and area. That way the lift coefficient can reach about 3 instead of 1.5, and the plane can fly more slowly."
+      },
+      "down": {
+        "name": "It pushes downwards",
+        "simple": "Tilted the wrong way, the wing pushes the plane down. Racing cars do that so that they stick to the road.",
+        "school": "The wing now deflects the air upwards, so it is pushed down itself. Aerobatic pilots flying upside down simply tilt the nose far enough up.",
+        "advanced": "For this curved wing the lift is zero at about −3°. Symmetrical profiles without curvature have no lift at 0°."
+      },
+      "about": {
+        "simple": "The wing steers air downwards. In return the air pushes the wing up. Hold your flat hand out of a car window as a passenger, then you can feel it.",
+        "school": "The air flows faster over the top, the pressure is lower there. It is often said that the air on top has to arrive at the back at the same time as the one below. That is wrong: it arrives even earlier!",
+        "advanced": "The flow is the exact solution for a frictionless flow around a Joukowski profile, with the circulation that lets the air leave the trailing edge smoothly (Kutta condition). Lift: wing of 16.2 m² and 11 m span with 1,111 kg, like a small four-seater, by a formula for wings of finite length."
+      }
+    }
+  }
+}

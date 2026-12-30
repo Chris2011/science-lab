@@ -1,0 +1,214 @@
+{
+  "pressure": {
+    "explain": {
+      "simple": "Luft und Wasser haben Gewicht und drücken von allen Seiten auf dich. Je tiefer du tauchst, desto mehr Wasser liegt über dir und desto fester drückt es. Von unten drückt es ein bisschen fester als von oben. Darum schwimmen Dinge.",
+      "school": "Druck ist Kraft pro Fläche. In Flüssigkeiten und Gasen wirkt er in alle Richtungen und wächst mit der Tiefe: p = ρ · g · h. Der Unterschied zwischen unten und oben ergibt den Auftrieb. Er ist so groß wie das Gewicht des verdrängten Wassers oder der verdrängten Luft (Archimedes).",
+      "advanced": "Das Prinzip von Archimedes folgt, wenn man den Druck über die Oberfläche integriert: F = ρ · g · V. In bewegter Luft hängen Druck und Tempo zusammen (Bernoulli: p + ½ρv² ist ohne Reibung entlang einer Stromlinie konstant). Beim Flügel gelten beide Beschreibungen: Druckunterschied und nach unten gelenkte Luft sind dieselbe Kraft, auf zwei Arten gesehen."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum schwimmt ein Schiff aus Stahl, aber ein Nagel aus Stahl geht unter?",
+        "a": "Das Schiff ist hohl und verdrängt viel mehr Wasser",
+        "b": "Das Schiff ist leichter als der Nagel",
+        "c": "Große Dinge schwimmen immer",
+        "why": "Es zählt die mittlere Dichte mit aller Luft darin. Liegt sie unter der von Wasser, schwimmt das Schiff."
+      },
+      "q2": {
+        "ask": "Wie viel größer ist der Druck 10 Meter unter Wasser als an der Oberfläche?",
+        "a": "Etwa doppelt so groß",
+        "b": "Zehnmal so groß",
+        "c": "Gleich groß",
+        "why": "Die Luft drückt schon mit 1 bar. 10 Meter Wasser legen noch einmal so viel dazu, also so viel wie die ganze Atmosphäre darüber."
+      },
+      "q3": {
+        "ask": "Was passiert, wenn ein Flügel zu steil steht?",
+        "a": "Die Luft reißt ab, und der Auftrieb bricht ein",
+        "b": "Das Flugzeug steigt immer schneller",
+        "c": "Nichts, der Winkel ist egal",
+        "why": "Das heißt Strömungsabriss. Der Pilot muss die Nase senken, damit die Luft dem Flügel wieder folgt."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "float": "Schwimmen und sinken",
+      "depth": "Von der Tiefsee bis zum Himmel",
+      "wing": "Der Flügel"
+    },
+    "floatScene": "Ein Becken mit einem Klotz. Ein roter Pfeil zeigt sein Gewicht, ein grüner den Auftrieb.",
+    "option": "{name}, {density} kg/m³",
+    "material": {
+      "label": "Woraus ist der Klotz?",
+      "cork": "Kork",
+      "pine": "Kiefernholz",
+      "oak": "Eichenholz",
+      "ice": "Eis",
+      "aluminium": "Aluminium",
+      "iron": "Eisen",
+      "gold": "Gold"
+    },
+    "fluid": {
+      "label": "Was ist im Becken?",
+      "water": "Süßwasser",
+      "sea": "Meerwasser",
+      "mercury": "Quecksilber"
+    },
+    "hollow": "Innen hohl",
+    "density": "Mittlere Dichte",
+    "weight": "Gewicht",
+    "buoyancy": "Auftrieb",
+    "below": "Unter der Oberfläche",
+    "float": {
+      "sinks": {
+        "name": "Er geht unter",
+        "simple": "Der Klotz ist zu schwer für seine Größe. Mach ihn hohl und sieh, ab wann er schwimmt!",
+        "school": "Der Klotz verdrängt weniger Gewicht an Flüssigkeit, als er selbst wiegt. Leichter wird er trotzdem: Der Auftrieb trägt einen Teil von ihm.",
+        "advanced": "Übrig bleibt die Kraft (ρ(Klotz) − ρ(Flüssigkeit)) · g · V. Wiegt man etwas in Luft und in Wasser, kennt man seine Dichte; so soll Archimedes eine Krone geprüft haben."
+      },
+      "ship": {
+        "name": "Jetzt ist es ein Schiff",
+        "simple": "Das Material würde untergehen, aber mit Luft darin ist der Klotz leicht genug. So funktionieren Schiffe.",
+        "school": "Der Mittelwert aus Metall und Luft liegt unter der Dichte der Flüssigkeit. Läuft Wasser hinein, steigt er, und das Schiff sinkt.",
+        "advanced": "Ein U-Boot ändert seine mittlere Dichte mit Tanks, die es mit Wasser oder Luft füllt. Schweben ist instabil: Weiter unten wird der Rumpf etwas zusammengedrückt, verdrängt weniger und sinkt weiter."
+      },
+      "deep": {
+        "name": "Er schwimmt, aber tief",
+        "simple": "Das meiste ist unter Wasser. Beim Eisberg ist es genauso: Du siehst nur die Spitze.",
+        "school": "Der Klotz taucht ein, bis die verdrängte Flüssigkeit so viel wiegt wie er. Von einem Eisberg sind etwa neun Zehntel unter Wasser. In Meerwasser schwimmt alles ein wenig höher.",
+        "advanced": "Anteil unter Wasser = ρ(Klotz) / ρ(Flüssigkeit), egal in welcher Form. Schmilzt schwimmendes Eis in Süßwasser, bleibt der Pegel gleich, denn das Eis hatte genau sein eigenes Gewicht verdrängt."
+      },
+      "high": {
+        "name": "Er schwimmt hoch",
+        "simple": "Der Klotz ist sehr leicht für seine Größe. Schon ein bisschen Wasser trägt ihn.",
+        "school": "Ein kleiner Teil unter Wasser reicht, um so viel Gewicht zu verdrängen, wie der Klotz hat. Drückst du ihn ganz unter, treibt ihn eine starke Kraft nach oben.",
+        "advanced": "In Quecksilber schwimmt sogar Eisen, mit etwa 58 % unter der Oberfläche. Nicht nachmachen: Der Dampf ist giftig."
+      },
+      "about": {
+        "simple": "Der Klotz ist so groß wie eine Milchpackung: ein Liter. Ein Liter Wasser wiegt ein Kilogramm.",
+        "school": "Die Pfeile zeigen die Kräfte an einem Klotz von einem Liter. Während er wippt, ändert sich der grüne Pfeil mit dem Teil, der unter Wasser ist.",
+        "advanced": "Die Länge der Pfeile folgt der dritten Wurzel der Kraft, sonst liefe Gold aus dem Bild. Das Wippen ist mit einer groben Dämpfung gerechnet; Oberflächenspannung fehlt."
+      }
+    },
+    "depthScene": "Ein geschlossener Ballon unter Wasser oder in der Luft. Kegel um ihn herum zeigen, wie fest die Umgebung drückt.",
+    "height": "Wo bist du?",
+    "surface": "auf Meereshöhe",
+    "under": "{metres} m tief",
+    "up": "{metres} m hoch",
+    "pressure": "Druck",
+    "onNail": "Last auf 1 cm², so groß wie ein Fingernagel",
+    "balloon": "Größe des Ballons",
+    "zone": {
+      "trench": {
+        "name": "Im tiefsten Graben",
+        "simple": "Hier unten drückt auf einen Fingernagel so viel wie ein kleines Auto. Und trotzdem leben hier Tiere!",
+        "school": "Die tiefste Stelle im Meer, das Challengertief, liegt etwa 10.935 m tief. Dort wurden mehr als 1.000 bar gemessen. Tiere halten das aus, weil sie keine Luft enthalten: Das Wasser in ihnen drückt zurück.",
+        "advanced": "Die Rechnung ergibt etwa 1.100 bar, gemessen wurden 1.127: Unter diesem Druck wird Wasser selbst einige Prozent dichter, das fehlt hier."
+      },
+      "deepSea": {
+        "name": "Tiefsee",
+        "simple": "Hier ist es dunkel und kalt. Kein Taucher kommt ohne harte Hülle hierher, Wale schon.",
+        "school": "Unter etwa 200 m reicht das Licht nicht mehr für Pflanzen. U-Boote brauchen dicke runde Hüllen, denn eine Kugel verteilt den Druck am besten.",
+        "advanced": "Der Ballon folgt dem Gesetz von Boyle, pV = konstant. Bei einigen hundert bar weicht echte Luft deutlich ab, weil ihre Teilchen selbst Platz brauchen."
+      },
+      "freedive": {
+        "name": "Nur für die Allerbesten",
+        "simple": "Bis hierher sind Menschen mit einem einzigen Atemzug getaucht. Ihre Lunge wurde dabei ganz klein gedrückt.",
+        "school": "Mit gewöhnlicher Luft macht der Stickstoff Taucher hier wie betrunken. Der Rekord im Freitauchen mit Gewichtsschlitten liegt bei 214 m.",
+        "advanced": "Die Lunge schrumpft weniger, als Boyle erwarten lässt, weil Blut in den Brustraum rückt. In größerer Tiefe atmen Taucher Gemische mit Helium."
+      },
+      "scuba": {
+        "name": "Tauchen mit Flasche",
+        "simple": "Hier sieht man Korallen. Beim Auftauchen darf man nie die Luft anhalten: Die Luft in der Lunge dehnt sich aus!",
+        "school": "Alle 10 m kommt ein bar dazu. Stickstoff löst sich im Blut; taucht man zu schnell auf, bildet er Blasen wie in einer geöffneten Limoflasche.",
+        "advanced": "Nach dem Gesetz von Henry ist die gelöste Menge proportional zum Druck. Die größte relative Änderung liegt nahe der Oberfläche: Von 10 m auf 0 verdoppelt ein Gas sein Volumen."
+      },
+      "pool": {
+        "name": "Im Schwimmbad",
+        "simple": "Hier spüren deine Ohren den Druck schon. Halt dir die Nase zu und blas sanft, dann hört es auf.",
+        "school": "Zwei Meter Wasser drücken mit zusätzlich 0,2 bar auf das Trommelfell. So viel verlierst du in der Luft erst bei einem Aufstieg um fast 2.000 m.",
+        "advanced": "Nur die Tiefe zählt, nicht die Menge des Wassers: In einem dünnen Rohr ist der Druck so groß wie in einem See (hydrostatisches Paradoxon)."
+      },
+      "beach": {
+        "name": "Auf Meereshöhe",
+        "simple": "Die Luft über dir drückt auf jeden Fingernagel mit etwa einem Kilogramm. Du merkst es nicht, weil du von innen zurückdrückst.",
+        "school": "Der Luftdruck beträgt im Mittel 1.013 hPa. 1654 pumpte Otto von Guericke zwei Halbkugeln von etwa 50 cm leer; 30 Pferde konnten sie kaum trennen, nur die Luft drückte sie zusammen.",
+        "advanced": "Über jedem Quadratmeter liegen etwa 10 Tonnen Luft. Eine Pumpe kann Wasser höchstens etwa 10 m hoch saugen, denn geschoben wird es von der Luft."
+      },
+      "hill": {
+        "name": "In den Hügeln",
+        "simple": "Es drückt schon etwas weniger. Auf dem Weg nach oben knackt es in den Ohren.",
+        "school": "In Bodennähe fällt der Druck um etwa 12 hPa pro 100 m. So funktioniert ein Höhenmesser, und dein Handy kann Stockwerke zählen.",
+        "advanced": "dp/dh = −ρ · g: Weil Luft bei weniger Druck dünner wird, ist die Kurve keine Gerade, sondern ungefähr eine Exponentialfunktion."
+      },
+      "mountain": {
+        "name": "Hoch in den Bergen",
+        "simple": "Die Luft ist dünn. Du atmest schneller und kommst eher außer Atem.",
+        "school": "Der Anteil Sauerstoff ist gleich, 21 %, aber in jedem Atemzug stecken weniger Teilchen. Der Körper bildet in einigen Wochen mehr rote Blutzellen.",
+        "advanced": "In 5.500 m ist der Druck halb so groß. Wasser kocht dort bei etwa 82 °C, weil der Dampfdruck den Außendruck früher erreicht."
+      },
+      "summit": {
+        "name": "Auf den höchsten Gipfeln",
+        "simple": "Hier oben kann kaum jemand leben. Die meisten Bergsteiger atmen aus Flaschen.",
+        "school": "Auf dem Mount Everest, 8.849 m hoch, beträgt der Druck nur etwa ein Drittel. Über etwa 8.000 m erholt sich der Körper nicht mehr, auch nicht in Ruhe.",
+        "advanced": "Die Standardatmosphäre nimmt 6,5 K weniger pro Kilometer an. Über dem Himalaja ist die Luft wärmer und der Druck etwas höher; vielleicht reicht es gerade deshalb für einen Aufstieg ohne Flasche."
+      },
+      "plane": {
+        "name": "Wo Flugzeuge fliegen",
+        "simple": "Draußen ist die Luft viel zu dünn und sehr kalt. Darum wird Luft in die Kabine gepumpt.",
+        "school": "In der Kabine herrscht ein Druck wie in etwa 2.000 bis 2.400 m. Ein geschlossener Joghurtbecher wölbt sich dort.",
+        "advanced": "In 11 km Höhe sind es 0,23 bar und −56 °C. Der Druckunterschied zur Kabine drückt auf jeden Quadratmeter der Hülle wie mehrere Tonnen."
+      }
+    },
+    "depth": {
+      "simple": "Im Ballon ist immer gleich viel Luft. Die Umgebung drückt ihn zusammen oder lässt ihn wachsen.",
+      "school": "Im Wasser steigt der Druck gleichmäßig, um 1 bar alle 10 m. In der Luft fällt er immer langsamer, weil Luft sich zusammendrücken lässt und unten am dichtesten ist.",
+      "advanced": "Wasser: konstante Dichte 1.025 kg/m³. Luft: internationale Standardatmosphäre bis 11 km. Ballon: ideales Gas bei gleicher Temperatur, der Gummi zählt nicht."
+    },
+    "wingScene": "Ein Schnitt durch einen Flügel. Luftpunkte strömen von links nach rechts vorbei, oben schneller als unten.",
+    "air": {
+      "slow": "langsamer, höherer Druck",
+      "normal": "so schnell wie draußen",
+      "fast": "schneller, niedrigerer Druck"
+    },
+    "angle": "Neigung des Flügels",
+    "speed": "Geschwindigkeit",
+    "lift": "Auftrieb",
+    "planeWeight": "Gewicht des Flugzeugs",
+    "wing": {
+      "stall": {
+        "name": "Die Luft reißt ab",
+        "simple": "Zu steil! Über dem Flügel wirbelt die Luft nur noch. Der Auftrieb bricht ein, und ein langsames Flugzeug sackt ab.",
+        "school": "Ab etwa 15° folgt die Luft der Oberseite nicht mehr. Das hilft: Nase runter und schneller werden.",
+        "advanced": "Die Grenzschicht läuft gegen steigenden Druck an, verliert ihren Schwung und löst sich ab. Der Winkel dafür hängt kaum vom Tempo ab; die Wirbel im Bild sind gezeichnet, nicht gerechnet."
+      },
+      "level": {
+        "name": "Es fliegt geradeaus",
+        "simple": "Der Flügel trägt genau das Gewicht des Flugzeugs. Langsamer braucht mehr Neigung, schneller weniger.",
+        "school": "Auftrieb und Gewicht sind gleich. Das geht mit vielen Kombinationen: langsam mit großem Winkel oder schnell mit kleinem.",
+        "advanced": "L = ½ · ρ · v² · S · C_L. Bei doppeltem Tempo reicht ein Viertel des Auftriebsbeiwerts. In der dünnen Luft weit oben muss ein Flugzeug schneller fliegen."
+      },
+      "climb": {
+        "name": "Mehr Auftrieb als nötig",
+        "simple": "Der Flügel zieht stärker als das Gewicht. Das Flugzeug steuert nach oben.",
+        "school": "Der Überschuss beschleunigt das Flugzeug nach oben. Piloten senken dann die Nase etwas, oder sie fliegen eine Kurve, die mehr Auftrieb braucht.",
+        "advanced": "In einer Kurve mit 60° Schräglage braucht ein Flugzeug doppelt so viel Auftrieb. Im gleichmäßigen Steigflug ist der Auftrieb aber nicht größer als das Gewicht; dort liefert der Motor die zusätzliche Energie."
+      },
+      "sink": {
+        "name": "Zu wenig Auftrieb",
+        "simple": "Der Flügel trägt weniger als das Gewicht. Flieg schneller oder neige ihn stärker!",
+        "school": "Beim Start rollt ein Flugzeug, bis das Tempo reicht. Doppeltes Tempo bringt vierfachen Auftrieb.",
+        "advanced": "Zum Landen vergrößern Klappen Wölbung und Fläche. So kann der Auftriebsbeiwert etwa 3 statt 1,5 erreichen, und das Flugzeug kann langsamer fliegen."
+      },
+      "down": {
+        "name": "Er drückt nach unten",
+        "simple": "Falsch herum geneigt drückt der Flügel das Flugzeug hinunter. Rennwagen machen das, damit sie auf der Straße kleben.",
+        "school": "Der Flügel lenkt die Luft jetzt nach oben, also wird er selbst nach unten gedrückt. Kunstflieger im Rückenflug halten die Nase einfach weit genug hoch.",
+        "advanced": "Bei diesem gewölbten Flügel ist der Auftrieb bei etwa −3° null. Symmetrische Profile ohne Wölbung haben bei 0° keinen Auftrieb."
+      },
+      "about": {
+        "simple": "Der Flügel lenkt Luft nach unten. Dafür drückt die Luft den Flügel nach oben. Halte als Beifahrer die flache Hand aus dem Autofenster, dann spürst du es.",
+        "school": "Oben strömt die Luft schneller, dort ist der Druck niedriger. Oft heißt es, die Luft oben müsse hinten gleichzeitig mit der unteren ankommen. Das ist falsch: Sie kommt sogar früher an!",
+        "advanced": "Die Strömung ist die exakte Lösung ohne Reibung für ein Joukowski-Profil, mit der Zirkulation, bei der die Luft die Hinterkante glatt verlässt (Kutta-Bedingung). Auftrieb: Flügel mit 16,2 m² und 11 m Spannweite bei 1.111 kg, wie ein kleiner Viersitzer, nach einer Formel für endlich lange Flügel."
+      }
+    }
+  }
+}
