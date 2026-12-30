@@ -1,0 +1,153 @@
+{
+  "exercises": {
+    "choose": "Art der Aufgabe",
+    "level": { "label": "Stufe", "1": "Einstieg", "2": "Leicht", "3": "Mittel", "4": "Schwer", "5": "Profi" },
+    "solved": "Gelöst: {count}.",
+    "row": "In Folge: {row} von {all} bis zur nächsten Stufe.",
+    "check": "Prüfen",
+    "next": "Nächste Aufgabe",
+    "other": "Andere Aufgabe",
+    "hint": "Tipp",
+    "solution": "Lösung zeigen",
+    "right": "Richtig!",
+    "up": "Du hast eine neue Stufe erreicht: {level}.",
+    "shown": "So kann man es lösen. Das zählt nicht, die nächste gehört wieder dir.",
+    "learn": "Dazu nachlesen:",
+    "build": {
+      "ask": "Baue ein Molekül:",
+      "groups": "Zahl der OH-Gruppen am Kohlenstoff: genau {count}.",
+      "now": "Bisher:",
+      "free": "freie Arme: {count}",
+      "hint": {
+        "1": "Beginne mit dem Atom, das die meisten Arme hat. Am Ende darf kein Arm frei sein.",
+        "2": "Verbinde zuerst die Kohlenstoffatome, dann die anderen. Wasserstoff kommt immer zuletzt.",
+        "3": "Zu wenig Wasserstoff für alle Arme? Dann steckt irgendwo eine Doppel- oder Dreifachbindung: Wähle ein Atom und drücke „Stärkere Bindung“.",
+        "4": "Eine OH-Gruppe ist ein Sauerstoff mit Wasserstoff auf der einen und Kohlenstoff auf der anderen Seite. Ist keine gewünscht, sitzt der Sauerstoff zwischen zwei Kohlenstoffen oder hängt mit einer Doppelbindung.",
+        "5": "Ohne Doppelbindungen haben Kohlenstoffketten 2 · C + 2 Wasserstoffe, dazu 1 für jedes N und 1 weniger für jedes Cl. Für je zwei fehlende gibt es eine zusätzliche Bindung."
+      },
+      "wrong": {
+        "formula": "Das ist eine andere Formel. Vergleiche die Zahl jeder Atomsorte.",
+        "free": "Die Atome stimmen, aber es sind noch Arme frei. Verstärke Bindungen.",
+        "groups": "Die Formel stimmt, die Zahl der OH-Gruppen nicht. Dieselben Atome lassen sich auch anders verbinden."
+      }
+    },
+    "balance": {
+      "ask": "Gleiche die Gleichung mit den kleinsten ganzen Zahlen aus",
+      "becomes": "wird zu",
+      "less": "Ein {formula} weniger",
+      "more": "Ein {formula} mehr",
+      "atoms": "Atome",
+      "before": "Vorher",
+      "after": "Nachher",
+      "alone": "Ab dieser Stufe zählst du die Atome selbst.",
+      "hint": {
+        "1": "Sauerstoff und Chlor kommen paarweise. Steht auf der anderen Seite eine ungerade Zahl, verdopple sie zuerst.",
+        "2": "Beginne mit dem Element, das auf jeder Seite nur in einem Stoff vorkommt. Das reine Element kommt zuletzt.",
+        "3": "Jedes Gasmolekül nimmt dem Erz einen Sauerstoff weg. Beim Verbrennen: erst Kohlenstoff, dann Wasserstoff, zuletzt Sauerstoff.",
+        "4": "Bring zuerst den Sauerstoff auf beiden Seiten auf dieselbe Zahl, dann die Metalle. Beim Verbrennen: Vergiss den Sauerstoff nicht, der schon drin ist.",
+        "5": "Reihenfolge: Kohlenstoff, Schwefel, Wasserstoff, Sauerstoff. Brauchst du ein halbes O₂-Molekül, verdopple alle Zahlen."
+      },
+      "wrong": {
+        "open": "Noch nicht ausgeglichen: Mindestens ein Element kommt auf beiden Seiten verschieden oft vor.",
+        "multiple": "Ausgeglichen, aber alle Zahlen lassen sich noch durch dieselbe Zahl teilen."
+      }
+    },
+    "gene": {
+      "ask": {
+        "partner": "Schreibe den Partnerstrang",
+        "chain": "Schreibe ein Gen für diese Kette",
+        "change": "Ändere genau einen Buchstaben, sodass diese Kette entsteht"
+      },
+      "wanted": "Gesuchte Kette",
+      "yours": "Dein Strang",
+      "empty": "Noch leer. Wähle den ersten Buchstaben.",
+      "letter": "Buchstabe {number}: {base}",
+      "put": "Buchstaben",
+      "remove": "Letzten entfernen",
+      "reset": "Zurück zum Anfang",
+      "read": "Die Zelle liest",
+      "book": "Drei Buchstaben stehen für",
+      "table": "Wähle oben einen Buchstaben, dann seinen Ersatz. Der ganze Code:",
+      "hint": {
+        "1": "A gehört immer zu T und G zu C.",
+        "2": "Schreibe für jeden Baustein drei Buchstaben. Gibt es mehrere Möglichkeiten, ist jede recht.",
+        "3": "Nimm einen Baustein nach dem anderen und wähle eine seiner Dreiergruppen.",
+        "4": "Vergleiche, was die Zelle liest, mit der gesuchten Kette. Nur eine Dreiergruppe ist anders. Such in der Tabelle eine Gruppe, die sich von ihr in einem Buchstaben unterscheidet.",
+        "5": "Lies das Gen in Dreiergruppen und vergleiche mit der gesuchten Kette. Endet die Kette zu früh, muss dort eine Stoppgruppe entstehen: TAA, TAG oder TGA."
+      },
+      "wrong": {
+        "partner": "Noch passt nicht jedes Paar, oder die Länge stimmt nicht.",
+        "chain": "Daraus macht die Zelle eine andere Kette.",
+        "letters": "Genau ein Buchstabe muss anders sein als am Anfang."
+      }
+    },
+    "breed": {
+      "ask": {
+        "pea": "Wähle zwei Elternpflanzen, die diese {total} Samen ergeben",
+        "people": "Welche Gene haben die Eltern, wenn {total} Kinder diese Blutgruppen hätten?"
+      },
+      "wanted": "Gesucht",
+      "yours": "Deine Eltern",
+      "blood": "Blutgruppe {group}",
+      "average": "Die Zahlen sind genau die, die die Vererbungsregeln erwarten. In Wirklichkeit schwanken sie durch Zufall etwas.",
+      "looks": "Diese Pflanze sieht so aus: {look}.",
+      "gene": { "colour": "Gene für die Farbe", "shape": "Gene für die Form", "blood": "Gene für die Blutgruppe" },
+      "hint": {
+        "1": "Ein Viertel grün oder runzlig: Beide Eltern tragen den versteckten Buchstaben. Die Hälfte: Einer hat ihn zweimal, der andere einmal.",
+        "2": "Kinder mit Gruppe O haben von beiden Eltern ein O bekommen. Kinder mit AB haben von einem ein A und vom anderen ein B.",
+        "3": "Betrachte Farbe und Form getrennt: Wie viele sind gelb, wie viele grün? Dann: Wie viele rund, wie viele runzlig?",
+        "4": "Alle vier Gruppen zu je einem Viertel? Dann hat jeder ein O, der eine dazu A, der andere B.",
+        "5": "Erst die Anteile für Farbe und Form getrennt, dann die Gene so auf die Pflanzen verteilen, dass jede wie beschrieben aussieht. Eine grüne oder runzlige Pflanze hat den kleinen Buchstaben zweimal."
+      },
+      "wrong": {
+        "children": "Diese Eltern hätten andere Kinder. Rechne die Anteile aus: ein Viertel, die Hälfte, drei Viertel?",
+        "parents": "Die Kinder stimmen, aber die Pflanzen sehen nicht aus wie beschrieben. Vielleicht etwas tauschen?"
+      }
+    },
+    "aim": {
+      "ask": "Triff das Ziel in {distance} Entfernung (bis {reach} daneben zählt)",
+      "scene": "Wurfbahn mit einem Ziel in {distance} Entfernung",
+      "throw": "Werfen",
+      "speed": "Geschwindigkeit",
+      "angle": "Winkel",
+      "wall": "Nach {x} steht eine Mauer, {height} hoch",
+      "air": "Luft bremst den Ball",
+      "vacuum": "Ohne Luftwiderstand",
+      "landed": "Gelandet nach {distance}",
+      "hint": {
+        "1": "Doppelt so schnell heißt viermal so weit. Wirf einmal und rechne von dort aus weiter.",
+        "2": "Weite = v² · sin(2 · Winkel) / g. Bei schwächerer Schwerkraft reicht ein sanfter Wurf.",
+        "3": "Ohne Luft fliegt es bei 45° am weitesten. Zu jeder Weite gehören zwei Winkel, ein flacher und ein steiler, zusammen 90°.",
+        "4": "Trifft der Ball die Mauer, wirf steiler. Steiler heißt weniger weit, also braucht es mehr Geschwindigkeit.",
+        "5": "Mit Luft fällt der Ball steiler, als er steigt, und der beste Winkel liegt unter 45°. Taste dich heran: Ändere nach jedem Wurf nur einen Wert."
+      },
+      "wrong": {
+        "short": "Zu kurz. Was du änderst, gilt ab dem nächsten Wurf.",
+        "far": "Zu weit.",
+        "wall": "Der Ball kam nicht über die Mauer."
+      }
+    },
+    "wire": {
+      "ask": "Stell den Stromkreis so ein, dass die Messgeräte diese Werte zeigen",
+      "wanted": "Gesucht",
+      "measured": "Gemessen",
+      "hidden": "erst nach dem Prüfen",
+      "scene": "Stromkreis mit einer Batterie und zwei Lampen",
+      "margin": "Bis 3 % daneben zählt.",
+      "measure": {
+        "current": "Strom aus der Batterie",
+        "voltage1": "Spannung an Lampe 1",
+        "power1": "Leistung von Lampe 1",
+        "power2": "Leistung von Lampe 2"
+      },
+      "hint": {
+        "1": "Mehr Spannung, mehr Strom: Doppelte Spannung gibt doppelten Strom.",
+        "2": "In Reihe addieren sich die Widerstände, und der Strom ist überall gleich: I = U / (R₁ + R₂). Der größere Widerstand bekommt den größeren Teil der Spannung.",
+        "3": "Rechne beide Wege: In Reihe addieren sich die Widerstände. Parallel bekommt jede Lampe die volle Spannung, und die Ströme addieren sich.",
+        "4": "Parallel gilt P = U² / R für jede Lampe einzeln. In Reihe haben beide denselben Strom, also P = I² · R.",
+        "5": "Aus Spannung und Leistung von Lampe 1 folgen ihr Strom I = P / U und ihr Widerstand R = U / I. Prüfe dann, welche Schaltung zum anderen Wert passt."
+      },
+      "wrong": { "values": "Noch passen nicht alle Werte. Vergleiche gesucht und gemessen." }
+    }
+  }
+}
