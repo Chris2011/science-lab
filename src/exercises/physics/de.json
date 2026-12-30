@@ -43,7 +43,9 @@
         "4": "Parallel gilt P = U² / R für jede Lampe einzeln. In Reihe haben beide denselben Strom, also P = I² · R.",
         "5": "Aus Spannung und Leistung von Lampe 1 folgen ihr Strom I = P / U und ihr Widerstand R = U / I. Prüfe dann, welche Schaltung zum anderen Wert passt."
       },
-      "wrong": { "values": "Noch passen nicht alle Werte. Vergleiche gesucht und gemessen." }
+      "wrong": {
+        "values": "Noch passen nicht alle Werte. Vergleiche gesucht und gemessen."
+      }
     },
     "lens": {
       "ask": {
@@ -93,7 +95,11 @@
       "flown": "Geflogen",
       "run": "Starten",
       "facts": "Er startet seitwärts in 1 AE Abstand, so weit wie die Erde von der Sonne. Bis 4 % neben dem Ziel zählt.",
-      "goal": { "nearest": "Kleinster Abstand", "farthest": "Größter Abstand", "year": "Zeit für einen Umlauf" },
+      "goal": {
+        "nearest": "Kleinster Abstand",
+        "farthest": "Größter Abstand",
+        "year": "Zeit für einen Umlauf"
+      },
       "hint": {
         "1": "Um unsere Sonne braucht ein Kreis 29,8 km/s. Ein schwererer Stern zieht stärker: v = 29,8 km/s · √M.",
         "2": "Schneller als ein Kreis, und der Planet fliegt weiter hinaus. Mit der halben längsten Achse a = (1 + größter Abstand) / 2 ist v = 29,8 km/s · √(M · (2 − 1/a)).",
@@ -113,8 +119,16 @@
         "shares": "Welcher Stoff taugt als Uhr, und wie alt ist die Probe?",
         "lead": "Wie alt ist dieses Gestein?"
       },
-      "fresh": { "wood": "Ein frisches Stück Holz", "bone": "Ein frisches Stück Knochen", "cloth": "Neuer Stoff derselben Art" },
-      "found": { "wood": "Das Holzstück aus der Grabung", "bone": "Der Knochen aus der Höhle", "cloth": "Der Stoff aus dem Grab" },
+      "fresh": {
+        "wood": "Ein frisches Stück Holz",
+        "bone": "Ein frisches Stück Knochen",
+        "cloth": "Neuer Stoff derselben Art"
+      },
+      "found": {
+        "wood": "Das Holzstück aus der Grabung",
+        "bone": "Der Knochen aus der Höhle",
+        "cloth": "Der Stoff aus dem Grab"
+      },
       "background": "Zähler ohne Probe",
       "clicks": "{count} Klicks pro Stunde",
       "left": "{name}, Halbwertszeit {half}, übrig",
@@ -134,6 +148,61 @@
         "nuclide": "Diese Uhr passt nicht: Es ist kaum etwas zerfallen oder nichts mehr übrig.",
         "young": "Zu jung. Es ist älter. Bis 4 % daneben zählt.",
         "old": "Zu alt. Es ist jünger. Bis 4 % daneben zählt."
+      }
+    },
+    "float": {
+      "ask": {
+        "hollow": "Höhl den Block so aus, dass {below} von ihm unter Wasser sind",
+        "mercury": "Höhl den Block so aus, dass {below} von ihm im Quecksilber liegen",
+        "raft": "Bau ein Floß, das {load} trägt, während {below} von ihm unter Wasser sind",
+        "crown": "Wie viel der Krone ist Gold? Der Rest ist Silber",
+        "lift": "Füll den Sack an der Oberfläche so, dass {load} {material} in {depth} Tiefe schweben"
+      },
+      "scene": {
+        "hollow": "Ein Becken mit einem Block, die gestrichelte Linie zeigt, wie tief er liegen soll",
+        "raft": "Ein Floß mit seiner Last, die gestrichelte Linie zeigt, wie tief es liegen soll",
+        "crown": "Eine Waage unter Wasser, links die Krone, rechts ein gleich schwerer Klumpen",
+        "lift": "Ein Gewicht im Meer, das an einem Sack voll Luft hängt"
+      },
+      "value": {
+        "hollow": "Luft im Inneren",
+        "raft": "Holz",
+        "crown": "Gold in deinem Klumpen",
+        "lift": "Luft, an der Oberfläche gemessen"
+      },
+      "block": "Material",
+      "liquid": "Flüssigkeit",
+      "load": "Last",
+      "depth": "Tiefe",
+      "dry": "Krone auf der Waage an der Luft",
+      "wet": "Krone auf der Waage unter Wasser",
+      "below": "Unter der Oberfläche",
+      "sinks": "sinkt",
+      "dark": "zeigt sich beim Prüfen",
+      "hint": {
+        "1": "Je mehr Luft innen ist, desto höher schwimmt der Block.",
+        "2": "Der Anteil unter der Oberfläche ist mittlere Dichte / Dichte der Flüssigkeit. Die mittlere Dichte ist ungefähr Dichte · (1 − Luftanteil).",
+        "3": "Das verdrängte Wasser wiegt so viel wie Floß und Last: ρ(Wasser) · Anteil · V = ρ(Holz) · V + Last. Lös nach V auf. Ein Liter Wasser wiegt 1 kg.",
+        "4": "Unter Wasser wirkt die Krone um das verdrängte Wasser leichter: 1 g je cm³. Das ist ihr Volumen. Es ist gleich Gold / 19,32 + Silber / 10,49, in Gramm und cm³.",
+        "5": "Das von Gewicht und Sack verdrängte Wasser muss so viel wiegen wie das Gewicht. Die Liter des Sacks sind Last · (1/ρ(Wasser) − 1/ρ(Metall)). In der Tiefe wird die Luft zusammengedrückt: Je 10 m kommt etwa 1 bar zu dem 1 bar an der Oberfläche dazu."
+      },
+      "wrong": {
+        "hollow": {
+          "heavy": "Der Block liegt zu tief. Bis zu 2 % neben der Linie zählen.",
+          "light": "Der Block schwimmt zu hoch. Bis zu 2 % neben der Linie zählen."
+        },
+        "raft": {
+          "heavy": "Das Floß liegt zu tief: zu wenig Holz für diese Last.",
+          "light": "Das Floß schwimmt zu hoch: Weniger Holz reicht."
+        },
+        "crown": {
+          "heavy": "Dein Klumpen sinkt unter Wasser ab: Er hat mehr Gold und so weniger Volumen als die Krone.",
+          "light": "Die Krone sinkt unter Wasser ab: Dein Klumpen hat zu wenig Gold und zu viel Volumen."
+        },
+        "lift": {
+          "heavy": "Es sinkt: zu wenig Luft in dieser Tiefe.",
+          "light": "Es schießt nach oben: zu viel Luft."
+        }
       }
     }
   }

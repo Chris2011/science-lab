@@ -43,7 +43,9 @@
         "4": "In parallel P = U² / R holds for each lamp on its own. In series both have the same current, so P = I² · R.",
         "5": "From voltage and power of lamp 1 you get its current I = P / U and its resistance R = U / I. Then check which wiring fits the other value."
       },
-      "wrong": { "values": "Not all values fit yet. Compare wanted and measured." }
+      "wrong": {
+        "values": "Not all values fit yet. Compare wanted and measured."
+      }
     },
     "lens": {
       "ask": {
@@ -93,7 +95,11 @@
       "flown": "Flown",
       "run": "Launch",
       "facts": "It is launched sideways at a distance of 1 AU, as far as the Earth is from the Sun. Up to 4 % beside the goal counts.",
-      "goal": { "nearest": "Smallest distance", "farthest": "Largest distance", "year": "Time for one round" },
+      "goal": {
+        "nearest": "Smallest distance",
+        "farthest": "Largest distance",
+        "year": "Time for one round"
+      },
       "hint": {
         "1": "Around our Sun a circle needs 29.8 km/s. A heavier star pulls harder: v = 29.8 km/s · √M.",
         "2": "Faster than a circle, and the planet flies farther out. With half the longest axis a = (1 + largest distance) / 2 you get v = 29.8 km/s · √(M · (2 − 1/a)).",
@@ -113,8 +119,16 @@
         "shares": "Which substance suits as a clock, and how old is the sample?",
         "lead": "How old is this rock?"
       },
-      "fresh": { "wood": "A fresh piece of wood", "bone": "A fresh piece of bone", "cloth": "New cloth of the same kind" },
-      "found": { "wood": "The piece of wood from the dig", "bone": "The bone from the cave", "cloth": "The cloth from the grave" },
+      "fresh": {
+        "wood": "A fresh piece of wood",
+        "bone": "A fresh piece of bone",
+        "cloth": "New cloth of the same kind"
+      },
+      "found": {
+        "wood": "The piece of wood from the dig",
+        "bone": "The bone from the cave",
+        "cloth": "The cloth from the grave"
+      },
       "background": "Counter without a sample",
       "clicks": "{count} clicks per hour",
       "left": "{name}, half-life {half}, left",
@@ -134,6 +148,61 @@
         "nuclide": "This clock does not suit: hardly anything has decayed or nothing is left.",
         "young": "Too young. It is older. Up to 4 % beside it counts.",
         "old": "Too old. It is younger. Up to 4 % beside it counts."
+      }
+    },
+    "float": {
+      "ask": {
+        "hollow": "Hollow out the block so that {below} of it are under water",
+        "mercury": "Hollow out the block so that {below} of it are below the mercury",
+        "raft": "Build a raft that carries {load} while {below} of it are under water",
+        "crown": "How much of the crown is gold? The rest is silver",
+        "lift": "Fill the bag at the surface so that {load} of {material} hover at {depth}"
+      },
+      "scene": {
+        "hollow": "A tank with a block, the dashed line shows how deep it should lie",
+        "raft": "A raft with its load, the dashed line shows how deep it should lie",
+        "crown": "A balance under water with the crown on the left and an equally heavy lump on the right",
+        "lift": "A weight in the sea hanging from a bag of air"
+      },
+      "value": {
+        "hollow": "Air inside",
+        "raft": "Wood",
+        "crown": "Gold in your lump",
+        "lift": "Air, measured at the surface"
+      },
+      "block": "Material",
+      "liquid": "Liquid",
+      "load": "Load",
+      "depth": "Depth",
+      "dry": "Crown on the scales in air",
+      "wet": "Crown on the scales under water",
+      "below": "Under the surface",
+      "sinks": "sinks",
+      "dark": "seen after checking",
+      "hint": {
+        "1": "The more air inside, the higher the block floats.",
+        "2": "The share under the surface is average density / density of the liquid. The average density is about density · (1 − share of air).",
+        "3": "The water pushed aside weighs as much as raft and load: ρ(water) · share · V = ρ(wood) · V + load. Solve for V. One litre of water weighs 1 kg.",
+        "4": "Under water the crown seems lighter by the water it pushes aside: 1 g for each cm³. That is its volume. It equals gold / 19.32 + silver / 10.49, in grams and cm³.",
+        "5": "The water pushed aside by weight and bag has to weigh as much as the weight. The litres of the bag are load · (1/ρ(water) − 1/ρ(metal)). At the depth the air is squeezed: every 10 m add about 1 bar to the 1 bar at the surface."
+      },
+      "wrong": {
+        "hollow": {
+          "heavy": "The block lies too deep. Up to 2 % beside the line count.",
+          "light": "The block floats too high. Up to 2 % beside the line count."
+        },
+        "raft": {
+          "heavy": "The raft lies too deep: too little wood for this load.",
+          "light": "The raft floats too high: less wood is enough."
+        },
+        "crown": {
+          "heavy": "Your lump goes down under water: it has more gold and so less volume than the crown.",
+          "light": "The crown goes down under water: your lump has too little gold and too much volume."
+        },
+        "lift": {
+          "heavy": "It sinks: too little air at this depth.",
+          "light": "It shoots up: too much air."
+        }
       }
     }
   }
