@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { catches, colorOf, type ConeId, css, LAMPS, LIGHT, type Light } from './colour';
-import { CELL_COLORS } from './retinaScene';
+import { catches, CELL_COLORS, colorOf, type ConeId, css, LAMPS, LIGHT, type Light } from './colour';
 
 /** Which light each kind of cell catches, and the light that arrives now. */
 const { light, cells } = defineProps<{ light: Light; cells: readonly (ConeId | 'rod')[] }>();

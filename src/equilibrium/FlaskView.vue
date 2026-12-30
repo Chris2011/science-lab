@@ -5,9 +5,9 @@ import { seededRandom } from '@/shared/random';
 import SceneView from '@/shared/scene/SceneView.vue';
 import { SlButton, SlRange } from '@/shared/ui';
 import LevelText from '@/topics/LevelText.vue';
-import { ratesOf, situationOf } from './flask';
+import { GAS_COLORS, ratesOf, situationOf } from './flask';
 import { add, moveGas, newGas, pairsIn, takeSingles } from './gas';
-import { GAS_COLORS, gasScene } from './gasScene';
+import { gasScene } from './gasScene';
 
 const { t, n } = useI18n();
 const gas = newGas(140, seededRandom(2));

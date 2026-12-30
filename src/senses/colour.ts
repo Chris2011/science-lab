@@ -2,6 +2,8 @@ export const CONES = ['long', 'middle', 'short'] as const;
 export type ConeId = (typeof CONES)[number];
 /** Wavelengths they catch best, nm; rods see in the dark. */
 export const PEAKS: Record<ConeId | 'rod', number> = { long: 560, middle: 530, short: 420, rod: 498 };
+/** Colours of the cells in pictures. */
+export const CELL_COLORS: Record<ConeId | 'rod', string> = { long: '#ff6a5c', middle: '#5fe08a', short: '#6ea2ff', rod: '#cfd4e6' };
 export const LIGHT = { min: 400, max: 700 } as const;
 
 /** How well a pigment catches light, 1 at its peak (template by Govardovskii and others, without the second band). */

@@ -3,9 +3,8 @@ import { seededRandom } from '@/shared/random';
 import { movingCopies } from '@/shared/scene/copies';
 import { plastic } from '@/shared/scene/parts';
 import type { SceneSetup } from '@/shared/scene/stage';
-import type { ConeId } from './colour';
+import { CELL_COLORS, type ConeId } from './colour';
 
-export const CELL_COLORS: Record<ConeId | 'rod', string> = { long: '#ff6a5c', middle: '#5fe08a', short: '#6ea2ff', rod: '#cfd4e6' };
 const [COLUMNS, ROWS, GAP] = [23, 13, 0.29];
 
 export type Answers = Record<ConeId | 'rod', number>;

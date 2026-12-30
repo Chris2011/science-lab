@@ -4,9 +4,9 @@ import { useI18n } from 'vue-i18n';
 import SceneView from '@/shared/scene/SceneView.vue';
 import { SlChoice, SlRange, SlSelect, SlToggle } from '@/shared/ui';
 import LevelText from '@/topics/LevelText.vue';
-import { answerOf, colorOf, type ConeId, CONES, css, type EyeId, EYES, LIGHT, type Light, type Rgb, seenBy } from './colour';
+import { answerOf, CELL_COLORS, colorOf, type ConeId, CONES, css, type EyeId, EYES, LIGHT, type Light, type Rgb, seenBy } from './colour';
 import ConeCurves from './ConeCurves.vue';
-import { CELL_COLORS, retinaScene } from './retinaScene';
+import { retinaScene } from './retinaScene';
 
 const { t, n } = useI18n();
 const state = reactive<{ kind: Light['kind']; length: number; lamps: [number, number, number]; night: boolean; eye: EyeId }>({

@@ -10,6 +10,9 @@ const ROOM = 298.15;
 /** Equilibrium constant p(NO₂)² / p(N₂O₄) in bar. */
 export const constantOf = (celsius: number) => Math.exp(DISORDER / GAS - HEAT / (GAS * (celsius + KELVIN)));
 
+/** Colours of the particles in pictures. */
+export const GAS_COLORS = { single: '#d9772b', pair: '#eef2ff' } as const;
+
 /** Halves in the flask, single (NO₂) or in pairs (N₂O₄). At 25 °C and volume 1 this many single ones would press with 1 bar. */
 export const PER_BAR = 100;
 

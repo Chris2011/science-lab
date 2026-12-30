@@ -2,9 +2,9 @@ import { BoxGeometry, EdgesGeometry, Group, LineBasicMaterial, LineSegments, Sph
 import { meshAt, movingCopies } from '@/shared/scene/copies';
 import { plastic } from '@/shared/scene/parts';
 import type { SceneSetup } from '@/shared/scene/stage';
+import { GAS_COLORS } from './flask';
 import { BOX, type Gas } from './gas';
 
-export const GAS_COLORS = { single: '#d9772b', pair: '#eef2ff' } as const;
 const MOST = 260;
 const BALL = 0.085;
 
