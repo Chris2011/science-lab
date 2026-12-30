@@ -254,6 +254,55 @@
           "cold": "Cooler than it needs to be, the gain is larger than asked."
         }
       }
+    },
+    "chip": {
+      "ask": {
+        "doping": "How many foreign atoms per cm³ does it take for {count} free electrons?",
+        "material": "Which junction opens at {volts}?",
+        "voltage": "How much voltage does {material} need before {current} flows?",
+        "gate": "Which gate makes this table?",
+        "add": "A four-bit adder gets {first} and {second}. What comes out?"
+      },
+      "pick": {
+        "material": "Material",
+        "gate": "Gate"
+      },
+      "value": {
+        "doping": "Foreign atoms",
+        "voltage": "Voltage",
+        "add": "The answer"
+      },
+      "pure": "Pure silicon has",
+      "reached": "You would reach",
+      "transistors": "Transistors it takes",
+      "hint": {
+        "1": "Above the few carriers of pure silicon, nearly every foreign atom gives one electron. So the two numbers are the same.",
+        "2": "The wider the band gap, the more voltage it takes. Germanium is the lowest, blue light the highest.",
+        "3": "The current rises tenfold every 120 mV or so. Near the voltage the material is named for it reaches 10 mA.",
+        "4": "Read the last column. All ones but the last row is NAND; a single one in the middle rows is XOR.",
+        "5": "Add as you would in tens, but carry at two. Four bits reach to 15; above that the carry is lost."
+      },
+      "wrong": {
+        "doping": {
+          "low": "Too few electrons.",
+          "high": "Too many electrons."
+        },
+        "material": {
+          "early": "That one opens earlier.",
+          "late": "That one needs more voltage."
+        },
+        "voltage": {
+          "low": "Too little: less current flows than asked for.",
+          "high": "Too much: more current flows than asked for."
+        },
+        "gate": {
+          "wrong": "That gate gives another table."
+        },
+        "add": {
+          "low": "Too small.",
+          "high": "Too large."
+        }
+      }
     }
   }
 }

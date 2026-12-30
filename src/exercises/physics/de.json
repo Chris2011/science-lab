@@ -254,6 +254,55 @@
           "cold": "Kühler als nötig, die Leistungszahl ist größer als gefragt."
         }
       }
+    },
+    "chip": {
+      "ask": {
+        "doping": "Wie viele Fremdatome je cm³ braucht es für {count} freie Elektronen?",
+        "material": "Welcher Übergang öffnet bei {volts}?",
+        "voltage": "Wie viel Spannung braucht {material}, bis {current} fließen?",
+        "gate": "Welches Gatter ergibt diese Tabelle?",
+        "add": "Ein Vier-Bit-Addierer bekommt {first} und {second}. Was kommt heraus?"
+      },
+      "pick": {
+        "material": "Material",
+        "gate": "Gatter"
+      },
+      "value": {
+        "doping": "Fremdatome",
+        "voltage": "Spannung",
+        "add": "Die Antwort"
+      },
+      "pure": "Reines Silizium hat",
+      "reached": "Damit erreichst du",
+      "transistors": "Nötige Transistoren",
+      "hint": {
+        "1": "Über den wenigen Trägern des reinen Siliziums gibt fast jedes Fremdatom ein Elektron ab. Die beiden Zahlen sind also gleich.",
+        "2": "Je breiter die Bandlücke, desto mehr Spannung. Germanium liegt am niedrigsten, blaues Licht am höchsten.",
+        "3": "Der Strom steigt etwa alle 120 mV auf das Zehnfache. Bei der Nennspannung des Materials erreicht er 10 mA.",
+        "4": "Lies die letzte Spalte. Lauter Einsen außer in der letzten Zeile ist NAND; eine Eins nur in den mittleren Zeilen ist XOR.",
+        "5": "Rechne wie im Zehnersystem, aber übertrage schon bei zwei. Vier Bit reichen bis 15; darüber geht der Übertrag verloren."
+      },
+      "wrong": {
+        "doping": {
+          "low": "Zu wenige Elektronen.",
+          "high": "Zu viele Elektronen."
+        },
+        "material": {
+          "early": "Dieser öffnet früher.",
+          "late": "Dieser braucht mehr Spannung."
+        },
+        "voltage": {
+          "low": "Zu wenig: Es fließt weniger Strom als gefragt.",
+          "high": "Zu viel: Es fließt mehr Strom als gefragt."
+        },
+        "gate": {
+          "wrong": "Dieses Gatter ergibt eine andere Tabelle."
+        },
+        "add": {
+          "low": "Zu klein.",
+          "high": "Zu groß."
+        }
+      }
     }
   }
 }
