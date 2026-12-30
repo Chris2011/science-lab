@@ -1,6 +1,18 @@
 import type { PlacedAtom } from '@/molecules/molecules';
 
-export type CrystalId = 'salt' | 'iron' | 'gold' | 'copper' | 'diamond' | 'graphite';
+export type CrystalId =
+  | 'salt'
+  | 'iron'
+  | 'gold'
+  | 'copper'
+  | 'mercury'
+  | 'gallium'
+  | 'caesium'
+  | 'aluminium'
+  | 'lead'
+  | 'tungsten'
+  | 'diamond'
+  | 'graphite';
 
 /** How crystals are turned (radians): a cube seen exactly from the front looks flat. */
 export const CRYSTAL_TURN = [0.35, 0.55, 0] as const;
@@ -106,6 +118,29 @@ export const CRYSTALS: Record<CrystalId, Crystal> = {
   ),
   gold: metal('Au', FACES, 4.078, 2.884),
   copper: metal('Cu', FACES, 3.615, 2.556),
+  // lattice constants and nearest-neighbour distances from the usual crystal data
+  mercury: metal('Hg', FACES, 3.005, 3.005),
+  gallium: metal('Ga', FACES, 4.523, 2.484),
+  caesium: metal(
+    'Cs',
+    [
+      [0, 0, 0],
+      [0.5, 0.5, 0.5],
+    ],
+    6.141,
+    5.318,
+  ),
+  lead: metal('Pb', FACES, 4.95, 3.5),
+  aluminium: metal('Al', FACES, 4.05, 2.86),
+  tungsten: metal(
+    'W',
+    [
+      [0, 0, 0],
+      [0.5, 0.5, 0.5],
+    ],
+    3.165,
+    2.741,
+  ),
   diamond: diamond(),
   graphite: { unit: sheets(3.8, 3), block: sheets(9, 5), edge: null, reach: 1.5, radii: { C: 0.8 } },
 };
