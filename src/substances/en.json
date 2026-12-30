@@ -30,17 +30,59 @@
     },
     "search": "Search a substance or formula",
     "nothing": "Nothing found for “{search}”",
-    "back": "All substances",
+    "back": "Back",
     "scene": "{name}, stage: {stage}",
     "temperature": "Temperature",
-    "matter": { "solid": "Solid", "liquid": "Liquid", "gas": "Gas" },
+    "matter": {
+      "solid": "Solid",
+      "liquid": "Liquid",
+      "gas": "Gas"
+    },
     "decomposes": "Above {celsius} °C it turns into other substances, so the thermometer ends here.",
     "touching": "Show atoms at full size",
     "openAtom": "Click an atom to open it, or choose one:",
-    "inTable": "{element} in the periodic table"
+    "inTable": "{element} in the periodic table",
+    "byLetter": "Filter by first letter",
+    "allLetters": "All",
+    "atRoom": "At {degrees} °C it is",
+    "howMany": "{count} of {all} substances",
+    "pages": "Pages",
+    "page": "Page {page} of {pages}",
+    "perPage": "{count} per page",
+    "state": {
+      "all": "Any state",
+      "solid": "Solid",
+      "liquid": "Liquid",
+      "gas": "Gas",
+      "decomposed": "Falls apart",
+      "melting": "Melting",
+      "boiling": "Boiling",
+      "sublimating": "Straight to gas"
+    },
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "glassScene": "The substance in a glass: ice at the bottom, a liquid that bubbles as it boils, and vapour rising out.",
+    "neverLiquid": "At normal pressure this one is never a liquid: it goes straight from solid to gas.",
+    "jump": {
+      "melts": "Melting point, {degrees}",
+      "boils": "Boiling point, {degrees}",
+      "decomposes": "It falls apart, {degrees}"
+    },
+    "about": {
+      "solid": "Everything sits in place. The particles only tremble where they are.",
+      "melting": "Melting point: solid and liquid stand side by side. More heat does not raise the temperature now, it breaks the order.",
+      "liquid": "The particles still touch, but they slide past each other. That is why it takes the shape of the glass.",
+      "boiling": "Boiling point: bubbles form in the liquid itself, not only at the surface. The heat goes into tearing the particles apart.",
+      "gas": "The particles fly apart and fill whatever room they get.",
+      "sublimating": "It goes straight from solid to gas, without ever being a liquid. That is called sublimation.",
+      "decomposed": "Too hot: it does not melt, it breaks into other substances."
+    },
+    "statesTitle": "Solid, liquid, gas"
   },
   "stage": {
-    "thing": { "name": "What you see" },
+    "thing": {
+      "name": "What you see"
+    },
     "particles": {
       "molecule": {
         "name": "Many molecules",
@@ -232,6 +274,426 @@
       "simple": "Pencil lead is not lead at all. When you write, thin layers of graphite rub off onto the paper.",
       "school": "Within a layer the atoms hold on tightly, but the layers hold each other only weakly. That is why graphite is soft and slippery. It also conducts electricity.",
       "advanced": "A single layer is graphene, one atom thick and stronger than steel. At normal pressure graphite does not melt; it sublimes at around 3,640 °C."
+    },
+    "citricAcid": {
+      "name": "Citric acid",
+      "simple": "It makes lemons sour. It is also in nearly every fizzy drink and in sweets.",
+      "school": "A weak acid with three acid groups, so it can give away three protons one after the other. The body uses it in the citric acid cycle, the main way of burning food.",
+      "advanced": "pKa 3.1, 4.8 and 6.4. In the Krebs cycle it is the first of eight steps that take a carbon from food and hand electrons to the respiratory chain."
+    },
+    "lactose": {
+      "name": "Milk sugar",
+      "simple": "The sugar in milk. Many grown-ups cannot digest it and get a stomach ache from milk.",
+      "school": "Two sugars joined: glucose and galactose. The gut needs the enzyme lactase to split them, and most people stop making it after childhood.",
+      "advanced": "Most of the world keeps lactase only in childhood; in Europe and parts of Africa a change in the gene keeps it going for life. That change spread with cattle farming."
+    },
+    "fructose": {
+      "name": "Fruit sugar",
+      "simple": "The sweetest of the usual sugars. It is in fruit and in honey.",
+      "school": "Same formula as glucose, different shape: a ring of five instead of six. The liver takes nearly all of it, unlike glucose, which every cell can use.",
+      "advanced": "Fructose enters glycolysis past its own regulation, which is why a lot of it goes to fat in the liver. In water it swaps between ring and chain forms."
+    },
+    "capsaicin": {
+      "name": "Capsaicin",
+      "simple": "The stuff that makes chillies hot. It is not a taste; it fools the heat sensors.",
+      "school": "It binds to the receptor TRPV1, which normally answers to heat above 43 °C. The brain gets the signal \"burning\" without anything being hot.",
+      "advanced": "Water does not help, as capsaicin does not dissolve in it; fat and alcohol do. Birds have a TRPV1 that it does not fit, so they spread the seeds."
+    },
+    "vanillin": {
+      "name": "Vanillin",
+      "simple": "What vanilla smells of. Most of it is made in factories, not from the pod.",
+      "school": "One single small molecule carries the whole smell. The pod holds about 2 % of it; the rest of its taste comes from hundreds of others in small amounts.",
+      "advanced": "Made from guaiacol or from lignin, a waste of paper mills. The nose tells natural and made apart only by the share of carbon-13."
+    },
+    "menthol": {
+      "name": "Menthol",
+      "simple": "It makes your mouth feel cold, in sweets and in toothpaste.",
+      "school": "It opens the receptor TRPM8, the one for cold. Nothing gets colder; the nerve simply reports cold.",
+      "advanced": "Of its eight mirror forms only one, (−)-menthol, feels really cold. Peppermint oil makes that one almost on its own."
+    },
+    "cinnamaldehyde": {
+      "name": "Cinnamaldehyde",
+      "simple": "The smell and the warmth of cinnamon in one molecule.",
+      "school": "About 90 % of the oil of cinnamon bark. It is why cinnamon tastes warm: it opens TRPA1, a receptor for sharp things.",
+      "advanced": "The double bond beside the ring makes it reactive, so cinnamon oil kills bacteria and fungi. That is one reason it was used to keep food."
+    },
+    "limonene": {
+      "name": "Limonene",
+      "simple": "The smell of orange peel. Squeeze a peel near a flame and it flashes.",
+      "school": "A hydrocarbon from the peel of citrus fruit. Its two mirror forms smell different: one of orange, the other of lemon or turpentine.",
+      "advanced": "A terpene, built from two isoprene units. It dissolves fat and oil, which is why it is used as a cleaner instead of petroleum."
+    },
+    "theobromine": {
+      "name": "Theobromine",
+      "simple": "The stuff in chocolate that is like a mild coffee. Dogs cannot break it down.",
+      "school": "A relative of caffeine, weaker and longer lasting. Cocoa has far more of it than caffeine.",
+      "advanced": "Dogs and cats clear it very slowly, so chocolate poisons them. In people the half-life is 7 to 12 hours."
+    },
+    "glycine": {
+      "name": "Glycine",
+      "simple": "The smallest of the building blocks that make proteins.",
+      "school": "The only one of the twenty with no side chain, so it fits where no other does. Collagen is every third one glycine.",
+      "advanced": "Without a side chain it has no mirror form and can take angles no other one can. In the nerves of the spine it is also a messenger that calms."
+    },
+    "paracetamol": {
+      "name": "Paracetamol",
+      "simple": "Against pain and fever. One of the most used medicines there is.",
+      "school": "It works in the brain, not at the hurting place. Too much destroys the liver, and the step from the usual dose to the dangerous one is small.",
+      "advanced": "It is turned into NAPQI, which glutathione catches. When that is used up, the liver dies off. The antidote is N-acetylcysteine, which makes glutathione again."
+    },
+    "ibuprofen": {
+      "name": "Ibuprofen",
+      "simple": "Against pain and swelling, for example after a sprain.",
+      "school": "It blocks the enzymes COX-1 and COX-2, which make the messengers of pain and swelling. It works where it hurts, unlike paracetamol.",
+      "advanced": "COX-1 also protects the stomach, which is why it can hurt the stomach lining. The (S) mirror form works; the body turns part of the (R) one into it."
+    },
+    "penicillin": {
+      "name": "Penicillin",
+      "simple": "The first antibiotic. It was found by accident in 1928 in a mould.",
+      "school": "It stops bacteria from finishing their wall, so they burst as they grow. Our cells have no such wall and are untouched.",
+      "advanced": "The four-membered ring is the warhead: it binds the enzyme that ties the wall together. Bacteria answer with beta-lactamase, which cuts that ring open."
+    },
+    "morphine": {
+      "name": "Morphine",
+      "simple": "The strongest usual painkiller, made from poppies.",
+      "school": "It binds the receptors the body uses for its own painkillers. It takes the pain and the fear of it, and it makes people dependent.",
+      "advanced": "It fits the µ-opioid receptor. The same receptors in the brain stem slow the breathing, which is what an overdose kills with."
+    },
+    "quinine": {
+      "name": "Quinine",
+      "simple": "Against malaria, and what makes tonic water bitter.",
+      "school": "It comes from the bark of the cinchona tree and was the first thing that worked against malaria. It glows blue under ultraviolet light.",
+      "advanced": "It kills the parasite in the red blood cell by stopping it from packing away the haem it frees. The glow is used to check how bright a lamp is."
+    },
+    "nicotine": {
+      "name": "Nicotine",
+      "simple": "What makes tobacco addictive. In pure form a few drops are deadly.",
+      "school": "It fits the receptors of acetylcholine, a messenger of the nerves, and makes the brain give out dopamine. That is what the habit hangs on.",
+      "advanced": "The plant makes it against insects. Its half-life of two hours sets the rhythm of smoking: the level falls, and the craving comes back."
+    },
+    "vitaminC": {
+      "name": "Vitamin C",
+      "simple": "Fruit and vegetables have it. Without it sailors got scurvy.",
+      "school": "The body needs it to build collagen, which holds skin, vessels and bones together. Most animals make it themselves; people cannot.",
+      "advanced": "Humans, apes and guinea pigs lack the last enzyme of the way to it. It gives electrons easily, which is what makes it an antioxidant."
+    },
+    "adrenaline": {
+      "name": "Adrenaline",
+      "simple": "The stuff of fright: heart racing, wide eyes, ready to run.",
+      "school": "The adrenal gland lets it out in seconds. It opens the airways, speeds the heart and frees sugar from the liver.",
+      "advanced": "It works at alpha and beta receptors. As a shot it is the first thing against a severe allergic shock, because it lifts the blood pressure at once."
+    },
+    "dopamine": {
+      "name": "Dopamine",
+      "simple": "The messenger of wanting something, not of being happy.",
+      "school": "It carries signals in the brain about moving and about expecting a reward. In Parkinson's disease the cells that make it die off.",
+      "advanced": "It cannot cross from the blood into the brain, so the medicine is L-dopa, its forerunner, which can. Too much of it in some paths belongs to psychosis."
+    },
+    "serotonin": {
+      "name": "Serotonin",
+      "simple": "A messenger of mood. Most of it is not in the brain but in the gut.",
+      "school": "About 90 % sits in the gut, where it moves the bowel. In the brain it works on mood, sleep and hunger.",
+      "advanced": "Medicines against depression keep it longer in the gap between nerves. The body makes it from tryptophan, an amino acid from food."
+    },
+    "melatonin": {
+      "name": "Melatonin",
+      "simple": "The hormone of the night. Light stops it, darkness lets it come.",
+      "school": "A gland in the middle of the brain makes it when it gets dark. It does not make you sleep; it tells the body that night has begun.",
+      "advanced": "Blue light stops it most. A shift of time zones moves the rhythm by about an hour a day, which is why jet lag lasts that long."
+    },
+    "histamine": {
+      "name": "Histamine",
+      "simple": "What makes a bee sting swell and itch, and hay fever run.",
+      "school": "Cells of the immune system store it and let it out on contact with something they take for an enemy. It opens vessels and makes them leak.",
+      "advanced": "Four receptors, H1 to H4: H1 for allergy, H2 for stomach acid. Antihistamines block H1, acid blockers H2."
+    },
+    "cholesterol": {
+      "name": "Cholesterol",
+      "simple": "It is in every cell of you, and too much of it blocks vessels.",
+      "school": "It keeps the skin of each cell firm but not stiff, and the body builds hormones and vitamin D from it. The liver makes most of it; food adds less.",
+      "advanced": "LDL carries it to the tissue, HDL back. Oxidised LDL in a vessel wall starts the plaque, so the amount of LDL is what the medicines lower."
+    },
+    "urea": {
+      "name": "Urea",
+      "simple": "How the body gets rid of its nitrogen, in urine.",
+      "school": "When protein is broken down, ammonia is left, which is poisonous. The liver turns it into urea, which the kidney can let go of safely.",
+      "advanced": "In 1828 Wöhler made it from an inorganic salt, which ended the idea that the stuff of life needs a life force. Today it is the most used fertiliser."
+    },
+    "lacticAcid": {
+      "name": "Lactic acid",
+      "simple": "It makes milk sour and muscles burn.",
+      "school": "Muscles make it when they work without enough oxygen. It is not what makes them ache the next day; that is tiny tears.",
+      "advanced": "The two mirror forms are told apart by the body: L-lactate comes from muscle, D-lactate from bacteria. The liver turns it back into sugar."
+    },
+    "testosterone": {
+      "name": "Testosterone",
+      "simple": "The hormone that makes a voice deep and a beard grow.",
+      "school": "It is made in the testes and in smaller amounts in women, in the ovaries. It builds muscle and bone and sets off puberty in boys.",
+      "advanced": "It goes into the cell and switches genes on. Part of it is turned into oestradiol, which is why it also works through that path."
+    },
+    "oestradiol": {
+      "name": "Oestradiol",
+      "simple": "The strongest of the hormones that shape a female body.",
+      "school": "The ovaries make it. It runs the cycle, builds the lining of the womb and keeps the bones strong.",
+      "advanced": "Only one hydroxyl group tells it from testosterone, from which the body makes it. After the menopause it falls, and the bones lose substance."
+    },
+    "cortisol": {
+      "name": "Cortisol",
+      "simple": "The hormone of lasting stress, highest in the morning.",
+      "school": "It frees sugar, holds the blood pressure up and damps the immune system. It follows the day: high at waking, low at night.",
+      "advanced": "Too much over years, as in Cushing's syndrome, thins the bones and the skin. Medicines like it are the strongest thing there is against swelling."
+    },
+    "thyroxine": {
+      "name": "Thyroxine",
+      "simple": "It sets the pace of the whole body. It holds four atoms of iodine.",
+      "school": "The thyroid makes it, and nothing else in the body needs that much iodine. Too little makes everything slow, too much makes it race.",
+      "advanced": "T4 is the store; the tissue takes an iodine off to make T3, which works. Its half-life of a week is what makes one tablet a day enough."
+    },
+    "atp": {
+      "name": "ATP",
+      "simple": "The battery of every cell. You turn over your own weight of it each day.",
+      "school": "Splitting off its last phosphate frees the energy for nearly everything a cell does: moving, building, pumping.",
+      "advanced": "About 50 kJ/mol under the conditions of a cell. A human holds only about 50 g of it at any moment and makes it again thousands of times a day."
+    },
+    "nicotinamide": {
+      "name": "Nicotinamide",
+      "simple": "Vitamin B3. Without it the skin, the gut and the mind suffer.",
+      "school": "The body builds NAD from it, the carrier that takes electrons in nearly every step of burning food.",
+      "advanced": "NAD+ and NADH pass two electrons at a time. A lack gives pellagra: rough skin, diarrhoea and confusion, once common where maize was the only food."
+    },
+    "hydrogenPeroxide": {
+      "name": "Hydrogen peroxide",
+      "simple": "It foams on a wound and bleaches hair.",
+      "school": "Water with one oxygen too many. It falls apart into water and oxygen, and the foam on a wound is that oxygen.",
+      "advanced": "Blood holds catalase, one of the fastest enzymes there is: one molecule splits millions a second. Cells make it themselves and must get rid of it."
+    },
+    "acetone": {
+      "name": "Acetone",
+      "simple": "Nail polish remover. It smells sharp and dries very fast.",
+      "school": "It mixes with water and with oil, so it dissolves nearly everything. The body makes a little of it when it burns fat instead of sugar.",
+      "advanced": "Fasting or diabetes without insulin raises it: the breath then smells of it. It is the simplest ketone."
+    },
+    "methanol": {
+      "name": "Methanol",
+      "simple": "Looks like drinking alcohol and makes people blind.",
+      "school": "One carbon less than ethanol, and that is the whole difference. The body turns it into formic acid, which destroys the optic nerve.",
+      "advanced": "The antidote is ethanol or fomepizole: both keep the enzyme busy so the methanol leaves unchanged. Even 10 ml can blind."
+    },
+    "glycerol": {
+      "name": "Glycerol",
+      "simple": "Sweet and thick. It is in soap, in food and in every fat.",
+      "school": "Three fatty acids hang on it to make a fat. On its own it holds water, which is why it keeps creams and cakes from drying.",
+      "advanced": "A by-product of making soap and of biodiesel, so there is far more of it than anyone needs. In the cold it becomes glass instead of ice, which is why cells survive freezing in it."
+    },
+    "ethyleneGlycol": {
+      "name": "Antifreeze",
+      "simple": "It keeps the water in a car from freezing. It tastes sweet and is deadly.",
+      "school": "Mixed with water it freezes far below zero. Its sweet taste is why animals and children drink it.",
+      "advanced": "The body turns it into oxalic acid, which forms crystals in the kidney. The antidote is the same as for methanol, which is no accident: the same enzyme."
+    },
+    "sulfuricAcid": {
+      "name": "Sulfuric acid",
+      "simple": "The strongest usual acid. It eats cloth and burns skin.",
+      "school": "It is made more than any other chemical. It pulls water out of things, which is why sugar turns into a pillar of carbon in it.",
+      "advanced": "Diluting goes acid into water, never the other way: the heat would spit it out. Two protons, the first given away completely."
+    },
+    "nitricAcid": {
+      "name": "Nitric acid",
+      "simple": "It makes fertiliser and explosives, and it stains skin yellow.",
+      "school": "With ammonia it becomes the fertiliser that feeds half the world. Old samples turn yellow as they fall apart in light.",
+      "advanced": "It is both acid and oxidiser, so it dissolves copper, which plain acids cannot. With hydrochloric acid it makes aqua regia, which even dissolves gold."
+    },
+    "phosphoricAcid": {
+      "name": "Phosphoric acid",
+      "simple": "It gives cola its sharp taste.",
+      "school": "A weaker acid than the other mineral ones. It is also what phosphate fertiliser is made from, and it keeps rust from spreading.",
+      "advanced": "Three protons, given away at pH 2.1, 7.2 and 12.3. The middle one is why phosphate buffers blood and cells so well."
+    },
+    "hydrochloricAcid": {
+      "name": "Hydrochloric acid",
+      "simple": "The acid in your stomach, strong enough to dissolve metal.",
+      "school": "The stomach makes it at about pH 1 and renews its lining every few days. It kills most of what comes in with food.",
+      "advanced": "A gas dissolved in water. Fully given away in water, so its strength comes only from how much there is."
+    },
+    "hydrogenFluoride": {
+      "name": "Hydrogen fluoride",
+      "simple": "It eats glass and goes straight through skin.",
+      "school": "The only acid that dissolves glass, which is why it is kept in plastic. On skin it hurts late and by then it is deep.",
+      "advanced": "A weak acid, and yet the most dangerous: the fluoride takes the calcium out of the blood and stops the heart. The first aid is calcium gluconate."
+    },
+    "chloroform": {
+      "name": "Chloroform",
+      "simple": "Once used to put people to sleep for surgery.",
+      "school": "It works, but the step from asleep to dead is small, and it harms the liver. Nothing uses it for that any more.",
+      "advanced": "In light and air it makes phosgene, so it is kept with a little ethanol in it. Chlorinated water makes small amounts of it."
+    },
+    "formaldehyde": {
+      "name": "Formaldehyde",
+      "simple": "It preserves things, and it is in some glues.",
+      "school": "A gas that dissolves well in water. It ties proteins together, which is why it preserves and why it is bad to breathe.",
+      "advanced": "It causes cancer in the nose and throat. The body makes small amounts itself and breaks them down within minutes."
+    },
+    "ethane": {
+      "name": "Ethane",
+      "simple": "The second gas of natural gas, after methane.",
+      "school": "It is cracked into ethylene, from which most plastics are made. On Titan, a moon of Saturn, it rains and makes lakes.",
+      "advanced": "Two carbons, free to turn around their bond. The step between the turned and the straight form is 12 kJ/mol, the smallest barrier of its kind."
+    },
+    "butane": {
+      "name": "Butane",
+      "simple": "The gas in a lighter. It is liquid under a little pressure.",
+      "school": "A tin holds it as a liquid; the pressure lets go when the valve opens, and it comes out as gas. That is why a lighter gets cold while it burns.",
+      "advanced": "It boils at −1 °C, so a lighter works badly in frost. Isobutane, the same atoms in another order, boils at −12 °C and is used instead."
+    },
+    "octane": {
+      "name": "Octane",
+      "simple": "It is what petrol is mostly made of.",
+      "school": "The number on the pump compares a fuel to iso-octane, which stands at 100: the higher it is, the less an engine knocks.",
+      "advanced": "Knocking is the mixture lighting by itself before the spark. Branched chains resist it, which is why iso-octane is the measure, not the straight one."
+    },
+    "acetylene": {
+      "name": "Acetylene",
+      "simple": "It burns hotter than almost anything and cuts steel.",
+      "school": "With oxygen its flame reaches over 3,000 °C. It was made from stone and water in old lamps on bicycles.",
+      "advanced": "The triple bond between the carbons holds a lot of energy. Under pressure it falls apart on its own, so the bottle is filled with a sponge and acetone."
+    },
+    "carbonMonoxide": {
+      "name": "Carbon monoxide",
+      "simple": "It kills without smell or taste, out of a broken stove.",
+      "school": "It binds to the blood 200 times better than oxygen, so the blood carries no oxygen any more and nothing warns you.",
+      "advanced": "It comes from burning with too little air. The treatment is pure oxygen under pressure, which pushes it off the haemoglobin again."
+    },
+    "nitrousOxide": {
+      "name": "Laughing gas",
+      "simple": "At the dentist it takes the fear and some of the pain.",
+      "school": "It was the first thing used to numb for surgery. In a whipped cream can it is the gas that does the whipping.",
+      "advanced": "It is also a greenhouse gas 270 times stronger than carbon dioxide, and farming gives off most of it. Long use destroys vitamin B12."
+    },
+    "sulfurDioxide": {
+      "name": "Sulfur dioxide",
+      "simple": "It smells of a struck match and makes acid rain.",
+      "school": "It comes from burning coal and oil. In the air it turns into sulfuric acid and comes down as rain that kills forests and lakes.",
+      "advanced": "Filters in power stations wash it out with lime, which gives gypsum. Volcanoes throw out so much that a big one cools the whole Earth for a year."
+    },
+    "hydrogenSulfide": {
+      "name": "Hydrogen sulfide",
+      "simple": "It smells of rotten eggs, and at high amounts of nothing at all.",
+      "school": "That is what makes it deadly: above a certain amount it numbs the nose, and nobody notices it any more.",
+      "advanced": "It blocks the respiratory chain like cyanide. The body makes tiny amounts itself as a messenger that widens vessels."
+    },
+    "helium": {
+      "name": "Helium",
+      "simple": "It makes balloons rise and voices squeak.",
+      "school": "The second most common thing in the universe and rare on Earth: it is so light that it leaves the air into space.",
+      "advanced": "It never becomes solid at normal pressure, and below 2.17 K it flows without friction. Most of it comes out of natural gas wells."
+    },
+    "neon": {
+      "name": "Neon",
+      "simple": "The red light of old signs.",
+      "school": "Electricity through the gas makes it send out its own red-orange light. Every other colour of such a sign comes from another gas or a coating.",
+      "advanced": "Its lines lie at 585 to 703 nm. It is the most inert of all: not a single stable compound of it is known."
+    },
+    "argon": {
+      "name": "Argon",
+      "simple": "It fills light bulbs and protects welding seams.",
+      "school": "It does not react with anything, so it keeps the air away where air would spoil the work. Nearly 1 % of the air is argon.",
+      "advanced": "Almost all of it on Earth comes from potassium-40 falling apart, which is why the air holds far more of it than the Sun does."
+    },
+    "freon": {
+      "name": "Cooling gas R-13",
+      "simple": "It made fridges cold and tore a hole in the ozone layer.",
+      "school": "Easy to turn liquid and back, and that is what cools. In the high air its chlorine destroys ozone, so it was banned.",
+      "advanced": "One chlorine atom destroys up to 100,000 ozone molecules. The Montreal Protocol of 1987 is the most successful treaty of its kind."
+    },
+    "ethylene": {
+      "name": "Ethylene",
+      "simple": "Plants use it to ripen fruit, and factories to make plastic.",
+      "school": "A banana in a bag ripens faster because the gas stays with it. It is also the thing most plastics are made from.",
+      "advanced": "More of it is made than of any other organic chemical. In plants it also makes leaves fall and flowers age."
+    },
+    "styrene": {
+      "name": "Styrene",
+      "simple": "It becomes the foam of packing and of coffee cups.",
+      "school": "Many of them join into polystyrene. Blown up with gas it becomes the white foam that is nearly all air.",
+      "advanced": "It has a double bond beside the ring, which is what lets it join into chains. The foam is 98 % air, which is why it insulates so well."
+    },
+    "vinylChloride": {
+      "name": "Vinyl chloride",
+      "simple": "It becomes PVC: pipes, floors, window frames.",
+      "school": "The gas itself causes a rare cancer of the liver, which is why it is handled closed. The finished plastic is harmless.",
+      "advanced": "Chains of it are hard; what makes a floor soft are plasticisers mixed in, which slowly leave it again."
+    },
+    "acrylonitrile": {
+      "name": "Acrylonitrile",
+      "simple": "It becomes carbon fibre and the hard plastic of toy bricks.",
+      "school": "Heated without air, chains of it leave almost pure carbon behind: that is how carbon fibre is made.",
+      "advanced": "The nitrile group makes the chain stiff and the fibre strong. Most carbon fibre in the world starts here."
+    },
+    "bisphenolA": {
+      "name": "Bisphenol A",
+      "simple": "It made bottles clear and hard, and is now avoided.",
+      "school": "It is in polycarbonate and in the lining of cans. It works a little like oestrogen, which is why many things are made without it now.",
+      "advanced": "The effect is weak but the exposure is lifelong. What replaced it, bisphenol S and F, act much the same."
+    },
+    "benzene": {
+      "name": "Benzene",
+      "simple": "A ring of six carbons. It is in petrol and it causes leukaemia.",
+      "school": "Its ring is the heart of countless substances, from aspirin to dye. On its own it is one of the clearest causes of blood cancer.",
+      "advanced": "Its six electrons are spread over the whole ring, which is what makes it so stable. Kekulé is said to have seen the ring in a dream in 1865."
+    },
+    "toluene": {
+      "name": "Toluene",
+      "simple": "The smell of paint and glue. Some people sniff it.",
+      "school": "Benzene with one carbon more, and far less dangerous because the body can break it down. It dissolves paint, glue and rubber.",
+      "advanced": "The methyl group is the way out: the body turns it into benzoic acid and lets it go. That is the whole difference to benzene."
+    },
+    "mercury": {
+      "name": "Mercury",
+      "simple": "The only metal that is liquid at room temperature. It runs into silver beads.",
+      "school": "It melts at −39 °C. Its atoms hold each other weakly, because their outer electrons are drawn close to the nucleus. Its vapour is poisonous.",
+      "advanced": "Relativity is the reason: in such a heavy atom the 6s electrons move near the speed of light, get heavier and sit tighter, so they bond badly."
+    },
+    "gallium": {
+      "name": "Gallium",
+      "simple": "It melts in your hand. Hold a piece and it turns into a puddle.",
+      "school": "Its melting point is 30 °C, just below body heat. It stays liquid up to 2,204 °C, the widest range of any metal.",
+      "advanced": "It wets glass and most metals and makes aluminium brittle in minutes, which is why it is banned on aircraft."
+    },
+    "caesium": {
+      "name": "Caesium",
+      "simple": "It melts at 28 °C and catches fire in water, violently.",
+      "school": "The most reactive of the metals that are not radioactive. It must be kept under oil or in a sealed glass tube.",
+      "advanced": "Its one outer electron sits so far out that it is given away at once. The second itself defines the caesium clock: 9,192,631,770 swings."
+    },
+    "aluminium": {
+      "name": "Aluminium",
+      "simple": "Light, cheap and everywhere: foil, cans, window frames, aircraft.",
+      "school": "It is the most common metal in the Earth's crust, but it was once more precious than gold, because no one could get it out of its ore.",
+      "advanced": "A thin skin of oxide protects it, which is why it does not rust away. Winning it takes electricity: about 14 kWh for one kilogram."
+    },
+    "lead": {
+      "name": "Lead",
+      "simple": "Heavy, soft and poisonous. It was once in petrol and in water pipes.",
+      "school": "A thin sheet stops X-rays, which is why aprons at the dentist hold it. It damages the brain, above all in children.",
+      "advanced": "It is the end of three natural decay chains, which is why it is stable. No amount of it in the blood is known to be safe."
+    },
+    "tungsten": {
+      "name": "Tungsten",
+      "simple": "It melts higher than anything else: 3,422 °C. It was the wire in light bulbs.",
+      "school": "Nothing else stays solid that hot, which is why it glowed in bulbs for a hundred years without melting.",
+      "advanced": "With carbon it makes tungsten carbide, nearly as hard as diamond, which is what drills and cutting tools are tipped with."
+    },
+    "protoporphyrin": {
+      "name": "Protoporphyrin",
+      "simple": "The ring of haemoglobin, still without its iron. With iron in the middle it becomes the red of blood.",
+      "school": "The body builds it in eight steps and puts an iron atom in at the very end. The ring is what holds that iron in place.",
+      "advanced": "Four nitrogen atoms point into the middle and grip the iron. Lead blocks the last step, which is one way lead poisoning shows itself."
+    },
+    "carbonDisulfide": {
+      "name": "Carbon disulfide",
+      "simple": "A liquid that catches fire from a hot light bulb.",
+      "school": "It lights at 90 °C, lower than almost anything else. It was used to make viscose, the silk-like fibre from wood.",
+      "advanced": "Two double bonds to sulfur, straight like carbon dioxide, but far more reactive. It damages the nerves, which is why the viscose mills were notorious."
     }
   }
 }

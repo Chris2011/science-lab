@@ -30,17 +30,59 @@
     },
     "search": "Stoff oder Formel suchen",
     "nothing": "Nichts gefunden zu „{search}“",
-    "back": "Alle Stoffe",
+    "back": "Zurück",
     "scene": "{name}, Stufe: {stage}",
     "temperature": "Temperatur",
-    "matter": { "solid": "Fest", "liquid": "Flüssig", "gas": "Gasförmig" },
+    "matter": {
+      "solid": "Fest",
+      "liquid": "Flüssig",
+      "gas": "Gasförmig"
+    },
     "decomposes": "Über {celsius} °C wird daraus etwas anderes, deshalb endet das Thermometer hier.",
     "touching": "Atome in voller Größe zeigen",
     "openAtom": "Klicke auf ein Atom, um es zu öffnen, oder wähle eins:",
-    "inTable": "{element} im Periodensystem"
+    "inTable": "{element} im Periodensystem",
+    "byLetter": "Nach Anfangsbuchstabe filtern",
+    "allLetters": "Alle",
+    "atRoom": "Bei {degrees} °C ist es",
+    "howMany": "{count} von {all} Stoffen",
+    "pages": "Seiten",
+    "page": "Seite {page} von {pages}",
+    "perPage": "{count} je Seite",
+    "state": {
+      "all": "Jeder Zustand",
+      "solid": "Fest",
+      "liquid": "Flüssig",
+      "gas": "Gas",
+      "decomposed": "Zerfällt",
+      "melting": "Schmilzt",
+      "boiling": "Siedet",
+      "sublimating": "Direkt zu Gas"
+    },
+    "previousPage": "Vorige Seite",
+    "nextPage": "Nächste Seite",
+    "glassScene": "Der Stoff in einem Glas: unten Eis, eine Flüssigkeit, die beim Sieden Blasen wirft, und aufsteigender Dampf.",
+    "neverLiquid": "Bei normalem Druck ist dieser Stoff nie flüssig: Er geht direkt von fest zu gasförmig.",
+    "jump": {
+      "melts": "Schmelzpunkt, {degrees}",
+      "boils": "Siedepunkt, {degrees}",
+      "decomposes": "Zerfällt, {degrees}"
+    },
+    "about": {
+      "solid": "Alles sitzt an seinem Platz. Die Teilchen zittern nur dort, wo sie sind.",
+      "melting": "Schmelzpunkt: Fest und flüssig stehen nebeneinander. Mehr Wärme hebt jetzt nicht die Temperatur, sie bricht die Ordnung auf.",
+      "liquid": "Die Teilchen berühren sich noch, gleiten aber aneinander vorbei. Darum nimmt der Stoff die Form des Glases an.",
+      "boiling": "Siedepunkt: Blasen entstehen in der Flüssigkeit selbst, nicht nur an der Oberfläche. Die Wärme reißt die Teilchen auseinander.",
+      "gas": "Die Teilchen fliegen auseinander und füllen jeden Raum, den sie bekommen.",
+      "sublimating": "Er geht direkt von fest zu gasförmig, ohne je flüssig zu sein. Das heißt Sublimation.",
+      "decomposed": "Zu heiß: Er schmilzt nicht, er zerfällt in andere Stoffe."
+    },
+    "statesTitle": "Fest, flüssig, gasförmig"
   },
   "stage": {
-    "thing": { "name": "Was du siehst" },
+    "thing": {
+      "name": "Was du siehst"
+    },
     "particles": {
       "molecule": {
         "name": "Viele Moleküle",
@@ -232,6 +274,426 @@
       "simple": "In der Bleistiftmine ist gar kein Blei. Beim Schreiben reiben sich dünne Schichten Graphit auf das Papier ab.",
       "school": "Innerhalb einer Schicht halten die Atome fest zusammen, die Schichten untereinander nur schwach. Deshalb ist Graphit weich und glitschig. Er leitet auch Strom.",
       "advanced": "Eine einzelne Schicht heißt Graphen, ist ein Atom dick und fester als Stahl. Bei Normaldruck schmilzt Graphit nicht, er sublimiert bei rund 3.640 °C."
+    },
+    "citricAcid": {
+      "name": "Zitronensäure",
+      "simple": "Sie macht Zitronen sauer. Sie steckt auch in fast jedem Sprudel und in Bonbons.",
+      "school": "Eine schwache Säure mit drei Säuregruppen, sie kann also drei Protonen nacheinander abgeben. Der Körper nutzt sie im Citratzyklus, dem Hauptweg der Verbrennung.",
+      "advanced": "pKs 3,1, 4,8 und 6,4. Im Krebszyklus ist sie der erste von acht Schritten, die dem Essen Kohlenstoff entziehen und Elektronen an die Atmungskette geben."
+    },
+    "lactose": {
+      "name": "Milchzucker",
+      "simple": "Der Zucker in der Milch. Viele Erwachsene vertragen ihn nicht und bekommen Bauchweh.",
+      "school": "Zwei Zucker verbunden: Glukose und Galaktose. Der Darm braucht das Enzym Laktase, um sie zu trennen, und die meisten Menschen bilden es nach der Kindheit nicht mehr.",
+      "advanced": "Weltweit bleibt Laktase meist nur in der Kindheit; in Europa und Teilen Afrikas hält eine Genänderung sie lebenslang aktiv. Sie breitete sich mit der Viehhaltung aus."
+    },
+    "fructose": {
+      "name": "Fruchtzucker",
+      "simple": "Der süßeste der üblichen Zucker. Er steckt in Obst und Honig.",
+      "school": "Dieselbe Formel wie Glukose, andere Form: ein Fünfring statt eines Sechsrings. Die Leber nimmt fast alles auf, anders als bei Glukose, die jede Zelle nutzen kann.",
+      "advanced": "Fruktose umgeht die Regelung der Glykolyse, darum landet viel davon als Fett in der Leber. In Wasser wechselt sie zwischen Ring- und Kettenform."
+    },
+    "capsaicin": {
+      "name": "Capsaicin",
+      "simple": "Der Stoff, der Chili scharf macht. Es ist kein Geschmack, es täuscht die Hitzesensoren.",
+      "school": "Es bindet an den Rezeptor TRPV1, der sonst auf Hitze über 43 °C reagiert. Das Gehirn bekommt „brennt\" gemeldet, ohne dass etwas heiß ist.",
+      "advanced": "Wasser hilft nicht, denn Capsaicin löst sich darin nicht; Fett und Alkohol schon. Vögel haben ein TRPV1, an das es nicht passt, sie verbreiten die Samen."
+    },
+    "vanillin": {
+      "name": "Vanillin",
+      "simple": "Wonach Vanille riecht. Das meiste kommt aus der Fabrik, nicht aus der Schote.",
+      "school": "Ein einziges kleines Molekül trägt den ganzen Geruch. Die Schote enthält etwa 2 % davon; der Rest ihres Aromas kommt von Hunderten anderen in Spuren.",
+      "advanced": "Hergestellt aus Guajacol oder aus Lignin, einem Abfall der Papiermühlen. Natürlich und hergestellt unterscheidet man nur am Anteil von Kohlenstoff-13."
+    },
+    "menthol": {
+      "name": "Menthol",
+      "simple": "Es macht den Mund kühl, in Bonbons und Zahnpasta.",
+      "school": "Es öffnet den Rezeptor TRPM8, den für Kälte. Nichts wird kälter; der Nerv meldet einfach Kälte.",
+      "advanced": "Von seinen acht Spiegelformen fühlt sich nur eine, (−)-Menthol, wirklich kalt an. Pfefferminzöl bildet fast nur diese."
+    },
+    "cinnamaldehyde": {
+      "name": "Zimtaldehyd",
+      "simple": "Der Geruch und die Wärme von Zimt in einem Molekül.",
+      "school": "Etwa 90 % des Öls der Zimtrinde. Darum schmeckt Zimt warm: Es öffnet TRPA1, einen Rezeptor für Scharfes.",
+      "advanced": "Die Doppelbindung neben dem Ring macht es reaktiv, darum tötet Zimtöl Bakterien und Pilze. Auch deshalb hat man damit Essen haltbar gemacht."
+    },
+    "limonene": {
+      "name": "Limonen",
+      "simple": "Der Duft von Orangenschale. Drück eine Schale neben eine Flamme, und es blitzt.",
+      "school": "Ein Kohlenwasserstoff aus der Schale von Zitrusfrüchten. Seine beiden Spiegelformen riechen verschieden: eine nach Orange, die andere nach Zitrone oder Terpentin.",
+      "advanced": "Ein Terpen aus zwei Isopren-Einheiten. Es löst Fett und Öl und ersetzt darum Erdölprodukte als Reiniger."
+    },
+    "theobromine": {
+      "name": "Theobromin",
+      "simple": "Der Stoff in Schokolade, der wie milder Kaffee wirkt. Hunde bauen ihn nicht ab.",
+      "school": "Ein Verwandter des Koffeins, schwächer und länger wirksam. Kakao enthält weit mehr davon als Koffein.",
+      "advanced": "Hunde und Katzen bauen ihn sehr langsam ab, darum vergiftet Schokolade sie. Beim Menschen beträgt die Halbwertszeit 7 bis 12 Stunden."
+    },
+    "glycine": {
+      "name": "Glycin",
+      "simple": "Der kleinste der Bausteine, aus denen Eiweiße bestehen.",
+      "school": "Als einziger der zwanzig hat er keine Seitenkette und passt dorthin, wo kein anderer hinpasst. In Kollagen ist jeder dritte ein Glycin.",
+      "advanced": "Ohne Seitenkette hat es keine Spiegelform und kann Winkel einnehmen, die sonst keiner schafft. Im Rückenmark ist es zugleich ein dämpfender Botenstoff."
+    },
+    "paracetamol": {
+      "name": "Paracetamol",
+      "simple": "Gegen Schmerz und Fieber. Eines der meistgenutzten Medikamente überhaupt.",
+      "school": "Es wirkt im Gehirn, nicht an der schmerzenden Stelle. Zu viel zerstört die Leber, und der Abstand von der üblichen zur gefährlichen Menge ist klein.",
+      "advanced": "Es wird zu NAPQI umgebaut, das Glutathion abfängt. Ist das verbraucht, stirbt die Leber ab. Das Gegenmittel ist N-Acetylcystein, das Glutathion nachliefert."
+    },
+    "ibuprofen": {
+      "name": "Ibuprofen",
+      "simple": "Gegen Schmerz und Schwellung, etwa nach einer Verstauchung.",
+      "school": "Es blockiert die Enzyme COX-1 und COX-2, die Botenstoffe für Schmerz und Entzündung bilden. Es wirkt dort, wo es wehtut, anders als Paracetamol.",
+      "advanced": "COX-1 schützt auch den Magen, darum kann es die Magenschleimhaut angreifen. Die (S)-Spiegelform wirkt; den (R)-Anteil wandelt der Körper teilweise um."
+    },
+    "penicillin": {
+      "name": "Penicillin",
+      "simple": "Das erste Antibiotikum. 1928 zufällig in einem Schimmelpilz gefunden.",
+      "school": "Es hindert Bakterien daran, ihre Wand fertigzubauen, sie platzen beim Wachsen. Unsere Zellen haben keine solche Wand und bleiben unberührt.",
+      "advanced": "Der Vierring ist der Sprengkopf: Er bindet das Enzym, das die Wand vernetzt. Bakterien antworten mit Beta-Lactamase, die diesen Ring aufschneidet."
+    },
+    "morphine": {
+      "name": "Morphin",
+      "simple": "Das stärkste übliche Schmerzmittel, aus Mohn gewonnen.",
+      "school": "Es bindet an die Rezeptoren, die der Körper für eigene Schmerzmittel nutzt. Es nimmt den Schmerz und die Angst davor, und es macht abhängig.",
+      "advanced": "Es passt an den µ-Opioid-Rezeptor. Dieselben Rezeptoren im Hirnstamm bremsen die Atmung, daran stirbt man bei einer Überdosis."
+    },
+    "quinine": {
+      "name": "Chinin",
+      "simple": "Gegen Malaria, und es macht Tonic Water bitter.",
+      "school": "Es stammt aus der Rinde des Chinarindenbaums und war das erste wirksame Mittel gegen Malaria. Unter UV-Licht leuchtet es blau.",
+      "advanced": "Es tötet den Parasiten in der roten Blutzelle, indem es ihn hindert, freigesetztes Häm wegzupacken. Das Leuchten dient zum Prüfen von Lampen."
+    },
+    "nicotine": {
+      "name": "Nikotin",
+      "simple": "Was Tabak süchtig macht. Rein sind wenige Tropfen tödlich.",
+      "school": "Es passt an die Rezeptoren des Acetylcholins, eines Nervenbotenstoffs, und lässt das Gehirn Dopamin ausschütten. Daran hängt die Sucht.",
+      "advanced": "Die Pflanze bildet es gegen Insekten. Die Halbwertszeit von zwei Stunden gibt den Rhythmus des Rauchens vor: Der Spiegel fällt, das Verlangen kommt."
+    },
+    "vitaminC": {
+      "name": "Vitamin C",
+      "simple": "Obst und Gemüse enthalten es. Ohne bekamen Seeleute Skorbut.",
+      "school": "Der Körper braucht es, um Kollagen zu bauen, das Haut, Gefäße und Knochen zusammenhält. Die meisten Tiere bilden es selbst, Menschen nicht.",
+      "advanced": "Menschen, Affen und Meerschweinchen fehlt das letzte Enzym des Weges dorthin. Es gibt leicht Elektronen ab, das macht es zum Antioxidans."
+    },
+    "adrenaline": {
+      "name": "Adrenalin",
+      "simple": "Der Stoff des Schrecks: Herzrasen, große Augen, bereit zur Flucht.",
+      "school": "Die Nebenniere schüttet es in Sekunden aus. Es weitet die Atemwege, beschleunigt das Herz und setzt Zucker aus der Leber frei.",
+      "advanced": "Es wirkt an Alpha- und Beta-Rezeptoren. Als Spritze ist es das Erste gegen einen schweren allergischen Schock, weil es den Blutdruck sofort hebt."
+    },
+    "dopamine": {
+      "name": "Dopamin",
+      "simple": "Der Botenstoff des Wollens, nicht des Glücklichseins.",
+      "school": "Er trägt im Gehirn Signale über Bewegung und über erwartete Belohnung. Bei Parkinson sterben die Zellen ab, die ihn bilden.",
+      "advanced": "Er kommt nicht aus dem Blut ins Gehirn, darum gibt man L-Dopa, seine Vorstufe, die es kann. Zu viel in manchen Bahnen gehört zur Psychose."
+    },
+    "serotonin": {
+      "name": "Serotonin",
+      "simple": "Ein Botenstoff der Stimmung. Das meiste sitzt nicht im Gehirn, sondern im Darm.",
+      "school": "Etwa 90 % sitzen im Darm und bewegen ihn. Im Gehirn wirkt es auf Stimmung, Schlaf und Hunger.",
+      "advanced": "Mittel gegen Depression halten es länger im Spalt zwischen Nerven. Der Körper baut es aus Tryptophan, einer Aminosäure aus der Nahrung."
+    },
+    "melatonin": {
+      "name": "Melatonin",
+      "simple": "Das Hormon der Nacht. Licht stoppt es, Dunkelheit lässt es kommen.",
+      "school": "Eine Drüse mitten im Gehirn bildet es, sobald es dunkel wird. Es macht nicht müde; es sagt dem Körper, dass die Nacht begonnen hat.",
+      "advanced": "Blaues Licht stoppt es am stärksten. Ein Zeitzonenwechsel verschiebt den Rhythmus um etwa eine Stunde am Tag, so lange dauert der Jetlag."
+    },
+    "histamine": {
+      "name": "Histamin",
+      "simple": "Was einen Bienenstich schwellen und jucken lässt und Heuschnupfen auslöst.",
+      "school": "Zellen des Immunsystems lagern es und setzen es frei, wenn sie etwas für einen Feind halten. Es weitet Gefäße und macht sie durchlässig.",
+      "advanced": "Vier Rezeptoren, H1 bis H4: H1 für Allergie, H2 für Magensäure. Antihistaminika blockieren H1, Säureblocker H2."
+    },
+    "cholesterol": {
+      "name": "Cholesterin",
+      "simple": "Es steckt in jeder deiner Zellen, und zu viel verstopft Gefäße.",
+      "school": "Es hält die Haut jeder Zelle fest, aber nicht starr, und der Körper baut daraus Hormone und Vitamin D. Die Leber bildet das meiste, das Essen trägt weniger bei.",
+      "advanced": "LDL bringt es ins Gewebe, HDL zurück. Oxidiertes LDL in der Gefäßwand startet die Plaque, darum senken die Medikamente das LDL."
+    },
+    "urea": {
+      "name": "Harnstoff",
+      "simple": "So wird der Körper seinen Stickstoff los, über den Urin.",
+      "school": "Beim Abbau von Eiweiß bleibt Ammoniak übrig, das giftig ist. Die Leber macht daraus Harnstoff, den die Niere gefahrlos ausscheidet.",
+      "advanced": "1828 stellte Wöhler ihn aus einem anorganischen Salz her und beendete damit die Vorstellung einer Lebenskraft. Heute ist er der meistgenutzte Dünger."
+    },
+    "lacticAcid": {
+      "name": "Milchsäure",
+      "simple": "Sie macht Milch sauer und Muskeln brennen.",
+      "school": "Muskeln bilden sie, wenn sie ohne genug Sauerstoff arbeiten. Der Muskelkater am Tag danach kommt nicht davon, sondern von feinen Rissen.",
+      "advanced": "Die beiden Spiegelformen unterscheidet der Körper: L-Laktat kommt aus dem Muskel, D-Laktat von Bakterien. Die Leber macht daraus wieder Zucker."
+    },
+    "testosterone": {
+      "name": "Testosteron",
+      "simple": "Das Hormon, das die Stimme tief und den Bart wachsen lässt.",
+      "school": "Es entsteht in den Hoden und in kleineren Mengen bei Frauen in den Eierstöcken. Es baut Muskeln und Knochen auf und löst bei Jungen die Pubertät aus.",
+      "advanced": "Es geht in die Zelle und schaltet Gene an. Ein Teil wird zu Östradiol umgebaut, darum wirkt es auch über diesen Weg."
+    },
+    "oestradiol": {
+      "name": "Östradiol",
+      "simple": "Das stärkste der Hormone, die einen weiblichen Körper prägen.",
+      "school": "Die Eierstöcke bilden es. Es steuert den Zyklus, baut die Gebärmutterschleimhaut auf und hält die Knochen fest.",
+      "advanced": "Nur eine Hydroxylgruppe unterscheidet es von Testosteron, aus dem der Körper es bildet. Nach den Wechseljahren fällt es, und die Knochen verlieren Substanz."
+    },
+    "cortisol": {
+      "name": "Cortisol",
+      "simple": "Das Hormon des Dauerstresses, morgens am höchsten.",
+      "school": "Es setzt Zucker frei, hält den Blutdruck oben und dämpft das Immunsystem. Es folgt dem Tag: hoch beim Aufwachen, niedrig nachts.",
+      "advanced": "Zu viel über Jahre, wie beim Cushing-Syndrom, macht Knochen und Haut dünn. Ähnliche Medikamente sind das Stärkste gegen Entzündung."
+    },
+    "thyroxine": {
+      "name": "Thyroxin",
+      "simple": "Es bestimmt das Tempo des ganzen Körpers. Es trägt vier Jodatome.",
+      "school": "Die Schilddrüse bildet es, und nichts sonst im Körper braucht so viel Jod. Zu wenig macht alles langsam, zu viel lässt es rasen.",
+      "advanced": "T4 ist der Speicher; das Gewebe nimmt ein Jod ab und macht T3 daraus, das wirkt. Die Halbwertszeit von einer Woche macht eine Tablette am Tag ausreichend."
+    },
+    "atp": {
+      "name": "ATP",
+      "simple": "Die Batterie jeder Zelle. Du setzt täglich dein eigenes Gewicht davon um.",
+      "school": "Spaltet man das letzte Phosphat ab, wird die Energie für fast alles frei, was eine Zelle tut: bewegen, bauen, pumpen.",
+      "advanced": "Etwa 50 kJ/mol unter Zellbedingungen. Ein Mensch trägt immer nur rund 50 g davon und baut sie tausendfach am Tag neu auf."
+    },
+    "nicotinamide": {
+      "name": "Nicotinamid",
+      "simple": "Vitamin B3. Ohne leiden Haut, Darm und Verstand.",
+      "school": "Der Körper baut daraus NAD, den Träger, der in fast jedem Schritt der Verbrennung Elektronen aufnimmt.",
+      "advanced": "NAD+ und NADH übertragen zwei Elektronen auf einmal. Ein Mangel gibt Pellagra: raue Haut, Durchfall und Verwirrung, früher häufig, wo nur Mais auf den Tisch kam."
+    },
+    "hydrogenPeroxide": {
+      "name": "Wasserstoffperoxid",
+      "simple": "Es schäumt auf einer Wunde und bleicht Haare.",
+      "school": "Wasser mit einem Sauerstoff zu viel. Es zerfällt zu Wasser und Sauerstoff, und der Schaum auf der Wunde ist genau dieser Sauerstoff.",
+      "advanced": "Blut enthält Katalase, eines der schnellsten Enzyme überhaupt: ein Molekül spaltet Millionen je Sekunde. Zellen bilden es selbst und müssen es loswerden."
+    },
+    "acetone": {
+      "name": "Aceton",
+      "simple": "Nagellackentferner. Es riecht scharf und trocknet sehr schnell.",
+      "school": "Es mischt sich mit Wasser und mit Öl und löst darum fast alles. Der Körper bildet etwas davon, wenn er Fett statt Zucker verbrennt.",
+      "advanced": "Fasten oder Diabetes ohne Insulin heben den Spiegel: Dann riecht der Atem danach. Es ist das einfachste Keton."
+    },
+    "methanol": {
+      "name": "Methanol",
+      "simple": "Sieht aus wie Trinkalkohol und macht blind.",
+      "school": "Ein Kohlenstoff weniger als Ethanol, das ist der ganze Unterschied. Der Körper macht daraus Ameisensäure, die den Sehnerv zerstört.",
+      "advanced": "Das Gegenmittel ist Ethanol oder Fomepizol: Beide halten das Enzym besetzt, sodass Methanol unverändert abgeht. Schon 10 ml können blind machen."
+    },
+    "glycerol": {
+      "name": "Glycerin",
+      "simple": "Süß und zähflüssig. Es steckt in Seife, in Lebensmitteln und in jedem Fett.",
+      "school": "Drei Fettsäuren hängen daran und bilden ein Fett. Für sich hält es Wasser fest, darum trocknen Cremes und Kuchen damit nicht aus.",
+      "advanced": "Ein Nebenprodukt der Seifen- und Biodieselherstellung, darum gibt es weit mehr davon als nötig. In Kälte wird es glasig statt eisig, darum überleben Zellen das Einfrieren darin."
+    },
+    "ethyleneGlycol": {
+      "name": "Frostschutzmittel",
+      "simple": "Es hält das Wasser im Auto flüssig. Es schmeckt süß und ist tödlich.",
+      "school": "Mit Wasser gemischt gefriert es weit unter null. Sein süßer Geschmack ist der Grund, warum Tiere und Kinder davon trinken.",
+      "advanced": "Der Körper macht daraus Oxalsäure, die in der Niere Kristalle bildet. Das Gegenmittel ist dasselbe wie bei Methanol, kein Zufall: dasselbe Enzym."
+    },
+    "sulfuricAcid": {
+      "name": "Schwefelsäure",
+      "simple": "Die stärkste übliche Säure. Sie frisst Stoff und verbrennt Haut.",
+      "school": "Von ihr wird mehr hergestellt als von jeder anderen Chemikalie. Sie entzieht Wasser, darum wird Zucker darin zu einer Säule aus Kohlenstoff.",
+      "advanced": "Verdünnen heißt Säure ins Wasser, nie umgekehrt: Die Hitze würde sie herausspritzen. Zwei Protonen, das erste vollständig abgegeben."
+    },
+    "nitricAcid": {
+      "name": "Salpetersäure",
+      "simple": "Sie macht Dünger und Sprengstoff und färbt Haut gelb.",
+      "school": "Mit Ammoniak wird daraus der Dünger, der die halbe Welt ernährt. Alte Proben werden gelb, weil sie im Licht zerfallen.",
+      "advanced": "Sie ist Säure und Oxidationsmittel zugleich, darum löst sie Kupfer, was einfache Säuren nicht schaffen. Mit Salzsäure wird daraus Königswasser, das sogar Gold löst."
+    },
+    "phosphoricAcid": {
+      "name": "Phosphorsäure",
+      "simple": "Sie gibt Cola den spitzen Geschmack.",
+      "school": "Eine schwächere Säure als die anderen Mineralsäuren. Aus ihr entsteht auch Phosphatdünger, und sie hält Rost auf.",
+      "advanced": "Drei Protonen, abgegeben bei pH 2,1, 7,2 und 12,3. Das mittlere ist der Grund, warum Phosphat Blut und Zellen so gut puffert."
+    },
+    "hydrochloricAcid": {
+      "name": "Salzsäure",
+      "simple": "Die Säure in deinem Magen, stark genug, Metall zu lösen.",
+      "school": "Der Magen stellt sie bei etwa pH 1 her und erneuert seine Schleimhaut alle paar Tage. Sie tötet das meiste, was mit dem Essen hineinkommt.",
+      "advanced": "Ein Gas, in Wasser gelöst. In Wasser vollständig abgegeben, ihre Stärke hängt also nur an der Menge."
+    },
+    "hydrogenFluoride": {
+      "name": "Fluorwasserstoff",
+      "simple": "Er frisst Glas und geht glatt durch die Haut.",
+      "school": "Die einzige Säure, die Glas löst, darum wird sie in Plastik aufbewahrt. Auf der Haut schmerzt sie spät, und dann sitzt sie tief.",
+      "advanced": "Eine schwache Säure und trotzdem die gefährlichste: Das Fluorid entzieht dem Blut das Calcium und bringt das Herz zum Stillstand. Erste Hilfe ist Calciumgluconat."
+    },
+    "chloroform": {
+      "name": "Chloroform",
+      "simple": "Früher narkotisierte man damit für Operationen.",
+      "school": "Es wirkt, aber der Abstand zwischen Schlaf und Tod ist klein, und es schädigt die Leber. Dafür wird es längst nicht mehr benutzt.",
+      "advanced": "In Licht und Luft entsteht daraus Phosgen, darum wird es mit etwas Ethanol stabilisiert. Gechlortes Wasser bildet Spuren davon."
+    },
+    "formaldehyde": {
+      "name": "Formaldehyd",
+      "simple": "Es konserviert Präparate und steckt in manchen Klebern.",
+      "school": "Ein Gas, das sich gut in Wasser löst. Es vernetzt Eiweiße, darum konserviert es und darum ist Einatmen schlecht.",
+      "advanced": "Es erzeugt Krebs in Nase und Rachen. Der Körper bildet selbst kleine Mengen und baut sie binnen Minuten ab."
+    },
+    "ethane": {
+      "name": "Ethan",
+      "simple": "Das zweite Gas im Erdgas, nach Methan.",
+      "school": "Daraus wird durch Cracken Ethylen, aus dem die meisten Kunststoffe entstehen. Auf Titan, einem Saturnmond, regnet es und bildet Seen.",
+      "advanced": "Zwei Kohlenstoffe, frei drehbar um ihre Bindung. Die Stufe zwischen gedrehter und gestaffelter Form beträgt 12 kJ/mol, die kleinste Barriere ihrer Art."
+    },
+    "butane": {
+      "name": "Butan",
+      "simple": "Das Gas im Feuerzeug. Unter leichtem Druck ist es flüssig.",
+      "school": "Die Dose hält es flüssig; beim Öffnen des Ventils fällt der Druck weg, und es tritt als Gas aus. Darum wird ein Feuerzeug beim Brennen kalt.",
+      "advanced": "Es siedet bei −1 °C, darum arbeitet ein Feuerzeug bei Frost schlecht. Isobutan, dieselben Atome anders geordnet, siedet bei −12 °C und wird stattdessen genommen."
+    },
+    "octane": {
+      "name": "Oktan",
+      "simple": "Daraus besteht Benzin zum größten Teil.",
+      "school": "Die Zahl an der Zapfsäule vergleicht einen Kraftstoff mit Isooctan, das bei 100 steht: Je höher sie ist, desto weniger klopft der Motor.",
+      "advanced": "Klopfen heißt, dass sich das Gemisch vor dem Funken selbst entzündet. Verzweigte Ketten widerstehen dem, darum ist Isooctan der Maßstab, nicht das gerade."
+    },
+    "acetylene": {
+      "name": "Acetylen",
+      "simple": "Es brennt heißer als fast alles und schneidet Stahl.",
+      "school": "Mit Sauerstoff erreicht seine Flamme über 3.000 °C. Früher wurde es aus Stein und Wasser in Fahrradlampen erzeugt.",
+      "advanced": "Die Dreifachbindung zwischen den Kohlenstoffen trägt viel Energie. Unter Druck zerfällt es von selbst, darum ist die Flasche mit einem Schwamm und Aceton gefüllt."
+    },
+    "carbonMonoxide": {
+      "name": "Kohlenmonoxid",
+      "simple": "Es tötet ohne Geruch und Geschmack, aus einem defekten Ofen.",
+      "school": "Es bindet 200-mal besser ans Blut als Sauerstoff, das Blut trägt also keinen Sauerstoff mehr, und nichts warnt dich.",
+      "advanced": "Es entsteht beim Verbrennen mit zu wenig Luft. Behandelt wird mit reinem Sauerstoff unter Druck, der es wieder vom Hämoglobin verdrängt."
+    },
+    "nitrousOxide": {
+      "name": "Lachgas",
+      "simple": "Beim Zahnarzt nimmt es die Angst und einen Teil des Schmerzes.",
+      "school": "Es war das erste Mittel zur Betäubung bei Operationen. In der Sahnekapsel ist es das Gas, das die Sahne aufschlägt.",
+      "advanced": "Es ist zudem ein Treibhausgas, 270-mal stärker als Kohlendioxid, und die Landwirtschaft setzt das meiste davon frei. Langer Gebrauch zerstört Vitamin B12."
+    },
+    "sulfurDioxide": {
+      "name": "Schwefeldioxid",
+      "simple": "Es riecht nach angerissenem Streichholz und macht sauren Regen.",
+      "school": "Es entsteht beim Verbrennen von Kohle und Öl. In der Luft wird daraus Schwefelsäure, die als Regen Wälder und Seen tötet.",
+      "advanced": "Filter in Kraftwerken waschen es mit Kalk aus, dabei entsteht Gips. Vulkane stoßen so viel aus, dass ein großer die ganze Erde ein Jahr lang kühlt."
+    },
+    "hydrogenSulfide": {
+      "name": "Schwefelwasserstoff",
+      "simple": "Er riecht nach faulen Eiern, in hoher Menge nach gar nichts.",
+      "school": "Genau das macht ihn tödlich: Ab einer gewissen Menge betäubt er die Nase, und niemand bemerkt ihn mehr.",
+      "advanced": "Er blockiert die Atmungskette wie Cyanid. Der Körper bildet winzige Mengen selbst als Botenstoff, der Gefäße weitet."
+    },
+    "helium": {
+      "name": "Helium",
+      "simple": "Es lässt Ballons steigen und Stimmen piepsen.",
+      "school": "Das zweithäufigste im Universum und selten auf der Erde: Es ist so leicht, dass es die Luft Richtung Weltraum verlässt.",
+      "advanced": "Bei Normaldruck wird es nie fest, und unter 2,17 K fließt es ohne Reibung. Das meiste stammt aus Erdgasquellen."
+    },
+    "neon": {
+      "name": "Neon",
+      "simple": "Das rote Licht alter Leuchtreklamen.",
+      "school": "Strom durch das Gas lässt es sein eigenes rotoranges Licht aussenden. Jede andere Farbe solcher Schilder kommt von einem anderen Gas oder einer Beschichtung.",
+      "advanced": "Seine Linien liegen bei 585 bis 703 nm. Es ist das reaktionsträgste von allen: Keine einzige stabile Verbindung ist bekannt."
+    },
+    "argon": {
+      "name": "Argon",
+      "simple": "Es füllt Glühbirnen und schützt Schweißnähte.",
+      "school": "Es reagiert mit nichts, hält also die Luft fern, wo Luft die Arbeit verderben würde. Fast 1 % der Luft ist Argon.",
+      "advanced": "Fast alles auf der Erde stammt aus dem Zerfall von Kalium-40, darum enthält die Luft weit mehr davon als die Sonne."
+    },
+    "freon": {
+      "name": "Kältemittel R-13",
+      "simple": "Es machte Kühlschränke kalt und riss ein Loch in die Ozonschicht.",
+      "school": "Leicht zu verflüssigen und wieder zu verdampfen, und genau das kühlt. In der hohen Luft zerstört sein Chlor Ozon, darum ist es verboten.",
+      "advanced": "Ein Chloratom zerstört bis zu 100.000 Ozonmoleküle. Das Montrealer Protokoll von 1987 ist das erfolgreichste Abkommen seiner Art."
+    },
+    "ethylene": {
+      "name": "Ethylen",
+      "simple": "Pflanzen reifen Früchte damit, Fabriken machen Plastik daraus.",
+      "school": "Eine Banane in der Tüte reift schneller, weil das Gas bei ihr bleibt. Es ist zugleich der Ausgangsstoff der meisten Kunststoffe.",
+      "advanced": "Davon wird mehr hergestellt als von jeder anderen organischen Chemikalie. In Pflanzen lässt es auch Blätter fallen und Blüten altern."
+    },
+    "styrene": {
+      "name": "Styrol",
+      "simple": "Daraus wird der Schaum von Verpackungen und Kaffeebechern.",
+      "school": "Viele davon verbinden sich zu Polystyrol. Mit Gas aufgebläht ergibt das den weißen Schaum, der fast nur aus Luft besteht.",
+      "advanced": "Es hat eine Doppelbindung neben dem Ring, und die lässt es zu Ketten zusammentreten. Der Schaum besteht zu 98 % aus Luft, darum dämmt er so gut."
+    },
+    "vinylChloride": {
+      "name": "Vinylchlorid",
+      "simple": "Daraus wird PVC: Rohre, Böden, Fensterrahmen.",
+      "school": "Das Gas selbst erzeugt einen seltenen Leberkrebs, darum wird es geschlossen gehandhabt. Der fertige Kunststoff ist harmlos.",
+      "advanced": "Ketten daraus sind hart; weich wird ein Boden erst durch beigemischte Weichmacher, die ihn langsam wieder verlassen."
+    },
+    "acrylonitrile": {
+      "name": "Acrylnitril",
+      "simple": "Daraus wird Kohlefaser und der harte Kunststoff von Spielbausteinen.",
+      "school": "Ohne Luft erhitzt lassen Ketten daraus fast reinen Kohlenstoff zurück: So entsteht Kohlefaser.",
+      "advanced": "Die Nitrilgruppe macht die Kette steif und die Faser fest. Die meiste Kohlefaser der Welt beginnt hier."
+    },
+    "bisphenolA": {
+      "name": "Bisphenol A",
+      "simple": "Es machte Flaschen klar und hart und wird heute vermieden.",
+      "school": "Es steckt in Polycarbonat und in der Innenbeschichtung von Dosen. Es wirkt ein wenig wie Östrogen, darum kommt vieles heute ohne aus.",
+      "advanced": "Die Wirkung ist schwach, die Belastung aber lebenslang. Die Ersatzstoffe Bisphenol S und F wirken weitgehend genauso."
+    },
+    "benzene": {
+      "name": "Benzol",
+      "simple": "Ein Ring aus sechs Kohlenstoffen. Es steckt in Benzin und erzeugt Leukämie.",
+      "school": "Sein Ring ist das Herz unzähliger Stoffe, von Aspirin bis Farbstoff. Für sich ist es eine der klarsten Ursachen von Blutkrebs.",
+      "advanced": "Seine sechs Elektronen verteilen sich über den ganzen Ring, das macht ihn so stabil. Kekulé soll den Ring 1865 im Traum gesehen haben."
+    },
+    "toluene": {
+      "name": "Toluol",
+      "simple": "Der Geruch von Farbe und Kleber. Manche schnüffeln daran.",
+      "school": "Benzol mit einem Kohlenstoff mehr und weit weniger gefährlich, weil der Körper es abbauen kann. Es löst Farbe, Kleber und Gummi.",
+      "advanced": "Die Methylgruppe ist der Ausweg: Der Körper macht daraus Benzoesäure und scheidet sie aus. Das ist der ganze Unterschied zu Benzol."
+    },
+    "mercury": {
+      "name": "Quecksilber",
+      "simple": "Das einzige Metall, das bei Zimmertemperatur flüssig ist. Es zerläuft zu silbernen Perlen.",
+      "school": "Es schmilzt bei −39 °C. Seine Atome halten einander schwach, weil ihre äußeren Elektronen dicht zum Kern gezogen werden. Sein Dampf ist giftig.",
+      "advanced": "Die Relativitätstheorie ist der Grund: In so einem schweren Atom bewegen sich die 6s-Elektronen nahe der Lichtgeschwindigkeit, werden schwerer und sitzen enger, binden also schlecht."
+    },
+    "gallium": {
+      "name": "Gallium",
+      "simple": "Es schmilzt in der Hand. Halt ein Stück fest, und es wird zur Pfütze.",
+      "school": "Sein Schmelzpunkt liegt bei 30 °C, knapp unter Körpertemperatur. Flüssig bleibt es bis 2.204 °C, der größte Bereich aller Metalle.",
+      "advanced": "Es benetzt Glas und die meisten Metalle und macht Aluminium binnen Minuten brüchig, darum ist es im Flugzeug verboten."
+    },
+    "caesium": {
+      "name": "Caesium",
+      "simple": "Es schmilzt bei 28 °C und entzündet sich in Wasser, heftig.",
+      "school": "Das reaktivste der nicht radioaktiven Metalle. Es muss unter Öl oder in einer zugeschmolzenen Glasampulle liegen.",
+      "advanced": "Sein einziges Außenelektron sitzt so weit draußen, dass es sofort abgegeben wird. Die Sekunde selbst ist über die Caesiumuhr definiert: 9.192.631.770 Schwingungen."
+    },
+    "aluminium": {
+      "name": "Aluminium",
+      "simple": "Leicht, billig und überall: Folie, Dosen, Fensterrahmen, Flugzeuge.",
+      "school": "Es ist das häufigste Metall der Erdkruste, war aber einmal kostbarer als Gold, weil niemand es aus seinem Erz lösen konnte.",
+      "advanced": "Eine dünne Oxidhaut schützt es, darum rostet es nicht weg. Die Gewinnung braucht Strom: etwa 14 kWh je Kilogramm."
+    },
+    "lead": {
+      "name": "Blei",
+      "simple": "Schwer, weich und giftig. Es war einmal im Benzin und in Wasserleitungen.",
+      "school": "Eine dünne Platte hält Röntgenstrahlen auf, darum steckt es in der Schürze beim Zahnarzt. Es schädigt das Gehirn, vor allem bei Kindern.",
+      "advanced": "Es ist das Ende von drei natürlichen Zerfallsreihen, darum ist es stabil. Für das Blut ist keine unbedenkliche Menge bekannt."
+    },
+    "tungsten": {
+      "name": "Wolfram",
+      "simple": "Es schmilzt höher als alles andere: 3.422 °C. Es war der Draht in Glühbirnen.",
+      "school": "Nichts sonst bleibt bei dieser Hitze fest, darum glühte es hundert Jahre lang in Birnen, ohne zu schmelzen.",
+      "advanced": "Mit Kohlenstoff ergibt es Wolframcarbid, fast so hart wie Diamant; damit sind Bohrer und Schneidwerkzeuge bestückt."
+    },
+    "protoporphyrin": {
+      "name": "Protoporphyrin",
+      "simple": "Der Ring des Hämoglobins, noch ohne sein Eisen. Mit Eisen in der Mitte wird daraus das Rot des Blutes.",
+      "school": "Der Körper baut ihn in acht Schritten und setzt ganz zuletzt ein Eisenatom hinein. Der Ring hält dieses Eisen an seinem Platz.",
+      "advanced": "Vier Stickstoffatome zeigen nach innen und greifen das Eisen. Blei blockiert den letzten Schritt, daran zeigt sich eine Bleivergiftung."
+    },
+    "carbonDisulfide": {
+      "name": "Schwefelkohlenstoff",
+      "simple": "Eine Flüssigkeit, die sich an einer heißen Glühbirne entzündet.",
+      "school": "Er zündet bei 90 °C, niedriger als fast alles andere. Man stellte damit Viskose her, die seidenartige Faser aus Holz.",
+      "advanced": "Zwei Doppelbindungen zu Schwefel, gerade wie Kohlendioxid, aber weit reaktiver. Er schädigt die Nerven, dafür waren die Viskosefabriken berüchtigt."
     }
   }
 }
