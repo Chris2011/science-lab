@@ -26,6 +26,20 @@
       "lead": "Follow the energy: from the sun through leaf, sugar and blood to your next step up the stairs."
     },
     "why": "What is going on?",
+    "practise": "Practise it:",
+    "exercises": {
+      "title": "Exercises",
+      "lead": "Build, breed, aim and calculate: from first steps to expert, and there are always new ones.",
+      "solved": "{count} solved"
+    },
+    "exercise": {
+      "build": "Build a molecule",
+      "balance": "Balance an equation",
+      "gene": "Write a gene",
+      "breed": "Choose parents",
+      "aim": "Hit the target",
+      "wire": "Set a circuit"
+    },
     "substances": {
       "title": "Look inside things",
       "lead": "Pick something from everyday life and zoom in until you reach its atoms, and then further."

@@ -44,3 +44,14 @@ export const PATHS: { id: string; path: string; topics: string[] }[] = [
   { id: 'breath', path: '/paths/breath', topics: ['planets', 'body', 'blood', 'elements', 'cell', 'acids', 'waves'] },
   { id: 'stardust', path: '/paths/stardust', topics: ['light', 'elements', 'energy', 'planets', 'reactions', 'leaf', 'blood'] },
 ];
+
+/** Kinds of exercises; `topic` is where one can read up on it. */
+export const EXERCISES = [
+  { id: 'build', topic: 'bonding', path: '/exercises/build' },
+  { id: 'balance', topic: 'reactions', path: '/exercises/balance' },
+  { id: 'gene', topic: 'dna', path: '/exercises/gene' },
+  { id: 'breed', topic: 'heredity', path: '/exercises/breed' },
+  { id: 'aim', topic: 'motion', path: '/exercises/aim' },
+  { id: 'wire', topic: 'circuit', path: '/exercises/wire' },
+] as const;
+export type ExerciseId = (typeof EXERCISES)[number]['id'];

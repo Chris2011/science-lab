@@ -26,6 +26,20 @@
       "lead": "Folge der Energie: von der Sonne durch Blatt, Zucker und Blut bis zu deinem nächsten Schritt auf der Treppe."
     },
     "why": "Was passiert da?",
+    "practise": "Dazu üben:",
+    "exercises": {
+      "title": "Aufgaben",
+      "lead": "Bauen, kreuzen, zielen und rechnen: vom Einstieg bis zum Profi, und es kommen immer neue.",
+      "solved": "{count} gelöst"
+    },
+    "exercise": {
+      "build": "Molekül bauen",
+      "balance": "Gleichung ausgleichen",
+      "gene": "Gen schreiben",
+      "breed": "Eltern wählen",
+      "aim": "Ziel treffen",
+      "wire": "Stromkreis einstellen"
+    },
     "substances": {
       "title": "In Dinge hineinschauen",
       "lead": "Such dir etwas aus dem Alltag aus und zoom hinein, bis du bei den Atomen bist, und noch weiter."
