@@ -204,6 +204,23 @@
         "advanced": "Der Stahlabtrag folgt Abtrag = erstes Jahr · Jahre^0,523 aus ISO 9224, die bis 20 Jahre gilt; danach geht es mit der erreichten Rate weiter. Beim Zink wird mit der Rate des ersten Jahres gerechnet, wie Verzinker es tun."
       }
     },
-    "yearsLabel": "Vergangene Jahre"
+    "yearsLabel": "Vergangene Jahre",
+    "placeInside": {
+      "indoors": "drinnen",
+      "country": "auf dem Land",
+      "city": "in einer Stadt",
+      "coast": "an der Küste",
+      "surf": "in der Brandung"
+    },
+    "yearsAfter": "{count} Jahren",
+    "metalInside": {
+      "aluminium": "Aluminium",
+      "copper": "Kupfer",
+      "iron": "reinem Eisen",
+      "brass": "Messing",
+      "steel": "weichem Stahl",
+      "hardSteel": "gehärtetem Stahl",
+      "aircraft": "einer Aluminiumlegierung"
+    }
   }
 }

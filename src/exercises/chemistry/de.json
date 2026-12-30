@@ -148,6 +148,57 @@
         "many": "Das Gleichgewicht ist erreicht, aber es sind zu viele Paare. Ein Paar daneben zählt noch.",
         "singles": "Die Paare stimmen, die einzelnen nicht. Bis zu 3 daneben zählen."
       }
+    },
+    "alloy": {
+      "ask": {
+        "carry": "Wähl das billigste Metall, das {kilos} auf einem Quadratzentimeter trägt, ohne sich dauerhaft zu verbiegen. Das sind {load}",
+        "bend": "Zieh den Stab aus {metal} so, dass er verbogen bleibt, aber nicht reißt",
+        "eaten": "Wie viel Stahl ist nach {years} {place} weg, ganz ohne Schutz?",
+        "coat": "Wie dick muss das Zink sein, damit es {years} {place} hält?",
+        "choose": "Welcher Schutz reicht für {years} {place}, und nicht mehr?"
+      },
+      "pick": {
+        "carry": "Metall",
+        "choose": "Schutz"
+      },
+      "value": {
+        "bend": "Zug",
+        "eaten": "Abgetragener Stahl",
+        "coat": "Zink"
+      },
+      "yields": "Gibt nach ab",
+      "firstYear": "Stahlverlust im ersten Jahr",
+      "zincYear": "Zinkverlust im ersten Jahr",
+      "coatThick": "Das Zink ist",
+      "hint": {
+        "1": "Eine Last von 1 MPa sind 10 kg auf einem Quadratzentimeter. Das Metall muss erst über dieser Last nachgeben, und die Liste geht von weich nach fest.",
+        "2": "Alles zwischen Nachgeben und Reißen ist richtig. Nimm etwas über der Fließgrenze, dann kann nichts schiefgehen.",
+        "3": "Rost wird langsamer: Der Abtrag ist das erste Jahr mal Jahre^0,523, nicht mal den Jahren.",
+        "4": "Beim Zink rechnet man mit der Rate des ersten Jahres: Dicke = Rate · Jahre.",
+        "5": "Lack hält nur, wo nichts angreift. Draußen schützt nur Zink, und nur solange es reicht: 85 µm geteilt durch die Rate des ersten Jahres."
+      },
+      "wrong": {
+        "carry": {
+          "weak": "Dieses Metall verbiegt sich unter dieser Last dauerhaft.",
+          "strong": "Es trägt, aber ein weicheres und billigeres täte es auch."
+        },
+        "bend": {
+          "low": "Zu wenig: Der Stab federt zurück und bleibt, wie er war.",
+          "torn": "Zu viel: Der Stab ist gerissen."
+        },
+        "eaten": {
+          "low": "Zu wenig. Denk daran, dass das erste Jahr das schlimmste ist.",
+          "high": "Zu viel. Der Rost bremst den Angriff."
+        },
+        "coat": {
+          "low": "Zu dünn: Das Zink ist vor Ablauf der Zeit weg.",
+          "high": "Dicker als nötig."
+        },
+        "choose": {
+          "weak": "Das hält nicht so lange, wie es muss.",
+          "strong": "Das hält, aber hier reicht etwas Einfacheres."
+        }
+      }
     }
   }
 }

@@ -204,6 +204,23 @@
         "advanced": "Steel loss follows loss = first year · years^0.523 from ISO 9224, which is given up to 20 years; after that it goes on at the rate it has reached. For zinc the first year's rate is used, as galvanisers reckon."
       }
     },
-    "yearsLabel": "Years gone by"
+    "yearsLabel": "Years gone by",
+    "placeInside": {
+      "indoors": "indoors",
+      "country": "in the country",
+      "city": "in a city",
+      "coast": "at the coast",
+      "surf": "in the surf"
+    },
+    "yearsAfter": "{count} years",
+    "metalInside": {
+      "aluminium": "aluminium",
+      "copper": "copper",
+      "iron": "pure iron",
+      "brass": "brass",
+      "steel": "mild steel",
+      "hardSteel": "hardened steel",
+      "aircraft": "an aluminium alloy"
+    }
   }
 }

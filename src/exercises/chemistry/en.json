@@ -148,6 +148,57 @@
         "many": "Balance is reached, but there are too many pairs. One pair beside the goal still counts.",
         "singles": "The pairs are right, but not the single ones. Up to 3 beside the goal count."
       }
+    },
+    "alloy": {
+      "ask": {
+        "carry": "Choose the cheapest metal that carries {kilos} on one square centimetre without bending for good. That is {load}",
+        "bend": "Pull the bar of {metal} so that it stays bent, but does not tear",
+        "eaten": "How much steel is gone after {years} {place}, with nothing to protect it?",
+        "coat": "How thick must the zinc be so that it lasts {years} {place}?",
+        "choose": "Which protection is enough for {years} {place}, and no more than that?"
+      },
+      "pick": {
+        "carry": "Metal",
+        "choose": "Protection"
+      },
+      "value": {
+        "bend": "Pull",
+        "eaten": "Steel gone",
+        "coat": "Zinc"
+      },
+      "yields": "Gives way above",
+      "firstYear": "Steel lost in the first year",
+      "zincYear": "Zinc lost in the first year",
+      "coatThick": "The zinc is",
+      "hint": {
+        "1": "A load of 1 MPa is 10 kg on a square centimetre. The metal must give way above that load, and the list goes from soft to strong.",
+        "2": "Anywhere between giving way and tearing is right. Take a little above the yield point, then nothing can go wrong.",
+        "3": "Rust slows down: the loss is the first year times years^0.523, not times the years.",
+        "4": "Zinc is reckoned with the rate of the first year: thickness = rate · years.",
+        "5": "Paint only holds where nothing attacks it. Outside, only zinc protects, and only as long as it lasts: 85 µm divided by the rate of the first year."
+      },
+      "wrong": {
+        "carry": {
+          "weak": "That metal bends for good under this load.",
+          "strong": "It carries, but a softer and cheaper one would do as well."
+        },
+        "bend": {
+          "low": "Too little: the bar springs back and stays as it was.",
+          "torn": "Too much: the bar is torn."
+        },
+        "eaten": {
+          "low": "Too little. Mind that the first year is the worst one.",
+          "high": "Too much. The rust slows the attack down."
+        },
+        "coat": {
+          "low": "Too thin: the zinc is gone before the time is up.",
+          "high": "Thicker than it needs to be."
+        },
+        "choose": {
+          "weak": "That does not last as long as it has to.",
+          "strong": "That holds, but something simpler is enough here."
+        }
+      }
     }
   }
 }
