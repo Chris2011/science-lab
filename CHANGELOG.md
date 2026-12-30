@@ -4,6 +4,15 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+## 1.0.0 – 2026-12-30
+
+Everything of the first version: 42 topics in three subjects, three paths across them, 24 kinds of
+generated exercises with five levels each, and a zoom from everyday substances down to atoms. Texts in
+English and German, each on three levels, and the figures with their sources in CONTRIBUTING.md.
+
+- Your progress can be cleared again: one button on the start page takes the solved quiz questions and the levels of all exercises, and leaves the settings alone.
+- The app wears its own icon everywhere: on the desktop, on Android and iOS, and when the page is installed from a browser.
+
 - Three more kinds of exercises: read the zones, the air and the colours of a flame, count bacteria and viruses and pick what gets rid of them, and work out doping, voltages, gates and sums for a chip.
 - Fire and burning: tap through the zones of a candle flame and change the air it gets, find the mixture that burns in the fire triangle, and colour a flame with seven salts, with or without blue glass.
 - Bacteria and viruses: grow a dish for ten hours and watch a medicine pick out the tough ones, follow a virus from landing to bursting, and compare soap, heat, antibiotics and a vaccination.

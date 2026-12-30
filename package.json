@@ -1,7 +1,7 @@
 {
   "name": "science-lab",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Learn physics, chemistry and biology by looking inside things: zoom from everyday substances down to atoms, at every level.",
   "license": "Apache-2.0",
   "type": "module",
