@@ -1,0 +1,140 @@
+{
+  "exercises": {
+    "aim": {
+      "ask": "Hit the target {distance} away (up to {reach} beside it counts)",
+      "scene": "Throwing range with a target {distance} away",
+      "run": "Throw",
+      "speed": "Speed",
+      "angle": "Angle",
+      "wall": "A wall stands after {x}, {height} high",
+      "air": "Air slows the ball down",
+      "vacuum": "Without air drag",
+      "landed": "Landed after {distance}",
+      "hint": {
+        "1": "Twice as fast means four times as far. Throw once and work out from there.",
+        "2": "Distance = v² · sin(2 · angle) / g. Where gravity is weaker, a gentle throw is enough.",
+        "3": "Without air 45° goes farthest. Two angles always lead to the same distance, one flat and one steep, together 90°.",
+        "4": "If the ball hits the wall, throw more steeply. Steeper means less far, so more speed is needed.",
+        "5": "With air the ball falls more steeply than it rises, and the best angle is below 45°. Approach it: change only one value after each throw."
+      },
+      "wrong": {
+        "short": "Too short. Everything you change counts from the next throw.",
+        "far": "Too far.",
+        "wall": "The ball did not get over the wall."
+      }
+    },
+    "wire": {
+      "ask": "Set the circuit so that the meters show these values",
+      "wanted": "Wanted",
+      "measured": "Measured",
+      "hidden": "only after checking",
+      "scene": "Circuit with a battery and two lamps",
+      "margin": "Up to 3 % beside it counts.",
+      "measure": {
+        "current": "Current from the battery",
+        "voltage1": "Voltage at lamp 1",
+        "power1": "Power of lamp 1",
+        "power2": "Power of lamp 2"
+      },
+      "hint": {
+        "1": "More voltage, more current: twice the voltage gives twice the current.",
+        "2": "In series the resistances add up, and the current is the same everywhere: I = U / (R₁ + R₂). The larger resistance gets the larger part of the voltage.",
+        "3": "Calculate both ways: in series the resistances add up. In parallel each lamp gets the full voltage, and the currents add up.",
+        "4": "In parallel P = U² / R holds for each lamp on its own. In series both have the same current, so P = I² · R.",
+        "5": "From voltage and power of lamp 1 you get its current I = P / U and its resistance R = U / I. Then check which wiring fits the other value."
+      },
+      "wrong": { "values": "Not all values fit yet. Compare wanted and measured." }
+    },
+    "lens": {
+      "ask": {
+        "1": "Move the screen until the picture is sharp",
+        "2": "Make a sharp picture on the screen: {size}",
+        "bigger": "Move only the lens: a sharp picture, bigger than the candle",
+        "smaller": "Move only the lens: a sharp picture, smaller than the candle",
+        "4": "Choose a lens through which the candle looks like this: {size}",
+        "5": "Place the second lens and the screen: a sharp picture, {size}"
+      },
+      "scene": "Candle, lens and screen from the side",
+      "upright": "× {size}, upright",
+      "turnedOver": "× {size}, upside down",
+      "kind": "Kind of lens",
+      "gather": "Collects light",
+      "scatter": "Spreads light",
+      "focal": "Focal length",
+      "second": "Focal length of the second lens",
+      "object": "Candle to lens",
+      "gap": "First to second lens",
+      "screen": "Lens to screen",
+      "total": "Candle to screen",
+      "size": "Picture",
+      "dark": "light is on only for checking",
+      "hint": {
+        "1": "The picture is sharp where the rays meet. To calculate: 1/f = 1/g + 1/b, with g from candle to lens and b from lens to screen.",
+        "2": "The size is b / g. For a picture m times as big: g = f · (1 + 1/m) and b = m · g.",
+        "3": "There are two places where it is sharp. Near the candle the picture gets bigger, near the screen smaller. g + b is known and 1/f = 1/g + 1/b, which gives g = (d ± √(d² − 4 · d · f)) / 2.",
+        "4": "An upright picture bigger than the candle: a magnifying glass, so the candle stands inside the focal length. Smaller and upright: only a lens that spreads light. The size is f / (f − g), with f negative for spreading.",
+        "5": "One after the other: the first lens makes a picture at b₁ = f₁ · g / (g − f₁) with the size b₁ / g. This is the candle for the second lens. Its size has to supply the rest: g₂ = f₂ · (1 + 1/m₂), and the distance is b₁ + g₂."
+      },
+      "wrong": {
+        "blurred": "Blurred: the screen is not where the rays meet.",
+        "none": "The light does not meet behind the lens, so no picture is made here. The candle is too close to the lens.",
+        "than": "Sharp, but the size is the wrong way round. There is a second place.",
+        "size": "The size does not fit yet. Up to 5 % beside it counts.",
+        "turned": "The picture is the wrong way up."
+      }
+    },
+    "orbit": {
+      "ask": {
+        "circle": "Launch the planet so that it flies in a circle",
+        "way": "Launch the planet so that its orbit fits",
+        "star": "Choose star and speed so that the orbit fits"
+      },
+      "wanted": "Wanted",
+      "flown": "Flown",
+      "run": "Launch",
+      "facts": "It is launched sideways at a distance of 1 AU, as far as the Earth is from the Sun. Up to 4 % beside the goal counts.",
+      "goal": { "nearest": "Smallest distance", "farthest": "Largest distance", "year": "Time for one round" },
+      "hint": {
+        "1": "Around our Sun a circle needs 29.8 km/s. A heavier star pulls harder: v = 29.8 km/s · √M.",
+        "2": "Faster than a circle, and the planet flies farther out. With half the longest axis a = (1 + largest distance) / 2 you get v = 29.8 km/s · √(M · (2 − 1/a)).",
+        "3": "Slower than a circle, and it falls inwards. Then a = (1 + smallest distance) / 2 and v = 29.8 km/s · √(M · (2 − 1/a)).",
+        "4": "Third law of Kepler: a³ = M · T², with T in years. From a you get the speed: v = 29.8 km/s · √(M · (2 − 1/a)).",
+        "5": "The distances give a = (1 + the other distance) / 2. Kepler then gives the star: M = a³ / T². The speed comes last: v = 29.8 km/s · √(M · (2 − 1/a))."
+      },
+      "wrong": {
+        "crash": "Much too slow: it falls into the star.",
+        "escape": "Too fast: it flies away and never comes back.",
+        "values": "It goes round, but not on the orbit you want. Compare wanted and flown."
+      }
+    },
+    "date": {
+      "ask": {
+        "clicks": "How old is this find?",
+        "shares": "Which substance suits as a clock, and how old is the sample?",
+        "lead": "How old is this rock?"
+      },
+      "fresh": { "wood": "A fresh piece of wood", "bone": "A fresh piece of bone", "cloth": "New cloth of the same kind" },
+      "found": { "wood": "The piece of wood from the dig", "bone": "The bone from the cave", "cloth": "The cloth from the grave" },
+      "background": "Counter without a sample",
+      "clicks": "{count} clicks per hour",
+      "left": "{name}, half-life {half}, left",
+      "lead": "Lead atoms for each uranium atom. At first there was no lead in it.",
+      "nuclide": "Substance used as a clock",
+      "age": "Age",
+      "share": "At this age {share} would be left.",
+      "curve": "Curve: how much is left after how many half-lives",
+      "hint": {
+        "1": "After each half-life half is left. So how often do you have to halve the fresh number to get the measured one?",
+        "2": "Divide the measured number by the fresh one and look for this share on the curve. To calculate: half-lives = log₂(fresh / measured).",
+        "3": "A clock is only good if part of it is gone but not everything. If nothing has decayed or nothing is left, you can read nothing. Then: half-lives = log₂(1 / share).",
+        "4": "The counter always clicks, even without a sample: from rock, air and space. Subtract that from both numbers first, then: half-lives = log₂(fresh / measured).",
+        "5": "Each lead atom used to be a uranium atom. For one uranium atom left there were 1 + ratio at first. So half-lives = log₂(1 + ratio)."
+      },
+      "wrong": {
+        "nuclide": "This clock does not suit: hardly anything has decayed or nothing is left.",
+        "young": "Too young. It is older. Up to 4 % beside it counts.",
+        "old": "Too old. It is younger. Up to 4 % beside it counts."
+      }
+    }
+  }
+}

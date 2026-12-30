@@ -1,0 +1,140 @@
+{
+  "exercises": {
+    "aim": {
+      "ask": "Triff das Ziel in {distance} Entfernung (bis {reach} daneben zählt)",
+      "scene": "Wurfbahn mit einem Ziel in {distance} Entfernung",
+      "run": "Werfen",
+      "speed": "Geschwindigkeit",
+      "angle": "Winkel",
+      "wall": "Nach {x} steht eine Mauer, {height} hoch",
+      "air": "Luft bremst den Ball",
+      "vacuum": "Ohne Luftwiderstand",
+      "landed": "Gelandet nach {distance}",
+      "hint": {
+        "1": "Doppelt so schnell heißt viermal so weit. Wirf einmal und rechne von dort aus weiter.",
+        "2": "Weite = v² · sin(2 · Winkel) / g. Bei schwächerer Schwerkraft reicht ein sanfter Wurf.",
+        "3": "Ohne Luft fliegt es bei 45° am weitesten. Zu jeder Weite gehören zwei Winkel, ein flacher und ein steiler, zusammen 90°.",
+        "4": "Trifft der Ball die Mauer, wirf steiler. Steiler heißt weniger weit, also braucht es mehr Geschwindigkeit.",
+        "5": "Mit Luft fällt der Ball steiler, als er steigt, und der beste Winkel liegt unter 45°. Taste dich heran: Ändere nach jedem Wurf nur einen Wert."
+      },
+      "wrong": {
+        "short": "Zu kurz. Was du änderst, gilt ab dem nächsten Wurf.",
+        "far": "Zu weit.",
+        "wall": "Der Ball kam nicht über die Mauer."
+      }
+    },
+    "wire": {
+      "ask": "Stell den Stromkreis so ein, dass die Messgeräte diese Werte zeigen",
+      "wanted": "Gesucht",
+      "measured": "Gemessen",
+      "hidden": "erst nach dem Prüfen",
+      "scene": "Stromkreis mit einer Batterie und zwei Lampen",
+      "margin": "Bis 3 % daneben zählt.",
+      "measure": {
+        "current": "Strom aus der Batterie",
+        "voltage1": "Spannung an Lampe 1",
+        "power1": "Leistung von Lampe 1",
+        "power2": "Leistung von Lampe 2"
+      },
+      "hint": {
+        "1": "Mehr Spannung, mehr Strom: Doppelte Spannung gibt doppelten Strom.",
+        "2": "In Reihe addieren sich die Widerstände, und der Strom ist überall gleich: I = U / (R₁ + R₂). Der größere Widerstand bekommt den größeren Teil der Spannung.",
+        "3": "Rechne beide Wege: In Reihe addieren sich die Widerstände. Parallel bekommt jede Lampe die volle Spannung, und die Ströme addieren sich.",
+        "4": "Parallel gilt P = U² / R für jede Lampe einzeln. In Reihe haben beide denselben Strom, also P = I² · R.",
+        "5": "Aus Spannung und Leistung von Lampe 1 folgen ihr Strom I = P / U und ihr Widerstand R = U / I. Prüfe dann, welche Schaltung zum anderen Wert passt."
+      },
+      "wrong": { "values": "Noch passen nicht alle Werte. Vergleiche gesucht und gemessen." }
+    },
+    "lens": {
+      "ask": {
+        "1": "Verschiebe den Schirm, bis das Bild scharf ist",
+        "2": "Mach ein scharfes Bild auf dem Schirm: {size}",
+        "bigger": "Verschiebe nur die Linse: ein scharfes Bild, größer als die Kerze",
+        "smaller": "Verschiebe nur die Linse: ein scharfes Bild, kleiner als die Kerze",
+        "4": "Wähle eine Linse, durch die die Kerze so aussieht: {size}",
+        "5": "Stell die zweite Linse und den Schirm auf: ein scharfes Bild, {size}"
+      },
+      "scene": "Kerze, Linse und Schirm von der Seite",
+      "upright": "× {size}, aufrecht",
+      "turnedOver": "× {size}, auf dem Kopf",
+      "kind": "Art der Linse",
+      "gather": "Sammelt Licht",
+      "scatter": "Zerstreut Licht",
+      "focal": "Brennweite",
+      "second": "Brennweite der zweiten Linse",
+      "object": "Kerze bis Linse",
+      "gap": "Erste bis zweite Linse",
+      "screen": "Linse bis Schirm",
+      "total": "Kerze bis Schirm",
+      "size": "Bild",
+      "dark": "Licht geht nur zum Prüfen an",
+      "hint": {
+        "1": "Scharf ist das Bild dort, wo sich die Strahlen treffen. Zum Rechnen: 1/f = 1/g + 1/b, mit g von der Kerze zur Linse und b von der Linse zum Schirm.",
+        "2": "Die Größe ist b / g. Für ein m-mal so großes Bild: g = f · (1 + 1/m) und b = m · g.",
+        "3": "An zwei Stellen ist es scharf. Nah an der Kerze wird das Bild größer, nah am Schirm kleiner. g + b ist bekannt und 1/f = 1/g + 1/b, daraus folgt g = (d ± √(d² − 4 · d · f)) / 2.",
+        "4": "Ein aufrechtes Bild, größer als die Kerze: eine Lupe, die Kerze steht also innerhalb der Brennweite. Kleiner und aufrecht: nur mit einer Linse, die Licht zerstreut. Die Größe ist f / (f − g), beim Zerstreuen mit negativem f.",
+        "5": "Eine nach der anderen: Die erste Linse macht ein Bild bei b₁ = f₁ · g / (g − f₁) mit der Größe b₁ / g. Das ist die Kerze für die zweite Linse. Deren Größe muss den Rest liefern: g₂ = f₂ · (1 + 1/m₂), und der Abstand ist b₁ + g₂."
+      },
+      "wrong": {
+        "blurred": "Unscharf: Der Schirm steht nicht dort, wo sich die Strahlen treffen.",
+        "none": "Das Licht trifft sich hinter der Linse nicht, hier entsteht kein Bild. Die Kerze steht zu nah an der Linse.",
+        "than": "Scharf, aber die Größe ist genau andersherum. Es gibt eine zweite Stelle.",
+        "size": "Die Größe passt noch nicht. Bis 5 % daneben zählt.",
+        "turned": "Das Bild ist verkehrt herum."
+      }
+    },
+    "orbit": {
+      "ask": {
+        "circle": "Starte den Planeten so, dass er im Kreis fliegt",
+        "way": "Starte den Planeten so, dass seine Bahn passt",
+        "star": "Wähle Stern und Geschwindigkeit so, dass die Bahn passt"
+      },
+      "wanted": "Gesucht",
+      "flown": "Geflogen",
+      "run": "Starten",
+      "facts": "Er startet seitwärts in 1 AE Abstand, so weit wie die Erde von der Sonne. Bis 4 % neben dem Ziel zählt.",
+      "goal": { "nearest": "Kleinster Abstand", "farthest": "Größter Abstand", "year": "Zeit für einen Umlauf" },
+      "hint": {
+        "1": "Um unsere Sonne braucht ein Kreis 29,8 km/s. Ein schwererer Stern zieht stärker: v = 29,8 km/s · √M.",
+        "2": "Schneller als ein Kreis, und der Planet fliegt weiter hinaus. Mit der halben längsten Achse a = (1 + größter Abstand) / 2 ist v = 29,8 km/s · √(M · (2 − 1/a)).",
+        "3": "Langsamer als ein Kreis, und er fällt nach innen. Dann ist a = (1 + kleinster Abstand) / 2 und v = 29,8 km/s · √(M · (2 − 1/a)).",
+        "4": "Drittes Keplersches Gesetz: a³ = M · T², mit T in Jahren. Aus a folgt die Geschwindigkeit: v = 29,8 km/s · √(M · (2 − 1/a)).",
+        "5": "Aus den Abständen folgt a = (1 + der andere Abstand) / 2. Kepler liefert dann den Stern: M = a³ / T². Zuletzt die Geschwindigkeit: v = 29,8 km/s · √(M · (2 − 1/a))."
+      },
+      "wrong": {
+        "crash": "Viel zu langsam: Er stürzt in den Stern.",
+        "escape": "Zu schnell: Er fliegt weg und kommt nie zurück.",
+        "values": "Er kreist, aber nicht auf der gesuchten Bahn. Vergleiche gesucht und geflogen."
+      }
+    },
+    "date": {
+      "ask": {
+        "clicks": "Wie alt ist dieser Fund?",
+        "shares": "Welcher Stoff taugt als Uhr, und wie alt ist die Probe?",
+        "lead": "Wie alt ist dieses Gestein?"
+      },
+      "fresh": { "wood": "Ein frisches Stück Holz", "bone": "Ein frisches Stück Knochen", "cloth": "Neuer Stoff derselben Art" },
+      "found": { "wood": "Das Holzstück aus der Grabung", "bone": "Der Knochen aus der Höhle", "cloth": "Der Stoff aus dem Grab" },
+      "background": "Zähler ohne Probe",
+      "clicks": "{count} Klicks pro Stunde",
+      "left": "{name}, Halbwertszeit {half}, übrig",
+      "lead": "Bleiatome je Uranatom. Am Anfang war kein Blei darin.",
+      "nuclide": "Stoff, der als Uhr dient",
+      "age": "Alter",
+      "share": "Bei diesem Alter wären {share} übrig.",
+      "curve": "Kurve: wie viel nach wie vielen Halbwertszeiten übrig ist",
+      "hint": {
+        "1": "Nach jeder Halbwertszeit ist die Hälfte übrig. Wie oft musst du also die frische Zahl halbieren, um auf die gemessene zu kommen?",
+        "2": "Teile die gemessene Zahl durch die frische und such diesen Anteil auf der Kurve. Zum Rechnen: Halbwertszeiten = log₂(frisch / gemessen).",
+        "3": "Eine Uhr taugt nur, wenn ein Teil weg ist, aber nicht alles. Ist nichts zerfallen oder nichts mehr übrig, lässt sich nichts ablesen. Dann: Halbwertszeiten = log₂(1 / Anteil).",
+        "4": "Der Zähler klickt immer, auch ohne Probe: durch Gestein, Luft und Weltall. Zieh das zuerst von beiden Zahlen ab, dann: Halbwertszeiten = log₂(frisch / gemessen).",
+        "5": "Jedes Bleiatom war einmal ein Uranatom. Auf ein übriges Uranatom kamen am Anfang 1 + Verhältnis. Also Halbwertszeiten = log₂(1 + Verhältnis)."
+      },
+      "wrong": {
+        "nuclide": "Diese Uhr passt nicht: Es ist kaum etwas zerfallen oder nichts mehr übrig.",
+        "young": "Zu jung. Es ist älter. Bis 4 % daneben zählt.",
+        "old": "Zu alt. Es ist jünger. Bis 4 % daneben zählt."
+      }
+    }
+  }
+}
