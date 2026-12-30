@@ -1,0 +1,187 @@
+{
+  "microbes": {
+    "explain": {
+      "simple": "Bakterien sind winzige Lebewesen, die fressen, wachsen und sich teilen. Viren leben nicht für sich: Sie sind ein Bauplan in einer Hülle, der nur in einer Zelle funktioniert, die dann neue Viren baut statt ihrer eigenen Arbeit. Darum hilft ein Mittel gegen Bakterien nicht gegen eine Erkältung.",
+      "school": "Bakterien sind Zellen ohne Kern, die sich unter guten Bedingungen alle 20 Minuten teilen. Viren haben keinen eigenen Stoffwechsel; sie bringen ihren Plan in eine Wirtszelle und nutzen deren Maschinerie. Antibiotika greifen an, was nur Bakterien haben, etwa ihre Wand oder ihre Ribosomen, und können einem Virus deshalb nichts anhaben.",
+      "advanced": "Das Wachstum in der Schale läuft durch Anlauf-, Log-, stationäre und Absterbephase. Resistenz entsteht zufällig bei etwa einer von einer Milliarde Teilungen, und das Antibiotikum macht sie nicht: Es lässt diese eine Zelle nur die Schale übernehmen. Ein Phage durchläuft Anheften, Einspritzen, Kopieren, Bauen und Lyse in etwa 25 Minuten und hinterlässt rund 200 neue Viren, darum explodieren die Zahlen in wenigen Runden."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Warum helfen Antibiotika nicht gegen eine Erkältung?",
+        "a": "Eine Erkältung kommt von Viren, und die bieten nichts zum Angreifen",
+        "b": "Die Dosis ist zu klein",
+        "c": "Das Virus ist zu schnell",
+        "why": "Antibiotika treffen die Wand oder die Maschinerie eines Bakteriums. Ein Virus hat beides nicht; es nutzt deine."
+      },
+      "q2": {
+        "ask": "Wie entsteht ein resistentes Bakterium?",
+        "a": "Durch Zufall, schon bevor das Mittel kommt",
+        "b": "Das Mittel bringt es ihm bei",
+        "c": "Es steckt sich bei uns an",
+        "why": "Die Änderung passiert von selbst, sehr selten. Das Mittel räumt nur das Feld für die eine, die sie schon hat."
+      },
+      "q3": {
+        "ask": "Eine Zelle platzt und setzt 200 Viren frei. Wie viele nach drei Runden?",
+        "a": "Acht Millionen",
+        "b": "Sechshundert",
+        "c": "Zweitausend",
+        "why": "Jede Runde mal 200: 200, dann 40.000, dann 8.000.000. Darum läuft eine Infektion so schnell davon."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "growth": "Bakterien in der Schale",
+      "phage": "Ein Virus in der Zelle",
+      "defence": "Was sie fernhält"
+    },
+    "dishScene": "Eine Schale von oben; jedes Stäbchen steht für viele Zellen, rote lachen über das Mittel.",
+    "curve": "Lebende Zellen über zehn Stunden; die Zahlen gehen in Zehnerpotenzen.",
+    "drug": "Mittel in der Schale",
+    "drugValue": "{times} × die Menge, die sie stoppt",
+    "again": "Frische Schale",
+    "alive": "Lebende Zellen",
+    "tough": "Davon zäh",
+    "passed": "Vergangene Zeit",
+    "doubles": "Sie verdoppeln sich alle",
+    "mutates": "Bei einer von {one} Teilungen wird eine Zelle zufällig zäh.",
+    "hours": "{count} Stunden",
+    "minutes": "{count} Minuten",
+    "dish": {
+      "lag": {
+        "name": "Aufwachen",
+        "simple": "Scheinbar passiert nichts. Die Zellen machen sich bereit.",
+        "school": "Die Anlaufphase: Die Zellen bauen erst die Werkzeuge für dieses Futter, bevor sie sich teilen.",
+        "advanced": "Untätig ist hier nichts: Neue Enzyme und Ribosomen entstehen. Wie lange es dauert, hängt davon ab, woher die Zellen kamen."
+      },
+      "log": {
+        "name": "Verdoppeln und verdoppeln",
+        "simple": "Zwei, vier, acht, sechzehn. Das wird sehr schnell sehr viel.",
+        "school": "Die Log-Phase: In jedem Zeitabschnitt teilt sich ein fester Anteil, also verdoppelt sich die Zahl immer wieder.",
+        "advanced": "Das Wachstum folgt N = N₀ · 2^(t/T). Auf der logarithmischen Kurve ist das eine Gerade, deren Steigung die Verdopplungszeit gibt."
+      },
+      "full": {
+        "name": "Die Schale ist voll",
+        "simple": "Das Futter wird knapp. Von allein ist Schluss.",
+        "school": "Die stationäre Phase: Es sterben so viele Zellen, wie geboren werden. Abfall sammelt sich, das Futter ist weg.",
+        "advanced": "Eine Schale fasst rund 10⁹ Zellen je Milliliter. Danach kommen Sporen, Ruhezustände oder die Absterbephase."
+      },
+      "held": {
+        "name": "Gestoppt",
+        "simple": "Das Mittel hält sie auf. Es wächst nichts mehr.",
+        "school": "Bei der Menge, die sie stoppt (der MHK), können sich die üblichen Zellen nicht mehr teilen. Tot sind sie damit nicht.",
+        "advanced": "Diese Menge ist definiert als die kleinste Konzentration, bei der kein sichtbares Wachstum bleibt. Um alle zu töten, braucht es mehr."
+      },
+      "dying": {
+        "name": "Sie sterben",
+        "simple": "Deutlich über dieser Menge gehen die Zellen wirklich zugrunde.",
+        "school": "Die Kurve fällt. Das Mittel hält sie nicht nur auf, es zerstört sie.",
+        "advanced": "Der Unterschied zwischen Stoppen und Töten zählt in der Behandlung: Bei schwachem Immunsystem braucht es ein Mittel, das tötet."
+      },
+      "resistant": {
+        "name": "Die Zähen haben gewonnen",
+        "simple": "Eine Zelle hat es ausgehalten. Jetzt ist die Schale voll mit ihren Kindern.",
+        "school": "Diese eine Zelle war schon vor dem Mittel da. Nur sie hatte Platz zum Wachsen.",
+        "advanced": "Das ist Selektion in wenigen Stunden. Im Körper passiert dasselbe, wenn eine Therapie zu früh abgebrochen wird: Die Härtesten bleiben übrig."
+      },
+      "about": {
+        "simple": "Aus einer Zelle wird in zehn Stunden eine Milliarde, wenn nichts sie aufhält.",
+        "school": "Zwanzig Minuten zum Verdoppeln, eine Schale für rund eine Milliarde und eine zähe Zelle je Milliarde Teilungen: die üblichen runden Zahlen.",
+        "advanced": "Das Modell nimmt eine Zellsorte mit einer Verdopplungszeit und eine Schale fester Größe. Echte Resistenz wandert auch auf DNA-Ringen von Zelle zu Zelle, das fehlt hier."
+      }
+    },
+    "phageScene": "Ein Bakterium mit einem Virus darauf: Innen sammeln sich Pläne und neue Viren, bis die Zelle platzt.",
+    "sinceArrival": "Seit das Virus kam",
+    "plans": "Kopien des Plans",
+    "built": "Fertige Viren",
+    "setFree": "Freigesetzt",
+    "round": "Nach {count} Runden",
+    "burst": "Etwa {count} neue Viren verlassen jede Zelle.",
+    "step": {
+      "attach": {
+        "name": "Es landet",
+        "simple": "Das Virus setzt sich auf die Zelle, wie ein Schlüssel ans Schloss.",
+        "school": "Seine Beine passen auf bestimmte Stellen der Wand. Das entscheidet, in welche Zellen es überhaupt hineinkommt.",
+        "advanced": "Die Passung bestimmt den Wirtsbereich. Ein Phage für Coli tut deinen Zellen nichts, die haben andere Stellen."
+      },
+      "inject": {
+        "name": "Der Plan geht hinein",
+        "simple": "Die Hülle bleibt draußen. Nur der Plan wird hineingedrückt.",
+        "school": "Wie eine Spritze: Der Schwanz durchstößt die Wand, und die DNA geht hinein. Die leere Hülle bleibt zurück.",
+        "advanced": "Hershey und Chase zeigten damit, dass die DNA die Information trägt, nicht das Eiweiß der Hülle."
+      },
+      "copy": {
+        "name": "Der Plan wird kopiert",
+        "simple": "Die Zelle arbeitet jetzt für das Virus und kopiert seinen Plan.",
+        "school": "Das Virus stellt die Zelle um: Sein Plan wird zuerst gelesen, die eigene Arbeit der Zelle hört auf.",
+        "advanced": "Frühe Gene legen den Wirt still, dann wird der Plan vielfach kopiert, weit öfter als die Zelle ihren eigenen kopieren würde."
+      },
+      "build": {
+        "name": "Neue Viren entstehen",
+        "simple": "Köpfe, Schwänze und Beine werden gebaut und zusammengesteckt.",
+        "school": "Die Teile entstehen getrennt und fügen sich dann von selbst zusammen, wie ein Bausatz, der einrastet.",
+        "advanced": "Selbstorganisation braucht keine Anleitung: Die Formen passen nur auf eine Weise. Einige Schritte brauchen trotzdem Hilfsproteine."
+      },
+      "burst": {
+        "name": "Die Zelle platzt",
+        "simple": "Etwa 200 neue Viren kommen heraus. Die Zelle ist hin.",
+        "school": "Ein Enzym schneidet die Wand auf. Jedes der neuen Viren kann sich eine eigene Zelle suchen.",
+        "advanced": "Fünfundzwanzig Minuten vom Landen bis zum Platzen. Phagen sind das Häufigste auf der Erde; sie töten täglich einen großen Teil der Bakterien im Meer."
+      },
+      "about": {
+        "simple": "Das Bild zeigt eine Zelle. In einem Wassertropfen sind es Millionen.",
+        "school": "Die Zeiten und die Zahl stammen aus dem klassischen Einschritt-Wachstumsversuch mit einem Coli-Phagen.",
+        "advanced": "Ein lysogener Phage macht etwas anderes: Er versteckt sich in der DNA des Wirts und wird mitkopiert, manchmal über Generationen, bevor er ausbricht."
+      }
+    },
+    "defencePicture": "Tausend Mikroben; die dunklen sind beseitigt.",
+    "bug": {
+      "label": "Wogegen?",
+      "bacterium": "Ein Bakterium",
+      "virus": "Ein Virus"
+    },
+    "way": {
+      "label": "Was tust du?",
+      "none": "Nichts",
+      "soap": "Mit Seife waschen",
+      "heat": "Abkochen",
+      "antibiotic": "Ein Antibiotikum",
+      "vaccine": "Eine Impfung"
+    },
+    "leftOver": "Von tausend übrig",
+    "works": "Wirkt es?",
+    "yes": "Ja",
+    "no": "Nein",
+    "ofThousand": "{count} von 1.000 übrig",
+    "defence": {
+      "none": {
+        "name": "Nichts getan",
+        "simple": "Alle tausend sind noch da.",
+        "school": "Ohne Gegenmittel bleiben sie, und Bakterien teilen sich weiter.",
+        "advanced": "Auf trockener Haut sterben viele binnen Stunden von selbst, aber nicht die zähen, die Sporen bilden."
+      },
+      "gone": {
+        "name": "Fast alle weg",
+        "simple": "Es ist kaum etwas übrig. Das reicht.",
+        "school": "Seife reißt die fettige Hülle der Mikroben auf, Kochen zerstört ihre Eiweiße, ein Antibiotikum trifft, was nur Bakterien haben.",
+        "advanced": "Gegen Viren mit Fetthülle wirkt Seife besonders gut; darum hilft Händewaschen gegen Erkältung und Grippe."
+      },
+      "useless": {
+        "name": "Bringt hier nichts",
+        "simple": "Das rührt diese Art überhaupt nicht an.",
+        "school": "Ein Antibiotikum sucht eine Bakterienwand oder Bakterienmaschinerie. Ein Virus hat beides nicht.",
+        "advanced": "Antibiotika bei einer Erkältung helfen nicht und züchten Resistenzen in den harmlosen Bakterien, die man mit sich trägt."
+      },
+      "ready": {
+        "name": "Vorher gerüstet",
+        "simple": "Nach einer Impfung kennt der Körper den Feind, bevor er kommt.",
+        "school": "Ihm wird ein harmloses Stück gezeigt. Gedächtniszellen behalten es, also kommt die Antwort beim nächsten Mal schnell.",
+        "advanced": "Eine Impfung tötet im Moment nichts. Sie wirkt über das Immunsystem, darum wirkt sie auch gegen Viren."
+      },
+      "about": {
+        "simple": "Zwanzig Sekunden Waschen mit Seife beseitigt fast alle.",
+        "school": "Die Anteile sind runde Zahlen für die übliche Anwendung; wie gut es wirkt, hängt von der Zeit und vom Erreger ab.",
+        "advanced": "Alles hier sind Größenordnungen, keine Messwerte: Seife und Kochen wurden unzählige Male geprüft, aber immer an bestimmten Mikroben unter bestimmten Bedingungen."
+      }
+    }
+  }
+}

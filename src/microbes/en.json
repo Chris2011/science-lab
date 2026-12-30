@@ -1,0 +1,187 @@
+{
+  "microbes": {
+    "explain": {
+      "simple": "Bacteria are tiny living things that eat, grow and split in two. Viruses are not alive on their own: they are a plan in a shell that only works inside a cell, which then builds new viruses instead of doing its own work. That is why medicine against bacteria does nothing against a cold.",
+      "school": "Bacteria are cells without a nucleus that divide every 20 minutes under good conditions. Viruses have no own metabolism; they bring their plan into a host cell and use its machinery. Antibiotics attack what only bacteria have, such as their wall or their ribosomes, so they cannot touch a virus.",
+      "advanced": "Growth in a dish runs through lag, log, stationary and death phase. Resistance appears by chance in one cell in a billion divisions, and the antibiotic does not make it: it only lets that one cell take over the dish. A phage goes through attachment, injection, copying, building and lysis in about 25 minutes and leaves around 200 new viruses, so numbers explode in a few rounds."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Why do antibiotics not help against a cold?",
+        "a": "A cold comes from viruses, which have nothing to attack",
+        "b": "The dose is too small",
+        "c": "The virus is too fast",
+        "why": "Antibiotics hit the wall or the machinery of a bacterium. A virus has neither; it uses yours."
+      },
+      "q2": {
+        "ask": "How does a resistant bacterium come about?",
+        "a": "By chance, before the medicine arrives",
+        "b": "The medicine teaches it",
+        "c": "It catches resistance from us",
+        "why": "The change happens by itself, very rarely. The medicine only clears the field for the one that already has it."
+      },
+      "q3": {
+        "ask": "A cell bursts and sets 200 viruses free. How many after three rounds?",
+        "a": "Eight million",
+        "b": "Six hundred",
+        "c": "Two thousand",
+        "why": "Each round multiplies by 200: 200, then 40,000, then 8,000,000. That is why an infection runs away so fast."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "growth": "Bacteria in a dish",
+      "phage": "A virus in a cell",
+      "defence": "What keeps them away"
+    },
+    "dishScene": "A dish from above; each rod stands for many cells, red ones laugh at the medicine.",
+    "curve": "Living cells over ten hours; the counts go by powers of ten.",
+    "drug": "Medicine in the dish",
+    "drugValue": "{times} × the amount that stops them",
+    "again": "Fresh dish",
+    "alive": "Living cells",
+    "tough": "Of them tough",
+    "passed": "Time passed",
+    "doubles": "They double every",
+    "mutates": "Out of {one} divisions one cell turns tough by chance.",
+    "hours": "{count} hours",
+    "minutes": "{count} minutes",
+    "dish": {
+      "lag": {
+        "name": "Waking up",
+        "simple": "Nothing seems to happen. The cells are getting ready.",
+        "school": "The lag phase: the cells make the tools they need for this food before they divide.",
+        "advanced": "Nothing is idle here: new enzymes and ribosomes are being built. How long it takes depends on where the cells came from."
+      },
+      "log": {
+        "name": "Doubling and doubling",
+        "simple": "Two, four, eight, sixteen. It gets fast very quickly.",
+        "school": "The log phase: a fixed share divides in each stretch of time, so the number doubles again and again.",
+        "advanced": "Growth follows N = N₀ · 2^(t/T). On the logarithmic curve that is a straight line, and its slope gives the doubling time."
+      },
+      "full": {
+        "name": "The dish is full",
+        "simple": "The food runs short. It stops by itself.",
+        "school": "The stationary phase: as many cells die as are born. Waste gathers and the food is gone.",
+        "advanced": "A dish holds around 10⁹ cells per millilitre. After that come spores, resting states, or the death phase."
+      },
+      "held": {
+        "name": "Held back",
+        "simple": "The medicine stops them. Nothing grows any more.",
+        "school": "At the amount that stops them (the MIC) the usual cells can no longer divide. They are not all dead though.",
+        "advanced": "That amount is defined as the lowest concentration at which no visible growth is left. To kill them all it takes more."
+      },
+      "dying": {
+        "name": "They are dying",
+        "simple": "Well above that amount the cells really die off.",
+        "school": "The curve falls. The medicine does more than hold them: it breaks them.",
+        "advanced": "The difference between stopping and killing matters in treatment: with a weak immune system one needs a medicine that kills."
+      },
+      "resistant": {
+        "name": "The tough ones have won",
+        "simple": "One cell could take it. Now the dish is full of its children.",
+        "school": "That one cell was already there before the medicine. It alone had room to grow.",
+        "advanced": "That is selection in a few hours. In a body the same thing happens when a course is stopped too early: the hardest ones are left."
+      },
+      "about": {
+        "simple": "One cell becomes a billion in ten hours, if nothing stops it.",
+        "school": "Twenty minutes to double, a dish that holds about a billion, and one tough cell in a billion divisions: those are the usual round numbers.",
+        "advanced": "The model takes one kind of cell with one doubling time and a dish of fixed size. Real resistance also travels from cell to cell on rings of DNA, which is left out here."
+      }
+    },
+    "phageScene": "A bacterium with a virus on it: inside, plans and new viruses pile up until the cell bursts.",
+    "sinceArrival": "Since the virus arrived",
+    "plans": "Copies of the plan",
+    "built": "Finished viruses",
+    "setFree": "Set free",
+    "round": "After {count} rounds",
+    "burst": "About {count} new viruses leave each cell.",
+    "step": {
+      "attach": {
+        "name": "It lands",
+        "simple": "The virus sits down on the cell, like a key at a lock.",
+        "school": "Its legs fit certain spots on the wall. That decides which cells it can enter at all.",
+        "advanced": "The fit decides the host range. A phage for coli does nothing to your cells, which have different spots on them."
+      },
+      "inject": {
+        "name": "The plan goes in",
+        "simple": "The shell stays outside. Only the plan is pushed in.",
+        "school": "Like a syringe: the tail pushes through the wall and the DNA goes in. The empty shell is left behind.",
+        "advanced": "Hershey and Chase showed with this that DNA carries the information, not the protein of the shell."
+      },
+      "copy": {
+        "name": "The plan is copied",
+        "simple": "The cell now works for the virus and copies its plan.",
+        "school": "The virus switches the cell over: its own plan is read first, and the cell's work stops.",
+        "advanced": "Early genes shut the host down, then the plan is copied many times over, far more often than the cell would copy its own."
+      },
+      "build": {
+        "name": "New viruses are built",
+        "simple": "Heads, tails and legs are made and put together.",
+        "school": "The parts are built apart and then assemble by themselves, like a kit that snaps together.",
+        "advanced": "Self-assembly needs no instructions: the shapes only fit one way. Some steps need helper proteins all the same."
+      },
+      "burst": {
+        "name": "The cell bursts",
+        "simple": "About 200 new viruses come out. The cell is gone.",
+        "school": "An enzyme cuts the wall open. Each of the new viruses can find its own cell.",
+        "advanced": "Twenty-five minutes from landing to bursting. Phages are the most numerous things on Earth; they kill a large share of the bacteria in the sea every day."
+      },
+      "about": {
+        "simple": "The picture shows one cell. In a drop of water there are millions of them.",
+        "school": "The times and the number come from the classic one-step growth experiment with a phage of coli.",
+        "advanced": "A lysogenic phage does something else: it hides in the host's DNA and is copied along with it, sometimes for generations, before it breaks out."
+      }
+    },
+    "defencePicture": "A thousand microbes; the dark ones have been got rid of.",
+    "bug": {
+      "label": "Against what?",
+      "bacterium": "A bacterium",
+      "virus": "A virus"
+    },
+    "way": {
+      "label": "What do you do?",
+      "none": "Nothing",
+      "soap": "Wash with soap",
+      "heat": "Boil it",
+      "antibiotic": "An antibiotic",
+      "vaccine": "A vaccination"
+    },
+    "leftOver": "Left of a thousand",
+    "works": "Does it work?",
+    "yes": "Yes",
+    "no": "No",
+    "ofThousand": "{count} of 1,000 left",
+    "defence": {
+      "none": {
+        "name": "Nothing done",
+        "simple": "All thousand are still there.",
+        "school": "Without anything against them they stay, and bacteria go on dividing.",
+        "advanced": "On dry skin many die by themselves within hours, but not the tough ones that make spores."
+      },
+      "gone": {
+        "name": "Nearly all gone",
+        "simple": "Almost nothing is left. That is enough.",
+        "school": "Soap tears the fatty skin of microbes apart, boiling destroys their proteins, an antibiotic hits what only bacteria have.",
+        "advanced": "Soap works on viruses with a fatty envelope especially well; that is why hand washing helps against colds and flu."
+      },
+      "useless": {
+        "name": "Does nothing here",
+        "simple": "This does not touch that kind at all.",
+        "school": "An antibiotic looks for a bacterial wall or bacterial machinery. A virus has neither.",
+        "advanced": "Taking antibiotics for a cold does not help and breeds resistance in the harmless bacteria one carries around."
+      },
+      "ready": {
+        "name": "Ready beforehand",
+        "simple": "After a vaccination the body knows the enemy before it comes.",
+        "school": "It is shown a harmless piece. Memory cells keep it, so the answer is quick the next time.",
+        "advanced": "Vaccination does not kill anything in the moment. It works through the immune system, which is why it works against viruses too."
+      },
+      "about": {
+        "simple": "Twenty seconds of washing with soap gets rid of nearly all of them.",
+        "school": "The shares are round numbers for the usual way of using each one; how well it works depends on the time and the thing.",
+        "advanced": "Everything here is an order of magnitude, not a measured value: soap and boiling were tested countless times, but always on particular microbes under particular conditions."
+      }
+    }
+  }
+}
