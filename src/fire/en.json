@@ -1,0 +1,209 @@
+{
+  "fire": {
+    "explain": {
+      "simple": "Fire is not the wax or the wood burning as a solid. The heat turns it into a gas first, and that gas burns with the oxygen of the air. A fire needs three things at once: something to burn, air, and heat. Take one away and it goes out.",
+      "school": "Combustion is a fast reaction of a fuel with oxygen that gives off heat and light. Only gases burn: a candle melts its wax, draws it up the wick and turns it into vapour. The mixture must be right, between the lower and the upper limit, and it must be hot enough to light.",
+      "advanced": "The flame is a thin reaction zone where radicals (H, OH, O) carry a chain reaction. The yellow light is not from the gas but from soot particles glowing at about 1,400 °C; where enough air reaches, they burn away and the flame is blue. Metal salts send out their own lines, because an electron falls back to a lower level and gives off exactly that energy."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What actually burns in a candle?",
+        "a": "Wax that has turned into a gas",
+        "b": "The wick",
+        "c": "The solid wax itself",
+        "why": "The wick only carries the melted wax upwards. The heat turns it into a gas, and that gas burns."
+      },
+      "q2": {
+        "ask": "Why does a glass over a candle put the flame out?",
+        "a": "The oxygen runs out",
+        "b": "The wax gets too cold",
+        "c": "The glass takes the light away",
+        "why": "Three things make a fire, and the glass takes one of them away. Carbon dioxide from the flame gathers underneath as well."
+      },
+      "q3": {
+        "ask": "Why does salt turn a flame yellow?",
+        "a": "Sodium atoms send out light of their own",
+        "b": "The salt melts and glows",
+        "c": "The flame gets hotter",
+        "why": "Every element has its own lines. Sodium's lie at 589 nm, which is exactly that yellow."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "candle": "Inside a candle flame",
+      "triangle": "What a fire needs",
+      "colour": "Colours in the flame"
+    },
+    "flameScene": "A candle with its flame; bright dots are burning gas, dark ones are soot that gets away.",
+    "zonePicture": "The flame cut open: each zone has its own colour and its own temperature. Tap a zone.",
+    "air": "Air that reaches the flame",
+    "hottest": "Hottest place",
+    "burnt": "Burnt to the end",
+    "soot": "Soot that gets away",
+    "zoneHeat": "Here it is",
+    "zone": {
+      "wick": {
+        "name": "At the wick",
+        "simple": "Here the wax is only melting and creeping up the wick.",
+        "school": "Around 600 °C. The wick works like a straw: the melted wax is drawn up by itself.",
+        "advanced": "Capillary action carries the wax. The wick is braided so that it bends outwards, where it burns away in the hot zone."
+      },
+      "dark": {
+        "name": "The dark middle",
+        "simple": "Wax gas, and no air at all. Nothing burns here yet.",
+        "school": "About 1,000 °C. The gas is split into smaller pieces by the heat, but it cannot reach any oxygen.",
+        "advanced": "Pyrolysis: long chains break into small molecules and finally into soot particles, which then carry the light."
+      },
+      "blue": {
+        "name": "The blue foot",
+        "simple": "Right at the bottom the flame is blue, not yellow.",
+        "school": "About 800 °C. Here the air gets in easily, so it burns cleanly, without soot.",
+        "advanced": "The blue comes from excited CH and C₂ molecules, not from glowing particles. A gas burner that is open burns blue everywhere."
+      },
+      "luminous": {
+        "name": "The yellow part",
+        "simple": "This is the light. Tiny bits of soot glow white-hot.",
+        "school": "About 1,200 °C. The soot is made in the dark part and glows on its way out, like the wire in a bulb.",
+        "advanced": "The light is thermal radiation from the soot, so its colour follows the temperature: around 1,000 K, which is why candlelight looks so warm."
+      },
+      "veil": {
+        "name": "The outer skin",
+        "simple": "The hottest place is right at the edge, where the air arrives.",
+        "school": "About 1,400 °C. Here the last soot and the carbon monoxide burn away, so nothing is left over.",
+        "advanced": "The reaction zone sits where fuel and oxygen meet in the right amount. There the OH radicals are densest and the temperature is highest."
+      }
+    },
+    "candle": {
+      "out": {
+        "name": "Out",
+        "simple": "Without air no fire. The candle has gone out.",
+        "school": "Nothing is left of the three: no oxygen reaches the wick.",
+        "advanced": "After it goes out the white smoke is still wax vapour; hold a match into it and the flame jumps back to the wick."
+      },
+      "sooty": {
+        "name": "Too little air",
+        "simple": "The flame flickers and makes soot. It leaves black marks.",
+        "school": "With too little air the soot does not burn away. It leaves as smoke and settles on everything above.",
+        "advanced": "Incomplete combustion also makes carbon monoxide, which is poisonous and cannot be smelled. That is why stoves need enough air."
+      },
+      "clean": {
+        "name": "Burning cleanly",
+        "simple": "The flame is quiet and bright, and nothing is left over.",
+        "school": "Now enough air reaches it. Wax and oxygen become carbon dioxide and water.",
+        "advanced": "A candle gives off about 80 watts and turns only about a sixth of a percent of it into light. Almost everything is heat."
+      },
+      "blown": {
+        "name": "Blown out",
+        "simple": "Too much wind. The flame is gone.",
+        "school": "Blowing takes the heat away faster than the flame can make it, and the hot gas is carried off the wick.",
+        "advanced": "Below about 1,000 °C the chain reaction stops: the radicals that keep it going are blown away and cooled."
+      }
+    },
+    "trianglePicture": "The fire triangle: fuel, air and heat. What is missing is marked.",
+    "fuel": {
+      "label": "What is in the air?",
+      "methane": "Natural gas (methane)",
+      "propane": "Propane",
+      "hydrogen": "Hydrogen",
+      "petrol": "Petrol vapour"
+    },
+    "side": {
+      "fuel": "Fuel",
+      "air": "Air",
+      "heat": "Heat"
+    },
+    "share": "Gas in the air",
+    "spark": "The spark is",
+    "blanket": "Cover it with carbon dioxide",
+    "window": "Burns between",
+    "best": "Burns best at",
+    "ignites": "Lights by itself above",
+    "oxygenLeft": "Oxygen left",
+    "itBurns": "It burns!",
+    "missing": {
+      "fuel": "The mixture is wrong",
+      "air": "Not enough oxygen",
+      "heat": "Not hot enough"
+    },
+    "fierceness": "How fierce: {share}",
+    "needsOxygen": "Below {share} of the oxygen nothing burns at all.",
+    "mix": {
+      "burns": {
+        "name": "It burns",
+        "simple": "All three are there, so the fire runs.",
+        "school": "The mixture is inside the window, the spark is hot enough and there is oxygen.",
+        "advanced": "How fierce it burns depends on how near the mixture is to the best one, where fuel and oxygen are used up together."
+      },
+      "lean": {
+        "name": "Too little gas",
+        "simple": "There is hardly any gas in the air. It cannot catch.",
+        "school": "Below the lower limit the gas molecules are too far apart. The heat of one going off does not reach the next.",
+        "advanced": "Below the lower limit the flame cannot carry itself: it gives off less heat than it loses to the air around it."
+      },
+      "rich": {
+        "name": "Too much gas",
+        "simple": "So much gas that there is not enough air for it.",
+        "school": "Above the upper limit there is too little oxygen between the gas molecules. That is why a full petrol can does not explode.",
+        "advanced": "Hydrogen has a huge window, from 4 to 75 %, which is why it is so hard to handle safely."
+      },
+      "smothered": {
+        "name": "Smothered",
+        "simple": "The carbon dioxide lies over it like a blanket, and the fire goes out.",
+        "school": "An extinguisher pushes the air away. Below about 60 % of the usual oxygen nothing burns any more.",
+        "advanced": "Carbon dioxide is heavier than air and does not burn. It also takes heat with it as it warms up."
+      },
+      "cold": {
+        "name": "Not hot enough",
+        "simple": "The mixture is right, but nothing lights it.",
+        "school": "Every fuel has a temperature from which it lights by itself. Below that it needs a flame or a spark.",
+        "advanced": "Below the autoignition temperature the chain reaction does not start faster than it stops. A spark gives a small hot place that can get it going."
+      },
+      "about": {
+        "simple": "Petrol vapour catches at the lowest temperature of them all, 280 °C. A hot exhaust pipe is enough.",
+        "school": "The windows and the autoignition temperatures are measured values at room temperature and normal pressure.",
+        "advanced": "How fierce it burns is only drawn, from how far the mixture is from the best one. The real speed of a flame also depends on pressure, turbulence and how the gas flows."
+      }
+    },
+    "burnerPicture": "A burner with a salt in it: the whole flame takes the colour of the metal.",
+    "linePicture": "Where the lines of this metal lie in the light.",
+    "salt": {
+      "label": "Which salt in the flame?",
+      "sodium": "Table salt (sodium)",
+      "potassium": "Potassium",
+      "lithium": "Lithium",
+      "calcium": "Calcium",
+      "strontium": "Strontium",
+      "copper": "Copper",
+      "barium": "Barium",
+      "none": "Nothing, only the flame"
+    },
+    "glass": "Look through blue glass",
+    "line": "Line at {length} nm",
+    "noLines": "No lines of its own",
+    "colour": {
+      "plain": {
+        "name": "The flame on its own",
+        "simple": "Without salt the flame is pale blue and yellowish at the tip.",
+        "school": "What you see is the burning gas and a little glowing soot, not a metal.",
+        "advanced": "The pale blue comes from excited CH and C₂; the yellow tip is soot, which a flame test tries to avoid."
+      },
+      "bright": {
+        "name": "The metal shows itself",
+        "simple": "Each metal has its own colour. That is how you can tell them apart.",
+        "school": "Heat lifts the outer electron to a higher level. Falling back, it gives off light of exactly one wavelength.",
+        "advanced": "Energy and wavelength belong together: E = 1240 eV·nm / λ. The lines are a fingerprint, and the same idea reads the light of stars."
+      },
+      "hidden": {
+        "name": "The yellow is held back",
+        "simple": "Through the blue glass the sodium almost disappears.",
+        "school": "Cobalt blue glass swallows the yellow around 589 nm. Then the colours of other metals can be seen beside it.",
+        "advanced": "Sodium is everywhere, even in fingerprints, and its line is strong. Without a filter it covers everything else."
+      },
+      "about": {
+        "simple": "Fireworks work this way: strontium makes red, barium green, sodium yellow.",
+        "school": "The colour of the flame shows which metal is in the salt. Which other part the salt has hardly matters.",
+        "advanced": "Only the metals with a low ionisation energy glow well; others need a hotter flame or a plasma. The colours here are what the eye makes of the lines, not computed from them."
+      }
+    }
+  }
+}

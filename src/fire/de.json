@@ -1,0 +1,209 @@
+{
+  "fire": {
+    "explain": {
+      "simple": "Feuer ist nicht das Wachs oder das Holz, das als Feststoff brennt. Die Hitze macht daraus erst ein Gas, und dieses Gas verbrennt mit dem Sauerstoff der Luft. Ein Feuer braucht drei Dinge zugleich: etwas zum Brennen, Luft und Hitze. Nimm eins weg, und es geht aus.",
+      "school": "Verbrennung ist eine schnelle Reaktion eines Brennstoffs mit Sauerstoff, die Wärme und Licht abgibt. Nur Gase brennen: Eine Kerze schmilzt ihr Wachs, zieht es den Docht hoch und verdampft es. Die Mischung muss stimmen, zwischen unterer und oberer Grenze, und heiß genug sein, um zu zünden.",
+      "advanced": "Die Flamme ist eine dünne Reaktionszone, in der Radikale (H, OH, O) eine Kettenreaktion tragen. Das gelbe Licht kommt nicht vom Gas, sondern von Rußteilchen, die bei etwa 1.400 °C glühen; wo genug Luft hinkommt, verbrennen sie, und die Flamme wird blau. Metallsalze senden eigene Linien aus, weil ein Elektron auf ein tieferes Niveau zurückfällt und genau diese Energie abgibt."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Was brennt bei einer Kerze eigentlich?",
+        "a": "Wachs, das zu Gas geworden ist",
+        "b": "Der Docht",
+        "c": "Das feste Wachs selbst",
+        "why": "Der Docht trägt nur das geschmolzene Wachs nach oben. Die Hitze macht daraus Gas, und dieses Gas brennt."
+      },
+      "q2": {
+        "ask": "Warum löscht ein Glas über der Kerze die Flamme?",
+        "a": "Der Sauerstoff geht aus",
+        "b": "Das Wachs wird zu kalt",
+        "c": "Das Glas nimmt das Licht weg",
+        "why": "Drei Dinge machen ein Feuer, und das Glas nimmt eines davon weg. Kohlendioxid aus der Flamme sammelt sich außerdem darunter."
+      },
+      "q3": {
+        "ask": "Warum färbt Salz eine Flamme gelb?",
+        "a": "Natriumatome senden eigenes Licht aus",
+        "b": "Das Salz schmilzt und glüht",
+        "c": "Die Flamme wird heißer",
+        "why": "Jedes Element hat eigene Linien. Die von Natrium liegen bei 589 nm, und das ist genau dieses Gelb."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "candle": "In der Kerzenflamme",
+      "triangle": "Was ein Feuer braucht",
+      "colour": "Farben in der Flamme"
+    },
+    "flameScene": "Eine Kerze mit ihrer Flamme; helle Punkte sind brennendes Gas, dunkle entweichender Ruß.",
+    "zonePicture": "Die Flamme aufgeschnitten: Jede Zone hat ihre Farbe und ihre Temperatur. Tipp auf eine Zone.",
+    "air": "Luft, die an die Flamme kommt",
+    "hottest": "Heißeste Stelle",
+    "burnt": "Vollständig verbrannt",
+    "soot": "Entweichender Ruß",
+    "zoneHeat": "Hier herrschen",
+    "zone": {
+      "wick": {
+        "name": "Am Docht",
+        "simple": "Hier schmilzt das Wachs nur und kriecht den Docht hinauf.",
+        "school": "Rund 600 °C. Der Docht wirkt wie ein Strohhalm: Das geschmolzene Wachs wird von selbst hochgezogen.",
+        "advanced": "Die Kapillarwirkung trägt das Wachs. Der Docht ist so geflochten, dass er sich nach außen biegt und dort in der heißen Zone abbrennt."
+      },
+      "dark": {
+        "name": "Die dunkle Mitte",
+        "simple": "Wachsgas und überhaupt keine Luft. Hier brennt noch nichts.",
+        "school": "Etwa 1.000 °C. Die Hitze zerlegt das Gas in kleinere Stücke, aber es kommt an keinen Sauerstoff.",
+        "advanced": "Pyrolyse: Lange Ketten brechen in kleine Moleküle und schließlich zu Rußteilchen, die dann das Licht tragen."
+      },
+      "blue": {
+        "name": "Der blaue Fuß",
+        "simple": "Ganz unten ist die Flamme blau, nicht gelb.",
+        "school": "Etwa 800 °C. Hier kommt die Luft leicht heran, also brennt es sauber, ohne Ruß.",
+        "advanced": "Das Blau kommt von angeregten CH- und C₂-Molekülen, nicht von glühenden Teilchen. Ein offener Gasbrenner brennt überall blau."
+      },
+      "luminous": {
+        "name": "Der gelbe Teil",
+        "simple": "Das ist das Licht. Winzige Rußteilchen glühen weißheiß.",
+        "school": "Etwa 1.200 °C. Der Ruß entsteht im dunklen Teil und glüht auf seinem Weg nach draußen, wie der Draht in einer Glühbirne.",
+        "advanced": "Das Licht ist Wärmestrahlung des Rußes, seine Farbe folgt also der Temperatur: rund 1.000 K, darum wirkt Kerzenlicht so warm."
+      },
+      "veil": {
+        "name": "Die äußere Haut",
+        "simple": "Die heißeste Stelle liegt ganz außen, wo die Luft ankommt.",
+        "school": "Etwa 1.400 °C. Hier verbrennen der letzte Ruß und das Kohlenmonoxid, sodass nichts übrig bleibt.",
+        "advanced": "Die Reaktionszone liegt dort, wo Brennstoff und Sauerstoff im richtigen Verhältnis zusammentreffen. Dort sind die OH-Radikale am dichtesten und die Temperatur am höchsten."
+      }
+    },
+    "candle": {
+      "out": {
+        "name": "Aus",
+        "simple": "Ohne Luft kein Feuer. Die Kerze ist aus.",
+        "school": "Von den dreien fehlt eines: Es kommt kein Sauerstoff an den Docht.",
+        "advanced": "Der weiße Rauch nach dem Ausgehen ist noch Wachsdampf; halt ein Streichholz hinein, und die Flamme springt zum Docht zurück."
+      },
+      "sooty": {
+        "name": "Zu wenig Luft",
+        "simple": "Die Flamme flackert und rußt. Sie hinterlässt schwarze Spuren.",
+        "school": "Bei zu wenig Luft verbrennt der Ruß nicht. Er zieht als Rauch ab und setzt sich über allem ab.",
+        "advanced": "Unvollständige Verbrennung bringt auch Kohlenmonoxid hervor, das giftig und geruchlos ist. Darum brauchen Öfen genug Luft."
+      },
+      "clean": {
+        "name": "Brennt sauber",
+        "simple": "Die Flamme steht ruhig und hell, und nichts bleibt übrig.",
+        "school": "Jetzt kommt genug Luft heran. Aus Wachs und Sauerstoff werden Kohlendioxid und Wasser.",
+        "advanced": "Eine Kerze gibt etwa 80 Watt ab und macht daraus nur rund ein Sechstel Prozent Licht. Fast alles ist Wärme."
+      },
+      "blown": {
+        "name": "Ausgepustet",
+        "simple": "Zu viel Wind. Die Flamme ist weg.",
+        "school": "Pusten führt die Wärme schneller ab, als die Flamme sie nachliefert, und trägt das heiße Gas vom Docht fort.",
+        "advanced": "Unter etwa 1.000 °C reißt die Kettenreaktion ab: Die Radikale, die sie tragen, werden weggeblasen und abgekühlt."
+      }
+    },
+    "trianglePicture": "Das Branddreieck: Brennstoff, Luft und Hitze. Was fehlt, ist markiert.",
+    "fuel": {
+      "label": "Was ist in der Luft?",
+      "methane": "Erdgas (Methan)",
+      "propane": "Propan",
+      "hydrogen": "Wasserstoff",
+      "petrol": "Benzindampf"
+    },
+    "side": {
+      "fuel": "Brennstoff",
+      "air": "Luft",
+      "heat": "Hitze"
+    },
+    "share": "Gas in der Luft",
+    "spark": "Der Zünder hat",
+    "blanket": "Mit Kohlendioxid abdecken",
+    "window": "Brennt zwischen",
+    "best": "Brennt am besten bei",
+    "ignites": "Zündet von selbst über",
+    "oxygenLeft": "Sauerstoff übrig",
+    "itBurns": "Es brennt!",
+    "missing": {
+      "fuel": "Die Mischung stimmt nicht",
+      "air": "Zu wenig Sauerstoff",
+      "heat": "Nicht heiß genug"
+    },
+    "fierceness": "Wie heftig: {share}",
+    "needsOxygen": "Unter {share} des Sauerstoffs brennt gar nichts mehr.",
+    "mix": {
+      "burns": {
+        "name": "Es brennt",
+        "simple": "Alle drei sind da, also läuft das Feuer.",
+        "school": "Die Mischung liegt im Fenster, der Zünder ist heiß genug, und Sauerstoff ist da.",
+        "advanced": "Wie heftig es brennt, hängt davon ab, wie nah die Mischung an der besten liegt, bei der Brennstoff und Sauerstoff zugleich aufgebraucht sind."
+      },
+      "lean": {
+        "name": "Zu wenig Gas",
+        "simple": "Es ist kaum Gas in der Luft. Das kann nicht zünden.",
+        "school": "Unter der unteren Grenze liegen die Gasmoleküle zu weit auseinander. Die Wärme des einen erreicht das nächste nicht.",
+        "advanced": "Unter der unteren Grenze trägt sich die Flamme nicht selbst: Sie gibt weniger Wärme ab, als sie an die Umgebung verliert."
+      },
+      "rich": {
+        "name": "Zu viel Gas",
+        "simple": "So viel Gas, dass die Luft dafür nicht reicht.",
+        "school": "Über der oberen Grenze ist zu wenig Sauerstoff zwischen den Gasmolekülen. Darum explodiert ein voller Benzinkanister nicht.",
+        "advanced": "Wasserstoff hat ein riesiges Fenster, von 4 bis 75 %, darum ist er so schwer sicher zu handhaben."
+      },
+      "smothered": {
+        "name": "Erstickt",
+        "simple": "Das Kohlendioxid liegt wie eine Decke darüber, und das Feuer geht aus.",
+        "school": "Ein Löscher verdrängt die Luft. Unter etwa 60 % des üblichen Sauerstoffs brennt nichts mehr.",
+        "advanced": "Kohlendioxid ist schwerer als Luft und brennt nicht. Außerdem nimmt es beim Erwärmen Wärme mit."
+      },
+      "cold": {
+        "name": "Nicht heiß genug",
+        "simple": "Die Mischung stimmt, aber nichts zündet sie.",
+        "school": "Jeder Brennstoff hat eine Temperatur, ab der er von selbst zündet. Darunter braucht er eine Flamme oder einen Funken.",
+        "advanced": "Unter der Zündtemperatur startet die Kettenreaktion nicht schneller, als sie abbricht. Ein Funke schafft eine kleine heiße Stelle, die sie in Gang bringen kann."
+      },
+      "about": {
+        "simple": "Benzindampf zündet von allen am niedrigsten, bei 280 °C. Ein heißes Auspuffrohr reicht.",
+        "school": "Die Fenster und die Zündtemperaturen sind gemessene Werte bei Raumtemperatur und normalem Druck.",
+        "advanced": "Wie heftig es brennt, ist nur gezeichnet, aus dem Abstand zur besten Mischung. Die echte Flammengeschwindigkeit hängt auch von Druck, Turbulenz und Strömung ab."
+      }
+    },
+    "burnerPicture": "Ein Brenner mit einem Salz darin: Die ganze Flamme nimmt die Farbe des Metalls an.",
+    "linePicture": "Wo die Linien dieses Metalls im Licht liegen.",
+    "salt": {
+      "label": "Welches Salz in der Flamme?",
+      "sodium": "Kochsalz (Natrium)",
+      "potassium": "Kalium",
+      "lithium": "Lithium",
+      "calcium": "Calcium",
+      "strontium": "Strontium",
+      "copper": "Kupfer",
+      "barium": "Barium",
+      "none": "Nichts, nur die Flamme"
+    },
+    "glass": "Durch blaues Glas sehen",
+    "line": "Linie bei {length} nm",
+    "noLines": "Keine eigenen Linien",
+    "colour": {
+      "plain": {
+        "name": "Die Flamme für sich",
+        "simple": "Ohne Salz ist die Flamme blassblau und an der Spitze gelblich.",
+        "school": "Du siehst das brennende Gas und etwas glühenden Ruß, kein Metall.",
+        "advanced": "Das Blassblau kommt von angeregtem CH und C₂; die gelbe Spitze ist Ruß, den man bei einer Flammenprobe vermeiden will."
+      },
+      "bright": {
+        "name": "Das Metall zeigt sich",
+        "simple": "Jedes Metall hat seine eigene Farbe. So kann man sie unterscheiden.",
+        "school": "Hitze hebt das äußere Elektron auf ein höheres Niveau. Beim Zurückfallen gibt es Licht mit genau einer Wellenlänge ab.",
+        "advanced": "Energie und Wellenlänge gehören zusammen: E = 1240 eV·nm / λ. Die Linien sind ein Fingerabdruck, und dieselbe Idee liest das Licht der Sterne."
+      },
+      "hidden": {
+        "name": "Das Gelb wird geschluckt",
+        "simple": "Durch das blaue Glas verschwindet das Natrium fast.",
+        "school": "Kobaltblaues Glas schluckt das Gelb um 589 nm. Dann sieht man die Farben anderer Metalle daneben.",
+        "advanced": "Natrium ist überall, sogar in Fingerabdrücken, und seine Linie ist stark. Ohne Filter überdeckt sie alles andere."
+      },
+      "about": {
+        "simple": "Feuerwerk funktioniert so: Strontium macht Rot, Barium Grün, Natrium Gelb.",
+        "school": "Die Farbe der Flamme zeigt, welches Metall im Salz steckt. Welchen anderen Teil das Salz hat, spielt kaum eine Rolle.",
+        "advanced": "Nur Metalle mit niedriger Ionisierungsenergie leuchten gut; andere brauchen eine heißere Flamme oder ein Plasma. Die Farben hier sind das, was das Auge aus den Linien macht, nicht aus ihnen gerechnet."
+      }
+    }
+  }
+}
