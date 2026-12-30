@@ -15,3 +15,5 @@ export interface TaskView {
 export type Random = () => number;
 export const whole = (random: Random, from: number, to: number) => from + Math.floor(random() * (to - from + 1));
 export const pick = <T>(random: Random, list: readonly T[]): T => list[Math.floor(random() * list.length)]!;
+/** Whether a value is close enough to its goal; `margin` is a share, as nobody gets the last digit right. */
+export const near = (value: number, goal: number, margin: number) => Math.abs(value - goal) <= Math.abs(goal) * margin;

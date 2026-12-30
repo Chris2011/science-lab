@@ -1,5 +1,5 @@
 import type { Reaction } from '@/reactions/reactions';
-import { type Level, pick, type Random, whole } from './exercises';
+import { type Level, pick, type Random, whole } from '../exercises';
 
 /** The largest number in front of a formula. */
 export const MOST = 30;

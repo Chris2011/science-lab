@@ -1,5 +1,5 @@
 import { allFreeArms, attach, type Draft, fillUp, formulaOf, freeArms, neighboursOf, type Part, strengthen } from '@/bonding/draft';
-import { type Level, pick, type Random, type Verdict, whole } from './exercises';
+import { type Level, pick, type Random, type Verdict, whole } from '../exercises';
 
 export interface BuildTask {
   formula: string;

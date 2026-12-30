@@ -8,7 +8,7 @@ import { atomsIn, balanceOf, resultOf } from '@/reactions/reactions';
 import { seededRandom } from '@/shared/random';
 import { SlIcon, SlIconButton } from '@/shared/ui';
 import { makeBalance, MOST } from './balance';
-import type { Level, TaskView } from './exercises';
+import type { Level, TaskView } from '../exercises';
 
 const { level, seed } = defineProps<{ level: Level; seed: number }>();
 const { t } = useI18n();

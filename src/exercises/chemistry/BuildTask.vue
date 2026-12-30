@@ -6,7 +6,7 @@ import MoleculeEditor from '@/bonding/MoleculeEditor.vue';
 import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import { seededRandom } from '@/shared/random';
 import { checkBuild, makeBuild } from './build';
-import type { Level, TaskView } from './exercises';
+import type { Level, TaskView } from '../exercises';
 
 const { level, seed } = defineProps<{ level: Level; seed: number }>();
 const { t } = useI18n();
