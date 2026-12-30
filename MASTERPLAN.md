@@ -71,6 +71,9 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Chemistry: metals and alloys
 - [x] Biology: hormones
 - [x] Physics: heat
+- [x] Chemistry: fire and burning
+- [x] Biology: bacteria and viruses
+- [x] Physics: semiconductors and computers
 
 ### Phase 5 – practise
 
@@ -83,6 +86,9 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Semiconductors: the carriers follow the mass action law and the real band gap, the diode the Shockley equation scaled so that each material reaches 10 mA at its own voltage; the adder is built from single bits.
+- 2026-12-30: Bacteria and viruses: growth with lag, log and a full dish, and resistance that is there before the medicine and only gets its chance from it; the phage follows the times of the one-step growth experiment.
+- 2026-12-30: Fire: the zones of the flame are drawn from measured temperatures, the windows and ignition temperatures are measured, and how fiercely a mixture burns is only drawn from its distance to the best one.
 - 2026-12-30: Exercises on metals, hormones and heat. The insulin task looks for its answer the way the learner does, by trying every dose and taking the middle of the ones that work; the resting state of a body is worked out once and kept, as it takes three days of model time.
 - 2026-12-30: Heat: the wall adds up conduction, circling air and radiation and gives a U-value as in building practice; the box of particles is an ideal gas without collisions, so every position can be computed at any time, which is what lets time run backwards.
 - 2026-12-30: Hormones: blood sugar follows the equations of Topp and others, the thyroid uses the measured log-linear rule between thyroxine and TSH.

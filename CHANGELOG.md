@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Fire and burning: tap through the zones of a candle flame and change the air it gets, find the mixture that burns in the fire triangle, and colour a flame with seven salts, with or without blue glass.
+- Bacteria and viruses: grow a dish for ten hours and watch a medicine pick out the tough ones, follow a virus from landing to bursting, and compare soap, heat, antibiotics and a vaccination.
+- Semiconductors and computers: put phosphorus or boron into silicon, open a diode until an LED lights up, and switch gates until they add.
 - Three more kinds of exercises: pick a metal that carries and a coat that lasts, find the insulin dose that keeps the sugar in its band, and work out thickness, watts and temperatures for walls and machines.
 - Metals and alloys: pull bars of seven metals until they slip, harden and tear, ride the ore down a blast furnace, and let rust eat a beam with paint or zinc on it.
 - Hormones: follow blood sugar through meals, injections and a run in three bodies, see which messenger docks outside and which goes in, and bring a thyroid back into balance.

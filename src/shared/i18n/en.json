@@ -227,6 +227,18 @@
     "heat": {
       "title": "Heat",
       "lead": "Send heat through walls, split it into work and waste in an engine, and see why it only ever goes one way."
+    },
+    "fire": {
+      "title": "Fire and burning",
+      "lead": "Look inside a candle flame, find the mixture that burns, and colour a flame with salts."
+    },
+    "microbes": {
+      "title": "Bacteria and viruses",
+      "lead": "Grow bacteria until a medicine stops them, watch a virus take over a cell, and see what keeps them away."
+    },
+    "chips": {
+      "title": "Semiconductors and computers",
+      "lead": "Mix foreign atoms into silicon, open a diode until it lights up, and build counting out of switches."
     }
   },
   "quiz": {

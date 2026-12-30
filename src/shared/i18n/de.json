@@ -227,6 +227,18 @@
     "heat": {
       "title": "Wärme",
       "lead": "Schick Wärme durch Wände, teile sie im Motor in Arbeit und Abwärme und sieh, warum sie nur eine Richtung kennt."
+    },
+    "fire": {
+      "title": "Feuer und Verbrennung",
+      "lead": "Sieh in eine Kerzenflamme, finde die Mischung, die brennt, und färbe eine Flamme mit Salzen."
+    },
+    "microbes": {
+      "title": "Bakterien und Viren",
+      "lead": "Lass Bakterien wachsen, bis ein Mittel sie stoppt, sieh einem Virus beim Kapern einer Zelle zu und was sie fernhält."
+    },
+    "chips": {
+      "title": "Halbleiter und Computer",
+      "lead": "Misch Fremdatome ins Silizium, öffne eine Diode, bis sie leuchtet, und bau aus Schaltern das Rechnen."
     }
   },
   "quiz": {
