@@ -92,7 +92,7 @@
         "name": "Wachs",
         "simple": "Ab hier ist es bei Zimmertemperatur fest: Kerzenwachs. Noch längere, Tausende Atome lang, sind Plastik.",
         "school": "Paraffinwachs enthält 20 bis 40 Kohlenstoffatome. Bei einer Kerze brennt nicht das feste Wachs, sondern sein Dampf am Docht.",
-        "advanced": "Der Siedepunkt steigt mit der Länge immer langsamer. Über etwa 400 °C brechen die C–C-Bindungen, bevor das Molekül verdampft, lange Ketten lassen sich also nur im Vakuum destillieren. Polyethylen ist dasselbe Molekül mit Tausenden Gliedern."
+        "advanced": "Der Siedepunkt steigt mit der Länge immer langsamer. Über etwa 370 °C brechen immer mehr C–C-Bindungen, bevor das Molekül verdampft, lange Ketten lassen sich also nur im Vakuum destillieren. Polyethylen ist dasselbe Molekül mit Tausenden Gliedern."
       }
     },
     "piece": "Modell eines Stücks {name} aus {units} Gliedern.",

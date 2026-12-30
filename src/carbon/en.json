@@ -92,7 +92,7 @@
         "name": "Wax",
         "simple": "From here on it is solid at room temperature: candle wax. Even longer ones, thousands of atoms long, are plastic.",
         "school": "Paraffin wax contains 20 to 40 carbon atoms. In a candle it is not the solid wax that burns, but its vapour at the wick.",
-        "advanced": "The boiling point rises more and more slowly with length. Above about 400 °C the C–C bonds break before the molecule evaporates, so long chains can only be distilled in a vacuum. Polyethylene is the same molecule with thousands of links."
+        "advanced": "The boiling point rises more and more slowly with length. Above about 370 °C more and more C–C bonds break before the molecule evaporates, so long chains can only be distilled in a vacuum. Polyethylene is the same molecule with thousands of links."
       }
     },
     "piece": "Model of a piece of {name} made of {units} links.",

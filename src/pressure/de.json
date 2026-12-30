@@ -143,7 +143,7 @@
         "name": "Hoch in den Bergen",
         "simple": "Die Luft ist dünn. Du atmest schneller und kommst eher außer Atem.",
         "school": "Der Anteil Sauerstoff ist gleich, 21 %, aber in jedem Atemzug stecken weniger Teilchen. Der Körper bildet in einigen Wochen mehr rote Blutzellen.",
-        "advanced": "In 5.500 m ist der Druck halb so groß. Wasser kocht dort bei etwa 82 °C, weil der Dampfdruck den Außendruck früher erreicht."
+        "advanced": "In 5.500 m ist der Druck halb so groß. Wasser kocht dort bei etwa 81 °C, weil der Dampfdruck den Außendruck früher erreicht."
       },
       "summit": {
         "name": "Auf den höchsten Gipfeln",
@@ -154,7 +154,7 @@
       "plane": {
         "name": "Wo Flugzeuge fliegen",
         "simple": "Draußen ist die Luft viel zu dünn und sehr kalt. Darum wird Luft in die Kabine gepumpt.",
-        "school": "In der Kabine herrscht ein Druck wie in etwa 2.000 bis 2.400 m. Ein geschlossener Joghurtbecher wölbt sich dort.",
+        "school": "In der Kabine ist der Druck nie niedriger als in etwa 2.400 m Höhe, oft entspricht er 1.600 bis 2.100 m. Ein geschlossener Joghurtbecher wölbt sich dort.",
         "advanced": "In 11 km Höhe sind es 0,23 bar und −56 °C. Der Druckunterschied zur Kabine drückt auf jeden Quadratmeter der Hülle wie mehrere Tonnen."
       }
     },

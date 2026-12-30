@@ -41,7 +41,7 @@
         "scene": "Ein Enzym öffnet die DNA-Doppelhelix und schreibt Buchstabe für Buchstabe die Boten-RNA.",
         "simple": "Die grüne Wolke ist die Kopiermaschine. Sie öffnet die DNA wie einen Reißverschluss, schreibt die Buchstaben ab und schließt sie hinter sich wieder. Der rosa Strang ist die Kopie.",
         "school": "Die RNA-Polymerase liest einen Strang und setzt die passenden Partner an: A zu T, U zu A, G zu C, C zu G. Die Kopie hat also denselben Text wie der andere Strang, nur mit U statt T.",
-        "advanced": "Die Polymerase liest den Matrizenstrang von 3′ nach 5′ und schreibt von 5′ nach 3′, etwa 10 bis 100 Buchstaben pro Sekunde. Etwa 8 bis 9 Paare aus RNA und DNA bleiben in der Blase zusammen; die Zeichnung zeigt weniger und lässt dort die Verdrillung weg."
+        "advanced": "Die Polymerase liest den Matrizenstrang von 3′ nach 5′ und schreibt von 5′ nach 3′, etwa 10 bis 100 Buchstaben pro Sekunde. Etwa 8 Paare aus RNA und DNA bleiben in der Blase zusammen; die Zeichnung zeigt weniger und lässt dort die Verdrillung weg."
       },
       "build": {
         "name": "2. Kette bauen",

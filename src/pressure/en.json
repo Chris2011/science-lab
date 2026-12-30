@@ -143,7 +143,7 @@
         "name": "High in the mountains",
         "simple": "The air is thin. You breathe faster and get out of breath sooner.",
         "school": "The share of oxygen is the same, 21 %, but there are fewer particles in every breath. The body makes more red blood cells within weeks.",
-        "advanced": "At 5,500 m the pressure is half as great. Water boils there at about 82 °C, because the vapour pressure reaches the outside pressure earlier."
+        "advanced": "At 5,500 m the pressure is half as great. Water boils there at about 81 °C, because the vapour pressure reaches the outside pressure earlier."
       },
       "summit": {
         "name": "On the highest peaks",
@@ -154,7 +154,7 @@
       "plane": {
         "name": "Where airliners fly",
         "simple": "Outside the air is far too thin and very cold. That is why air is pumped into the cabin.",
-        "school": "In the cabin the pressure is kept as at about 2,000 to 2,400 m. A closed yoghurt pot bulges there.",
+        "school": "In the cabin the pressure is never lower than at about 2,400 m, often it matches a height of 1,600 to 2,100 m. A closed yoghurt pot bulges there.",
         "advanced": "At 11 km the pressure is 0.23 bar and it is −56 °C. The pressure difference to the cabin pushes on every square metre of the hull like several tonnes."
       }
     },

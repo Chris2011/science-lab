@@ -41,7 +41,7 @@
         "scene": "An enzyme opens the DNA double helix and writes the messenger RNA letter by letter.",
         "simple": "The green cloud is the copying machine. It opens the DNA like a zip, writes down the letters and closes it again behind it. The pink strand is the copy.",
         "school": "RNA polymerase reads one strand and attaches the matching partners: A to T, U to A, G to C, C to G. So the copy has the same text as the other strand, only with U in place of T.",
-        "advanced": "The polymerase reads the template strand from 3′ to 5′ and writes from 5′ to 3′, at about 10 to 100 letters per second. About 8 to 9 pairs of RNA and DNA stay together in the bubble; the drawing shows fewer and leaves out the twist there."
+        "advanced": "The polymerase reads the template strand from 3′ to 5′ and writes from 5′ to 3′, at about 10 to 100 letters per second. About 8 pairs of RNA and DNA stay together in the bubble; the drawing shows fewer and leaves out the twist there."
       },
       "build": {
         "name": "2. Build the chain",
