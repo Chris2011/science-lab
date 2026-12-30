@@ -14,11 +14,8 @@ export const ACIDS: Record<AcidId, number | null> = { hydrochloric: null, acetic
 export const ACID_ML = 20;
 export const STRENGTH = 0.1;
 
-/** pH after adding `base` ml, exact: the charges of all ions must add up to zero. */
-export function phAfter(acid: AcidId, base: number): number {
-  const volume = ACID_ML + base;
-  const acidPart = (STRENGTH * ACID_ML) / volume;
-  const sodium = (STRENGTH * base) / volume;
+/** pH of an acid with sodium hydroxide, both in mol/l of the whole liquid. Exact: the charges of all ions must add up to zero. */
+export function phOf(acid: AcidId, acidPart: number, sodium: number): number {
   const pKa = ACIDS[acid];
   /** Positive when there are too many positive ions, so the solution must hold fewer protons. */
   const excess = (ph: number) => {
@@ -36,6 +33,12 @@ export function phAfter(acid: AcidId, base: number): number {
     }
   }
   return (low + high) / 2;
+}
+
+/** pH after adding `base` ml. */
+export function phAfter(acid: AcidId, base: number): number {
+  const volume = ACID_ML + base;
+  return phOf(acid, (STRENGTH * ACID_ML) / volume, (STRENGTH * base) / volume);
 }
 
 export type IndicatorId = 'litmus' | 'methylOrange' | 'phenolphthalein';
