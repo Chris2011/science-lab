@@ -39,7 +39,11 @@
       "blood": "Blood group {group}",
       "average": "The numbers are exactly what the laws of heredity expect. In reality chance makes them vary a little.",
       "looks": "This plant looks {look}.",
-      "gene": { "colour": "Genes for the colour", "shape": "Genes for the shape", "blood": "Genes for the blood group" },
+      "gene": {
+        "colour": "Genes for the colour",
+        "shape": "Genes for the shape",
+        "blood": "Genes for the blood group"
+      },
       "hint": {
         "1": "A quarter green or wrinkled: both parents carry the hidden letter. Half: one of them has it twice, the other once.",
         "2": "Children with group O got an O from both parents. Children with AB got an A from one and a B from the other.",
@@ -53,7 +57,10 @@
       }
     },
     "family": {
-      "ask": { "genes": "What genes do the marked people have?", "kinds": "How can this trait be passed on?" },
+      "ask": {
+        "genes": "What genes do the marked people have?",
+        "kinds": "How can this trait be passed on?"
+      },
       "rule": {
         "recessive": "The trait shows only with two small letters (aa). Whoever has Aa carries it without showing it.",
         "dominant": "One capital letter is enough for the trait to show (AA or Aa). Whoever does not show it has aa.",
@@ -110,7 +117,10 @@
       "sides": "Cells 1 and 2 come from the same first division, and so do cells 3 and 4.",
       "which": "Which pair?",
       "when": "In which division?",
-      "step": { "first": "In the first division", "second": "In the second division" },
+      "step": {
+        "first": "In the first division",
+        "second": "In the second division"
+      },
       "hint": {
         "1": "Every chromosome has been copied and lies there twice. One copy goes into each cell, so that in the end both have everything.",
         "2": "Each pair has one chromosome from the mother and one from the father. They separate: each cell gets one of each pair, no matter which.",
@@ -171,6 +181,43 @@
       "wrong": {
         "fell": "Something fell too far. The curve shows what became scarce first.",
         "rose": "Something grew too much. The curve shows what got out of hand first."
+      }
+    },
+    "match": {
+      "ask": {
+        "screen": "Mix the lamps so that they look like the pure light",
+        "mix": "Mix the lamps so that they look like the pattern",
+        "noLong": "An eye without L cones: find a pure light that looks like the pattern to it",
+        "noMiddle": "An eye without M cones: find a pure light that looks like the pattern to it"
+      },
+      "goal": "Pattern",
+      "own": "Your light",
+      "dark": "off until checked",
+      "answers": "How strongly the cones respond",
+      "cone": "Cones",
+      "brightness": "Brightness",
+      "lamps": "At full power each lamp excites the cones like this. The answers add up.",
+      "pure": "Pattern: pure light of {length} nm, {strength} bright",
+      "hint": {
+        "1": "Only the red lamp excites L much more than M. Set it first, then add green.",
+        "2": "Hardly anything but the blue lamp reaches the S cones: set blue first. Then red and green.",
+        "3": "Two lines with two unknowns: red · R + green · G has to give the answer of the L cones, and the same for M. Halve the slider, halve the answer.",
+        "4": "Start with blue: answer of S divided by the full answer to blue. Take its part away from L and M, then solve for red and green.",
+        "5": "This eye compares only two answers. Their ratio depends on the wavelength alone, so get that right first. The brightness then scales both."
+      },
+      "wrong": {
+        "long": {
+          "more": "The L cones respond too strongly, that is the largest difference.",
+          "less": "The L cones respond too weakly, that is the largest difference."
+        },
+        "middle": {
+          "more": "The M cones respond too strongly, that is the largest difference.",
+          "less": "The M cones respond too weakly, that is the largest difference."
+        },
+        "short": {
+          "more": "The S cones respond too strongly, that is the largest difference.",
+          "less": "The S cones respond too weakly, that is the largest difference."
+        }
       }
     }
   }
