@@ -12,6 +12,7 @@ Short records of decisions that shape the code: why it is built this way, so nob
 | [005](005-apps-with-tauri.md) | Desktop and mobile apps with Tauri 2 | accepted |
 | [006](006-docker.md) | Docker image with nginx | accepted |
 | [007](007-three-scenes.md) | 3D scenes with Three.js, data from PubChem | accepted |
+| [008](008-publishing.md) | Published on GitHub Pages, progress stays in the browser for now | accepted |
 
 ## Template
 

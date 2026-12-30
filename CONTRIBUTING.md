@@ -46,6 +46,12 @@ npm run lint && npm run format:check && npm run typecheck && npm run test && npm
 
 Add the change to `CHANGELOG.md` under "Unreleased". Commit messages: one line, [Conventional Commits](https://www.conventionalcommits.org/).
 
+## Published site
+
+Every push to `main` builds the app and puts it on GitHub Pages (`.github/workflows/pages.yml`, [ADR-008](docs/adr/008-publishing.md)).
+Pages serves it from `/<repository>/`, so the build takes that path from `BASE_PATH`; without the variable the base stays `/`.
+For it to work the repository has to be public (or Pages needs a paid plan), and Pages has to be set to "GitHub Actions" in the repository settings.
+
 ## Releases
 
 Move the "Unreleased" entries of `CHANGELOG.md` under a new version heading, raise `version` in `package.json` to match (SemVer: features minor, fixes patch).

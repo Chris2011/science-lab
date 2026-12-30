@@ -87,6 +87,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-30: GitHub Pages publishes every push to main (ADR-008). The build takes its base path from BASE_PATH, and 404.html is a copy of index.html so that the router gets every path. Accounts with Supabase come next; until then the progress stays in the browser. No plugin system: the public interface for one is not there yet, and topics bring their own 3D models, which data alone cannot carry.
 - 2026-12-30: Version 1.0.0: own icons for every platform from public/icon.svg, a button that clears the progress, and the changelog of the release. No new content.
 - 2026-12-30: Exercises on fire, microbes and chips. The air and the medicine tasks look for their answer the way the learner does, by walking the slider; the salt task only offers choices whose own lines lie far from the one asked for.
 - 2026-12-30: Semiconductors: the carriers follow the mass action law and the real band gap, the diode the Shockley equation scaled so that each material reaches 10 mA at its own voltage; the adder is built from single bits.

@@ -5,6 +5,8 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  // GitHub Pages serves the site from a folder, not from the root: the build gets that path in BASE_PATH.
+  base: process.env.BASE_PATH || '/',
   plugins: [
     vue(),
     tailwindcss(),
@@ -15,7 +17,7 @@ export default defineConfig({
         short_name: 'Science Lab',
         description:
           'Learn physics, chemistry and biology by looking inside things: zoom from everyday substances down to atoms, at every level.',
-        start_url: '/',
+        start_url: '.',
         display: 'standalone',
         // the colours of the science-lab-dark theme, so the app does not flash white while it starts
         background_color: '#131a2b',

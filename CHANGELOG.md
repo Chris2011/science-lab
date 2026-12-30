@@ -4,6 +4,8 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- The app is published on GitHub Pages: every push to the main branch puts the newest build online.
+
 ## 1.0.0 – 2026-12-30
 
 Everything of the first version: 42 topics in three subjects, three paths across them, 24 kinds of
