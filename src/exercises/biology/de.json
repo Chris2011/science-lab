@@ -219,6 +219,37 @@
           "less": "Die S-Zapfen antworten zu schwach, das ist der größte Unterschied."
         }
       }
+    },
+    "dose": {
+      "ask": {
+        "rest": "{body}, nichts zu essen: Wie viel Insulin bringt den Zucker in den Bereich?",
+        "meal": "{body}, eine Mahlzeit {delay}: Wie viel Insulin hält den Zucker im Bereich?",
+        "sport": "{body}, eine Mahlzeit und zwei Stunden später ein Lauf: Wie viel Insulin?"
+      },
+      "when": {
+        "0": "{minutes} Minuten vor der Spritze",
+        "1": "zur gleichen Zeit",
+        "2": "{minutes} Minuten später"
+      },
+      "units": "Insulin",
+      "unitsValue": "{count} Einheiten",
+      "band": "Der Zucker muss bleiben in",
+      "watch": "Beobachtet werden",
+      "hours": "{count} Stunden",
+      "curve": "Der Zucker über die beobachteten Stunden; der Bereich ist markiert, und die letzte Stunde zählt.",
+      "dark": "Die Kurve zeigt sich beim Prüfen",
+      "shot": "Spritze",
+      "hint": {
+        "1": "Zu wenig, und der Zucker bleibt hoch; zu viel, und er fällt unter 70. Probier die Mitte und geh von dort weiter.",
+        "2": "Die Mahlzeit treibt den Zucker etwa zwei Stunden lang hoch. Das Insulin muss die Mahlzeit und den Ausgangswert abdecken.",
+        "3": "Die Mahlzeit kam zuerst, der Zucker steigt beim Spritzen also schon. Es braucht mehr als ohne sie.",
+        "4": "Dieser Körper hört kaum auf Insulin, also braucht er ein Vielfaches der Dosis eines Körpers, der es tut.",
+        "5": "Der Lauf holt Zucker ganz ohne Insulin. Rechne damit und gib weniger, sonst fällt der Zucker zu tief."
+      },
+      "wrong": {
+        "low": "Der Zucker fiel unter 70 mg/dl. Das ist zu viel Insulin.",
+        "high": "Am Ende liegt der Zucker noch über 180 mg/dl. Das ist zu wenig."
+      }
     }
   }
 }

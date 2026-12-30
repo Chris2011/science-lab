@@ -60,10 +60,18 @@ export function pass(blood: Blood, body: BodyId, minutes: number): Blood {
   }
   return now;
 }
+/** Reaching the resting state takes three days of model time, so it is worked out once per body. */
+const RESTING = new Map<BodyId, Blood>();
 /** Fasting. Without any insulin sugar would climb for days, so that body starts on the way there. */
 export function fasting(body: BodyId): Blood {
+  const known = RESTING.get(body);
+  if (known) {
+    return known;
+  }
   const start: Blood = { sugar: body === 'type1' ? 220 : 100, insulin: body === 'type1' ? 0 : 10, gut: 0, shot: 0, running: 0 };
-  return body === 'type1' ? start : pass(start, body, 3 * DAY);
+  const rest = body === 'type1' ? start : pass(start, body, 3 * DAY);
+  RESTING.set(body, rest);
+  return rest;
 }
 export const eat = (blood: Blood): Blood => ({ ...blood, gut: blood.gut + MEAL });
 export const inject = (blood: Blood): Blood => ({ ...blood, shot: blood.shot + SHOT });

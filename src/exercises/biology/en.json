@@ -219,6 +219,37 @@
           "less": "The S cones respond too weakly, that is the largest difference."
         }
       }
+    },
+    "dose": {
+      "ask": {
+        "rest": "{body}, nothing to eat: how much insulin brings the sugar into the band?",
+        "meal": "{body}, a meal {delay}: how much insulin keeps the sugar in the band?",
+        "sport": "{body}, a meal and a run two hours later: how much insulin?"
+      },
+      "when": {
+        "0": "{minutes} minutes before the injection",
+        "1": "at the same time",
+        "2": "{minutes} minutes later"
+      },
+      "units": "Insulin",
+      "unitsValue": "{count} units",
+      "band": "The sugar must stay in",
+      "watch": "Watched for",
+      "hours": "{count} hours",
+      "curve": "The sugar over the watched hours; the band is marked, and the last hour is the one that counts.",
+      "dark": "The curve shows after checking",
+      "shot": "Injection",
+      "hint": {
+        "1": "Too little and the sugar stays high, too much and it drops below 70. Try the middle and move from there.",
+        "2": "The meal pushes the sugar up for about two hours. The insulin has to cover the meal as well as the level it started from.",
+        "3": "The meal came first, so the sugar is already climbing when you inject. More is needed than without it.",
+        "4": "This body hardly listens to insulin, so it takes several times the dose of a body that does.",
+        "5": "The run takes sugar without any insulin. Count on it and give less, or the sugar falls too low."
+      },
+      "wrong": {
+        "low": "The sugar fell below 70 mg/dl. That is too much insulin.",
+        "high": "At the end the sugar is still above 180 mg/dl. That is not enough."
+      }
     }
   }
 }
