@@ -18,7 +18,7 @@ const LOCALES: { value: Locale; label: string }[] = [
   <header class="border-b border-base-300">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-3 py-3 sm:px-4">
       <SlButton to="/" variant="bare" class="text-lg font-extrabold">{{ t('home.title') }}</SlButton>
-      <nav :aria-label="t('nav.label')" class="flex gap-4">
+      <nav :aria-label="t('nav.label')" class="flex flex-wrap gap-x-4">
         <SlButton
           v-for="subject in SUBJECTS"
           :key="subject"
@@ -28,6 +28,9 @@ const LOCALES: { value: Locale; label: string }[] = [
         >
           {{ t(`subjects.${subject}`) }}
         </SlButton>
+        <SlButton variant="bare" class="py-1 underline-offset-4 hover:underline" to="/exercises">{{
+          t('topics.exercises.title')
+        }}</SlButton>
       </nav>
       <div class="flex flex-wrap items-center gap-1 sm:ml-auto sm:gap-2">
         <SlChoice v-model="settings.level" :label="t('level.label')" :options="levels" />

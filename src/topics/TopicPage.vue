@@ -4,7 +4,7 @@ import { useI18n } from 'vue-i18n';
 import { SlButton } from '@/shared/ui';
 import LevelText from './LevelText.vue';
 import TopicQuiz from './TopicQuiz.vue';
-import { PATHS } from './topics';
+import { EXERCISES, PATHS } from './topics';
 
 /**
  * The frame of every topic: title, the thing to play with (default slot), the explanation, the paths through it and three questions.
@@ -13,6 +13,7 @@ import { PATHS } from './topics';
 const { topic } = defineProps<{ topic: string }>();
 const { t } = useI18n();
 const paths = computed(() => PATHS.filter(({ topics }) => topics.includes(topic)));
+const exercises = computed(() => EXERCISES.filter((exercise) => exercise.topic === topic));
 </script>
 
 <template>
@@ -28,6 +29,10 @@ const paths = computed(() => PATHS.filter(({ topics }) => topics.includes(topic)
       <p v-for="{ id, path } in paths" :key="id">
         {{ t('topics.onPath') }}
         <SlButton variant="bare" class="inline font-bold underline" :to="path">{{ t(`topics.${id}.title`) }}</SlButton>
+      </p>
+      <p v-for="{ id, path } in exercises" :key="id">
+        {{ t('topics.practise') }}
+        <SlButton variant="bare" class="inline font-bold underline" :to="path">{{ t(`topics.exercise.${id}`) }}</SlButton>
       </p>
     </section>
     <TopicQuiz :topic="topic" />

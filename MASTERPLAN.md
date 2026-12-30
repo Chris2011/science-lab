@@ -65,10 +65,16 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Biology: cell division
 - [x] Physics: quantum physics
 
+### Phase 5 – practise
+
+- [x] Six kinds of generated exercises with five levels
+- [ ] More kinds of exercises
+
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Exercises are generated from a seed together with one solution, so every task can be solved; the tests try 150 seeds on each level. Any right answer counts, not only the generated one.
 - 2026-12-30: Quantum physics: hits are drawn from the calculated distribution, and the tunnelling wave is the exact solution, so picture and numbers always agree.
 - 2026-12-30: Cell division: three pairs of chromosomes instead of 23, so that everyone can follow each of them; the tissue is a model without measured rates.
 - 2026-12-30: Solutions and crystals: crystals grow by counting neighbours; that alone makes slow ones smooth and fast ones rough.
