@@ -148,7 +148,7 @@
         "name": "In deinem USB-Stick",
         "simple": "In Speicherkarten schickt man Elektronen durch eine dünne Wand, und sie bleiben dahinter eingesperrt. So werden deine Fotos aufbewahrt.",
         "school": "Flash-Speicher: Eine Spannung macht die isolierende Schicht für die Elektronen dünner, sie tunneln hinein. Ohne Spannung bleiben sie jahrelang dort.",
-        "advanced": "Fowler-Nordheim-Tunneln durch ein wenige Nanometer dickes Oxid. In zu kleinen Transistoren stört derselbe Effekt als Leckstrom."
+        "advanced": "Fowler-Nordheim-Tunneln durch ein etwa 6 bis 12 Nanometer dickes Oxid. In zu kleinen Transistoren stört derselbe Effekt als Leckstrom."
       }
     }
   }

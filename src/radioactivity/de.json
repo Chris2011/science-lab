@@ -99,10 +99,10 @@
       "text": {
         "simple": "Strahlung gibt es überall: aus dem All, aus dem Boden, sogar aus Bananen. Unsere Zellen reparieren kleine Schäden ständig. Erst sehr viel auf einmal macht krank.",
         "school": "Die Dosis in Sievert berücksichtigt, wie schädlich die Strahlenart ist und welche Organe sie trifft. Drei Regeln schützen dich: Abstand halten, abschirmen, nur kurz bleiben.",
-        "advanced": "Ab etwa 0,5 bis 1 Sv auf einmal kommt es zur akuten Strahlenkrankheit. Für kleine Dosen nimmt man vorsorglich ein Krebsrisiko proportional zur Dosis an (lineares Modell ohne Schwelle); direkt messen lässt es sich dort nicht."
+        "advanced": "Ab etwa 0,7 Sv auf einmal kommt es zur akuten Strahlenkrankheit, erste Anzeichen sind ab etwa 0,35 Sv möglich. Für kleine Dosen nimmt man vorsorglich ein Krebsrisiko proportional zur Dosis an (lineares Modell ohne Schwelle); direkt messen lässt es sich dort nicht."
       },
       "banana": "Eine Banane essen (Kalium-40)",
-      "dental": "Röntgen beim Zahnarzt, höchstens",
+      "dental": "Ein Röntgenbild beim Zahnarzt, höchstens",
       "year": "Ein Jahr natürliche Strahlung, Weltdurchschnitt",
       "scan": "CT des Brustkorbs",
       "lethal": "Auf einmal: ohne Behandlung oft tödlich"

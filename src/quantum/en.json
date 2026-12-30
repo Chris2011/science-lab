@@ -148,7 +148,7 @@
         "name": "In your USB stick",
         "simple": "In memory cards electrons are sent through a thin wall and remain locked up behind it. That is how your photos are kept.",
         "school": "Flash memory: a voltage makes the insulating layer thinner for the electrons, they tunnel in. Without voltage they stay there for years.",
-        "advanced": "Fowler-Nordheim tunnelling through an oxide a few nanometres thick. In transistors that are too small, the same effect is a nuisance as leakage current."
+        "advanced": "Fowler-Nordheim tunnelling through an oxide about 6 to 12 nanometres thick. In transistors that are too small, the same effect is a nuisance as leakage current."
       }
     }
   }

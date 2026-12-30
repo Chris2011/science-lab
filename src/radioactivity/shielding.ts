@@ -48,10 +48,10 @@ export function shareThrough(ray: RayId, material: MaterialId, thickness: number
 /** mm that halve the gamma rays. */
 export const halfThickness = (material: MaterialId) => (Math.LN2 / (STUFF[material].gamma * STUFF[material].density)) * 10;
 
-/** Doses in mSv (Wikipedia: Banana equivalent dose, Background radiation, Sievert). */
+/** Doses in mSv (Wikipedia: Banana equivalent dose, Background radiation, Sievert; dentist: IAEA, 1 to 8 µSv). */
 export const DOSES = [
   { id: 'banana', dose: 0.0001 },
-  { id: 'dental', dose: 0.01 },
+  { id: 'dental', dose: 0.008 },
   { id: 'year', dose: 2.4 },
   { id: 'scan', dose: 7 },
   { id: 'lethal', dose: 3500 },

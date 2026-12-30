@@ -99,10 +99,10 @@
       "text": {
         "simple": "Radiation is everywhere: from space, from the ground, even from bananas. Our cells repair small damage all the time. Only very much at once makes you ill.",
         "school": "The dose in sieverts takes into account how harmful the type of radiation is and which organs it hits. Three rules protect you: keep your distance, use shielding, stay only briefly.",
-        "advanced": "Above roughly 0.5 to 1 Sv at once there is acute radiation sickness. For small doses a cancer risk proportional to the dose is assumed as a precaution (linear no-threshold model); it cannot be measured directly there."
+        "advanced": "Above roughly 0.7 Sv at once there is acute radiation sickness, first signs are possible from about 0.35 Sv. For small doses a cancer risk proportional to the dose is assumed as a precaution (linear no-threshold model); it cannot be measured directly there."
       },
       "banana": "Eating a banana (potassium-40)",
-      "dental": "X-ray at the dentist, at most",
+      "dental": "One X-ray image at the dentist, at most",
       "year": "One year of natural radiation, world average",
       "scan": "CT scan of the chest",
       "lethal": "At once: often deadly without treatment"
