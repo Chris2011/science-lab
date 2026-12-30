@@ -1,0 +1,155 @@
+{
+  "equilibrium": {
+    "explain": {
+      "simple": "Viele Reaktionen laufen in beide Richtungen: Dinge finden zusammen und fallen wieder auseinander. Irgendwann passiert beides gleich oft. Dann scheint sich nichts mehr zu ändern, obwohl es immer weitergeht. Störst du es, zum Beispiel mit Wärme, stellt sich ein neues Gleichgewicht ein.",
+      "school": "Im chemischen Gleichgewicht sind Hin- und Rückreaktion gleich schnell (dynamisches Gleichgewicht). Die Mengen bleiben gleich, müssen aber nicht gleich groß sein. Änderst du Temperatur, Druck oder Mengen, verschiebt sich das Gleichgewicht so, dass es die Änderung abschwächt (Prinzip von Le Chatelier).",
+      "advanced": "Im Gleichgewicht ist ΔG = 0, und K = e^(−ΔG°/RT) hängt nur von der Temperatur ab. Die Änderung folgt van 't Hoff: d ln K / dT = ΔH° / RT². Druck und Mengen lassen K in Ruhe, verschieben aber die Zusammensetzung, bis der Quotient Q wieder gleich K ist. Das Prinzip von Le Chatelier ist eine Faustregel; der Vergleich von Q und K ist immer sicher."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Was passiert im chemischen Gleichgewicht?",
+        "a": "Beide Reaktionen laufen weiter, gleich schnell",
+        "b": "Nichts bewegt sich mehr",
+        "c": "Von allen Stoffen ist gleich viel da",
+        "why": "Die Mengen bleiben gleich, weil genauso viel entsteht wie zerfällt. Schau auf die zwei Balken unter dem Kolben."
+      },
+      "q2": {
+        "ask": "Was ändert ein Katalysator am Gleichgewicht?",
+        "a": "Es ist schneller erreicht, bleibt aber gleich",
+        "b": "Am Ende entsteht mehr Produkt",
+        "c": "Es verschiebt sich zu den Ausgangsstoffen",
+        "why": "Ein Katalysator beschleunigt beide Richtungen um denselben Faktor. Wie viel möglich ist, entscheiden Temperatur, Druck und Mengen."
+      },
+      "q3": {
+        "ask": "Warum sprudelt Limo, wenn du sie öffnest?",
+        "a": "Der Druck fällt, und das Gas verlässt das Wasser",
+        "b": "Sauerstoff aus der Luft macht Blasen",
+        "c": "Das Wasser fängt an zu kochen",
+        "why": "Unter Druck bleibt viel Kohlendioxid gelöst. Ohne ihn liegt das Gleichgewicht viel mehr auf der Seite des Gases."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "flask": "Ein Gas wechselt die Farbe",
+      "ammonia": "Ammoniak herstellen",
+      "soda": "Limoflasche"
+    },
+    "flaskScene": "Ein Kolben mit Stempel. Braune einzelne Teilchen und helle Paare fliegen umher, Paare entstehen und zerbrechen.",
+    "rate": {
+      "joining": "Finden zusammen",
+      "breaking": "Fallen auseinander"
+    },
+    "temperature": "Temperatur",
+    "volume": "Platz für das Gas",
+    "add": "30 braune dazugeben",
+    "take": "20 braune wegnehmen",
+    "singles": "Einzeln, braun (NO₂)",
+    "pairs": "Paare, farblos (N₂O₄)",
+    "flask": {
+      "balance": {
+        "name": "Im Gleichgewicht",
+        "simple": "Ständig entstehen und zerbrechen Paare. Beides passiert gleich oft, darum ändern sich die Zahlen kaum.",
+        "school": "Die zwei Balken sind gleich lang: Hin- und Rückreaktion sind gleich schnell. Die Zahlen schwanken trotzdem ein wenig, weil bei jedem Teilchen der Zufall entscheidet.",
+        "advanced": "p(NO₂)² / p(N₂O₄) = K. Bei 25 °C ist K etwa 0,14 bar. In einem echten Kolben sieht man keine Schwankungen, denn dort sind rund 10²² Teilchen statt 140."
+      },
+      "joining": {
+        "name": "Es entstehen mehr Paare",
+        "simple": "Gerade entstehen mehr Paare, als zerbrechen. Das Gas wird heller. Warte, bis beide Balken gleich lang sind.",
+        "school": "Das Gleichgewicht verschiebt sich zu N₂O₄. Das passiert, wenn es kälter wird, wenn das Gas zusammengedrückt wird oder wenn du NO₂ dazugibst.",
+        "advanced": "Q liegt über K. Die Paarbildung gibt 57 kJ/mol ab, darum steigt der Anteil der Paare beim Abkühlen. Zusammendrücken vergrößert Q, weil aus zwei Teilchen eines wird."
+      },
+      "breaking": {
+        "name": "Es zerbrechen mehr Paare",
+        "simple": "Gerade zerbrechen mehr Paare, als entstehen. Das Gas wird brauner.",
+        "school": "Das Gleichgewicht verschiebt sich zu NO₂. Das passiert, wenn es wärmer wird, wenn das Gas mehr Platz bekommt oder wenn du NO₂ wegnimmst.",
+        "advanced": "Q liegt unter K. Das Zerbrechen nimmt 57 kJ/mol auf und macht aus einem Teilchen zwei: Wärme und Platz begünstigen es, die Entropie steigt."
+      },
+      "about": {
+        "simple": "Braunes Stickstoffdioxid ist ein giftiges Gas in Abgasen. Zwei seiner Teilchen können sich aneinander festhalten, dann ist die Farbe weg.",
+        "school": "2 NO₂ ⇌ N₂O₄. Ein zugeschmolzenes Glasrohr mit diesem Gas wird in Eiswasser hell und in heißem Wasser dunkelbraun, so oft du willst.",
+        "advanced": "Berechnet ist das Gleichgewicht aus ΔH° = 57,2 kJ/mol und ΔS° = 176 J/(mol·K) für ein ideales Gas. Nur das Tempo im Bild ist gewählt; in Wirklichkeit ist es in einem winzigen Bruchteil einer Sekunde erreicht."
+      }
+    },
+    "ammoniaScene": "Moleküle von Stickstoff, Wasserstoff und Ammoniak fliegen über ein Bett aus Eisenkörnern.",
+    "curve": "Anteil Ammoniak bei 300 bis 600 °C: was möglich ist und was erreicht wird.",
+    "possible": "Möglich im Gleichgewicht",
+    "reached": "Erreicht im Reaktor",
+    "pressure": "Druck",
+    "iron": "Eisen als Katalysator",
+    "ammonia": {
+      "slow": {
+        "name": "Zu kalt, zu langsam",
+        "simple": "Es wäre viel Ammoniak möglich, aber es entsteht viel zu langsam. Mach es wärmer!",
+        "school": "Bei niedriger Temperatur liegt das Gleichgewicht auf der Seite des Ammoniaks, aber die Teilchen reagieren kaum. Das Gas verlässt den Reaktor, bevor es im Gleichgewicht ist.",
+        "advanced": "Die Reaktion gibt 92 kJ pro Mol Stickstoff ab, darum ist K in der Kälte groß. Doch die starke Dreifachbindung des Stickstoffs muss am Eisen gespalten werden, und das braucht Aktivierungsenergie."
+      },
+      "hot": {
+        "name": "Schnell, aber wenig",
+        "simple": "Jetzt geht es flott, aber in der Hitze zerfällt das Ammoniak wieder.",
+        "school": "Wärme schiebt das Gleichgewicht zurück zu Stickstoff und Wasserstoff, weil bei der Bildung Wärme frei wird.",
+        "advanced": "Von 400 auf 500 °C sinkt K auf weniger als ein Zehntel. Erreicht und möglich fallen hier zusammen: Die Ausbeute begrenzt die Thermodynamik, nicht mehr das Tempo."
+      },
+      "thin": {
+        "name": "Zu wenig Druck",
+        "simple": "Drück fester! Dann rücken die Teilchen zusammen, und es entsteht mehr Ammoniak.",
+        "school": "Aus vier Teilchen werden zwei. Unter Druck verschiebt sich das Gleichgewicht zur Seite mit weniger Teilchen, also zum Ammoniak.",
+        "advanced": "N₂ + 3 H₂ ⇌ 2 NH₃: Bei kleiner Ausbeute wächst der Anteil Ammoniak proportional zum Druck."
+      },
+      "good": {
+        "name": "Ein guter Kompromiss",
+        "simple": "Warm genug für ein gutes Tempo, nicht zu heiß und viel Druck. So machen es die großen Anlagen.",
+        "school": "Echte Anlagen arbeiten bei 400 bis 500 °C und 150 bis 250 bar. Pro Durchgang reagieren nur etwa 15 %; das Ammoniak wird flüssig entnommen, der Rest läuft wieder im Kreis. Am Ende sind etwa 97 % genutzt.",
+        "advanced": "Die Entnahme des Ammoniaks hält Q unter K. Mehr Druck brächte mehr Ausbeute, kostet aber Energie und dicke Wände. Darum sucht man bessere Katalysatoren für niedrigere Temperaturen."
+      },
+      "none": {
+        "name": "Ohne Eisen passiert nichts",
+        "simple": "Selbst in der Hitze entsteht fast nichts. Das Eisen hilft den Teilchen, einander loszulassen.",
+        "school": "Das Eisen bietet einen Weg mit niedrigerer Hürde. Was im Gleichgewicht möglich ist, bleibt mit und ohne Eisen genau gleich.",
+        "advanced": "Am Eisen wird N₂ gebunden und gespalten; dieser Schritt bestimmt das Tempo. Alwin Mittasch testete dafür Tausende Mischungen, es gewann Eisen mit Spuren anderer Oxide."
+      },
+      "about": {
+        "simple": "Aus Ammoniak wird Dünger. Ohne ihn gäbe es zu wenig Essen für Milliarden Menschen. Etwa die Hälfte des Stickstoffs in deinem Körper ging einmal durch so eine Anlage.",
+        "school": "Fritz Haber fand den Weg 1909, Carl Bosch machte bis 1913 eine Fabrik daraus. Heute braucht das Verfahren 1 bis 2 % der Energie der Welt, das meiste davon für den Wasserstoff.",
+        "advanced": "Die gestrichelte Kurve folgt aus gemessenen Konstanten für ein ideales Gas; bei hohem Druck ist die echte Ausbeute etwas höher. Die durchgezogene nimmt eine feste Zeit im Reaktor an und eine Hürde, die zu echten Anlagen passt. Sie zeigt also nur das Prinzip."
+      }
+    },
+    "sodaScene": "Eine Limoflasche. Gelbe Punkte sind Kohlendioxid, gelöst im Getränk und als Gas darüber.",
+    "open": "Öffnen",
+    "close": "Zudrehen",
+    "shake": "Schütteln",
+    "refill": "Neue Flasche",
+    "dissolved": "Im Getränk gelöst",
+    "above": "Druck des Gases",
+    "soda": {
+      "balance": {
+        "name": "Ruhe in der geschlossenen Flasche",
+        "simple": "Gas geht ins Getränk hinein und wieder heraus, gleich viel. Darum siehst du keine Blasen.",
+        "school": "Der Druck über dem Getränk hält das Gas darin. Pro Sekunde gehen so viele Teilchen in die Flüssigkeit, wie herauskommen.",
+        "advanced": "Gesetz von Henry: Die gelöste Menge ist proportional zum Druck darüber, c = H · p. Für Kohlendioxid ist H bei 25 °C 0,034 mol/(l·bar)."
+      },
+      "fizz": {
+        "name": "Es sprudelt",
+        "simple": "Der Deckel ist ab, der Druck ist weg. Jetzt will das Gas hinaus.",
+        "school": "Über dem Getränk ist jetzt kaum noch Kohlendioxid. Das Gleichgewicht liegt weit auf der Seite des Gases, und das Getränk verliert es nach und nach.",
+        "advanced": "Das Getränk ist übersättigt. Blasen brauchen Keime, etwa winzige Spalten mit Luft an der Wand. Schütteln verteilt kleine Blasen überall, darum schäumt es über."
+      },
+      "flat": {
+        "name": "Schal",
+        "simple": "Fast das ganze Gas ist draußen. So schmeckt abgestandene Limo.",
+        "school": "Das Getränk ist jetzt fast im Gleichgewicht mit der Luft. Luft enthält nur etwa 0,04 % Kohlendioxid, darum bleibt fast nichts gelöst.",
+        "advanced": "Bei p(CO₂) = 0,0004 bar bleiben nur etwa 0,6 mg pro Liter. Dasselbe Gleichgewicht lässt das Meer Kohlendioxid aus der Luft aufnehmen, wenn dort der Anteil steigt."
+      },
+      "building": {
+        "name": "Ein neues Gleichgewicht entsteht",
+        "simple": "Der Deckel ist zu. Gas verlässt das Getränk, bis der Druck wieder hoch genug ist. Mit Schütteln geht es schneller.",
+        "school": "Über dem Getränk sammelt sich Gas, und der Druck steigt, bis so viel zurückgeht, wie herauskommt. War die Flasche offen, fehlt das entwichene Gas, und der Druck bleibt niedriger als vorher.",
+        "advanced": "Nur der kleine Raum über dem Getränk muss sich füllen, darum reicht wenig Gas. Schütteln vergrößert die Oberfläche und beschleunigt alles, ändert aber das Gleichgewicht nicht."
+      },
+      "about": {
+        "simple": "Kalte Getränke halten mehr Gas. Darum schäumt warme Limo so leicht über.",
+        "school": "Beim Lösen wird Wärme frei, also treibt Wärme das Gas aus. Das merken auch Fische: Warmes Wasser enthält weniger Sauerstoff.",
+        "advanced": "Temperaturabhängigkeit nach van 't Hoff mit 2.400 K. Ein kleiner Teil des Kohlendioxids wird zu Kohlensäure, das fehlt hier. Inhalt: ein halber Liter mit insgesamt 6 g Kohlendioxid pro Liter; das Tempo ist gewählt."
+      }
+    }
+  }
+}

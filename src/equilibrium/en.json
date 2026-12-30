@@ -1,0 +1,155 @@
+{
+  "equilibrium": {
+    "explain": {
+      "simple": "Many reactions run both ways: things come together and fall apart again. At some point both happen equally often. Then nothing seems to change, although it goes on all the time. If you disturb it, for instance with heat, a new balance forms.",
+      "school": "In chemical equilibrium the forward and the backward reaction are equally fast (dynamic equilibrium). The amounts stay the same, but they need not be equal. If you change temperature, pressure or amounts, the equilibrium shifts so that it weakens the change (principle of Le Chatelier).",
+      "advanced": "In equilibrium ΔG = 0, and K = e^(−ΔG°/RT) depends only on the temperature. Its change follows van 't Hoff: d ln K / dT = ΔH° / RT². Pressure and amounts leave K alone, but shift the composition until the quotient Q equals K again. The principle of Le Chatelier is a rule of thumb; comparing Q and K is always safe."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "What happens in chemical equilibrium?",
+        "a": "Both reactions go on, equally fast",
+        "b": "Nothing moves any more",
+        "c": "All substances are present in equal amounts",
+        "why": "The amounts stay the same because just as much forms as falls apart. Look at the two bars below the flask."
+      },
+      "q2": {
+        "ask": "What does a catalyst change about the equilibrium?",
+        "a": "It is reached faster, but stays the same",
+        "b": "More product forms in the end",
+        "c": "It shifts to the side of the starting materials",
+        "why": "A catalyst speeds up both directions by the same factor. How much is possible is decided by temperature, pressure and amounts."
+      },
+      "q3": {
+        "ask": "Why does a bottle of soda fizz when you open it?",
+        "a": "The pressure falls, and the gas leaves the water",
+        "b": "Oxygen from the air makes bubbles",
+        "c": "The water starts to boil",
+        "why": "Under pressure much carbon dioxide stays dissolved. Without it the balance lies far more on the side of the gas."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "flask": "A gas that changes colour",
+      "ammonia": "Making ammonia",
+      "soda": "Bottle of soda"
+    },
+    "flaskScene": "A flask with a piston. Brown single particles and pale pairs fly about, pairs form and break.",
+    "rate": {
+      "joining": "Coming together",
+      "breaking": "Falling apart"
+    },
+    "temperature": "Temperature",
+    "volume": "Room for the gas",
+    "add": "Add 30 brown ones",
+    "take": "Take 20 brown ones",
+    "singles": "Single, brown (NO₂)",
+    "pairs": "Pairs, colourless (N₂O₄)",
+    "flask": {
+      "balance": {
+        "name": "In balance",
+        "simple": "Pairs keep forming and breaking. Both happen equally often, so the numbers hardly change.",
+        "school": "The two bars are equally long: forward and backward reaction have the same rate. Single numbers still vary a little, because chance decides about each particle.",
+        "advanced": "p(NO₂)² / p(N₂O₄) = K. At 25 °C, K is about 0.14 bar. In a real flask the fluctuations are invisible, as there are around 10²² particles instead of 140."
+      },
+      "joining": {
+        "name": "More pairs are forming",
+        "simple": "Right now more pairs form than break. The gas gets paler. Wait until both bars are equally long.",
+        "school": "The equilibrium shifts towards N₂O₄. This happens when it gets colder, when the gas is squeezed or when you add NO₂.",
+        "advanced": "Q is above K. Pairing releases 57 kJ/mol, so K falls when it is cooled. Squeezing raises Q, because two particles become one."
+      },
+      "breaking": {
+        "name": "More pairs are breaking",
+        "simple": "Right now more pairs break than form. The gas gets browner.",
+        "school": "The equilibrium shifts towards NO₂. This happens when it gets warmer, when the gas gets more room or when you take NO₂ away.",
+        "advanced": "Q is below K. Breaking takes up 57 kJ/mol and turns one particle into two: heat and room favour it, the entropy rises."
+      },
+      "about": {
+        "simple": "Brown nitrogen dioxide is a poisonous gas in exhaust fumes. Two of its particles can hold on to each other, then the colour is gone.",
+        "school": "2 NO₂ ⇌ N₂O₄. A sealed glass tube with this gas turns pale in ice water and dark brown in hot water, as often as you like.",
+        "advanced": "The balance is computed from ΔH° = 57.2 kJ/mol and ΔS° = 176 J/(mol·K) for an ideal gas. Only the pace of the picture is chosen; in reality equilibrium is reached within a tiny fraction of a second."
+      }
+    },
+    "ammoniaScene": "Molecules of nitrogen, hydrogen and ammonia fly over a bed of iron grains.",
+    "curve": "Share of ammonia at 300 to 600 °C: what is possible and what is reached.",
+    "possible": "Possible in balance",
+    "reached": "Reached in the reactor",
+    "pressure": "Pressure",
+    "iron": "Iron as a catalyst",
+    "ammonia": {
+      "slow": {
+        "name": "Too cold, too slow",
+        "simple": "A lot of ammonia would be possible, but it forms far too slowly. Make it warmer!",
+        "school": "At a low temperature the equilibrium lies on the side of the ammonia, but the particles hardly react. The gas leaves the reactor before it is in balance.",
+        "advanced": "The reaction gives off 92 kJ per mole of nitrogen, so K is large in the cold. But the strong triple bond of nitrogen has to be split on the iron, and that takes activation energy."
+      },
+      "hot": {
+        "name": "Fast, but little",
+        "simple": "Now it is quick, but in the heat the ammonia falls apart again.",
+        "school": "Heat pushes the equilibrium back to nitrogen and hydrogen, because the formation gives off heat.",
+        "advanced": "From 400 to 500 °C K falls to less than a tenth. Reached and possible coincide here: the yield is limited by thermodynamics, no longer by the rate."
+      },
+      "thin": {
+        "name": "Too little pressure",
+        "simple": "Press harder! Then the particles move closer together, and more ammonia forms.",
+        "school": "Four particles become two. Under pressure the equilibrium shifts to the side with fewer particles, that is to ammonia.",
+        "advanced": "N₂ + 3 H₂ ⇌ 2 NH₃: at a small yield the share of ammonia grows in proportion to the pressure."
+      },
+      "good": {
+        "name": "A good compromise",
+        "simple": "Warm enough to be quick, not too hot, and a lot of pressure. That is how large plants do it.",
+        "school": "Real plants work at 400 to 500 °C and 150 to 250 bar. Only about 15 % react per pass; the ammonia is taken out as a liquid and the rest goes round again. In the end about 97 % is used.",
+        "advanced": "Taking out the ammonia keeps Q below K. More pressure would increase the yield, but costs energy and thick walls. That is why better catalysts for lower temperatures are being sought."
+      },
+      "none": {
+        "name": "Without iron nothing happens",
+        "simple": "Even in the heat nearly nothing forms. The iron helps the particles to let go of each other.",
+        "school": "The iron offers a way with a lower barrier. What is possible in balance stays exactly the same with and without it.",
+        "advanced": "On iron, N₂ is bound and split; this step sets the pace. Alwin Mittasch tested thousands of mixtures for it, the winner was iron with traces of other oxides."
+      },
+      "about": {
+        "simple": "Ammonia becomes fertiliser. Without it there would be too little food for billions of people. About half of the nitrogen in your body once went through such a plant.",
+        "school": "Fritz Haber found the way in 1909, Carl Bosch made a factory out of it by 1913. Today the process takes 1 to 2 % of the world's energy, mostly for the hydrogen.",
+        "advanced": "The dashed curve comes from measured constants for an ideal gas; at high pressure real yields are somewhat higher. The solid curve assumes a fixed time in the reactor and a barrier chosen to match real plants, so it shows the principle only."
+      }
+    },
+    "sodaScene": "A bottle of soda. Yellow dots are carbon dioxide, dissolved in the drink and as gas above it.",
+    "open": "Open",
+    "close": "Close",
+    "shake": "Shake",
+    "refill": "New bottle",
+    "dissolved": "Dissolved in the drink",
+    "above": "Pressure of the gas",
+    "soda": {
+      "balance": {
+        "name": "Quiet in the closed bottle",
+        "simple": "Gas goes into the drink and out again, equally much. That is why you see no bubbles.",
+        "school": "The pressure above the drink keeps the gas in it. Per second as many particles go into the liquid as come out.",
+        "advanced": "Henry's law: the dissolved amount is proportional to the pressure above, c = H · p. For carbon dioxide H is 0.034 mol/(l·bar) at 25 °C."
+      },
+      "fizz": {
+        "name": "It fizzes",
+        "simple": "The cap is off, the pressure is gone. Now the gas wants to get out.",
+        "school": "Above the drink there is hardly any carbon dioxide now. The equilibrium lies far on the side of the gas, and the drink loses it bit by bit.",
+        "advanced": "The drink is supersaturated. Bubbles need seeds, such as tiny gaps with air on the wall. Shaking spreads small bubbles everywhere, so it foams over."
+      },
+      "flat": {
+        "name": "Flat",
+        "simple": "Nearly all the gas is out. That is what stale soda tastes like.",
+        "school": "The drink is now almost in balance with the air. Air contains only about 0.04 % carbon dioxide, so nearly nothing stays dissolved.",
+        "advanced": "At p(CO₂) = 0.0004 bar only about 0.6 mg per litre remain. The same equilibrium lets the ocean take up carbon dioxide from the air as its share there rises."
+      },
+      "building": {
+        "name": "A new balance forms",
+        "simple": "The cap is on. Gas leaves the drink until the pressure is high enough again. If you shake, it goes faster.",
+        "school": "Gas collects above the drink and the pressure rises until as much goes back as comes out. Some gas is lost for good, so the pressure stays lower than before.",
+        "advanced": "Only the small space above the drink has to be filled: that is why little gas is enough. Shaking enlarges the surface and speeds things up, but does not change the balance."
+      },
+      "about": {
+        "simple": "Cold drinks hold more gas. That is why warm soda fizzes over so easily.",
+        "school": "Dissolving gives off heat, so warmth drives the gas out. Fish feel this too: warm water contains less oxygen.",
+        "advanced": "Temperature dependence by van 't Hoff with 2,400 K. A small part of the carbon dioxide becomes carbonic acid, which is left out here. Contents: half a litre with 6 g of carbon dioxide per litre in all; the pace is chosen."
+      }
+    }
+  }
+}
