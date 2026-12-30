@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Offline mode works on the published site again: the app registers its service worker itself, and skips it on a page that GitHub Pages answered with 404.
 - The app is published on GitHub Pages: every push to the main branch puts the newest build online.
 
 ## 1.0.0 – 2026-12-30

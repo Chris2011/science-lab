@@ -12,6 +12,8 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
+      // the app registers the worker itself: see src/offline/serviceWorker.ts
+      injectRegister: null,
       manifest: {
         name: 'Science Lab',
         short_name: 'Science Lab',
