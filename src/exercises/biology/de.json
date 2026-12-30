@@ -1,0 +1,177 @@
+{
+  "exercises": {
+    "gene": {
+      "ask": {
+        "partner": "Schreibe den Partnerstrang",
+        "chain": "Schreibe ein Gen für diese Kette",
+        "change": "Ändere genau einen Buchstaben, sodass diese Kette entsteht"
+      },
+      "wanted": "Gesuchte Kette",
+      "yours": "Dein Strang",
+      "empty": "Noch leer. Wähle den ersten Buchstaben.",
+      "letter": "Buchstabe {number}: {base}",
+      "put": "Buchstaben",
+      "remove": "Letzten entfernen",
+      "reset": "Zurück zum Anfang",
+      "read": "Die Zelle liest",
+      "book": "Drei Buchstaben stehen für",
+      "table": "Wähle oben einen Buchstaben, dann seinen Ersatz. Der ganze Code:",
+      "hint": {
+        "1": "A gehört immer zu T und G zu C.",
+        "2": "Schreibe für jeden Baustein drei Buchstaben. Gibt es mehrere Möglichkeiten, ist jede recht.",
+        "3": "Nimm einen Baustein nach dem anderen und wähle eine seiner Dreiergruppen.",
+        "4": "Vergleiche, was die Zelle liest, mit der gesuchten Kette. Nur eine Dreiergruppe ist anders. Such in der Tabelle eine Gruppe, die sich von ihr in einem Buchstaben unterscheidet.",
+        "5": "Lies das Gen in Dreiergruppen und vergleiche mit der gesuchten Kette. Endet die Kette zu früh, muss dort eine Stoppgruppe entstehen: TAA, TAG oder TGA."
+      },
+      "wrong": {
+        "partner": "Noch passt nicht jedes Paar, oder die Länge stimmt nicht.",
+        "chain": "Daraus macht die Zelle eine andere Kette.",
+        "letters": "Genau ein Buchstabe muss anders sein als am Anfang."
+      }
+    },
+    "breed": {
+      "ask": {
+        "pea": "Wähle zwei Elternpflanzen, die diese {total} Samen ergeben",
+        "people": "Welche Gene haben die Eltern, wenn {total} Kinder diese Blutgruppen hätten?"
+      },
+      "wanted": "Gesucht",
+      "yours": "Deine Eltern",
+      "blood": "Blutgruppe {group}",
+      "average": "Die Zahlen sind genau die, die die Vererbungsregeln erwarten. In Wirklichkeit schwanken sie durch Zufall etwas.",
+      "looks": "Diese Pflanze sieht so aus: {look}.",
+      "gene": { "colour": "Gene für die Farbe", "shape": "Gene für die Form", "blood": "Gene für die Blutgruppe" },
+      "hint": {
+        "1": "Ein Viertel grün oder runzlig: Beide Eltern tragen den versteckten Buchstaben. Die Hälfte: Einer hat ihn zweimal, der andere einmal.",
+        "2": "Kinder mit Gruppe O haben von beiden Eltern ein O bekommen. Kinder mit AB haben von einem ein A und vom anderen ein B.",
+        "3": "Betrachte Farbe und Form getrennt: Wie viele sind gelb, wie viele grün? Dann: Wie viele rund, wie viele runzlig?",
+        "4": "Alle vier Gruppen zu je einem Viertel? Dann hat jeder ein O, der eine dazu A, der andere B.",
+        "5": "Erst die Anteile für Farbe und Form getrennt, dann die Gene so auf die Pflanzen verteilen, dass jede wie beschrieben aussieht. Eine grüne oder runzlige Pflanze hat den kleinen Buchstaben zweimal."
+      },
+      "wrong": {
+        "children": "Diese Eltern hätten andere Kinder. Rechne die Anteile aus: ein Viertel, die Hälfte, drei Viertel?",
+        "parents": "Die Kinder stimmen, aber die Pflanzen sehen nicht aus wie beschrieben. Vielleicht etwas tauschen?"
+      }
+    },
+    "family": {
+      "ask": { "genes": "Welche Gene haben die markierten Personen?", "kinds": "Wie kann dieses Merkmal vererbt werden?" },
+      "rule": {
+        "recessive": "Das Merkmal zeigt sich nur mit zwei kleinen Buchstaben (aa). Wer Aa hat, trägt es, ohne es zu zeigen.",
+        "dominant": "Ein großer Buchstabe reicht, damit sich das Merkmal zeigt (AA oder Aa). Wer es nicht zeigt, hat aa.",
+        "xRecessive": "Das Gen liegt auf dem X-Chromosom, und das kleine x trägt das Merkmal. Männer haben nur ein X, bei ihnen reicht ein x. Frauen brauchen zwei.",
+        "xDominant": "Das Gen liegt auf dem X-Chromosom, und das große X trägt das Merkmal. Eines reicht, bei Männern und bei Frauen."
+      },
+      "kind": {
+        "recessive": "Rezessiv",
+        "dominant": "Dominant",
+        "xRecessive": "Rezessiv auf dem X-Chromosom",
+        "xDominant": "Dominant auf dem X-Chromosom"
+      },
+      "or": "{first} oder {second}, nicht zu sagen",
+      "number": "Person {number}",
+      "person": "Person {number}, {sex}, {look}",
+      "female": "Frau",
+      "male": "Mann",
+      "affected": "zeigt das Merkmal",
+      "healthy": "zeigt das Merkmal nicht",
+      "scene": "Stammbaum",
+      "legend": "Quadrat: Mann, Kreis: Frau, ausgefüllt: zeigt das Merkmal. Eine Linie verbindet Eltern, darunter hängen ihre Kinder.",
+      "hint": {
+        "1": "Beginne mit denen, die das Merkmal zeigen: Sie haben aa, ein a von jedem Elternteil. Also haben beide Eltern mindestens ein a, und jedes ihrer Kinder bekommt eines.",
+        "2": "Schau nach oben und unten: Wer ein Kind oder einen Elternteil mit aa hat, trägt ein a. Ohne solche Verwandten lässt es sich bei manchen nicht sagen.",
+        "3": "Wer das Merkmal nicht zeigt, hat aa und gibt jedem Kind ein a. Wer es zeigt und einen Elternteil oder ein Kind mit aa hat, muss Aa sein.",
+        "4": "Männer sind leicht: Was sich zeigt, haben sie auch. Ein Vater gibt sein einziges X jeder Tochter und keinem Sohn. Ein Sohn hat sein X von der Mutter.",
+        "5": "Geh jede Art durch und such einen Widerspruch. Zwei Eltern mit Merkmal, ein Kind ohne: nicht rezessiv. Zwei Eltern ohne, ein Kind mit: nicht dominant. Beim X: Vergleiche Väter mit Töchtern und Mütter mit Söhnen."
+      },
+      "wrong": {
+        "genes": "Mindestens eine Person hat andere Gene. Vergleiche mit Eltern und Kindern.",
+        "sure": "Fast. Bei mindestens einer Person warst du zu sicher oder nicht sicher genug.",
+        "kinds": "Noch nicht. Versuch bei jeder Art, allen im Stammbaum passende Gene zu geben. Gelingt es, ist die Art möglich."
+      }
+    },
+    "divide": {
+      "ask": {
+        "mitosis": "Verteile die Chromosomen so, dass zwei gleiche Zellen entstehen",
+        "first": "Erste Teilung für Ei- und Samenzellen: Verteile die Paare",
+        "both": "Mach vier Ei- oder Samenzellen",
+        "find": "Hier ging etwas schief. Bei welchem Paar, und wann?"
+      },
+      "fault": {
+        "first": "Diesmal trennt sich Paar {number} in der ersten Teilung nicht. Zeig, was dabei herauskommt.",
+        "second": "Diesmal trennt sich ein Chromosom von Paar {number} in der zweiten Teilung nicht. Zeig, was dabei herauskommt."
+      },
+      "wanted": "Zelle 1 soll bekommen:",
+      "how": "Wähle ein Chromosom, dann eine Zelle. Oder zieh es dorthin.",
+      "waiting": "Noch in keiner Zelle",
+      "none": "Alle sind in Zellen.",
+      "piece": "Chromosom {number} {parent}",
+      "cell": "Zelle {number}",
+      "put": "Hierher",
+      "pair": "Paar {number}",
+      "sides": "Zelle 1 und 2 stammen aus derselben ersten Teilung, Zelle 3 und 4 ebenso.",
+      "which": "Welches Paar?",
+      "when": "In welcher Teilung?",
+      "step": { "first": "In der ersten Teilung", "second": "In der zweiten Teilung" },
+      "hint": {
+        "1": "Jedes Chromosom ist kopiert und liegt zweimal da. In jede Zelle kommt eine Kopie, damit am Ende beide alles haben.",
+        "2": "Jedes Paar hat ein Chromosom von der Mutter und eines vom Vater. Sie trennen sich: Jede Zelle bekommt eines von jedem Paar, egal welches.",
+        "3": "Erst trennen sich die Partner: die von der Mutter in Zelle 1 und 2, die vom Vater in 3 und 4 oder umgekehrt, bei jedem Paar neu. Dann trennen sich die Hälften.",
+        "4": "Such das Paar, das in einer Zelle doppelt ist und in einer anderen fehlt. Beide Farben zusammen: Die Partner haben sich nie getrennt, also die erste Teilung. Zweimal dieselbe Farbe: Die Hälften blieben zusammen, also die zweite.",
+        "5": "Fehler in der ersten Teilung: Beide Partner gehen auf dieselbe Seite, zwei Zellen bekommen beide Farben und zwei keine. In der zweiten: Auf einer Seite sind beide Hälften in einer Zelle, die andere bekommt keine."
+      },
+      "wrong": {
+        "outside": "Einige Chromosomen sind noch in keiner Zelle.",
+        "same": "Die beiden Zellen sind noch nicht gleich. Jede braucht von jedem Chromosom eine Kopie.",
+        "pairs": "Jede Zelle muss von jedem Paar ein Chromosom haben.",
+        "halves": "Die zwei Hälften eines Chromosoms bleiben in der ersten Teilung zusammen. Sie gehören also in Zelle 1 und 2 oder in Zelle 3 und 4.",
+        "count": "Mindestens eine Zelle hat nicht genau ein Chromosom von jedem Paar, das sich wie üblich trennt.",
+        "fault": "Das Paar mit dem Fehler ist nicht so verteilt, wie es dann wäre.",
+        "wanted": "Möglich, aber Zelle 1 sollte andere Chromosomen bekommen.",
+        "pair": "Dieses Paar wurde richtig verteilt. Zähl in jeder Zelle nach.",
+        "step": "Das Paar stimmt, aber es passierte in der anderen Teilung. Schau auf die Farben.",
+        "choose": "Wähle das Paar und die Teilung."
+      }
+    },
+    "web": {
+      "ask": "Wie viele Tiere halten das Gleichgewicht?",
+      "band": "12 Jahre lang darf nichts unter {low} fallen oder über {high} seiner Zahl am Anfang steigen.",
+      "run": "12 Jahre vergehen lassen",
+      "plants": "Pflanzen",
+      "grow": "Jedes Jahr wachsen {amount} kg Pflanzen.",
+      "sheep": "Hier weiden auch {count} Schafe. Jedes frisst {amount} kg im Jahr.",
+      "eatsPlants": "{name}: Jedes Tier frisst {amount} kg Pflanzen im Jahr.",
+      "eatsAnimals": "{name}: Jedes Tier frisst {amount} Tiere dieser Art im Jahr: {food}.",
+      "young": "{name}: Auf jedes Tier kommen im Jahr {count} Junge, die groß werden.",
+      "animal": {
+        "hare": "Hasen",
+        "fox": "Füchse",
+        "vole": "Wühlmäuse",
+        "owl": "Eulen",
+        "grasshopper": "Heuschrecken",
+        "shrew": "Spitzmäuse",
+        "snail": "Schnecken",
+        "thrush": "Drosseln",
+        "hawk": "Sperber"
+      },
+      "curves": "Kurven: wie sich die Zahlen in {years} Jahren ändern",
+      "years": "Jahre",
+      "before": "Die Kurven erscheinen, sobald du die Jahre vergehen lässt.",
+      "about": {
+        "simple": "Zu viele Hasen fressen die Wiese kahl und hungern dann. Sind es zu wenige, finden die Füchse nichts. Jeder lebt von dem vor ihm, darum hängen alle Zahlen zusammen.",
+        "school": "In einer Nahrungskette lebt jede Stufe von der davor. Nur ein kleiner Teil des Futters wird zu neuem Körper, der Rest wird für Bewegung und Wärme verbraucht. Darum gibt es viel mehr Gras als Hasen und viel mehr Hasen als Füchse.",
+        "advanced": "Die Zahlen sind gekoppelt wie in den Gleichungen von Lotka und Volterra, hier mit Pflanzen, die gleichmäßig nachwachsen. Weil das Futter begrenzt ist, klingen Schwankungen ab. Das Gleichgewicht liegt dort, wo bei jeder Art Geburten und Verluste gleich groß sind."
+      },
+      "model": "Die Zahlen sind rund und vereinfacht, damit du mit ihnen rechnen kannst. In der Natur spielen Wetter, Krankheiten und viele andere Arten mit.",
+      "hint": {
+        "1": "Im Gleichgewicht wird genau so viel gefressen, wie wächst: Pflanzen pro Jahr geteilt durch das, was ein Tier frisst.",
+        "2": "Rechne aus, wie viele Junge die Beute im Jahr großzieht. Genau so viele dürfen gefressen werden: geteilt durch das, was ein Jäger frisst.",
+        "3": "Von unten nach oben: erst die Pflanzenfresser aus den Pflanzen, dann ihre Jungen, dann die Jäger.",
+        "4": "Zieh zuerst ab, was die Schafe fressen. Nur der Rest bleibt für die anderen.",
+        "5": "Drei Stufen, immer gleich: Futter pro Jahr geteilt durch Hunger ergibt die Zahl, mal Junge ergibt das Futter der nächsten Stufe."
+      },
+      "wrong": {
+        "fell": "Etwas ist zu stark gefallen. Die Kurve zeigt, was zuerst knapp wurde.",
+        "rose": "Etwas ist zu stark gewachsen. Die Kurve zeigt, was zuerst überhandnahm."
+      }
+    }
+  }
+}

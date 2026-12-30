@@ -1,0 +1,177 @@
+{
+  "exercises": {
+    "gene": {
+      "ask": {
+        "partner": "Write the partner strand",
+        "chain": "Write a gene for this chain",
+        "change": "Change exactly one letter so that this chain is made"
+      },
+      "wanted": "Wanted chain",
+      "yours": "Your strand",
+      "empty": "Still empty. Choose the first letter.",
+      "letter": "Letter {number}: {base}",
+      "put": "Letters",
+      "remove": "Remove the last one",
+      "reset": "Back to the start",
+      "read": "The cell reads",
+      "book": "Three letters stand for",
+      "table": "Choose a letter above, then its replacement. The complete code:",
+      "hint": {
+        "1": "A always belongs to T, and G to C.",
+        "2": "Always write three letters for each building block. If there are several ways, any of them is fine.",
+        "3": "Take one building block after another and choose one of its groups of three.",
+        "4": "Compare what the cell reads with the wanted chain. Only one group of three is different. Look in the table for a group that differs from it by one letter.",
+        "5": "Read the gene in groups of three and compare with the wanted chain. If the chain ends too early, a stop group must appear there: TAA, TAG or TGA."
+      },
+      "wrong": {
+        "partner": "Not every pair fits yet, or the length is not right.",
+        "chain": "The cell makes a different chain from this.",
+        "letters": "Exactly one letter must be different from the start."
+      }
+    },
+    "breed": {
+      "ask": {
+        "pea": "Choose two parent plants that give these {total} seeds",
+        "people": "Which genes do the parents have, if {total} children had these blood groups?"
+      },
+      "wanted": "Wanted",
+      "yours": "Your parents",
+      "blood": "Blood group {group}",
+      "average": "The numbers are exactly what the laws of heredity expect. In reality chance makes them vary a little.",
+      "looks": "This plant looks {look}.",
+      "gene": { "colour": "Genes for the colour", "shape": "Genes for the shape", "blood": "Genes for the blood group" },
+      "hint": {
+        "1": "A quarter green or wrinkled: both parents carry the hidden letter. Half: one of them has it twice, the other once.",
+        "2": "Children with group O got an O from both parents. Children with AB got an A from one and a B from the other.",
+        "3": "Look at colour and shape separately: how many are yellow, how many green? Then: how many round, how many wrinkled?",
+        "4": "All four groups at a quarter each? Then each parent has an O, one of them with A and the other with B.",
+        "5": "First the shares for colour and shape separately, then share the genes between the plants so that each looks as described. A green or wrinkled plant has the small letter twice."
+      },
+      "wrong": {
+        "children": "These parents would have other children. Calculate the shares: a quarter, a half, three quarters?",
+        "parents": "The children are right, but the plants do not look as described. Perhaps swap something?"
+      }
+    },
+    "family": {
+      "ask": { "genes": "What genes do the marked people have?", "kinds": "How can this trait be passed on?" },
+      "rule": {
+        "recessive": "The trait shows only with two small letters (aa). Whoever has Aa carries it without showing it.",
+        "dominant": "One capital letter is enough for the trait to show (AA or Aa). Whoever does not show it has aa.",
+        "xRecessive": "The gene is on the X chromosome, and the small x carries the trait. Men have only one X, so one x is enough. Women need two.",
+        "xDominant": "The gene is on the X chromosome, and the capital X carries the trait. One is enough, in men and in women."
+      },
+      "kind": {
+        "recessive": "Recessive",
+        "dominant": "Dominant",
+        "xRecessive": "Recessive on the X chromosome",
+        "xDominant": "Dominant on the X chromosome"
+      },
+      "or": "{first} or {second}, cannot be told",
+      "number": "Person {number}",
+      "person": "Person {number}, {sex}, {look}",
+      "female": "woman",
+      "male": "man",
+      "affected": "shows the trait",
+      "healthy": "does not show the trait",
+      "scene": "Family tree",
+      "legend": "Square: man, circle: woman, filled: shows the trait. A line joins parents, their children hang below it.",
+      "hint": {
+        "1": "Begin with those who show the trait: they have aa, one a from each parent. So both parents have at least one a, and each of their children gets one.",
+        "2": "Look up and down: whoever has a child or a parent with aa carries an a. Without such a relative, some cannot be told.",
+        "3": "Whoever does not show the trait has aa and passes an a on to every child. Whoever shows it and has a parent or child with aa must be Aa.",
+        "4": "Men are easy: what shows is what they have. A father gives his only X to every daughter, and none to his sons. A son has his X from his mother.",
+        "5": "Go through each kind and look for a contradiction. Two parents who show it with a child who does not: not recessive. Two parents without it with a child who shows it: not dominant. On the X: compare fathers with daughters and mothers with sons."
+      },
+      "wrong": {
+        "genes": "At least one person has other genes. Compare with parents and children.",
+        "sure": "Nearly. With at least one person you were too sure, or not sure enough.",
+        "kinds": "Not yet. For each kind, try to give everyone in the tree suitable genes. A kind is possible if that works."
+      }
+    },
+    "divide": {
+      "ask": {
+        "mitosis": "Divide the chromosomes so that two equal cells are made",
+        "first": "First division for egg and sperm cells: share out the pairs",
+        "both": "Make four egg or sperm cells",
+        "find": "Something went wrong here. Which pair, and when?"
+      },
+      "fault": {
+        "first": "This time pair {number} does not come apart in the first division. Show what comes of it.",
+        "second": "This time one chromosome of pair {number} does not come apart in the second division. Show what comes of it."
+      },
+      "wanted": "Cell 1 has to get:",
+      "how": "Choose a chromosome, then a cell. Or drag it there.",
+      "waiting": "Not in a cell yet",
+      "none": "All are in cells.",
+      "piece": "Chromosome {number} {parent}",
+      "cell": "Cell {number}",
+      "put": "Put here",
+      "pair": "Pair {number}",
+      "sides": "Cells 1 and 2 come from the same first division, and so do cells 3 and 4.",
+      "which": "Which pair?",
+      "when": "In which division?",
+      "step": { "first": "In the first division", "second": "In the second division" },
+      "hint": {
+        "1": "Every chromosome has been copied and lies there twice. One copy goes into each cell, so that in the end both have everything.",
+        "2": "Each pair has one chromosome from the mother and one from the father. They separate: each cell gets one of each pair, no matter which.",
+        "3": "First the partners separate: those from the mother to cells 1 and 2, those from the father to 3 and 4, or the other way round, anew for each pair. Then the halves separate.",
+        "4": "Look for the pair that is there twice in one cell and missing in another. Both colours together: the partners never separated, so the first division. The same colour twice: the halves stayed together, so the second.",
+        "5": "Fault in the first division: both partners go to the same side, so two cells get both colours and two get none. In the second: on one side both halves are in one cell, and the other gets none."
+      },
+      "wrong": {
+        "outside": "Some chromosomes are not in a cell yet.",
+        "same": "The two cells are not equal yet. Each needs one copy of every chromosome.",
+        "pairs": "Each cell must have one chromosome of every pair.",
+        "halves": "The two halves of one chromosome stay together in the first division. So they belong in cells 1 and 2 or in cells 3 and 4.",
+        "count": "At least one cell does not have exactly one chromosome of each pair that comes apart as usual.",
+        "fault": "The pair with the fault is not shared out as it would be then.",
+        "wanted": "Possible, but cell 1 was meant to get other chromosomes.",
+        "pair": "This pair was shared out properly. Count in each cell.",
+        "step": "The pair is right, but it happened in the other division. Look at the colours.",
+        "choose": "Choose the pair and the division."
+      }
+    },
+    "web": {
+      "ask": "How many animals keep the balance?",
+      "band": "For 12 years, nothing may fall below {low} or rise above {high} of its number at the start.",
+      "run": "Let 12 years pass",
+      "plants": "Plants",
+      "grow": "{amount} kg of plants grow each year.",
+      "sheep": "{count} sheep graze here too. Each eats {amount} kg a year.",
+      "eatsPlants": "{name}: each eats {amount} kg of plants a year.",
+      "eatsAnimals": "{name}: each eats {amount} animals of this kind a year: {food}.",
+      "young": "{name}: for each animal, {count} young grow up each year.",
+      "animal": {
+        "hare": "Hares",
+        "fox": "Foxes",
+        "vole": "Voles",
+        "owl": "Owls",
+        "grasshopper": "Grasshoppers",
+        "shrew": "Shrews",
+        "snail": "Snails",
+        "thrush": "Thrushes",
+        "hawk": "Sparrowhawks"
+      },
+      "curves": "Curves: how the numbers change in {years} years",
+      "years": "Years",
+      "before": "The curves appear as soon as you let the years pass.",
+      "about": {
+        "simple": "Too many hares eat the meadow bare and then starve. Too few, and the foxes find nothing. Each lives from the one before it, so all their numbers depend on each other.",
+        "school": "In a food chain, every step lives on the one before. Only a small part of the food becomes a new body, the rest is burned for moving and warmth. That is why there is much more grass than hares and many more hares than foxes.",
+        "advanced": "The numbers are coupled as in the equations of Lotka and Volterra, here with plants that grow back at a fixed rate. Because the food is limited, swings die down. The balance lies where births and losses are equal in every species."
+      },
+      "model": "The numbers are round and simplified so that you can calculate with them. In nature, weather, diseases and many other species play a part.",
+      "hint": {
+        "1": "In a balance, exactly as much is eaten as grows: plants per year divided by what one animal eats.",
+        "2": "Work out how many young the prey raises in a year. Exactly so many may be eaten: divide by what one hunter eats.",
+        "3": "From the bottom up: first the plant eaters from the plants, then their young, then the hunters.",
+        "4": "First subtract what the sheep eat. Only the rest is left for the others.",
+        "5": "Three steps, always the same: food per year divided by hunger gives the number, times young gives the food for the next step."
+      },
+      "wrong": {
+        "fell": "Something fell too far. The curve shows what became scarce first.",
+        "rose": "Something grew too much. The curve shows what got out of hand first."
+      }
+    }
+  }
+}
