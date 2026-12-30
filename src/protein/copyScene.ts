@@ -1,8 +1,8 @@
-import { Color, CylinderGeometry, Group, Mesh, type Object3D, SphereGeometry, Vector3 } from 'three';
+import { Color, CylinderGeometry, Group, Mesh, SphereGeometry, Vector3 } from 'three';
 import { BASE_COLORS } from '@/dna/baseColors';
 import { type Base, partnerOf } from '@/dna/dna';
 import { movingCopies } from '@/shared/scene/copies';
-import { plastic } from '@/shared/scene/parts';
+import { between, plastic } from '@/shared/scene/parts';
 import type { SceneSetup } from '@/shared/scene/stage';
 import { follow } from '@/shared/scene/zoomLayers';
 
@@ -15,17 +15,8 @@ const BUBBLE = 5;
 const HELD = 5;
 /** Pairs drawn before and after the gene. */
 const MARGIN = 14;
-const UP = new Vector3(0, 1, 0);
 const smooth = (x: number) => x * x * (3 - 2 * x);
 const clamp = (x: number) => Math.min(1, Math.max(0, x));
-
-/** Lays a bar of length 1 between two points. */
-export function between(bar: Object3D, from: Vector3, to: Vector3) {
-  const way = to.clone().sub(from);
-  bar.position.copy(from).add(to).multiplyScalar(0.5);
-  bar.scale.y = Math.max(way.length(), 0.0001);
-  bar.quaternion.setFromUnitVectors(UP, way.normalize());
-}
 
 /** The enzyme (RNA polymerase) opens the DNA and writes the messenger RNA. `done`: letters written so far. */
 export function copyScene(gene: Base[], show: () => number): SceneSetup {

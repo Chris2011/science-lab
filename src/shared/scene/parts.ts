@@ -4,6 +4,7 @@ import {
   CylinderGeometry,
   Mesh,
   MeshStandardMaterial,
+  type Object3D,
   Sprite,
   SpriteMaterial,
   SRGBColorSpace,
@@ -24,6 +25,14 @@ export function stick(from: Vector3, to: Vector3, radius: number, material: Mesh
   mesh.position.copy(from).add(to).multiplyScalar(0.5);
   mesh.quaternion.setFromUnitVectors(UP, direction.normalize());
   return mesh;
+}
+
+/** Lays a bar of length 1 between two points. */
+export function between(bar: Object3D, from: Vector3, to: Vector3) {
+  const way = to.clone().sub(from);
+  bar.position.copy(from).add(to).multiplyScalar(0.5);
+  bar.scale.y = Math.max(way.length(), 0.0001);
+  bar.quaternion.setFromUnitVectors(UP, way.normalize());
 }
 
 /** Text that always faces the camera and shows through the model. `height` in scene units. */

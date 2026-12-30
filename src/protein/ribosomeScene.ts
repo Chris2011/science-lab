@@ -2,10 +2,9 @@ import { CapsuleGeometry, Color, CylinderGeometry, Group, Mesh, SphereGeometry, 
 import { BASE_COLORS } from '@/dna/baseColors';
 import { type Base, partnerOf, translate } from '@/dna/dna';
 import { movingCopies } from '@/shared/scene/copies';
-import { plastic, textLabel } from '@/shared/scene/parts';
+import { between, plastic, textLabel } from '@/shared/scene/parts';
 import type { SceneSetup } from '@/shared/scene/stage';
 import { follow } from '@/shared/scene/zoomLayers';
-import { between } from './copyScene';
 import { KIND_COLORS, kindOf, SHORT } from './gene';
 
 /** Width of a codon on the messenger RNA. */

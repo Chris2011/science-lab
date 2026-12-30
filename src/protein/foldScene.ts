@@ -1,8 +1,7 @@
 import { CylinderGeometry, Group, SphereGeometry, Vector3 } from 'three';
 import { movingCopies } from '@/shared/scene/copies';
-import { plastic } from '@/shared/scene/parts';
+import { between, plastic } from '@/shared/scene/parts';
 import type { SceneSetup } from '@/shared/scene/stage';
-import { between } from './copyScene';
 import { isOily, LENGTH, moveChain, sizeOf, stretched } from './folding';
 import { KIND_COLORS } from './gene';
 
