@@ -4,6 +4,9 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Chemical equilibrium: squeeze, heat and refill a gas that changes colour, look for the best heat and pressure for ammonia, and open, shake and close a bottle of soda.
+- Senses: light on a piece of the retina with three kinds of cones, mixing colours like a screen, night vision and missing cones; tones on the rolled-up inner ear and damage from noise; a test of your own blind spot.
+- Pressure and buoyancy: blocks of seven materials in three liquids, solid or hollow; a balloon from the deepest trench to the height of airliners; air flowing around a wing until it stalls.
 - Ecosystems: take the foxes from a living meadow and watch hares and grass, compare pyramids of energy and mass, and see nutrients go round until the fungi stop working. The exercise with the food web now links to it.
 - Exercises without end, five for each subject. Chemistry: build a molecule, balance an equation, mix a solution, build a battery, build an atom. Biology: write a gene, choose parents, solve a family tree, divide a cell, balance a food web. Physics: hit a target, set a circuit, steer light, reach an orbit, date a sample. Each has five levels, new tasks are generated every time, and three solved in a row lead to the next level.
 - Solutions and crystals: watch water pull five substances apart, heat until everything dissolves, grow a crystal slowly or in a hurry, and put a blood cell into salt water.

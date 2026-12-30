@@ -65,6 +65,9 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Biology: cell division
 - [x] Physics: quantum physics
 - [x] Biology: ecosystems
+- [x] Chemistry: chemical equilibrium
+- [x] Biology: senses
+- [x] Physics: pressure and buoyancy
 
 ### Phase 5 – practise
 
@@ -75,6 +78,9 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Pressure and buoyancy: the air around the wing is the exact solution for flow without friction, the lift numbers follow a small four-seater; the whirls after the stall are only drawn.
+- 2026-12-30: Senses: colours come from computed cone curves, so red and green lamps really excite the cones like yellow light; which hair cells die from noise is drawn by chance.
+- 2026-12-30: Chemical equilibrium: the gas reaches its balance by single particles that meet and part, not by moving towards a computed number.
 - 2026-12-30: Ecosystems: the meadow and the cycle run with chosen rates, the pyramids use Odum's measured energy budget; the food web exercise has its topic now.
 - 2026-12-30: Nine more kinds of exercises, sorted into one folder per subject. They use the calculations of the topics; only the food web has no topic, so its animals eat and breed by chosen round numbers.
 - 2026-12-30: Exercises are generated from a seed together with one solution, so every task can be solved; the tests try 150 seeds on each level. Any right answer counts, not only the generated one.
