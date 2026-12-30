@@ -199,6 +199,62 @@
           "strong": "Das hält, aber hier reicht etwas Einfacheres."
         }
       }
+    },
+    "burn": {
+      "ask": {
+        "zone": "Welche Zone der Kerzenflamme hat {heat}?",
+        "air": "Gib der Flamme gerade so viel Luft, dass sie ohne Ruß brennt, und nicht mehr",
+        "best": "Stell {fuel} auf den Anteil ein, der am besten brennt",
+        "window": "Stell {fuel} auf einen Anteil ein, der überhaupt brennt, gut innerhalb des Fensters",
+        "salt": "Eine Flamme sendet Licht bei {length} nm aus. Welches Salz steckt darin?",
+        "energy": "Wie viel Energie trägt ein Photon mit {length} nm?"
+      },
+      "pick": {
+        "zone": "Zone",
+        "salt": "Salz"
+      },
+      "value": {
+        "air": "Luft",
+        "share": "Gas in der Luft",
+        "energy": "Energie"
+      },
+      "window": "Brennt zwischen",
+      "bestIs": "Brennt am besten bei",
+      "hottest": "Heißeste Stelle",
+      "soot": "Entweichender Ruß",
+      "formula": "Die Regel",
+      "sample": "Zum Beispiel",
+      "hint": {
+        "1": "Der Docht ist am kühlsten, die äußere Haut am heißesten. Der gelbe Teil liegt dazwischen.",
+        "2": "Zu wenig Luft, und es rußt; viel zu viel bläst sie aus. Nimm die kleinste Einstellung ohne Ruß.",
+        "3": "Der Regler geht bis zum Doppelten der oberen Grenze, das Fenster liegt also in seiner unteren Hälfte. Halte Abstand zu beiden Rändern.",
+        "4": "Jedes Salz hat eigene Linien, und die Liste neben der Aufgabe nennt sie. Such das mit dieser Zahl.",
+        "5": "E = 1240 eV·nm / λ. Bei 620 nm sind das genau 2 eV, und kürzeres Licht trägt mehr."
+      },
+      "wrong": {
+        "zone": {
+          "cool": "Diese Zone ist kühler als die gesuchte.",
+          "hot": "Diese Zone ist heißer als die gesuchte."
+        },
+        "air": {
+          "none": "Ohne Luft geht die Kerze aus.",
+          "blown": "So viel bläst die Flamme aus.",
+          "sooty": "Es rußt noch. Etwas mehr Luft.",
+          "much": "Sie brennt sauber, aber mit weit mehr Luft als nötig."
+        },
+        "share": {
+          "lean": "Zu wenig Gas: unter der unteren Grenze oder unter der besten Mischung.",
+          "rich": "Zu viel Gas: über der oberen Grenze oder über der besten Mischung.",
+          "edge": "Im Fenster, aber ganz am Rand. Geh weiter hinein."
+        },
+        "salt": {
+          "wrong": "Dieses Salz hat dort keine Linie."
+        },
+        "energy": {
+          "low": "Zu wenig Energie.",
+          "high": "Zu viel Energie."
+        }
+      }
     }
   }
 }

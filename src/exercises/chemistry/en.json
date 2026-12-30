@@ -199,6 +199,62 @@
           "strong": "That holds, but something simpler is enough here."
         }
       }
+    },
+    "burn": {
+      "ask": {
+        "zone": "Which zone of the candle flame is at {heat}?",
+        "air": "Give the flame just enough air to burn without soot, and no more",
+        "best": "Set the {fuel} to the share that burns best",
+        "window": "Set the {fuel} to a share that burns at all, well inside its window",
+        "salt": "A flame sends out light at {length} nm. Which salt is in it?",
+        "energy": "How much energy does one photon of {length} nm carry?"
+      },
+      "pick": {
+        "zone": "Zone",
+        "salt": "Salt"
+      },
+      "value": {
+        "air": "Air",
+        "share": "Gas in the air",
+        "energy": "Energy"
+      },
+      "window": "Burns between",
+      "bestIs": "Burns best at",
+      "hottest": "Hottest place",
+      "soot": "Soot that gets away",
+      "formula": "The rule",
+      "sample": "For example",
+      "hint": {
+        "1": "The wick is the coolest, the outer skin the hottest. The yellow part sits between them.",
+        "2": "Too little air and it smokes; far too much blows it out. Take the lowest setting at which no soot is left.",
+        "3": "The slider goes up to twice the upper limit, so the window sits in its lower half. Keep away from both edges.",
+        "4": "Each salt has its own lines, and the list beside the task gives them. Look for the one that has this number.",
+        "5": "E = 1240 eV·nm / λ. For 620 nm that is exactly 2 eV, and shorter light carries more."
+      },
+      "wrong": {
+        "zone": {
+          "cool": "That zone is cooler than the one asked for.",
+          "hot": "That zone is hotter than the one asked for."
+        },
+        "air": {
+          "none": "Without air the candle goes out.",
+          "blown": "That much blows the flame out.",
+          "sooty": "It still smokes. A little more air.",
+          "much": "It burns cleanly, but with far more air than it needs."
+        },
+        "share": {
+          "lean": "Too little gas: below the lower limit, or below the best mixture.",
+          "rich": "Too much gas: above the upper limit, or above the best mixture.",
+          "edge": "Inside the window, but right at its edge. Go further in."
+        },
+        "salt": {
+          "wrong": "That salt has no line there."
+        },
+        "energy": {
+          "low": "Too little energy.",
+          "high": "Too much energy."
+        }
+      }
     }
   }
 }
