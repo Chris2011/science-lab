@@ -1,0 +1,149 @@
+{
+  "senses": {
+    "explain": {
+      "simple": "Augen und Ohren machen aus Licht und Schall Signale für das Gehirn. Erst das Gehirn macht daraus ein Bild oder einen Ton. Darum lässt es sich austricksen, und darum sehen und hören andere Tiere eine andere Welt.",
+      "school": "Jeder Sinn hat Zellen, die auf eine Art von Reiz antworten: Licht, Schwingung, Stoffe, Druck oder Wärme. Sie machen daraus elektrische Signale (Transduktion), und Nerven leiten diese weiter. Welche Farbe oder Tonhöhe du wahrnimmst, hängt davon ab, welche Zellen wie stark antworten.",
+      "advanced": "Im Auge macht Licht aus 11-cis-Retinal all-trans-Retinal; eine Kaskade schließt Ionenkanäle, und die Zelle wird negativer. Im Ohr werden die Bündel der Haarzellen gebogen und öffnen Kanäle direkt, tausende Male pro Sekunde. Farbe ist ein Vergleich von drei Signalen; Tonhöhe ist vor allem ein Ort im Innenohr."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ein Bildschirm hat nur rote, grüne und blaue Lämpchen. Warum siehst du trotzdem Gelb?",
+        "a": "Rot und Grün zusammen reizen die Zapfen genau wie gelbes Licht",
+        "b": "Er hat heimlich gelbe Lämpchen",
+        "c": "Gelbes Licht besteht immer aus Rot und Grün",
+        "why": "Das Auge meldet nur, wie stark jede Zapfenart antwortet. Sind die Antworten gleich, siehst du dieselbe Farbe."
+      },
+      "q2": {
+        "ask": "Wo im Innenohr hört man hohe Töne?",
+        "a": "Gleich am Eingang",
+        "b": "An der inneren Spitze",
+        "c": "Überall gleichzeitig",
+        "why": "Am Eingang ist die Membran schmal und steif, dort schwingt sie bei hohen Tönen mit. Tiefe Töne laufen weiter bis zur Spitze."
+      },
+      "q3": {
+        "ask": "Warum bemerkst du deinen blinden Fleck nicht?",
+        "a": "Das Gehirn füllt die Lücke mit der Umgebung",
+        "b": "Es gibt ihn nur nachts",
+        "c": "Er liegt hinter dem Auge",
+        "why": "Wo der Sehnerv das Auge verlässt, sieht man nichts. Das Gehirn ergänzt das Bild, und das andere Auge hilft mit."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "colour": "Farben sehen",
+      "ear": "Töne hören",
+      "blindSpot": "Dein blinder Fleck"
+    },
+    "retinaScene": "Ein kleines Stück Netzhaut: spitze Zapfen in drei Arten zwischen dünnen Stäbchen. Je heller, desto stärker antworten sie.",
+    "curves": "Welches Licht von 400 bis 700 nm jede Zellart auffängt. Ein Balken zeigt das Licht, das ankommt.",
+    "light": {
+      "label": "Welches Licht?",
+      "single": "Eine reine Farbe",
+      "screen": "Mischen wie ein Bildschirm"
+    },
+    "eye": {
+      "label": "Welches Auge?",
+      "all": "Alle drei Zapfenarten",
+      "noLong": "Ohne L-Zapfen",
+      "noMiddle": "Ohne M-Zapfen"
+    },
+    "wavelength": "Wellenlänge",
+    "lamp": {
+      "red": "Rot",
+      "green": "Grün",
+      "blue": "Blau"
+    },
+    "night": "Nacht",
+    "seen": "Ungefähr das sieht dieses Auge",
+    "cell": {
+      "long": "L-Zapfen (lange Wellen)",
+      "middle": "M-Zapfen (mittlere Wellen)",
+      "short": "S-Zapfen (kurze Wellen)",
+      "rod": "Stäbchen"
+    },
+    "colour": {
+      "single": {
+        "name": "Drei Arten genügen",
+        "simple": "Jede Zapfenart mag anderes Licht. Dein Gehirn vergleicht, wie stark sie antworten, und macht daraus eine Farbe.",
+        "school": "Ein einzelner Zapfen kann keine Farben unterscheiden: Schwaches Licht seiner Lieblingsfarbe und starkes Licht einer anderen geben dasselbe Signal. Erst der Vergleich von drei Arten ergibt eine Farbe.",
+        "advanced": "Die Gipfel liegen bei etwa 560, 530 und 420 nm. Die Kurven von L und M überlappen stark; ihr Unterschied trennt Rot von Grün. Berechnet sind die Kurven mit einer Vorlage für Sehfarbstoffe; Linse und gelber Fleck, die Licht filtern, fehlen."
+      },
+      "screen": {
+        "name": "Der Trick des Bildschirms",
+        "simple": "Schalte Rot und Grün ein: Du siehst Gelb, obwohl gar kein gelbes Licht da ist! Deine Zapfen merken den Unterschied nicht.",
+        "school": "Verschiedene Lichtmischungen können die drei Zapfenarten gleich reizen (Metamerie). Davon lebt jeder Bildschirm. Eine Biene mit anderen Sehzellen würde den Unterschied sehen.",
+        "advanced": "Das Auge macht aus einem ganzen Spektrum drei Zahlen. Drei Lampen erreichen alle Farben in ihrem Dreieck, aber nicht die reinsten Grün- und Blautöne. Die Lampen gelten hier als reines Licht mit 620, 540 und 460 nm, so stark, dass Rot und Grün zusammen gelbem Licht von 575 nm gleichen."
+      },
+      "night": {
+        "name": "Nachts sind alle Katzen grau",
+        "simple": "Im Dunkeln arbeiten nur noch die Stäbchen. Sie sind sehr empfindlich, aber es gibt nur eine Art. Darum gibt es keine Farben.",
+        "school": "Ein Auge hat rund 100 Millionen Stäbchen, aber nur etwa 6 Millionen Zapfen. Ganz in der Mitte des Blicks gibt es keine Stäbchen: Schau knapp an einem schwachen Stern vorbei, dann siehst du ihn besser.",
+        "advanced": "Stäbchen sind bei 498 nm am empfindlichsten. Darum wirkt in der Dämmerung Blaugrün heller als Rot (Purkinje-Effekt). Nach hellem Licht dauert es viele Minuten, bis der Sehfarbstoff erneuert ist."
+      },
+      "missing": {
+        "name": "Eine Art fehlt",
+        "simple": "Ohne eine der Arten sehen manche Farben gleich aus, zum Beispiel Rot und Grün. Viele Menschen sehen so.",
+        "school": "Bis zu 8 % der Männer, aber nur 0,5 % der Frauen nordeuropäischer Herkunft haben eine Rot-Grün-Schwäche. Die Gene liegen auf dem X-Chromosom, und davon haben Männer nur eines. Meist fehlt ein Zapfen nicht, sondern ist verschoben.",
+        "advanced": "Ohne L (Protanopie) oder M (Deuteranopie) bleiben zwei Farbdimensionen. Das Farbfeld ist mit dem Verfahren von Viénot, Brettel und Mollon berechnet; wie es sich anfühlt, kann man von außen nicht wissen."
+      }
+    },
+    "earScene": "Trommelfell, Gehörknöchelchen und das aufgerollte Innenohr mit seinen Haarzellen. Die Stelle, die zum Ton gehört, schwingt.",
+    "earParts": "Von links: Trommelfell, drei Gehörknöchelchen, Innenohr (Schnecke) mit Haarzellen. Die Schwingung ist viel zu groß und zu langsam gezeichnet.",
+    "pitch": "Tonhöhe",
+    "listen": "Anhören",
+    "quiet": "Ruhe",
+    "tooLoud": "Viel zu laut",
+    "newEar": "Neues Ohr",
+    "working": "Haarzellen, die hier arbeiten",
+    "ear": {
+      "deep": {
+        "name": "Tiefe Töne",
+        "simple": "Tiefe Töne laufen bis zur inneren Spitze der Schnecke. Erst dort schwingen die Haarzellen mit.",
+        "school": "Zur Spitze hin ist die Membran breit und weich, darum schwingt sie langsam. Unter etwa 20 Hz spüren wir eher ein Zittern als einen Ton.",
+        "advanced": "Bei tiefen Tönen zählt auch der Takt: Nervenfasern feuern im Rhythmus der Welle. Das klappt bis zu einigen Kilohertz."
+      },
+      "middle": {
+        "name": "Hier liegt die Sprache",
+        "simple": "Der größte Teil der Sprache liegt hier. Die schwingende Stelle wandert, wenn du den Ton änderst.",
+        "school": "Jede Stelle hat ihren Ton, wie die Tasten eines aufgerollten Klaviers. Verdoppelst du die Frequenz, rückt die Stelle immer um etwa dieselbe Strecke weiter.",
+        "advanced": "Ort und Frequenz folgen der Greenwood-Funktion f = 165,4 · (10^(2,1x) − 0,88), x von der Spitze aus. Äußere Haarzellen verstärken die Schwingung aktiv und machen sie schärfer."
+      },
+      "high": {
+        "name": "Hohe Töne",
+        "simple": "Hohe Töne schwingen gleich am Eingang. Im Alter verlieren wir diese zuerst.",
+        "school": "Am Eingang ist die Membran schmal und steif. Hier kommt jeder Schall vorbei, ob hoch oder tief. Kinder hören bis etwa 20.000 Hz.",
+        "advanced": "Die Wanderwelle wächst stetig und bricht gleich hinter ihrem Gipfel zusammen. Darum rütteln auch tiefe Töne am Eingang, hohe erreichen die Spitze aber nie."
+      },
+      "damaged": {
+        "name": "Haarzellen sind weg",
+        "simple": "Zu viel Lärm hat Haarzellen getötet. Sie wachsen nicht nach. Dieser Ton ist jetzt leiser oder für immer weg.",
+        "school": "Zerstörte Haarzellen sind beim Menschen für immer verloren; Vögel können sie erneuern. Darum lohnt sich Gehörschutz bei Konzerten und Maschinen.",
+        "advanced": "Meist gehen zuerst die äußeren Haarzellen, und mit ihnen Verstärkung und Schärfe. Hörgeräte machen dann lauter, aber Sprache im Lärm bleibt schwer zu verstehen."
+      },
+      "about": {
+        "simple": "Die drei Gehörknöchelchen sind die kleinsten Knochen in deinem Körper. Sie geben das Zittern des Trommelfells weiter.",
+        "school": "Das Trommelfell ist viel größer als das Fenster zum Innenohr. Das macht den Druck etwa zwanzigmal so groß; sonst würde fast aller Schall an der Flüssigkeit abprallen.",
+        "advanced": "Eine Schnecke ist etwa 30 mm lang, hat 2¾ Windungen, etwa 3.500 innere und 12.000 äußere Haarzellen. Hier stehen 200 für alle, und welche durch Lärm sterben, entscheidet der Zufall."
+      }
+    },
+    "testPicture": "Links ein Kreuz und rechts ein roter Punkt für den Test des blinden Flecks.",
+    "test": {
+      "1": "Halte dein linkes Auge zu.",
+      "2": "Schau mit dem rechten Auge fest auf das Kreuz.",
+      "3": "Fang weit weg an und komm dem Bildschirm langsam näher.",
+      "4": "Bei etwa dem {factor}-Fachen des Abstands zwischen Kreuz und Punkt verschwindet der rote Punkt."
+    },
+    "apart": "Abstand zwischen Kreuz und Punkt",
+    "stripes": "Streifen im Hintergrund",
+    "spot": {
+      "simple": "In deinem Bild ist ein Loch! An einer Stelle verlassen alle Nerven gemeinsam das Auge, und dort gibt es keine Sehzellen.",
+      "school": "Der Sehnerv verlässt das Auge etwa 15° neben der Mitte des Blicks, auf der Seite der Nase. Weil das Bild umgekehrt ist, liegt die Lücke außen, zur Schläfe hin.",
+      "advanced": "Der blinde Fleck liegt 12 bis 15° zur Schläfe hin und ist etwa 5,5° breit und 7,5° hoch. Unsere Nervenfasern laufen vor den Sehzellen und müssen durch die Netzhaut hindurch. Bei Kraken laufen sie dahinter, sie haben darum keinen blinden Fleck."
+    },
+    "filling": {
+      "simple": "Schalte die Streifen ein: Wo der Punkt war, siehst du Streifen. Dein Gehirn malt einfach weiter!",
+      "school": "Das Gehirn füllt die Lücke mit dem Muster der Umgebung. Sind beide Augen offen, deckt außerdem jedes die Lücke des anderen ab.",
+      "advanced": "Das Auffüllen passiert früh in der Sehrinde. Es zeigt, dass Wahrnehmung eine Vermutung über die Welt ist, meistens eine gute."
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "senses": {
+    "explain": {
+      "simple": "Your eyes and ears turn light and sound into signals for the brain. Only the brain makes a picture or a tone out of them. That is why it can be fooled, and why other animals see and hear a different world.",
+      "school": "Every sense has cells that respond to one kind of stimulus: light, vibration, substances, pressure or heat. They turn it into electrical signals (transduction), and nerves pass these on. Which colour or pitch you perceive depends on which cells respond and how strongly.",
+      "advanced": "In the eye light turns 11-cis-retinal into all-trans-retinal; a cascade closes ion channels, and the cell becomes more negative. In the ear the bundles of the hair cells are bent and open channels directly, thousands of times per second. Colour is a comparison of three signals; pitch is mostly a place in the inner ear."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A screen has only red, green and blue lamps. Why do you still see yellow?",
+        "a": "Red and green together excite the cones just like yellow light",
+        "b": "It secretly has yellow lamps",
+        "c": "Yellow light always consists of red and green",
+        "why": "The eye only reports how strongly each kind of cone responds. If the answers are the same, you see the same colour."
+      },
+      "q2": {
+        "ask": "Where in the inner ear are high tones heard?",
+        "a": "Right at the entrance",
+        "b": "At the inner tip",
+        "c": "Everywhere at once",
+        "why": "The membrane is narrow and stiff at the entrance, there it swings along with high tones. Low tones travel on to the tip."
+      },
+      "q3": {
+        "ask": "Why don't you notice your blind spot?",
+        "a": "The brain fills the gap with the surroundings",
+        "b": "It exists only at night",
+        "c": "It lies behind the eye",
+        "why": "Nothing is seen where the optic nerve leaves the eye. The brain completes the picture, and the other eye helps too."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "colour": "Seeing colours",
+      "ear": "Hearing tones",
+      "blindSpot": "Your blind spot"
+    },
+    "retinaScene": "A small piece of the retina: pointed cones in three kinds between thin rods. The brighter one is, the more strongly it responds.",
+    "curves": "Which light, from 400 to 700 nm, each kind of cell catches. A bar marks the light that arrives.",
+    "light": {
+      "label": "What light?",
+      "single": "One pure colour",
+      "screen": "Mix like a screen"
+    },
+    "eye": {
+      "label": "Which eye?",
+      "all": "All three kinds of cones",
+      "noLong": "Without L cones",
+      "noMiddle": "Without M cones"
+    },
+    "wavelength": "Wavelength",
+    "lamp": {
+      "red": "Red",
+      "green": "Green",
+      "blue": "Blue"
+    },
+    "night": "Night",
+    "seen": "Roughly what this eye sees",
+    "cell": {
+      "long": "L cones (long waves)",
+      "middle": "M cones (medium waves)",
+      "short": "S cones (short waves)",
+      "rod": "Rods"
+    },
+    "colour": {
+      "single": {
+        "name": "Three kinds are enough",
+        "simple": "Each kind of cone likes different light. Your brain compares how strongly they respond and makes a colour out of it.",
+        "school": "A single cone cannot tell colours apart: weak light of its favourite colour and strong light of another give the same signal. Only the comparison of three kinds yields a colour.",
+        "advanced": "The peaks are at about 560, 530 and 420 nm. The curves of L and M overlap strongly; their difference distinguishes red from green. The curves are computed from a template for visual pigments; lens and yellow spot, which filter light, are left out."
+      },
+      "screen": {
+        "name": "The trick of the screen",
+        "simple": "Turn on red and green: you see yellow, although there is no yellow light at all! Your cones do not notice the difference.",
+        "school": "Different mixtures of light can excite the three kinds of cones in the same way (metamerism). Every screen lives on that. A bee, with other receptors, would see the difference.",
+        "advanced": "The eye reduces a whole spectrum to three numbers. Three lamps can reach all colours within their triangle, but not the purest greens and blues. The lamps are taken as pure light of 620, 540 and 460 nm here. Their strength is set so that red and green together match yellow light of 575 nm."
+      },
+      "night": {
+        "name": "At night all cats are grey",
+        "simple": "When it is dark, only the rods still work. They are very sensitive, but there is only one kind. So there are no colours.",
+        "school": "A human eye has around 100 million rods, but only about 6 million cones. In the very centre of vision there are no rods: look slightly past a faint star, and you see it better.",
+        "advanced": "Rods are most sensitive at 498 nm. That is why blue-green seems brighter than red in twilight (Purkinje effect). After bright light it takes many minutes until the pigment has been restored."
+      },
+      "missing": {
+        "name": "One kind is missing",
+        "simple": "Without one of the kinds some colours look the same, for example red and green. Many people see like this.",
+        "school": "Up to 8 % of men but only 0.5 % of women of Northern European descent have a red-green weakness. The genes lie on the X chromosome, and men have only one of it. Mostly a cone is not missing but shifted.",
+        "advanced": "Without L (protanopia) or M (deuteranopia) two dimensions of colour remain. The patch is computed with the method of Viénot, Brettel and Mollon; how it feels cannot be known from outside."
+      }
+    },
+    "earScene": "Ear drum, small bones and the rolled-up inner ear with its hair cells. The place that belongs to the tone swings.",
+    "earParts": "From left: ear drum, three small bones, inner ear (cochlea) with hair cells. The swing is drawn far too large and slow.",
+    "pitch": "Pitch",
+    "listen": "Listen",
+    "quiet": "Quiet",
+    "tooLoud": "Much too loud",
+    "newEar": "New ear",
+    "working": "Hair cells working at this place",
+    "ear": {
+      "deep": {
+        "name": "Low tones",
+        "simple": "Low tones run all the way to the inner tip of the snail. Only there do the hair cells swing along.",
+        "school": "Towards the tip the membrane is wide and soft, so it swings slowly. Below about 20 Hz we feel a trembling rather than a tone.",
+        "advanced": "For low tones the timing also counts: nerve fibres fire in step with the wave. That works up to a few kilohertz."
+      },
+      "middle": {
+        "name": "Where speech lies",
+        "simple": "Most of speech lies here. The swinging place moves when you change the tone.",
+        "school": "Each place has its tone, like the keys of a rolled-up piano. Doubling the frequency always moves the place by about the same distance.",
+        "advanced": "Place and frequency follow the Greenwood function f = 165.4 · (10^(2.1x) − 0.88), with x from the tip. Outer hair cells actively amplify the swing and sharpen it."
+      },
+      "high": {
+        "name": "High tones",
+        "simple": "High tones swing right at the entrance. With age we lose these first.",
+        "school": "At the entrance the membrane is narrow and stiff. Every sound passes by here, whether high or low. Children hear up to about 20,000 Hz.",
+        "advanced": "The travelling wave rises steadily and collapses right behind its peak. So low tones also shake the entrance, but high ones never reach the tip."
+      },
+      "damaged": {
+        "name": "Hair cells are gone",
+        "simple": "Too much noise has killed hair cells. They do not grow back. This tone is now quieter or gone for ever.",
+        "school": "Damaged hair cells of humans are lost for good; birds can renew them. That is why ear protection at concerts and machines makes sense.",
+        "advanced": "Mostly the outer hair cells go first, and with them amplification and sharpness. Then hearing aids make things louder, but speech in noise remains hard to understand."
+      },
+      "about": {
+        "simple": "The three small bones are the smallest in your body. They pass on the trembling of the ear drum.",
+        "school": "The ear drum is much larger than the window to the inner ear. That raises the pressure about twentyfold; otherwise nearly all sound would bounce off the liquid.",
+        "advanced": "A cochlea is about 30 mm long, has 2¾ turns, about 3,500 inner and 12,000 outer hair cells. Here 200 stand for all of them, and which ones die from noise is drawn by chance."
+      }
+    },
+    "testPicture": "A cross on the left and a red dot on the right for the test of the blind spot.",
+    "test": {
+      "1": "Cover your left eye.",
+      "2": "Look steadily at the cross with your right eye.",
+      "3": "Start far away and slowly come closer to the screen.",
+      "4": "At about {factor} times the distance between cross and dot the red dot vanishes."
+    },
+    "apart": "Distance between cross and dot",
+    "stripes": "Stripes in the background",
+    "spot": {
+      "simple": "There is a hole in your picture! At one place in the eye all nerves leave together, and there are no cells for seeing.",
+      "school": "The optic nerve leaves the eye about 15° beside the centre of vision, on the side of the nose. As the picture is reversed, the gap lies outwards, towards the temple.",
+      "advanced": "The blind spot lies 12 to 15° towards the temple and is about 5.5° wide and 7.5° high. Our nerve fibres run in front of the light-sensitive cells and have to pass through the retina. In octopuses they run behind it, so they have no blind spot."
+    },
+    "filling": {
+      "simple": "Turn on the stripes: where the dot was, you see stripes. Your brain simply paints on!",
+      "school": "The brain fills the gap with the pattern of its surroundings. With both eyes open, each eye also covers the other's gap.",
+      "advanced": "Filling in happens early in the visual cortex. It shows that perception is a guess about the world, and a good one most of the time."
+    }
+  }
+}
