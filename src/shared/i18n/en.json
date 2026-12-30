@@ -63,7 +63,10 @@
       "date": "Date a find",
       "shift": "Balance a gas",
       "match": "Match a colour",
-      "float": "Float and lift"
+      "float": "Float and lift",
+      "alloy": "Pick the right metal",
+      "dose": "Find the dose",
+      "insulate": "Insulate and use heat"
     },
     "substances": {
       "title": "Look inside things",

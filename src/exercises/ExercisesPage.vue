@@ -7,6 +7,7 @@ import { registerTexts } from '@/shared/i18n/i18n';
 import { SlAlert, SlButton, SlChoice } from '@/shared/ui';
 import { type ExerciseId, EXERCISES, SUBJECTS, TOPICS } from '@/topics/topics';
 import BreedTask from './biology/BreedTask.vue';
+import DoseTask from './biology/DoseTask.vue';
 import biologyDe from './biology/de.json';
 import DivideTask from './biology/DivideTask.vue';
 import biologyEn from './biology/en.json';
@@ -14,6 +15,7 @@ import FamilyTask from './biology/FamilyTask.vue';
 import GeneTask from './biology/GeneTask.vue';
 import MatchTask from './biology/MatchTask.vue';
 import WebTask from './biology/WebTask.vue';
+import AlloyTask from './chemistry/AlloyTask.vue';
 import AtomTask from './chemistry/AtomTask.vue';
 import BalanceTask from './chemistry/BalanceTask.vue';
 import BatteryTask from './chemistry/BatteryTask.vue';
@@ -30,6 +32,7 @@ import DateTask from './physics/DateTask.vue';
 import physicsDe from './physics/de.json';
 import physicsEn from './physics/en.json';
 import FloatTask from './physics/FloatTask.vue';
+import InsulateTask from './physics/InsulateTask.vue';
 import LensTask from './physics/LensTask.vue';
 import OrbitTask from './physics/OrbitTask.vue';
 import WireTask from './physics/WireTask.vue';
@@ -51,18 +54,21 @@ const TASKS: Record<ExerciseId, Component> = {
   battery: BatteryTask,
   atom: AtomTask,
   shift: ShiftTask,
+  alloy: AlloyTask,
   gene: GeneTask,
   breed: BreedTask,
   family: FamilyTask,
   divide: DivideTask,
   web: WebTask,
   match: MatchTask,
+  dose: DoseTask,
   aim: AimTask,
   wire: WireTask,
   lens: LensTask,
   orbit: OrbitTask,
   date: DateTask,
   float: FloatTask,
+  insulate: InsulateTask,
 };
 /** Here a check is an experiment that can be repeated after the task is solved: `exercises.<kind>.run`. */
 const RUNS: ExerciseId[] = ['web', 'aim', 'orbit'];

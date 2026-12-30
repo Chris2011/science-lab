@@ -63,7 +63,10 @@
       "date": "Probe datieren",
       "shift": "Gas ins Gleichgewicht bringen",
       "match": "Farbe treffen",
-      "float": "Schwimmen und heben"
+      "float": "Schwimmen und heben",
+      "alloy": "Das richtige Metall wählen",
+      "dose": "Die Dosis finden",
+      "insulate": "Dämmen und Wärme nutzen"
     },
     "substances": {
       "title": "In Dinge hineinschauen",

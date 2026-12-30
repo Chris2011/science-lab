@@ -77,11 +77,13 @@ The first release is done when the base stands, reads well at all three levels i
 - [x] Six kinds of generated exercises with five levels
 - [x] Nine more kinds, five for each subject
 - [x] One more for each subject: equilibrium, senses, pressure
+- [x] One more for each subject: metals, hormones, heat
 
 ## 4. Log
 
 Newest first: date, what, notes.
 
+- 2026-12-30: Exercises on metals, hormones and heat. The insulin task looks for its answer the way the learner does, by trying every dose and taking the middle of the ones that work; the resting state of a body is worked out once and kept, as it takes three days of model time.
 - 2026-12-30: Heat: the wall adds up conduction, circling air and radiation and gives a U-value as in building practice; the box of particles is an ideal gas without collisions, so every position can be computed at any time, which is what lets time run backwards.
 - 2026-12-30: Hormones: blood sugar follows the equations of Topp and others, the thyroid uses the measured log-linear rule between thyroxine and TSH.
 - 2026-12-30: Metals and alloys: measured yield and tensile strengths, the way between them is drawn; rust follows the classes of ISO 9223 and the time law of ISO 9224.
