@@ -5,6 +5,7 @@ import { findSubstance } from '@/substances/substances';
 import { registerSubstanceTexts } from '@/substances/substanceTexts';
 import ZoomViewer from '@/substances/ZoomViewer.vue';
 import { SUBJECTS } from '@/topics/topics';
+import ProgressReset from '@/settings/ProgressReset.vue';
 import ExerciseList from './ExerciseList.vue';
 import PathList from './PathList.vue';
 import SubjectTopics from './SubjectTopics.vue';
@@ -25,5 +26,6 @@ const water = findSubstance('water')!;
     <PathList />
     <ExerciseList />
     <SubjectTopics v-for="subject in SUBJECTS" :key="subject" :subject="subject" />
+    <ProgressReset />
   </div>
 </template>

@@ -271,5 +271,17 @@
   },
   "errors": {
     "unknown": "Etwas ist schiefgegangen: {detail}"
+  },
+  "settings": {
+    "progress": {
+      "title": "Dein Fortschritt",
+      "lead": "Die Quiz-Antworten und die erreichten Stufen bleiben in diesem Browser und gehen nirgendwo hin.",
+      "clear": "Fortschritt löschen",
+      "keep": "Behalten",
+      "nothing": "Es gibt noch nichts zu löschen.",
+      "sure": "Alles löschen?",
+      "warning": "Die gelösten Quizfragen und die Stufen aller Aufgaben sind dann weg. Das lässt sich nicht rückgängig machen. Sprache, Design und die Tiefe der Erklärungen bleiben.",
+      "done": "Dein Fortschritt ist gelöscht."
+    }
   }
 }

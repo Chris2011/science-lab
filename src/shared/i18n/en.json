@@ -271,5 +271,17 @@
   },
   "errors": {
     "unknown": "Something went wrong: {detail}"
+  },
+  "settings": {
+    "progress": {
+      "title": "Your progress",
+      "lead": "The quiz answers and the levels you reached stay in this browser and go nowhere else.",
+      "clear": "Clear my progress",
+      "keep": "Keep it",
+      "nothing": "There is nothing to clear yet.",
+      "sure": "Clear everything?",
+      "warning": "The solved quiz questions and the levels of all exercises will be gone. This cannot be undone. The language, the theme and how deep the explanations go stay as they are.",
+      "done": "Your progress is cleared."
+    }
   }
 }
