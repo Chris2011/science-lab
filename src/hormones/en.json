@@ -1,0 +1,194 @@
+{
+  "hormones": {
+    "explain": {
+      "simple": "Hormones are messages in your blood. A gland lets them out, they travel everywhere, and only the cells that have the right lock for them react. That is how your body keeps its sugar, your growth and your mood in order.",
+      "school": "Hormones are chemical messengers. They reach every cell through the blood, but only cells with a fitting receptor answer. Most of them work in a loop: the effect reports back and turns the gland down again (negative feedback). That keeps values such as blood sugar in a narrow band.",
+      "advanced": "Water-soluble hormones (peptides, catecholamines) bind to receptors in the cell membrane and work through second messengers within seconds. Fat-soluble ones (steroids, thyroid hormone) go through the membrane and change which genes are read, which takes hours but lasts. Their lifetimes in the blood differ by a factor of a thousand, and that sets how fast a loop can react."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "A hormone reaches every cell. Why do only some react?",
+        "a": "Only they have the matching receptor",
+        "b": "Only they are near enough to the gland",
+        "c": "The blood sorts the hormones",
+        "why": "Receptor and hormone fit like lock and key. Without the lock a cell does not notice the message."
+      },
+      "q2": {
+        "ask": "What does insulin do after a meal?",
+        "a": "It lets the cells take sugar out of the blood",
+        "b": "It makes sugar in the liver",
+        "c": "It turns sugar into fat in the blood",
+        "why": "The cells open for sugar, so the level in the blood falls again. Without insulin it stays high."
+      },
+      "q3": {
+        "ask": "Why does the brain send more TSH when the thyroid gives too little?",
+        "a": "To push the gland into working harder",
+        "b": "To break down the hormone that is left",
+        "c": "To make the body need less",
+        "why": "That is the loop: little thyroxine means much TSH. If the gland cannot follow, it grows instead, and a goitre forms."
+      }
+    },
+    "choose": "What do you want to look at?",
+    "view": {
+      "sugar": "Blood sugar",
+      "messenger": "Messengers and locks",
+      "thyroid": "The thyroid loop"
+    },
+    "bodyScene": "A piece of a blood vessel with sugar and insulin floating past and cells below it.",
+    "curve": "Sugar and insulin over the last two hours.",
+    "twoHours": "2 hours ago",
+    "now": "now",
+    "body": {
+      "label": "Whose body?",
+      "healthy": "Healthy",
+      "type1": "Type 1 (no insulin)",
+      "type2": "Type 2 (cells hardly listen)"
+    },
+    "eat": "Eat a meal",
+    "inject": "Inject insulin",
+    "run": "Go for a run",
+    "sugar": "Sugar",
+    "mmol": "That is in mmol/l",
+    "insulin": "Insulin",
+    "glucagon": "Glucagon calling",
+    "sugarState": {
+      "fine": {
+        "name": "Everything in order",
+        "simple": "The sugar is where it belongs. Try a meal and watch.",
+        "school": "Between meals the sugar stays near 90 mg/dl. The liver gives just as much as the body uses.",
+        "advanced": "Insulin and glucagon pull against each other. At rest the liver gives out about 2 mg per kilogram and minute, mostly for the brain."
+      },
+      "rising": {
+        "name": "The sugar is climbing",
+        "simple": "You have eaten. The sugar rises, and the insulin comes right after it.",
+        "school": "Sugar from the gut goes into the blood within minutes. The beta cells answer at once, so the peak stays below about 140 mg/dl.",
+        "advanced": "The answer comes in two phases: stored insulin first, then freshly made. The liver sees it first, through the portal vein, and stops giving out sugar."
+      },
+      "high": {
+        "name": "Far too much sugar",
+        "simple": "Above 180 mg/dl sugar even goes into the urine and takes water with it.",
+        "school": "Over this value the kidney cannot hold it all back. Being thirsty and passing much water are the first signs of diabetes.",
+        "advanced": "High sugar over years sticks to proteins and damages the small vessels of eye, kidney and nerves. That is why treatment aims at the long-term value."
+      },
+      "low": {
+        "name": "Too little sugar",
+        "simple": "Below 70 mg/dl you shake and cannot think straight. Something sweet helps at once.",
+        "school": "The brain lives on sugar alone and has no store. The body answers with glucagon and adrenaline before it gets dangerous.",
+        "advanced": "Too much insulin is the usual cause. Glucagon makes the liver break its store of glycogen and build new sugar; that is why a glucagon pen helps in an emergency."
+      },
+      "about": {
+        "simple": "The picture shows one small piece of a vessel. Each ball stands for countless real ones.",
+        "school": "The model follows published equations for sugar, insulin and the cells that make it; meal, run and injection are set so that a healthy body behaves as it is measured.",
+        "advanced": "Taken from Topp and others (2000), with a meal and an injection added. Minutes on the screen are minutes in the model, only faster; the beta cells do not grow or die here."
+      }
+    },
+    "cellScene": "A cell with its messengers. Some dock onto the skin, others go through to the middle.",
+    "name": {
+      "label": "Which messenger?",
+      "adrenaline": "Adrenaline",
+      "insulin": "Insulin",
+      "testosterone": "Testosterone",
+      "cortisol": "Cortisol",
+      "thyroxine": "Thyroxine"
+    },
+    "passed": "Time since it was let out",
+    "half": "Half of it gone after",
+    "left": "Still there",
+    "waits": "The lock sits",
+    "where": {
+      "outside": "on the outside of the cell",
+      "inside": "inside the cell"
+    },
+    "unit": {
+      "minutes": "{value} minutes",
+      "hours": "{value} hours",
+      "days": "{value} days"
+    },
+    "messenger": {
+      "fresh": {
+        "name": "Just let out",
+        "simple": "The gland has just let the messenger go. The blood carries it everywhere.",
+        "school": "At this moment the level is at its highest. From now on the body breaks it down and the kidney and liver clear it away.",
+        "advanced": "How fast a hormone can act is set by how fast it is cleared: a short life means a signal that can be switched off quickly."
+      },
+      "outside": {
+        "name": "Knocking from outside",
+        "simple": "This messenger cannot get into the cell. It knocks at a lock on the outside.",
+        "school": "Water-soluble hormones bind to a receptor in the membrane. Inside, a chain of helpers passes the message on, within seconds.",
+        "advanced": "One bound hormone sets off many helpers, so the signal is amplified a thousandfold. This is how adrenaline gets glycogen broken down almost at once."
+      },
+      "inside": {
+        "name": "Going right in",
+        "simple": "This messenger slips through the skin of the cell and works in the middle.",
+        "school": "Fat-soluble hormones pass the membrane and bind to a receptor that switches genes on. New proteins take hours, but the effect lasts.",
+        "advanced": "The receptor acts as a transcription factor at the DNA. That is why steroids work slowly and why their effect cannot be stopped at once."
+      },
+      "gone": {
+        "name": "As good as gone",
+        "simple": "Nearly nothing is left. The message is over.",
+        "school": "After about five half-lives under 5 % is left. Short-lived messengers have to be sent again and again.",
+        "advanced": "A short life is what makes fine control possible: adrenaline can be regulated minute by minute, while thyroxine holds a level for weeks."
+      },
+      "about": {
+        "simple": "Fast messengers are gone in minutes, slow ones last for days.",
+        "school": "The times are those measured in the blood. They differ by a factor of thousands, from adrenaline to thyroxine.",
+        "advanced": "Values from standard references. Hormones bound to carrier proteins, as most of the thyroxine is, last far longer than free ones; the time here is for the whole amount in the blood."
+      }
+    },
+    "thyroidScene": "The brain above and the thyroid gland below, with messengers going both ways.",
+    "gland": {
+      "label": "The gland is",
+      "healthy": "Healthy",
+      "destroyed": "Attacked by the immune system",
+      "pushed": "Pushed by antibodies"
+    },
+    "iodine": "Iodine in the food",
+    "tablet": "Thyroxine as a tablet",
+    "thyroxine": "Thyroxine",
+    "tsh": "TSH from the brain",
+    "glandSize": "Size of the gland",
+    "thyroidState": {
+      "fine": {
+        "name": "The loop holds",
+        "simple": "Thyroxine and TSH fit together. The gland is as big as it should be.",
+        "school": "Thyroxine sets the pace of the whole body. The brain measures it and sends just as much TSH as is needed.",
+        "advanced": "A loop with a steep answer: the level is held in a narrow band although the need changes with cold, pregnancy or illness."
+      },
+      "goitre": {
+        "name": "The gland grows",
+        "simple": "Too little iodine. The gland works harder and gets bigger.",
+        "school": "With little iodine, thyroxine falls, TSH rises and pushes the gland. It grows, and that shows as a goitre at the neck.",
+        "advanced": "Iodised salt made this rare in many countries. More than 90 % of goitres worldwide still come from a lack of iodine."
+      },
+      "low": {
+        "name": "Too little thyroxine",
+        "simple": "Everything runs slowly: tired, cold, slow heartbeat.",
+        "school": "Hypothyroidism. TSH is high, because the brain pushes hard and the gland cannot follow.",
+        "advanced": "A twofold fall of thyroxine raises TSH about a hundredfold, which is why TSH is the first test. Tablets of thyroxine replace what is missing."
+      },
+      "high": {
+        "name": "Too much thyroxine",
+        "simple": "Everything races: fast heart, sweating, losing weight.",
+        "school": "Hyperthyroidism. The brain stops its TSH, but that does not help if the drive does not come from the brain.",
+        "advanced": "Too much thyroxine from tablets does the same; that is why the dose is checked by the TSH, not by how one feels."
+      },
+      "pushed": {
+        "name": "Pushed past the brain",
+        "simple": "Antibodies push the gland and will not stop. The brain cannot turn it down.",
+        "school": "In Graves' disease antibodies act like TSH at the gland. TSH itself sinks to nothing, but the gland keeps going.",
+        "advanced": "The loop is broken at its weakest point: the receptor is driven from outside, so the feedback has nothing to grip. Medicines, iodine or surgery stop it."
+      },
+      "tablet": {
+        "name": "Tablets stand in",
+        "simple": "The gland hardly works any more, so the hormone comes from a tablet.",
+        "school": "In Hashimoto's disease the immune system slowly destroys the gland. Thyroxine as a tablet replaces it, and the TSH shows whether the dose is right.",
+        "advanced": "The tablet is the same substance the gland makes, with a half-life of about a week, so one a day holds a steady level."
+      },
+      "about": {
+        "simple": "The gland sits at the front of your neck and is about as big as two thumbs.",
+        "school": "Everything is given as a share of a healthy body. TSH answers very steeply, which is why it is measured first.",
+        "advanced": "The model uses the measured rule that halving the thyroxine raises TSH a hundredfold. How strongly the gland answers the drive, and how it grows, are chosen so that the picture behaves rightly."
+      }
+    }
+  }
+}

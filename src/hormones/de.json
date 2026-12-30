@@ -1,0 +1,194 @@
+{
+  "hormones": {
+    "explain": {
+      "simple": "Hormone sind Nachrichten in deinem Blut. Eine Drüse lässt sie los, sie reisen überallhin, und nur die Zellen mit dem passenden Schloss reagieren darauf. So hält dein Körper Zucker, Wachstum und Stimmung in Ordnung.",
+      "school": "Hormone sind chemische Botenstoffe. Sie erreichen über das Blut jede Zelle, aber nur Zellen mit passendem Rezeptor antworten. Die meisten arbeiten in einem Regelkreis: Die Wirkung meldet sich zurück und drosselt die Drüse wieder (negative Rückkopplung). So bleiben Werte wie der Blutzucker in engen Grenzen.",
+      "advanced": "Wasserlösliche Hormone (Peptide, Katecholamine) binden an Rezeptoren in der Zellmembran und wirken über zweite Boten binnen Sekunden. Fettlösliche (Steroide, Schilddrüsenhormon) gehen durch die Membran und ändern, welche Gene abgelesen werden – das dauert Stunden, hält aber an. Ihre Lebensdauern im Blut unterscheiden sich um das Tausendfache, und das bestimmt, wie schnell ein Regelkreis reagieren kann."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Ein Hormon erreicht jede Zelle. Warum reagieren nur manche?",
+        "a": "Nur sie haben den passenden Rezeptor",
+        "b": "Nur sie sind nah genug an der Drüse",
+        "c": "Das Blut sortiert die Hormone",
+        "why": "Rezeptor und Hormon passen wie Schloss und Schlüssel. Ohne Schloss merkt eine Zelle die Nachricht nicht."
+      },
+      "q2": {
+        "ask": "Was macht Insulin nach einer Mahlzeit?",
+        "a": "Es lässt die Zellen Zucker aus dem Blut holen",
+        "b": "Es macht Zucker in der Leber",
+        "c": "Es wandelt Zucker im Blut in Fett um",
+        "why": "Die Zellen öffnen sich für Zucker, also fällt der Spiegel im Blut wieder. Ohne Insulin bleibt er hoch."
+      },
+      "q3": {
+        "ask": "Warum schickt das Gehirn mehr TSH, wenn die Schilddrüse zu wenig liefert?",
+        "a": "Um die Drüse zu mehr Arbeit anzutreiben",
+        "b": "Um das übrige Hormon abzubauen",
+        "c": "Damit der Körper weniger braucht",
+        "why": "Das ist der Regelkreis: wenig Thyroxin heißt viel TSH. Kann die Drüse nicht folgen, wächst sie stattdessen, und ein Kropf entsteht."
+      }
+    },
+    "choose": "Was willst du dir ansehen?",
+    "view": {
+      "sugar": "Blutzucker",
+      "messenger": "Boten und Schlösser",
+      "thyroid": "Der Schilddrüsen-Regelkreis"
+    },
+    "bodyScene": "Ein Stück Blutgefäß, in dem Zucker und Insulin vorbeiziehen, darunter Zellen.",
+    "curve": "Zucker und Insulin in den letzten zwei Stunden.",
+    "twoHours": "vor 2 Stunden",
+    "now": "jetzt",
+    "body": {
+      "label": "Wessen Körper?",
+      "healthy": "Gesund",
+      "type1": "Typ 1 (kein Insulin)",
+      "type2": "Typ 2 (Zellen hören kaum)"
+    },
+    "eat": "Mahlzeit essen",
+    "inject": "Insulin spritzen",
+    "run": "Laufen gehen",
+    "sugar": "Zucker",
+    "mmol": "Das sind in mmol/l",
+    "insulin": "Insulin",
+    "glucagon": "Glukagon ruft",
+    "sugarState": {
+      "fine": {
+        "name": "Alles in Ordnung",
+        "simple": "Der Zucker ist da, wo er hingehört. Probier eine Mahlzeit und sieh zu.",
+        "school": "Zwischen den Mahlzeiten bleibt der Zucker nahe 90 mg/dl. Die Leber gibt genau so viel ab, wie der Körper verbraucht.",
+        "advanced": "Insulin und Glukagon ziehen gegeneinander. In Ruhe gibt die Leber etwa 2 mg je Kilogramm und Minute ab, vor allem für das Gehirn."
+      },
+      "rising": {
+        "name": "Der Zucker steigt",
+        "simple": "Du hast gegessen. Der Zucker steigt, und das Insulin kommt gleich hinterher.",
+        "school": "Zucker aus dem Darm geht binnen Minuten ins Blut. Die Betazellen antworten sofort, darum bleibt die Spitze unter etwa 140 mg/dl.",
+        "advanced": "Die Antwort kommt in zwei Phasen: zuerst gespeichertes, dann frisch gemachtes Insulin. Die Leber sieht es als Erste, über die Pfortader, und stellt die Zuckerabgabe ein."
+      },
+      "high": {
+        "name": "Viel zu viel Zucker",
+        "simple": "Über 180 mg/dl geht Zucker sogar in den Urin und nimmt Wasser mit.",
+        "school": "Über diesem Wert kann die Niere nicht alles zurückhalten. Durst und viel Wasserlassen sind die ersten Zeichen von Diabetes.",
+        "advanced": "Hoher Zucker über Jahre hängt sich an Eiweiße und schädigt die kleinen Gefäße von Auge, Niere und Nerven. Darum zielt die Behandlung auf den Langzeitwert."
+      },
+      "low": {
+        "name": "Zu wenig Zucker",
+        "simple": "Unter 70 mg/dl zitterst du und kannst nicht klar denken. Etwas Süßes hilft sofort.",
+        "school": "Das Gehirn lebt allein von Zucker und hat keinen Vorrat. Der Körper antwortet mit Glukagon und Adrenalin, bevor es gefährlich wird.",
+        "advanced": "Zu viel Insulin ist die übliche Ursache. Glukagon lässt die Leber ihren Glykogenvorrat aufbrechen und neuen Zucker bauen; darum hilft ein Glukagon-Pen im Notfall."
+      },
+      "about": {
+        "simple": "Das Bild zeigt ein kleines Stück Gefäß. Jede Kugel steht für unzählige echte.",
+        "school": "Das Modell folgt veröffentlichten Gleichungen für Zucker, Insulin und die Zellen, die es machen; Mahlzeit, Lauf und Spritze sind so eingestellt, dass sich ein gesunder Körper wie gemessen verhält.",
+        "advanced": "Übernommen von Topp und anderen (2000), ergänzt um Mahlzeit und Spritze. Minuten auf dem Schirm sind Minuten im Modell, nur schneller; die Betazellen wachsen und sterben hier nicht."
+      }
+    },
+    "cellScene": "Eine Zelle mit ihren Boten. Manche docken außen an, andere gehen bis in die Mitte.",
+    "name": {
+      "label": "Welcher Bote?",
+      "adrenaline": "Adrenalin",
+      "insulin": "Insulin",
+      "testosterone": "Testosteron",
+      "cortisol": "Cortisol",
+      "thyroxine": "Thyroxin"
+    },
+    "passed": "Zeit seit dem Ausschütten",
+    "half": "Die Hälfte weg nach",
+    "left": "Noch da",
+    "waits": "Das Schloss sitzt",
+    "where": {
+      "outside": "außen an der Zelle",
+      "inside": "in der Zelle"
+    },
+    "unit": {
+      "minutes": "{value} Minuten",
+      "hours": "{value} Stunden",
+      "days": "{value} Tage"
+    },
+    "messenger": {
+      "fresh": {
+        "name": "Gerade ausgeschüttet",
+        "simple": "Die Drüse hat den Boten eben losgeschickt. Das Blut trägt ihn überallhin.",
+        "school": "In diesem Moment ist der Spiegel am höchsten. Von jetzt an baut der Körper ab, und Niere und Leber räumen auf.",
+        "advanced": "Wie schnell ein Hormon wirken kann, hängt daran, wie schnell es verschwindet: kurzes Leben heißt ein Signal, das sich schnell abschalten lässt."
+      },
+      "outside": {
+        "name": "Klopft von außen",
+        "simple": "Dieser Bote kommt nicht in die Zelle. Er klopft an ein Schloss an der Außenseite.",
+        "school": "Wasserlösliche Hormone binden an einen Rezeptor in der Membran. Drinnen gibt eine Kette von Helfern die Nachricht weiter, binnen Sekunden.",
+        "advanced": "Ein gebundenes Hormon stößt viele Helfer an, das Signal wird also tausendfach verstärkt. So lässt Adrenalin fast sofort Glykogen aufbrechen."
+      },
+      "inside": {
+        "name": "Geht mitten hinein",
+        "simple": "Dieser Bote schlüpft durch die Haut der Zelle und wirkt in der Mitte.",
+        "school": "Fettlösliche Hormone gehen durch die Membran und binden an einen Rezeptor, der Gene anschaltet. Neue Eiweiße brauchen Stunden, aber die Wirkung hält.",
+        "advanced": "Der Rezeptor wirkt als Transkriptionsfaktor an der DNA. Darum wirken Steroide langsam, und darum lässt sich ihre Wirkung nicht sofort stoppen."
+      },
+      "gone": {
+        "name": "So gut wie weg",
+        "simple": "Fast nichts ist mehr da. Die Nachricht ist vorbei.",
+        "school": "Nach etwa fünf Halbwertszeiten sind unter 5 % übrig. Kurzlebige Boten müssen immer wieder geschickt werden.",
+        "advanced": "Gerade das kurze Leben macht feine Regelung möglich: Adrenalin lässt sich Minute für Minute nachregeln, während Thyroxin wochenlang einen Pegel hält."
+      },
+      "about": {
+        "simple": "Schnelle Boten sind in Minuten weg, langsame halten Tage.",
+        "school": "Die Zeiten sind die im Blut gemessenen. Sie unterscheiden sich um das Tausendfache, von Adrenalin bis Thyroxin.",
+        "advanced": "Werte aus Standardwerken. An Transporteiweiße gebundene Hormone, wie der größte Teil des Thyroxins, halten weit länger als freie; die Zeit hier gilt für die ganze Menge im Blut."
+      }
+    },
+    "thyroidScene": "Oben das Gehirn, unten die Schilddrüse, dazwischen Boten in beide Richtungen.",
+    "gland": {
+      "label": "Die Drüse ist",
+      "healthy": "Gesund",
+      "destroyed": "Vom Immunsystem angegriffen",
+      "pushed": "Von Antikörpern angetrieben"
+    },
+    "iodine": "Jod im Essen",
+    "tablet": "Thyroxin als Tablette",
+    "thyroxine": "Thyroxin",
+    "tsh": "TSH aus dem Gehirn",
+    "glandSize": "Größe der Drüse",
+    "thyroidState": {
+      "fine": {
+        "name": "Der Kreis hält",
+        "simple": "Thyroxin und TSH passen zusammen. Die Drüse ist so groß, wie sie sein soll.",
+        "school": "Thyroxin bestimmt das Tempo des ganzen Körpers. Das Gehirn misst es und schickt genau so viel TSH, wie nötig ist.",
+        "advanced": "Ein Regelkreis mit steiler Antwort: Der Pegel bleibt eng, obwohl der Bedarf mit Kälte, Schwangerschaft oder Krankheit schwankt."
+      },
+      "goitre": {
+        "name": "Die Drüse wächst",
+        "simple": "Zu wenig Jod. Die Drüse arbeitet härter und wird größer.",
+        "school": "Bei wenig Jod fällt das Thyroxin, das TSH steigt und treibt die Drüse an. Sie wächst, und das zeigt sich als Kropf am Hals.",
+        "advanced": "Jodsalz hat das in vielen Ländern selten gemacht. Weltweit kommen immer noch über 90 % der Kröpfe von Jodmangel."
+      },
+      "low": {
+        "name": "Zu wenig Thyroxin",
+        "simple": "Alles läuft langsam: müde, frierend, langsamer Herzschlag.",
+        "school": "Unterfunktion. Das TSH ist hoch, weil das Gehirn stark antreibt und die Drüse nicht folgen kann.",
+        "advanced": "Halbiertes Thyroxin hebt das TSH etwa hundertfach, darum wird TSH zuerst gemessen. Tabletten mit Thyroxin ersetzen, was fehlt."
+      },
+      "high": {
+        "name": "Zu viel Thyroxin",
+        "simple": "Alles rast: schnelles Herz, Schwitzen, Gewichtsverlust.",
+        "school": "Überfunktion. Das Gehirn stellt sein TSH ein, aber das hilft nicht, wenn der Antrieb nicht vom Gehirn kommt.",
+        "advanced": "Zu viel Thyroxin aus Tabletten wirkt genauso; darum prüft man die Dosis am TSH und nicht am Gefühl."
+      },
+      "pushed": {
+        "name": "Am Gehirn vorbei angetrieben",
+        "simple": "Antikörper treiben die Drüse an und hören nicht auf. Das Gehirn kann sie nicht drosseln.",
+        "school": "Bei Morbus Basedow wirken Antikörper an der Drüse wie TSH. Das TSH selbst sinkt auf null, aber die Drüse macht weiter.",
+        "advanced": "Der Kreis ist an seiner schwächsten Stelle gebrochen: Der Rezeptor wird von außen bedient, also hat die Rückkopplung nichts zu greifen. Medikamente, Jod oder eine Operation stoppen das."
+      },
+      "tablet": {
+        "name": "Tabletten springen ein",
+        "simple": "Die Drüse arbeitet kaum noch, also kommt das Hormon aus der Tablette.",
+        "school": "Bei Hashimoto zerstört das Immunsystem die Drüse langsam. Thyroxin als Tablette ersetzt sie, und das TSH zeigt, ob die Dosis stimmt.",
+        "advanced": "Die Tablette enthält denselben Stoff, den die Drüse macht, mit etwa einer Woche Halbwertszeit, also hält eine am Tag einen gleichmäßigen Pegel."
+      },
+      "about": {
+        "simple": "Die Drüse sitzt vorn am Hals und ist etwa so groß wie zwei Daumen.",
+        "school": "Alles ist als Anteil eines gesunden Körpers angegeben. TSH antwortet sehr steil, darum wird es zuerst gemessen.",
+        "advanced": "Das Modell nutzt die gemessene Regel, dass halbiertes Thyroxin das TSH hundertfach hebt. Wie stark die Drüse auf den Antrieb antwortet und wie sie wächst, ist so gewählt, dass sich das Bild richtig verhält."
+      }
+    }
+  }
+}
