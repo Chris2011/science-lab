@@ -1,5 +1,6 @@
+import { type Level, LEVELS } from '@/exercises/exercises';
+import { type Standing as Trained, useTraining } from '@/exercises/progress';
 import { useProgress } from '@/topics/progress';
-import { useTraining } from '@/exercises/progress';
 import type { Result } from '@/shared/errors';
 import { clean, merge, same } from './merging';
 import { load, save } from './store';
@@ -32,8 +33,17 @@ export function read(): Saved {
   return clean({ quiz: useProgress().stored, exercises: useTraining().stored });
 }
 
-/** Puts a merged copy back into this browser. */
+/**
+ * Puts a merged copy back into this browser. A level the server does not know – from a newer version, or
+ * tampered with – is pulled back to one this build has.
+ */
 export function write(saved: Saved): void {
+  const exercises: Record<string, Trained> = {};
+  for (const [kind, standing] of Object.entries(saved.exercises)) {
+    exercises[kind] = { ...standing, level: asLevel(standing.level) };
+  }
   useProgress().stored = saved.quiz;
-  useTraining().stored = saved.exercises;
+  useTraining().stored = exercises;
 }
+
+const asLevel = (level: number): Level => LEVELS.find((one) => one === level) ?? 1;

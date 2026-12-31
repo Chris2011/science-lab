@@ -10,15 +10,14 @@ function session() {
   const known = ref(!CAN_SIGN_IN);
 
   /** Asks Supabase who is signed in and keeps listening for a change. Does nothing without keys. */
-  function watch(): void {
-    const client = supabase();
+  async function watch(): Promise<void> {
+    const client = await supabase();
     if (!client) {
       return;
     }
-    void client.auth.getSession().then(({ data }) => {
-      userId.value = data.session?.user.id ?? null;
-      known.value = true;
-    });
+    const { data } = await client.auth.getSession();
+    userId.value = data.session?.user.id ?? null;
+    known.value = true;
     client.auth.onAuthStateChange((_event, found) => {
       userId.value = found?.user.id ?? null;
       known.value = true;
@@ -27,7 +26,7 @@ function session() {
 
   /** Sends the person to GitHub and back. The address to come back to is this page. */
   async function signIn(): Promise<Result<null>> {
-    const client = supabase();
+    const client = await supabase();
     if (!client) {
       return fail(new AppError('account/off', 'This build cannot sign anyone in.'));
     }
@@ -44,7 +43,7 @@ function session() {
 
   /** Signs out. What is in this browser stays. */
   async function signOut(): Promise<Result<null>> {
-    const client = supabase();
+    const client = await supabase();
     if (!client) {
       return fail(new AppError('account/off', 'This build cannot sign anyone in.'));
     }

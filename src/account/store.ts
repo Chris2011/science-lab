@@ -10,7 +10,7 @@ const noClient = () => new AppError('account/off', 'This build cannot sign anyon
 
 /** Reads the row of the signed-in person. A row that is not there yet is empty progress, not an error. */
 export async function load(userId: string): Promise<Result<Saved>> {
-  const client = supabase();
+  const client = await supabase();
   if (!client) {
     return fail(noClient());
   }
@@ -27,7 +27,7 @@ export async function load(userId: string): Promise<Result<Saved>> {
 
 /** Writes the row of the signed-in person, making it if it is not there. */
 export async function save(userId: string, saved: Saved): Promise<Result<null>> {
-  const client = supabase();
+  const client = await supabase();
   if (!client) {
     return fail(noClient());
   }
@@ -44,7 +44,7 @@ export async function save(userId: string, saved: Saved): Promise<Result<null>> 
 
 /** Deletes the row. What is in this browser stays; only the copy on the server goes. */
 export async function forget(userId: string): Promise<Result<null>> {
-  const client = supabase();
+  const client = await supabase();
   if (!client) {
     return fail(noClient());
   }
