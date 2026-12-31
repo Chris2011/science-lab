@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- The README shows what the app looks like and links to the published site.
 - A register from A to Z: all 278 pages of the app in one list, grouped by letter, with a search over names, formulas and symbols and a filter for topics, paths, substances, elements and exercises.
 - Looking inside things holds 90 substances now instead of 20: food, medicines, the body's own, household, fuels, plastics and six more metals, each with its shape from PubChem.
 - The list can be searched, filtered by first letter and by what the substance is at room temperature, and it comes in pages.
