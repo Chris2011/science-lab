@@ -5,6 +5,7 @@
  * This file is the library's only barrel: everything else in the app imports files directly.
  */
 export { default as SlAlert } from './SlAlert.vue';
+export { default as SlAlphabet } from './SlAlphabet.vue';
 export { default as SlBadge } from './SlBadge.vue';
 export { default as SlButton } from './SlButton.vue';
 export { default as SlCard } from './SlCard.vue';

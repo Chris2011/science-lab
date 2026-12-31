@@ -1,10 +1,9 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { SlButton, SlChoice, SlEmpty, SlInput } from '@/shared/ui';
+import { SlAlphabet, SlButton, SlChoice, SlEmpty, SlInput } from '@/shared/ui';
 import TopicPage from '@/topics/TopicPage.vue';
-import AlphabetFilter from './AlphabetFilter.vue';
-import { browse, lettersIn, PER_PAGE, PLAIN_STATES, ROOM, type StateId } from './browsing';
+import { ALPHABET, browse, lettersIn, PER_PAGE, PLAIN_STATES, ROOM, type StateId } from './browsing';
 import SubstanceGrid from './SubstanceGrid.vue';
 import { SUBSTANCES } from './substances';
 import { registerSubstanceTexts } from './substanceTexts';
@@ -42,7 +41,13 @@ watch([search, letter, state], () => (page.value = 1));
         />
         <SlChoice v-model="state" :label="t('substances.atRoom', { degrees: n(ROOM) })" :options="states" />
       </div>
-      <AlphabetFilter v-model="letter" :available="letters" />
+      <SlAlphabet
+        v-model="letter"
+        :letters="ALPHABET"
+        :available="letters"
+        :label="t('substances.byLetter')"
+        :all-label="t('substances.allLetters')"
+      />
       <p class="text-sm opacity-80" aria-live="polite">
         {{ t('substances.howMany', { count: n(found.all.length), all: n(SUBSTANCES.length) }) }}
       </p>
