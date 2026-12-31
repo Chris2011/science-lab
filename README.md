@@ -52,6 +52,10 @@ Then open the address it prints.
 Start with the glass of water: scroll, pinch or click to go deeper. At the top you choose the level (simple, school,
 advanced), the language and the theme. Your progress stays in your browser; one button on the start page clears it.
 
+Signing in is optional and switched off unless the build has keys for it. With them, you can sign in with GitHub and
+your progress follows you to another device; only the solved questions and the exercise levels are stored, and one
+button deletes them again. [supabase/README.md](supabase/README.md) says how to set that up.
+
 Developers: setup, structure and rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License

@@ -120,3 +120,11 @@ test('an unknown address shows the not-found page with a way back', async ({ pag
   await page.getByRole('link', { name: 'Back to the start' }).click();
   await expect(page).toHaveURL('/');
 });
+
+test('offers no account when the build has no keys for one', async ({ page }) => {
+  // CI builds without VITE_SUPABASE_URL, so the whole feature must be absent – not merely hidden (ADR-009)
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Your progress' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Your account' })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Sign in with GitHub' })).toHaveCount(0);
+});
