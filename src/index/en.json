@@ -1,0 +1,25 @@
+{
+  "register": {
+    "title": "Everything from A to Z",
+    "lead": "All {count} pages of this app in one list: topics, paths, substances, elements and exercises.",
+    "search": "Search by name, formula or symbol",
+    "whatKind": "What kind?",
+    "howMany": "{count} of {all} entries",
+    "nothing": "Nothing found for \"{search}\".",
+    "pages": "Pages",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "page": "Page {page} of {pages}",
+    "perPage": "{count} per page",
+    "kind": {
+      "all": "Everything ({count})",
+      "topic": "Topic",
+      "path": "Path",
+      "substance": "Substance",
+      "element": "Element",
+      "exercise": "Exercise"
+    },
+    "byLetter": "Filter by first letter",
+    "allLetters": "All"
+  }
+}

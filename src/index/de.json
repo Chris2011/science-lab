@@ -1,0 +1,25 @@
+{
+  "register": {
+    "title": "Alles von A bis Z",
+    "lead": "Alle {count} Seiten dieser App in einer Liste: Themen, Pfade, Stoffe, Elemente und Aufgaben.",
+    "search": "Nach Name, Formel oder Symbol suchen",
+    "whatKind": "Welche Art?",
+    "howMany": "{count} von {all} Einträgen",
+    "nothing": "Nichts gefunden für „{search}\".",
+    "pages": "Seiten",
+    "previousPage": "Vorige Seite",
+    "nextPage": "Nächste Seite",
+    "page": "Seite {page} von {pages}",
+    "perPage": "{count} je Seite",
+    "kind": {
+      "all": "Alles ({count})",
+      "topic": "Thema",
+      "path": "Pfad",
+      "substance": "Stoff",
+      "element": "Element",
+      "exercise": "Aufgabe"
+    },
+    "byLetter": "Nach Anfangsbuchstabe filtern",
+    "allLetters": "Alle"
+  }
+}
