@@ -155,11 +155,23 @@
     }
   },
   "substance": {
+    "aceticAnhydride": {
+      "name": "Acetic anhydride",
+      "simple": "Two vinegar molecules joined, with the water taken out.",
+      "school": "It reacts with almost anything that holds an OH group – which is how aspirin is made from salicylic acid.",
+      "advanced": "It is a watched chemical worldwide, because it is also the step that turns morphine into heroin. Industrially it makes cellulose acetate and aspirin."
+    },
     "acetone": {
       "name": "Acetone",
       "simple": "Nail polish remover. It smells sharp and dries very fast.",
       "school": "It mixes with water and with oil, so it dissolves nearly everything. The body makes a little of it when it burns fat instead of sugar.",
       "advanced": "Fasting or diabetes without insulin raises it: the breath then smells of it. It is the simplest ketone."
+    },
+    "acetonitrile": {
+      "name": "Acetonitrile",
+      "simple": "The solvent of the chemistry lab. It ran short worldwide in 2008.",
+      "school": "Acetonitrile dissolves almost everything and mixes with water – which is why laboratories cannot do without it.",
+      "advanced": "It is a by-product of making acrylonitrile, so when car production fell in 2008 the supply fell with it. The body turns it into cyanide, slowly."
     },
     "acetylcholine": {
       "name": "Acetylcholine",
@@ -178,6 +190,12 @@
       "simple": "It becomes carbon fibre and the hard plastic of toy bricks.",
       "school": "Heated without air, chains of it leave almost pure carbon behind: that is how carbon fibre is made.",
       "advanced": "The nitrile group makes the chain stiff and the fibre strong. Most carbon fibre in the world starts here."
+    },
+    "adipicAcid": {
+      "name": "Adipic acid",
+      "simple": "The other half of nylon, and the sour note in some jellies.",
+      "school": "Adipic acid has an acid group at each end, so it can hold hands on both sides – which is how a chain grows.",
+      "advanced": "Making it releases nitrous oxide, a greenhouse gas 300 times stronger than CO2; abatement plants now destroy most of it. Over two million tonnes a year."
     },
     "adrenaline": {
       "name": "Adrenaline",
@@ -214,6 +232,12 @@
       "simple": "The commonest antibiotic. It makes bacteria burst.",
       "school": "A bacterium builds a wall around itself. Amoxicillin stops that building, so the cell bursts under its own pressure.",
       "advanced": "The beta-lactam ring acylates the transpeptidase, so the peptidoglycan is never cross-linked. Resistant bacteria make beta-lactamase, which is why clavulanic acid is given with it."
+    },
+    "anethole": {
+      "name": "Anethole",
+      "simple": "Aniseed. A drop of it in water turns the drink cloudy white.",
+      "school": "Anethole dissolves in alcohol but not in water. Add water to an aniseed drink and it comes out as tiny droplets – that is the cloud.",
+      "advanced": "The louche effect is a spontaneous emulsion: as the alcohol is diluted, the solubility falls below what is dissolved, and droplets of a few hundred nanometres scatter the light."
     },
     "aniline": {
       "name": "Aniline",
@@ -275,6 +299,12 @@
       "school": "It is in polycarbonate and in the lining of cans. It works a little like oestrogen, which is why many things are made without it now.",
       "advanced": "The effect is weak but the exposure is lifelong. What replaced it, bisphenol S and F, act much the same."
     },
+    "borneol": {
+      "name": "Borneol",
+      "simple": "Close kin of camphor, with a cool pine smell. Used in medicine for centuries.",
+      "school": "Borneol and camphor are almost the same molecule: oxidise the one and you get the other.",
+      "advanced": "Camphor is the ketone, borneol the alcohol. Chinese medicine used it to help other substances through the skin and the blood-brain barrier, which modern work has partly confirmed."
+    },
     "butane": {
       "name": "Butane",
       "simple": "The gas in a lighter. It is liquid under a little pressure.",
@@ -292,6 +322,18 @@
       "simple": "It is in coffee, tea and cola and keeps you awake. Plants make it to keep insects away.",
       "school": "During the day a substance collects in the brain that makes you tired: adenosine. Caffeine fits the same docking sites and blocks them, so the tiredness is not noticed.",
       "advanced": "Caffeine is 1,3,7-trimethylxanthine, an antagonist at adenosine A1 and A2A receptors. Its half-life in adults is about 3 to 7 hours. At normal pressure it sublimes at 178 °C."
+    },
+    "camphor": {
+      "name": "Camphor",
+      "simple": "Cold on the skin, sharp in the nose, and it goes straight from solid to smell.",
+      "school": "Camphor feels cold because it opens the same nerve channel the cold does. Nothing is actually colder.",
+      "advanced": "It is an agonist of TRPM8, the cold receptor, and a weak one of TRPV1. Its vapour pressure is high for a solid, so a block shrinks in the air without ever melting."
+    },
+    "caprolactam": {
+      "name": "Caprolactam",
+      "simple": "Nylon 6 is this one molecule, over and over.",
+      "school": "Open the ring of caprolactam and the ends join to the next one. Do that a few thousand times and you have a nylon thread.",
+      "advanced": "The ring-opening polymerisation needs only water to start. Nylon 6 and nylon 6,6 are almost the same material by two quite different routes."
     },
     "capsaicin": {
       "name": "Capsaicin",
@@ -316,6 +358,12 @@
       "simple": "It kills without smell or taste, out of a broken stove.",
       "school": "It binds to the blood 200 times better than oxygen, so the blood carries no oxygen any more and nothing warns you.",
       "advanced": "It comes from burning with too little air. The treatment is pure oxygen under pressure, which pushes it off the haemoglobin again."
+    },
+    "carvone": {
+      "name": "Carvone",
+      "simple": "One molecule, two smells: spearmint in a mirror, caraway the other way round.",
+      "school": "The two forms are mirror images, like your hands. One smells of mint, the other of caraway – and that is the clearest proof that the nose feels shape.",
+      "advanced": "R-carvone is spearmint, S-carvone caraway. Nothing else differs, not a single bond. The receptors are built of one-handed amino acids, so they cannot help telling them apart."
     },
     "chloroform": {
       "name": "Chloroform",
@@ -377,6 +425,12 @@
       "school": "Muscle keeps creatine with a phosphate on it. In a sprint that phosphate is handed straight to the spent energy carrier.",
       "advanced": "Creatine phosphate rebuilds ATP from ADP faster than any other route, which carries the first 5 to 10 seconds. The body makes about 1 g a day and loses as much as creatinine."
     },
+    "cysteine": {
+      "name": "Cysteine",
+      "simple": "It holds a protein in shape, and it is why hair smells when it burns.",
+      "school": "Two cysteines can hold hands through their sulfur. Those bridges keep a protein folded – and curl your hair.",
+      "advanced": "The disulfide bond is the only covalent cross-link in most proteins. A perm breaks them and sets them again in a new shape."
+    },
     "diamond": {
       "name": "Diamond",
       "simple": "The hardest natural mineral, and yet it is only carbon, like the lead of a pencil.",
@@ -389,11 +443,29 @@
       "school": "Diazepam makes the brake of the brain stronger. It does not open the brake itself, it only helps it work.",
       "advanced": "As a positive allosteric modulator of GABA-A it raises how often the channel opens, not how long. That ceiling is why it is safer alone than the older barbiturates."
     },
+    "dioxane": {
+      "name": "Dioxane",
+      "simple": "It was in every solvent once. Now it is in the groundwater.",
+      "school": "Dioxane mixes with water in any proportion and barely breaks down, so where it was spilled it is still there.",
+      "advanced": "It does not sorb to soil and resists biodegradation, so the plume travels further than the solvent it came with. It is a probable human carcinogen."
+    },
+    "dmso": {
+      "name": "DMSO",
+      "simple": "It goes through skin, and takes what is dissolved in it along.",
+      "school": "Put DMSO on your hand and within a minute you taste garlic. It carries straight through the skin into the blood.",
+      "advanced": "It passes the membrane without a transporter and drags solutes with it – useful, and dangerous for the same reason. It also protects cells from freezing, which is how cell banks work."
+    },
     "dopamine": {
       "name": "Dopamine",
       "simple": "The messenger of wanting something, not of being happy.",
       "school": "It carries signals in the brain about moving and about expecting a reward. In Parkinson's disease the cells that make it die off.",
       "advanced": "It cannot cross from the blood into the brain, so the medicine is L-dopa, its forerunner, which can. Too much of it in some paths belongs to psychosis."
+    },
+    "epichlorohydrin": {
+      "name": "Epichlorohydrin",
+      "simple": "Epoxy glue starts here.",
+      "school": "Epichlorohydrin has a strained three-ring that is eager to open. That is what makes an epoxy set hard.",
+      "advanced": "With bisphenol A it gives the epoxy prepolymer; the hardener then opens the oxirane rings and cross-links the chains. It is itself a carcinogen, which is why the cured resin matters, not the monomer."
     },
     "ethane": {
       "name": "Ethane",
@@ -406,6 +478,12 @@
       "simple": "Nail polish remover, and the smell of pear drops.",
       "school": "Ethyl acetate is made from vinegar and alcohol. It dissolves what water cannot.",
       "advanced": "The ester forms in an acid-catalysed equilibrium with water; taking the water out drives it. In decaffeinated coffee it is the gentle solvent, often called \"natural\" because it is also in fruit."
+    },
+    "ethylVanillin": {
+      "name": "Ethylvanillin",
+      "simple": "Vanilla, but three times stronger. It never grew on a plant.",
+      "school": "Ethylvanillin is vanillin with one carbon more. That tiny change makes it bind the receptor better, so less is needed.",
+      "advanced": "It does not occur in the vanilla pod at all. The extra methylene deepens the pocket fit; most industrial \"vanilla\" is this, not the natural one."
     },
     "ethylene": {
       "name": "Ethylene",
@@ -425,6 +503,12 @@
       "school": "Eugenol is the main oil of the clove. It kills germs and dulls the nerves of a tooth.",
       "advanced": "It blocks voltage-gated sodium channels and acts on TRPV1, which first warms and then numbs. Zinc oxide eugenol is still a dental cement."
     },
+    "farnesol": {
+      "name": "Farnesol",
+      "simple": "Lily of the valley. A fungus uses it to talk to itself.",
+      "school": "Farnesol is a smell in many flowers. Candida, a yeast, uses it as a signal: too many of us here, stop growing threads.",
+      "advanced": "It was the first quorum-sensing molecule found in a eukaryote. It blocks the yeast-to-hypha switch, so a dense colony stays in its harmless form."
+    },
     "folicAcid": {
       "name": "Folic acid",
       "simple": "Needed whenever cells divide, and above all before a baby is born.",
@@ -436,6 +520,12 @@
       "simple": "It preserves things, and it is in some glues.",
       "school": "A gas that dissolves well in water. It ties proteins together, which is why it preserves and why it is bad to breathe.",
       "advanced": "It causes cancer in the nose and throat. The body makes small amounts itself and breaks them down within minutes."
+    },
+    "formicAcid": {
+      "name": "Formic acid",
+      "simple": "What an ant sprays. The name comes from the Latin for ant.",
+      "school": "Formic acid is the simplest acid of its kind. Ants and some bees make it, and nettles put it in their sting.",
+      "advanced": "It was first got by distilling ants, which is where the name comes from. It is being looked at as a hydrogen store: it holds 4.4 % hydrogen by weight and is a liquid."
     },
     "freon": {
       "name": "Cooling gas R-13",
@@ -449,11 +539,23 @@
       "school": "Same formula as glucose, different shape: a ring of five instead of six. The liver takes nearly all of it, unlike glucose, which every cell can use.",
       "advanced": "Fructose enters glycolysis past its own regulation, which is why a lot of it goes to fat in the liver. In water it swaps between ring and chain forms."
     },
+    "furan": {
+      "name": "Furan",
+      "simple": "A five-ring with oxygen. It forms wherever food is roasted.",
+      "school": "Furan appears by itself when food is heated – in coffee, in tinned food. Little of it is left once the cup is open.",
+      "advanced": "It is aromatic although it has an oxygen, because one lone pair joins the pi system. It is volatile enough that stirring an open jar removes much of it."
+    },
     "gaba": {
       "name": "GABA",
       "simple": "The brake of the brain. Without it the nerves would never stop firing.",
       "school": "GABA tells a nerve cell to be quiet. About one cell in five in the brain speaks with it.",
       "advanced": "GABA-A is a chloride channel; letting chloride in makes the cell harder to fire. Benzodiazepines, alcohol and anaesthetics all act on it, at different places."
+    },
+    "galactose": {
+      "name": "Galactose",
+      "simple": "The other half of milk sugar.",
+      "school": "Lactose is glucose plus galactose. Babies have the enzyme to split it; many adults lose it.",
+      "advanced": "It differs from glucose at one carbon only. Galactosaemia, where the body cannot convert it, is why newborns are screened for it."
     },
     "gallicAcid": {
       "name": "Gallic acid",
@@ -466,6 +568,12 @@
       "simple": "It melts in your hand. Hold a piece and it turns into a puddle.",
       "school": "Its melting point is 30 °C, just below body heat. It stays liquid up to 2,204 °C, the widest range of any metal.",
       "advanced": "It wets glass and most metals and makes aluminium brittle in minutes, which is why it is banned on aircraft."
+    },
+    "geraniol": {
+      "name": "Geraniol",
+      "simple": "Rose. Bees leave it behind to mark the way to a flower.",
+      "school": "Geraniol is the main smell of rose oil. A bee drops it at a good flower so the next bee finds it.",
+      "advanced": "It is the open-chain parent of many terpenes: the plant folds it into menthol, limonene and more. Mosquitoes avoid it, which is why it is in many repellents."
     },
     "glucose": {
       "name": "Glucose",
@@ -533,6 +641,12 @@
       "school": "Cells of the immune system store it and let it out on contact with something they take for an enemy. It opens vessels and makes them leak.",
       "advanced": "Four receptors, H1 to H4: H1 for allergy, H2 for stomach acid. Antihistamines block H1, acid blockers H2."
     },
+    "hydrazine": {
+      "name": "Hydrazine",
+      "simple": "Rocket fuel that needs no spark: it burns on contact.",
+      "school": "Hydrazine is two nitrogens with hydrogen. It is very poisonous, but it fires reliably in space without ignition.",
+      "advanced": "Over an iridium catalyst it decomposes to nitrogen, hydrogen and ammonia, giving thrust from one tank. Satellites use it exactly for that reliability."
+    },
     "hydrochloricAcid": {
       "name": "Hydrochloric acid",
       "simple": "The acid in your stomach, strong enough to dissolve metal.",
@@ -562,6 +676,12 @@
       "simple": "Against pain and swelling, for example after a sprain.",
       "school": "It blocks the enzymes COX-1 and COX-2, which make the messengers of pain and swelling. It works where it hurts, unlike paracetamol.",
       "advanced": "COX-1 also protects the stomach, which is why it can hurt the stomach lining. The (S) mirror form works; the body turns part of the (R) one into it."
+    },
+    "imidazole": {
+      "name": "Imidazole",
+      "simple": "It sits in the middle of almost every enzyme that cuts something.",
+      "school": "Imidazole is the side chain of histidine. It can both take and give a proton at the pH of the body – which is what an enzyme needs.",
+      "advanced": "Its pKa of about 6 is the reason: at physiological pH it is half protonated, so it can act as acid or base in the same catalytic cycle. It also binds the iron in haem."
     },
     "indigo": {
       "name": "Indigo",
@@ -599,17 +719,53 @@
       "school": "A thin sheet stops X-rays, which is why aprons at the dentist hold it. It damages the brain, above all in children.",
       "advanced": "It is the end of three natural decay chains, which is why it is stable. No amount of it in the blood is known to be safe."
     },
+    "levodopa": {
+      "name": "Levodopa",
+      "simple": "Against Parkinson's. Dopamine itself cannot get into the brain, but this can.",
+      "school": "In Parkinson's the brain is short of dopamine. Dopamine cannot cross from the blood, but levodopa can – and the brain turns it into dopamine.",
+      "advanced": "It uses the LAT1 transporter for large amino acids, which dopamine cannot. It is given with carbidopa, which stops the conversion happening in the body before it arrives."
+    },
     "limonene": {
       "name": "Limonene",
       "simple": "The smell of orange peel. Squeeze a peel near a flame and it flashes.",
       "school": "A hydrocarbon from the peel of citrus fruit. Its two mirror forms smell different: one of orange, the other of lemon or turpentine.",
       "advanced": "A terpene, built from two isoprene units. It dissolves fat and oil, which is why it is used as a cleaner instead of petroleum."
     },
+    "linalool": {
+      "name": "Linalool",
+      "simple": "The smell of lavender, and of half the soaps in the shop.",
+      "school": "Over two hundred plants make linalool. It calms insects away and draws bees in – the same molecule doing two jobs.",
+      "advanced": "It comes in two mirror images: one smells of lavender, the other of coriander. The nose tells them apart because its receptors are themselves one-handed."
+    },
+    "linoleicAcid": {
+      "name": "Linoleic acid",
+      "simple": "Your body cannot make it. Without it the skin cannot hold water.",
+      "school": "Linoleic acid has two bends. The body needs it but cannot build it, so it must come from food.",
+      "advanced": "Mammals cannot put a double bond beyond C9. It is the parent of the omega-6 line and of ceramides in the skin barrier."
+    },
+    "loratadine": {
+      "name": "Loratadine",
+      "simple": "Hay fever, without making you sleepy.",
+      "school": "Histamine makes the nose run and the eyes itch. Loratadine blocks its receptor – and unlike the old ones, it hardly reaches the brain.",
+      "advanced": "It is kept out by P-glycoprotein at the blood-brain barrier, which is the whole point of the second generation. The liver turns it into desloratadine, which does most of the work."
+    },
+    "lysine": {
+      "name": "Lysine",
+      "simple": "Grain is short of it, which is why rice alone is not enough.",
+      "school": "Lysine must come from food. Cereals hold little, pulses plenty – which is why rice and beans go together.",
+      "advanced": "It is the limiting amino acid in cereal protein. Its free amino group is where sugars attach in the Maillard reaction, so browning destroys exactly what was scarce."
+    },
     "malicAcid": {
       "name": "Malic acid",
       "simple": "The sourness of a green apple.",
       "school": "Malic acid sits in unripe fruit. As the fruit ripens, it is used up and sugar takes its place.",
       "advanced": "It is a step in the citric acid cycle in every cell. In wine, bacteria turn the sharp malic acid into the softer lactic acid – the malolactic fermentation."
+    },
+    "maltose": {
+      "name": "Maltose",
+      "simple": "The sugar of malt. Chew bread long enough and you taste it.",
+      "school": "Maltose is two glucose rings. Starch is cut into it – in the mouth by spit, in the grain by sprouting.",
+      "advanced": "Amylase takes starch down to maltose, maltase to glucose. Brewing rests on it: the mash makes it, the yeast eats it."
     },
     "melatonin": {
       "name": "Melatonin",
@@ -647,11 +803,29 @@
       "school": "One carbon less than ethanol, and that is the whole difference. The body turns it into formic acid, which destroys the optic nerve.",
       "advanced": "The antidote is ethanol or fomepizole: both keep the enzyme busy so the methanol leaves unchanged. Even 10 ml can blind."
     },
+    "methionine": {
+      "name": "Methionine",
+      "simple": "Every protein begins with it.",
+      "school": "When a cell builds a protein, methionine is always the first brick. It may be cut off later.",
+      "advanced": "AUG is the start codon, so translation begins here. As S-adenosylmethionine it is also the cell's universal methyl donor."
+    },
     "morphine": {
       "name": "Morphine",
       "simple": "The strongest usual painkiller, made from poppies.",
       "school": "It binds the receptors the body uses for its own painkillers. It takes the pain and the fear of it, and it makes people dependent.",
       "advanced": "It fits the µ-opioid receptor. The same receptors in the brain stem slow the breathing, which is what an overdose kills with."
+    },
+    "morpholine": {
+      "name": "Morpholine",
+      "simple": "It keeps rust out of steam pipes, and coats apples.",
+      "school": "Morpholine is added to boiler water: it keeps the water slightly alkaline, so the pipes do not rust.",
+      "advanced": "It is volatile enough to travel with the steam and protect the whole circuit, unlike a non-volatile base that would stay in the boiler."
+    },
+    "myrcene": {
+      "name": "Myrcene",
+      "simple": "Hops, bay and mango. It is what makes beer smell of beer.",
+      "school": "Myrcene is the commonest smell in hops. Light and air destroy it, which is why old beer loses its freshness.",
+      "advanced": "It is the simplest open-chain monoterpene and the one plants build the ringed ones from. In hops it is lost first on storage, which is why aroma hops are added late."
     },
     "naphthalene": {
       "name": "Naphthalene",
@@ -659,11 +833,23 @@
       "school": "Naphthalene is two benzene rings fused together. It evaporates from the solid, so a ball slowly disappears.",
       "advanced": "Ten carbon atoms share one cloud of electrons across both rings. The vapour pressure is high for a solid, about 10 Pa at room temperature – that is why you smell it."
     },
+    "naproxen": {
+      "name": "Naproxen",
+      "simple": "A painkiller that lasts longer than ibuprofen.",
+      "school": "Naproxen blocks the enzyme that makes the signals of pain and swelling. It stays in the body longer, so twice a day is enough.",
+      "advanced": "It inhibits COX-1 and COX-2 non-selectively, with a half-life of 14 hours. Only the S form works; it is sold as that one alone."
+    },
     "neon": {
       "name": "Neon",
       "simple": "The red light of old signs.",
       "school": "Electricity through the gas makes it send out its own red-orange light. Every other colour of such a sign comes from another gas or a coating.",
       "advanced": "Its lines lie at 585 to 703 nm. It is the most inert of all: not a single stable compound of it is known."
+    },
+    "nerolidol": {
+      "name": "Nerolidol",
+      "simple": "Fresh bark and flowers. A plant under attack calls for help with it.",
+      "school": "When a caterpillar bites a leaf, the plant gives off nerolidol. Wasps that eat caterpillars smell it and come.",
+      "advanced": "It is a herbivore-induced volatile: the damage switches on the synthase, and the wasp is drawn to the plant that is being eaten, not to the caterpillar itself."
     },
     "nicotinamide": {
       "name": "Nicotinamide",
@@ -707,6 +893,18 @@
       "school": "The ovaries make it. It runs the cycle, builds the lining of the womb and keeps the bones strong.",
       "advanced": "Only one hydroxyl group tells it from testosterone, from which the body makes it. After the menopause it falls, and the bones lose substance."
     },
+    "oleicAcid": {
+      "name": "Oleic acid",
+      "simple": "Olive oil. One kink in the chain is why it is liquid.",
+      "school": "A straight fat packs tightly and is solid. The one bend in oleic acid stops that – so the oil stays liquid.",
+      "advanced": "The cis double bond at C9 puts a 30° kink in the chain. Hydrogenate it and you get stearic acid, which is solid; do it badly and you get the trans form, which packs like a saturated fat."
+    },
+    "omega3": {
+      "name": "Omega-3 (EPA)",
+      "simple": "Fish oil. Fish get it from algae, not the other way round.",
+      "school": "Five bends make this fat very floppy, which is why cold-water fish stay soft in icy water.",
+      "advanced": "Eicosapentaenoic acid is the start of the resolvins, which end inflammation rather than cause it. Algae make it; the fish only store it."
+    },
     "omeprazole": {
       "name": "Omeprazole",
       "simple": "It stops heartburn by turning the acid pump of the stomach off.",
@@ -731,6 +929,12 @@
       "school": "Ozone is oxygen with three atoms instead of two. In the ozone layer, 15 to 35 km up, it absorbs ultraviolet light. Near the ground it forms from exhaust gases in the sun.",
       "advanced": "O₃ is bent (117°) with two equal bonds of order 1.5; the drawing shows one of the two resonance forms. It absorbs between 200 and 310 nm in the Hartley band."
     },
+    "palmiticAcid": {
+      "name": "Palmitic acid",
+      "simple": "The commonest fat in nature, and the one the body builds itself.",
+      "school": "A straight chain with no bend packs tightly, so palmitic acid is solid at room temperature.",
+      "advanced": "Fatty acid synthase stops at sixteen carbons, so it is the end point of synthesis in every animal. Everything longer or unsaturated is made from it."
+    },
     "paracetamol": {
       "name": "Paracetamol",
       "simple": "Against pain and fever. One of the most used medicines there is.",
@@ -749,6 +953,12 @@
       "school": "Phenol is benzene with an OH group. That group makes it a weak acid and lets it kill germs.",
       "advanced": "The ring stabilises the phenolate, so it is about a million times more acidic than an alcohol. Lister sprayed it in the operating theatre in 1867 and cut deaths sharply."
     },
+    "phosgene": {
+      "name": "Phosgene",
+      "simple": "A war gas that smells of fresh hay. It is also in every polycarbonate.",
+      "school": "Phosgene killed most of those who died by gas in the First World War. Today it is made and used in closed plants, never stored.",
+      "advanced": "It reacts with the lung's water to make hydrochloric acid, hours after breathing it. Industry needs it for polycarbonate and isocyanates, so it is made on the spot in the amount being used."
+    },
     "phosphine": {
       "name": "Phosphine",
       "simple": "A very poisonous gas that smells of garlic and glows in a swamp.",
@@ -761,11 +971,41 @@
       "school": "A weaker acid than the other mineral ones. It is also what phosphate fertiliser is made from, and it keeps rust from spreading.",
       "advanced": "Three protons, given away at pH 2.1, 7.2 and 12.3. The middle one is why phosphate buffers blood and cells so well."
     },
+    "phthalicAcid": {
+      "name": "Phthalic acid",
+      "simple": "Its esters make plastic soft – and that is the problem.",
+      "school": "Phthalates are made from it. They slip between the chains of PVC and let them slide, which is what makes a plastic flexible.",
+      "advanced": "They are not bonded to the polymer, so they leach out over time – the smell of a new car, and why some are now restricted in toys."
+    },
+    "pinene": {
+      "name": "Pinene",
+      "simple": "The smell of a pine forest. It is also what turpentine is made of.",
+      "school": "Pines give off so much pinene that on a hot day a haze stands over the forest – the molecules meet the air and become tiny droplets.",
+      "advanced": "Oxidised in the air it forms secondary organic aerosol, which is the blue haze over wooded hills. It is the start of the industrial route to camphor."
+    },
+    "piperidine": {
+      "name": "Piperidine",
+      "simple": "The ring in pepper, and in a great many medicines.",
+      "school": "Piperidine is a six-ring with a nitrogen. It gave pepper its name and is a building block of countless drugs.",
+      "advanced": "The chair conformation with the lone pair equatorial is the common one. It is a strong, nucleophilic base, used for the Knoevenagel condensation."
+    },
     "piperine": {
       "name": "Piperine",
       "simple": "The bite of black pepper.",
       "school": "Piperine makes the tongue feel heat, but it is a different molecule from the one in chilli and the feeling fades faster.",
       "advanced": "Like capsaicin it opens TRPV1, with a lower affinity. It also slows the liver enzyme CYP3A4, which is why pepper raises the level of some medicines in the blood."
+    },
+    "progesterone": {
+      "name": "Progesterone",
+      "simple": "The hormone that makes a pregnancy possible and keeps it going.",
+      "school": "Progesterone prepares the womb and keeps it quiet, so a pregnancy is not thrown off.",
+      "advanced": "It comes from the corpus luteum and later the placenta. The fall at the end is one of the signals for birth; the pill holds it high so no egg is released."
+    },
+    "proline": {
+      "name": "Proline",
+      "simple": "The odd one out: it kinks a protein chain where it sits.",
+      "school": "Proline is the only amino acid whose side chain joins back to its own backbone. That ring stops the chain going straight.",
+      "advanced": "Its ring removes the amide hydrogen, so it cannot donate a hydrogen bond and breaks helices. Collagen is almost a third proline and hydroxyproline."
     },
     "propane": {
       "name": "Propane",
@@ -785,11 +1025,23 @@
       "school": "The body builds it in eight steps and puts an iron atom in at the very end. The ring is what holds that iron in place.",
       "advanced": "Four nitrogen atoms point into the middle and grip the iron. Lead blocks the last step, which is one way lead poisoning shows itself."
     },
+    "pyridine": {
+      "name": "Pyridine",
+      "simple": "Like benzene, but with a nitrogen. It smells terrible.",
+      "school": "Swap one carbon of benzene for a nitrogen and you get pyridine. The ring stays flat, but the smell and the chemistry change completely.",
+      "advanced": "The nitrogen lone pair sits in the ring plane, not in the pi system, so the ring stays aromatic and the molecule is a base. It is the parent of niacin and of countless medicines."
+    },
     "quinine": {
       "name": "Quinine",
       "simple": "Against malaria, and what makes tonic water bitter.",
       "school": "It comes from the bark of the cinchona tree and was the first thing that worked against malaria. It glows blue under ultraviolet light.",
       "advanced": "It kills the parasite in the red blood cell by stopping it from packing away the haem it frees. The glow is used to check how bright a lamp is."
+    },
+    "ranitidine": {
+      "name": "Ranitidine",
+      "simple": "It once stopped stomach acid. It was taken off the market in 2020.",
+      "school": "Ranitidine blocked a different receptor than today's medicines. It was withdrawn after a contaminant that can cause cancer was found in it.",
+      "advanced": "The H2 blocker was found to carry NDMA, which forms from the molecule itself over time and in heat. That is why the recall was worldwide and permanent."
     },
     "riboflavin": {
       "name": "Riboflavin",
@@ -797,11 +1049,23 @@
       "school": "Riboflavin carries hydrogen from one molecule to another, so the cell can get energy out of food.",
       "advanced": "As FMN and FAD it takes one or two electrons at a time, which is rare – it is why flavins sit where one-electron and two-electron chemistry meet."
     },
+    "ribose": {
+      "name": "Ribose",
+      "simple": "The sugar in the backbone of RNA. DNA uses one oxygen less.",
+      "school": "Ribose is the R in RNA. DNA uses deoxyribose, which lacks one oxygen – and that single difference makes DNA the more durable of the two.",
+      "advanced": "The 2'-OH of ribose attacks its own backbone, so RNA hydrolyses in hours where DNA lasts millennia. That is why the archive is DNA and the working copy RNA."
+    },
     "saccharin": {
       "name": "Saccharin",
       "simple": "The oldest sweetener, found by accident in 1879 by a chemist who did not wash his hands.",
       "school": "Saccharin is 300 times sweeter than sugar and leaves the body unchanged. At higher amounts it tastes a little bitter afterwards.",
       "advanced": "The bitter aftertaste comes from the T2R31 and T2R43 bitter receptors, which it hits as well. People differ in those genes, so some taste it and some do not."
+    },
+    "safrole": {
+      "name": "Safrole",
+      "simple": "Sassafras: the old smell of root beer, now forbidden in food.",
+      "school": "Safrole tasted good but turned out to damage the liver. Since 1960 it is not allowed in food in most countries.",
+      "advanced": "The liver turns it into 1-hydroxysafrole and then an ester that attacks DNA. It is also a watched chemical, because MDMA is made from it."
     },
     "salbutamol": {
       "name": "Salbutamol",
@@ -827,11 +1091,23 @@
       "school": "Silane is the silicon brother of methane. The silicon-hydrogen bond is much weaker, which is why it burns at once.",
       "advanced": "It is how silicon is laid down on a chip: at 600 °C it falls apart on the wafer and leaves a layer. Silicon chains stay short, which is why life is built from carbon."
     },
+    "sildenafil": {
+      "name": "Sildenafil",
+      "simple": "It was meant for the heart. It turned out to do something else.",
+      "school": "The trial for angina failed, but the men in it did not want to give the tablets back. That is how the use was found.",
+      "advanced": "It inhibits PDE5, so cGMP stays high and the smooth muscle relaxes. It is still used for pulmonary hypertension – the heart indication, arrived at the long way round."
+    },
     "silica": {
       "name": "Silica",
       "simple": "Sand, quartz and glass are all made of it.",
       "school": "Each silicon atom holds four oxygen atoms, and each oxygen joins two silicons. That net runs through the whole grain.",
       "advanced": "In quartz the net is ordered, in glass it is not – the same bonds, frozen without a lattice. It is why glass has no melting point but only slowly goes soft."
+    },
+    "sorbitol": {
+      "name": "Sorbitol",
+      "simple": "Sugar-free chewing gum. It cools the tongue and feeds no tooth decay.",
+      "school": "Sorbitol tastes sweet but bacteria in the mouth cannot use it, so it does not make holes in teeth.",
+      "advanced": "Dissolving it takes heat from the mouth, hence the cool. The gut absorbs it slowly, and what is left draws water in – which is why too much loosens the bowels."
     },
     "styrene": {
       "name": "Styrene",
@@ -857,11 +1133,23 @@
       "school": "It is made more than any other chemical. It pulls water out of things, which is why sugar turns into a pillar of carbon in it.",
       "advanced": "Diluting goes acid into water, never the other way: the heat would spit it out. Two protons, the first given away completely."
     },
+    "terpineol": {
+      "name": "Terpineol",
+      "simple": "Lilac. It smells of flowers and is in almost every perfume.",
+      "school": "Terpineol comes out of pine oil cheaply, which is why it is in so many soaps and scents.",
+      "advanced": "Four isomers exist; the alpha one carries the lilac note. It is made industrially by hydrating pinene, the forest smell turned into a flower one."
+    },
     "testosterone": {
       "name": "Testosterone",
       "simple": "The hormone that makes a voice deep and a beard grow.",
       "school": "It is made in the testes and in smaller amounts in women, in the ovaries. It builds muscle and bone and sets off puberty in boys.",
       "advanced": "It goes into the cell and switches genes on. Part of it is turned into oestradiol, which is why it also works through that path."
+    },
+    "tetracycline": {
+      "name": "Tetracycline",
+      "simple": "It stains growing teeth, so children do not get it.",
+      "school": "Tetracycline stops bacteria building proteins. It also binds calcium, which is why it colours teeth that are still forming.",
+      "advanced": "It blocks the A site of the 30S ribosome. The chelate with calcium is also why milk taken with it stops it being absorbed."
     },
     "theobromine": {
       "name": "Theobromine",
@@ -869,11 +1157,23 @@
       "school": "A relative of caffeine, weaker and longer lasting. Cocoa has far more of it than caffeine.",
       "advanced": "Dogs and cats clear it very slowly, so chocolate poisons them. In people the half-life is 7 to 12 hours."
     },
+    "thf": {
+      "name": "THF",
+      "simple": "A ring of four carbons and one oxygen, and the solvent that dissolves plastics.",
+      "school": "THF dissolves PVC and many other plastics. In the air it slowly makes peroxides, which can explode.",
+      "advanced": "The ether oxygen makes it a good Lewis base, which is why Grignard reactions run in it. Old bottles must be tested for peroxide before being distilled to dryness."
+    },
     "thiamine": {
       "name": "Thiamine",
       "simple": "Vitamin B1. Without it the nerves go wrong – the illness is called beriberi.",
       "school": "Thiamine helps the cell to break sugar down. Nerves need a lot of sugar, so they suffer first.",
       "advanced": "Thiamine pyrophosphate is the cofactor of pyruvate dehydrogenase and transketolase. Polished rice loses it with the husk, which is how beriberi was first explained."
+    },
+    "thymol": {
+      "name": "Thymol",
+      "simple": "Thyme. It kills germs, which is why it is in mouthwash.",
+      "school": "Thymol tears holes in the skin of a germ. That is hard to get used to, so resistance to it is rare.",
+      "advanced": "It inserts into the membrane and lets ions leak out. Beekeepers use it against varroa mites, because the mite dies at a dose the bee survives."
     },
     "thyroxine": {
       "name": "Thyroxine",
@@ -887,11 +1187,23 @@
       "school": "Benzene with one carbon more, and far less dangerous because the body can break it down. It dissolves paint, glue and rubber.",
       "advanced": "The methyl group is the way out: the body turns it into benzoic acid and lets it go. That is the whole difference to benzene."
     },
+    "tryptophan": {
+      "name": "Tryptophan",
+      "simple": "The amino acid your body makes serotonin and melatonin out of.",
+      "school": "Tryptophan has to come from food. From it the body builds the molecules of mood and of sleep.",
+      "advanced": "It is the rarest of the twenty, and the biggest. Its indole ring absorbs at 280 nm, which is how protein is measured in a cuvette."
+    },
     "tungsten": {
       "name": "Tungsten",
       "simple": "It melts higher than anything else: 3,422 °C. It was the wire in light bulbs.",
       "school": "Nothing else stays solid that hot, which is why it glowed in bulbs for a hundred years without melting.",
       "advanced": "With carbon it makes tungsten carbide, nearly as hard as diamond, which is what drills and cutting tools are tipped with."
+    },
+    "tyrosine": {
+      "name": "Tyrosine",
+      "simple": "From it come dopamine, adrenaline and the colour of your skin.",
+      "school": "Tyrosine is the start of a whole family: transmitters, the thyroid hormone, and melanin.",
+      "advanced": "Tyrosinase makes melanin from it; the same enzyme browns a cut apple. In albinism that enzyme is missing or weak."
     },
     "urea": {
       "name": "Urea",

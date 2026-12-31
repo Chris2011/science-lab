@@ -155,11 +155,23 @@
     }
   },
   "substance": {
+    "aceticAnhydride": {
+      "name": "Essigsäureanhydrid",
+      "simple": "Zwei Essigmoleküle zusammengefügt, das Wasser herausgenommen.",
+      "school": "Es reagiert mit fast allem, was eine OH-Gruppe hat – so entsteht aus Salicylsäure das Aspirin.",
+      "advanced": "Es ist weltweit überwacht, weil es auch der Schritt von Morphin zu Heroin ist. Industriell macht es Celluloseacetat und Aspirin."
+    },
     "acetone": {
       "name": "Aceton",
       "simple": "Nagellackentferner. Es riecht scharf und trocknet sehr schnell.",
       "school": "Es mischt sich mit Wasser und mit Öl und löst darum fast alles. Der Körper bildet etwas davon, wenn er Fett statt Zucker verbrennt.",
       "advanced": "Fasten oder Diabetes ohne Insulin heben den Spiegel: Dann riecht der Atem danach. Es ist das einfachste Keton."
+    },
+    "acetonitrile": {
+      "name": "Acetonitril",
+      "simple": "Das Lösungsmittel des Chemielabors. 2008 wurde es weltweit knapp.",
+      "school": "Acetonitril löst fast alles und mischt sich mit Wasser – deshalb kommen Labore nicht ohne aus.",
+      "advanced": "Es fällt bei der Acrylnitrilherstellung nebenbei an, deshalb brach mit der Autoproduktion 2008 auch der Nachschub ein. Der Körper macht daraus langsam Cyanid."
     },
     "acetylcholine": {
       "name": "Acetylcholin",
@@ -178,6 +190,12 @@
       "simple": "Daraus wird Kohlefaser und der harte Kunststoff von Spielbausteinen.",
       "school": "Ohne Luft erhitzt lassen Ketten daraus fast reinen Kohlenstoff zurück: So entsteht Kohlefaser.",
       "advanced": "Die Nitrilgruppe macht die Kette steif und die Faser fest. Die meiste Kohlefaser der Welt beginnt hier."
+    },
+    "adipicAcid": {
+      "name": "Adipinsäure",
+      "simple": "Die andere Hälfte von Nylon, und die Säure in manchem Gelee.",
+      "school": "Adipinsäure hat an jedem Ende eine Säuregruppe, kann also auf beiden Seiten Hände halten – so wächst eine Kette.",
+      "advanced": "Ihre Herstellung setzt Lachgas frei, ein 300-mal stärkeres Treibhausgas als CO2; Anlagen zerstören es heute größtenteils. Über zwei Millionen Tonnen im Jahr."
     },
     "adrenaline": {
       "name": "Adrenalin",
@@ -214,6 +232,12 @@
       "simple": "Das häufigste Antibiotikum. Es lässt Bakterien platzen.",
       "school": "Ein Bakterium baut eine Wand um sich. Amoxicillin stoppt diesen Bau, und die Zelle platzt unter ihrem eigenen Druck.",
       "advanced": "Der Beta-Lactam-Ring acyliert die Transpeptidase, das Peptidoglykan wird nie quervernetzt. Resistente Bakterien machen Beta-Lactamase – deshalb gibt man Clavulansäure dazu."
+    },
+    "anethole": {
+      "name": "Anethol",
+      "simple": "Anis. Ein Tropfen Wasser macht das Getränk milchig weiß.",
+      "school": "Anethol löst sich in Alkohol, aber nicht in Wasser. Gibt man Wasser in einen Anisschnaps, fällt es als winzige Tröpfchen aus – das ist die Trübung.",
+      "advanced": "Der Louche-Effekt ist eine spontane Emulsion: Beim Verdünnen sinkt die Löslichkeit unter das Gelöste, und Tröpfchen von einigen hundert Nanometern streuen das Licht."
     },
     "aniline": {
       "name": "Anilin",
@@ -275,6 +299,12 @@
       "school": "Es steckt in Polycarbonat und in der Innenbeschichtung von Dosen. Es wirkt ein wenig wie Östrogen, darum kommt vieles heute ohne aus.",
       "advanced": "Die Wirkung ist schwach, die Belastung aber lebenslang. Die Ersatzstoffe Bisphenol S und F wirken weitgehend genauso."
     },
+    "borneol": {
+      "name": "Borneol",
+      "simple": "Naher Verwandter des Kampfers, kühl und harzig. Seit Jahrhunderten in der Medizin.",
+      "school": "Borneol und Kampfer sind fast dasselbe Molekül: Oxidiert man das eine, erhält man das andere.",
+      "advanced": "Kampfer ist das Keton, Borneol der Alkohol. Die chinesische Medizin nutzte es, um andere Stoffe durch Haut und Blut-Hirn-Schranke zu bringen – teils bestätigt."
+    },
     "butane": {
       "name": "Butan",
       "simple": "Das Gas im Feuerzeug. Unter leichtem Druck ist es flüssig.",
@@ -292,6 +322,18 @@
       "simple": "Es steckt in Kaffee, Tee und Cola und hält dich wach. Pflanzen bilden es, um Insekten fernzuhalten.",
       "school": "Im Lauf des Tages sammelt sich im Gehirn ein Stoff, der müde macht: Adenosin. Koffein passt an dieselben Andockstellen und blockiert sie, die Müdigkeit wird nicht bemerkt.",
       "advanced": "Koffein ist 1,3,7-Trimethylxanthin, ein Antagonist an den Adenosinrezeptoren A1 und A2A. Die Halbwertszeit beträgt bei Erwachsenen etwa 3 bis 7 Stunden. Bei Normaldruck sublimiert es bei 178 °C."
+    },
+    "camphor": {
+      "name": "Kampfer",
+      "simple": "Kalt auf der Haut, scharf in der Nase, und er geht vom Festen direkt in den Duft.",
+      "school": "Kampfer fühlt sich kalt an, weil er denselben Nervenkanal öffnet wie echte Kälte. Kälter ist dabei nichts.",
+      "advanced": "Er ist Agonist von TRPM8, dem Kältefühler, und schwach von TRPV1. Sein Dampfdruck ist für einen Feststoff hoch, deshalb schrumpft ein Block an der Luft, ohne je zu schmelzen."
+    },
+    "caprolactam": {
+      "name": "Caprolactam",
+      "simple": "Nylon 6 ist dieses eine Molekül, immer wieder.",
+      "school": "Öffne den Ring des Caprolactams, und die Enden hängen sich ans nächste. Ein paar tausend Mal, und du hast einen Nylonfaden.",
+      "advanced": "Die ringöffnende Polymerisation braucht nur Wasser zum Start. Nylon 6 und Nylon 6,6 sind fast derselbe Stoff auf zwei ganz verschiedenen Wegen."
     },
     "capsaicin": {
       "name": "Capsaicin",
@@ -316,6 +358,12 @@
       "simple": "Es tötet ohne Geruch und Geschmack, aus einem defekten Ofen.",
       "school": "Es bindet 200-mal besser ans Blut als Sauerstoff, das Blut trägt also keinen Sauerstoff mehr, und nichts warnt dich.",
       "advanced": "Es entsteht beim Verbrennen mit zu wenig Luft. Behandelt wird mit reinem Sauerstoff unter Druck, der es wieder vom Hämoglobin verdrängt."
+    },
+    "carvone": {
+      "name": "Carvon",
+      "simple": "Ein Molekül, zwei Düfte: spiegelverkehrt Minze, andersherum Kümmel.",
+      "school": "Die beiden Formen sind Spiegelbilder wie deine Hände. Eine riecht nach Minze, die andere nach Kümmel – der klarste Beweis, dass die Nase Form erfühlt.",
+      "advanced": "R-Carvon ist grüne Minze, S-Carvon Kümmel. Sonst unterscheidet sie nichts, keine einzige Bindung. Die Fühler bestehen aus einhändigen Aminosäuren und können gar nicht anders."
     },
     "chloroform": {
       "name": "Chloroform",
@@ -377,6 +425,12 @@
       "school": "Der Muskel hält Kreatin mit einem Phosphat daran. Beim Sprint wird dieses Phosphat direkt an den leeren Energieträger gereicht.",
       "advanced": "Kreatinphosphat baut ATP aus ADP schneller nach als jeder andere Weg und trägt die ersten 5 bis 10 Sekunden. Der Körper macht etwa 1 g am Tag und verliert ebenso viel als Kreatinin."
     },
+    "cysteine": {
+      "name": "Cystein",
+      "simple": "Es hält ein Eiweiß in Form, und deshalb stinkt Haar beim Verbrennen.",
+      "school": "Zwei Cysteine können sich über ihren Schwefel an den Händen fassen. Diese Brücken halten ein Eiweiß gefaltet – und locken dein Haar.",
+      "advanced": "Die Disulfidbrücke ist die einzige kovalente Quervernetzung der meisten Eiweiße. Eine Dauerwelle bricht sie und setzt sie in neuer Form wieder."
+    },
     "diamond": {
       "name": "Diamant",
       "simple": "Das härteste Mineral der Natur, und doch nur Kohlenstoff, wie die Mine eines Bleistifts.",
@@ -389,11 +443,29 @@
       "school": "Diazepam macht die Bremse des Gehirns stärker. Es öffnet die Bremse nicht selbst, es hilft ihr nur.",
       "advanced": "Als positiver allosterischer Modulator von GABA-A erhöht es, wie oft der Kanal öffnet, nicht wie lange. Diese Obergrenze macht es allein sicherer als die alten Barbiturate."
     },
+    "dioxane": {
+      "name": "Dioxan",
+      "simple": "Es steckte früher in jedem Lösungsmittel. Jetzt steckt es im Grundwasser.",
+      "school": "Dioxan mischt sich in jedem Verhältnis mit Wasser und baut sich kaum ab – wo es verschüttet wurde, ist es noch.",
+      "advanced": "Es bindet nicht an Boden und widersteht dem biologischen Abbau, deshalb zieht die Fahne weiter als das Lösungsmittel, mit dem es kam. Es gilt als wahrscheinlich krebserregend."
+    },
+    "dmso": {
+      "name": "DMSO",
+      "simple": "Es geht durch die Haut und nimmt mit, was darin gelöst ist.",
+      "school": "Gib DMSO auf die Hand, und binnen einer Minute schmeckst du Knoblauch. Es geht direkt durch die Haut ins Blut.",
+      "advanced": "Es passiert die Membran ohne Transporter und schleppt Gelöstes mit – nützlich und aus demselben Grund gefährlich. Es schützt Zellen auch beim Einfrieren, darauf beruhen Zellbanken."
+    },
     "dopamine": {
       "name": "Dopamin",
       "simple": "Der Botenstoff des Wollens, nicht des Glücklichseins.",
       "school": "Er trägt im Gehirn Signale über Bewegung und über erwartete Belohnung. Bei Parkinson sterben die Zellen ab, die ihn bilden.",
       "advanced": "Er kommt nicht aus dem Blut ins Gehirn, darum gibt man L-Dopa, seine Vorstufe, die es kann. Zu viel in manchen Bahnen gehört zur Psychose."
+    },
+    "epichlorohydrin": {
+      "name": "Epichlorhydrin",
+      "simple": "Hier fängt Epoxidkleber an.",
+      "school": "Epichlorhydrin hat einen gespannten Dreiring, der sich gern öffnet. Genau das lässt ein Epoxid hart werden.",
+      "advanced": "Mit Bisphenol A ergibt es das Epoxid-Präpolymer; der Härter öffnet dann die Oxiranringe und vernetzt die Ketten. Es ist selbst krebserregend, deshalb zählt das ausgehärtete Harz, nicht das Monomer."
     },
     "ethane": {
       "name": "Ethan",
@@ -406,6 +478,12 @@
       "simple": "Nagellackentferner, und der Geruch von Birnendrops.",
       "school": "Ethylacetat entsteht aus Essig und Alkohol. Es löst, was Wasser nicht löst.",
       "advanced": "Der Ester bildet sich im säurekatalysierten Gleichgewicht mit Wasser; Wasserentzug treibt es. In entkoffeiniertem Kaffee ist es das sanfte Lösungsmittel, oft \"natürlich\" genannt, weil es auch in Obst steckt."
+    },
+    "ethylVanillin": {
+      "name": "Ethylvanillin",
+      "simple": "Vanille, aber dreimal stärker. Gewachsen ist es nie.",
+      "school": "Ethylvanillin ist Vanillin mit einem Kohlenstoff mehr. Diese Kleinigkeit lässt es besser binden, deshalb reicht weniger.",
+      "advanced": "In der Vanilleschote kommt es gar nicht vor. Die zusätzliche Methylengruppe füllt die Tasche besser; die meiste industrielle „Vanille\" ist dieses, nicht das natürliche."
     },
     "ethylene": {
       "name": "Ethylen",
@@ -425,6 +503,12 @@
       "school": "Eugenol ist das Hauptöl der Gewürznelke. Es tötet Keime und dämpft die Nerven eines Zahns.",
       "advanced": "Es blockiert spannungsgesteuerte Natriumkanäle und wirkt auf TRPV1, das erst wärmt und dann betäubt. Zinkoxid-Eugenol ist bis heute ein Zahnzement."
     },
+    "farnesol": {
+      "name": "Farnesol",
+      "simple": "Maiglöckchen. Ein Pilz redet damit mit sich selbst.",
+      "school": "Farnesol duftet in vielen Blüten. Candida, ein Hefepilz, nutzt es als Signal: Wir sind zu viele, hört auf, Fäden zu bilden.",
+      "advanced": "Es war das erste Quorum-Sensing-Molekül in einem Eukaryoten. Es blockiert den Wechsel von Hefe zu Hyphe, sodass eine dichte Kolonie in der harmlosen Form bleibt."
+    },
     "folicAcid": {
       "name": "Folsäure",
       "simple": "Nötig, wann immer sich Zellen teilen, und vor allem vor der Geburt.",
@@ -436,6 +520,12 @@
       "simple": "Es konserviert Präparate und steckt in manchen Klebern.",
       "school": "Ein Gas, das sich gut in Wasser löst. Es vernetzt Eiweiße, darum konserviert es und darum ist Einatmen schlecht.",
       "advanced": "Es erzeugt Krebs in Nase und Rachen. Der Körper bildet selbst kleine Mengen und baut sie binnen Minuten ab."
+    },
+    "formicAcid": {
+      "name": "Ameisensäure",
+      "simple": "Was eine Ameise spritzt. Der Name kommt von der Ameise.",
+      "school": "Ameisensäure ist die einfachste Säure ihrer Art. Ameisen und manche Bienen machen sie, und Brennnesseln stecken sie in ihren Stich.",
+      "advanced": "Man gewann sie zuerst durch Destillieren von Ameisen, daher der Name. Als Wasserstoffspeicher wird sie untersucht: Sie enthält 4,4 Gewichtsprozent Wasserstoff und ist flüssig."
     },
     "freon": {
       "name": "Kältemittel R-13",
@@ -449,11 +539,23 @@
       "school": "Dieselbe Formel wie Glukose, andere Form: ein Fünfring statt eines Sechsrings. Die Leber nimmt fast alles auf, anders als bei Glukose, die jede Zelle nutzen kann.",
       "advanced": "Fruktose umgeht die Regelung der Glykolyse, darum landet viel davon als Fett in der Leber. In Wasser wechselt sie zwischen Ring- und Kettenform."
     },
+    "furan": {
+      "name": "Furan",
+      "simple": "Ein Fünfring mit Sauerstoff. Er entsteht überall, wo Essen geröstet wird.",
+      "school": "Furan entsteht von selbst beim Erhitzen – in Kaffee, in Konserven. Ist die Dose offen, bleibt wenig davon übrig.",
+      "advanced": "Es ist aromatisch, obwohl es einen Sauerstoff hat, weil ein freies Paar ins Pi-System eintritt. Es ist flüchtig genug, dass Umrühren im offenen Glas vieles davon entfernt."
+    },
     "gaba": {
       "name": "GABA",
       "simple": "Die Bremse des Gehirns. Ohne sie würden die Nerven nie aufhören zu feuern.",
       "school": "GABA sagt einer Nervenzelle, sie solle still sein. Etwa jede fünfte Zelle im Gehirn spricht damit.",
       "advanced": "GABA-A ist ein Chloridkanal; einströmendes Chlorid macht das Feuern schwerer. Benzodiazepine, Alkohol und Narkosemittel wirken alle darauf, an verschiedenen Stellen."
+    },
+    "galactose": {
+      "name": "Galaktose",
+      "simple": "Die andere Hälfte des Milchzuckers.",
+      "school": "Laktose ist Glukose plus Galaktose. Säuglinge haben das Enzym zum Spalten, viele Erwachsene verlieren es.",
+      "advanced": "Sie unterscheidet sich von Glukose an einem einzigen Kohlenstoff. Wegen der Galaktosämie, bei der die Umwandlung fehlt, wird bei Neugeborenen darauf getestet."
     },
     "gallicAcid": {
       "name": "Gallussäure",
@@ -466,6 +568,12 @@
       "simple": "Es schmilzt in der Hand. Halt ein Stück fest, und es wird zur Pfütze.",
       "school": "Sein Schmelzpunkt liegt bei 30 °C, knapp unter Körpertemperatur. Flüssig bleibt es bis 2.204 °C, der größte Bereich aller Metalle.",
       "advanced": "Es benetzt Glas und die meisten Metalle und macht Aluminium binnen Minuten brüchig, darum ist es im Flugzeug verboten."
+    },
+    "geraniol": {
+      "name": "Geraniol",
+      "simple": "Rose. Bienen hinterlassen es, um den Weg zu einer Blüte zu markieren.",
+      "school": "Geraniol ist der Hauptduft von Rosenöl. Eine Biene lässt es an einer guten Blüte zurück, damit die nächste sie findet.",
+      "advanced": "Es ist die offenkettige Mutter vieler Terpene: Die Pflanze faltet daraus Menthol, Limonen und mehr. Mücken meiden es, daher steckt es in vielen Mitteln gegen sie."
     },
     "glucose": {
       "name": "Traubenzucker",
@@ -533,6 +641,12 @@
       "school": "Zellen des Immunsystems lagern es und setzen es frei, wenn sie etwas für einen Feind halten. Es weitet Gefäße und macht sie durchlässig.",
       "advanced": "Vier Rezeptoren, H1 bis H4: H1 für Allergie, H2 für Magensäure. Antihistaminika blockieren H1, Säureblocker H2."
     },
+    "hydrazine": {
+      "name": "Hydrazin",
+      "simple": "Raketentreibstoff ohne Zündfunke: Er brennt bei Berührung.",
+      "school": "Hydrazin sind zwei Stickstoffe mit Wasserstoff. Es ist sehr giftig, zündet im All aber zuverlässig ohne Funken.",
+      "advanced": "An einem Iridiumkatalysator zerfällt es zu Stickstoff, Wasserstoff und Ammoniak und gibt Schub aus einem einzigen Tank. Satelliten nutzen genau diese Verlässlichkeit."
+    },
     "hydrochloricAcid": {
       "name": "Salzsäure",
       "simple": "Die Säure in deinem Magen, stark genug, Metall zu lösen.",
@@ -562,6 +676,12 @@
       "simple": "Gegen Schmerz und Schwellung, etwa nach einer Verstauchung.",
       "school": "Es blockiert die Enzyme COX-1 und COX-2, die Botenstoffe für Schmerz und Entzündung bilden. Es wirkt dort, wo es wehtut, anders als Paracetamol.",
       "advanced": "COX-1 schützt auch den Magen, darum kann es die Magenschleimhaut angreifen. Die (S)-Spiegelform wirkt; den (R)-Anteil wandelt der Körper teilweise um."
+    },
+    "imidazole": {
+      "name": "Imidazol",
+      "simple": "Es sitzt in der Mitte fast jedes Enzyms, das etwas zerschneidet.",
+      "school": "Imidazol ist die Seitenkette des Histidins. Es kann beim pH des Körpers ein Proton nehmen und geben – genau das braucht ein Enzym.",
+      "advanced": "Sein pKa von etwa 6 ist der Grund: Bei physiologischem pH ist es halb protoniert, kann also im selben Zyklus Säure und Base sein. Es bindet auch das Eisen im Häm."
     },
     "indigo": {
       "name": "Indigo",
@@ -599,17 +719,53 @@
       "school": "Eine dünne Platte hält Röntgenstrahlen auf, darum steckt es in der Schürze beim Zahnarzt. Es schädigt das Gehirn, vor allem bei Kindern.",
       "advanced": "Es ist das Ende von drei natürlichen Zerfallsreihen, darum ist es stabil. Für das Blut ist keine unbedenkliche Menge bekannt."
     },
+    "levodopa": {
+      "name": "Levodopa",
+      "simple": "Gegen Parkinson. Dopamin kommt nicht ins Gehirn, dieses schon.",
+      "school": "Bei Parkinson fehlt dem Gehirn Dopamin. Dopamin kommt aus dem Blut nicht hinein, Levodopa schon – und das Gehirn macht Dopamin daraus.",
+      "advanced": "Es nutzt den LAT1-Transporter für große Aminosäuren, den Dopamin nicht nutzen kann. Man gibt Carbidopa dazu, damit die Umwandlung nicht schon im Körper geschieht."
+    },
     "limonene": {
       "name": "Limonen",
       "simple": "Der Duft von Orangenschale. Drück eine Schale neben eine Flamme, und es blitzt.",
       "school": "Ein Kohlenwasserstoff aus der Schale von Zitrusfrüchten. Seine beiden Spiegelformen riechen verschieden: eine nach Orange, die andere nach Zitrone oder Terpentin.",
       "advanced": "Ein Terpen aus zwei Isopren-Einheiten. Es löst Fett und Öl und ersetzt darum Erdölprodukte als Reiniger."
     },
+    "linalool": {
+      "name": "Linalool",
+      "simple": "Der Duft von Lavendel – und von der Hälfte aller Seifen im Laden.",
+      "school": "Über zweihundert Pflanzen machen Linalool. Es hält Insekten fern und lockt Bienen an – dasselbe Molekül mit zwei Aufgaben.",
+      "advanced": "Es gibt zwei Spiegelbilder: eines riecht nach Lavendel, das andere nach Koriander. Die Nase unterscheidet sie, weil ihre Fühler selbst eine Händigkeit haben."
+    },
+    "linoleicAcid": {
+      "name": "Linolsäure",
+      "simple": "Dein Körper kann sie nicht machen. Ohne sie hält die Haut kein Wasser.",
+      "school": "Linolsäure hat zwei Knicke. Der Körper braucht sie, kann sie aber nicht bauen – sie muss aus dem Essen kommen.",
+      "advanced": "Säugetiere können jenseits von C9 keine Doppelbindung setzen. Sie ist die Mutter der Omega-6-Reihe und der Ceramide in der Hautbarriere."
+    },
+    "loratadine": {
+      "name": "Loratadin",
+      "simple": "Heuschnupfen, ohne müde zu machen.",
+      "school": "Histamin lässt die Nase laufen und die Augen jucken. Loratadin blockiert seinen Fühler – und kommt, anders als die alten Mittel, kaum ins Gehirn.",
+      "advanced": "P-Glykoprotein hält es an der Blut-Hirn-Schranke zurück, genau das macht die zweite Generation aus. Die Leber macht Desloratadin daraus, das die meiste Arbeit leistet."
+    },
+    "lysine": {
+      "name": "Lysin",
+      "simple": "Getreide hat zu wenig davon, deshalb reicht Reis allein nicht.",
+      "school": "Lysin muss aus dem Essen kommen. Getreide enthält wenig, Hülsenfrüchte viel – darum passen Reis und Bohnen zusammen.",
+      "advanced": "Es ist die limitierende Aminosäure im Getreideeiweiß. An seiner freien Aminogruppe hängen sich Zucker bei der Maillard-Reaktion an – Bräunung zerstört also genau das Knappe."
+    },
     "malicAcid": {
       "name": "Apfelsäure",
       "simple": "Die Säure eines grünen Apfels.",
       "school": "Apfelsäure steckt in unreifem Obst. Beim Reifen wird sie verbraucht, Zucker tritt an ihre Stelle.",
       "advanced": "Sie ist ein Schritt im Citratzyklus jeder Zelle. Im Wein machen Bakterien aus der scharfen Apfelsäure die weichere Milchsäure – der biologische Säureabbau."
+    },
+    "maltose": {
+      "name": "Maltose",
+      "simple": "Der Zucker des Malzes. Kau Brot lange genug, dann schmeckst du ihn.",
+      "school": "Maltose sind zwei Glukoseringe. Stärke wird dazu zerschnitten – im Mund vom Speichel, im Korn beim Keimen.",
+      "advanced": "Amylase baut Stärke zu Maltose ab, Maltase zu Glukose. Das Brauen beruht darauf: Die Maische macht sie, die Hefe frisst sie."
     },
     "melatonin": {
       "name": "Melatonin",
@@ -647,11 +803,29 @@
       "school": "Ein Kohlenstoff weniger als Ethanol, das ist der ganze Unterschied. Der Körper macht daraus Ameisensäure, die den Sehnerv zerstört.",
       "advanced": "Das Gegenmittel ist Ethanol oder Fomepizol: Beide halten das Enzym besetzt, sodass Methanol unverändert abgeht. Schon 10 ml können blind machen."
     },
+    "methionine": {
+      "name": "Methionin",
+      "simple": "Jedes Eiweiß beginnt damit.",
+      "school": "Baut eine Zelle ein Eiweiß, ist Methionin immer der erste Baustein. Später wird es oft abgeschnitten.",
+      "advanced": "AUG ist das Startcodon, also beginnt die Translation hier. Als S-Adenosylmethionin ist es außerdem der universelle Methylspender der Zelle."
+    },
     "morphine": {
       "name": "Morphin",
       "simple": "Das stärkste übliche Schmerzmittel, aus Mohn gewonnen.",
       "school": "Es bindet an die Rezeptoren, die der Körper für eigene Schmerzmittel nutzt. Es nimmt den Schmerz und die Angst davor, und es macht abhängig.",
       "advanced": "Es passt an den µ-Opioid-Rezeptor. Dieselben Rezeptoren im Hirnstamm bremsen die Atmung, daran stirbt man bei einer Überdosis."
+    },
+    "morpholine": {
+      "name": "Morpholin",
+      "simple": "Es hält Rost aus Dampfleitungen und überzieht Äpfel.",
+      "school": "Morpholin kommt ins Kesselwasser: Es hält das Wasser leicht basisch, damit die Rohre nicht rosten.",
+      "advanced": "Es ist flüchtig genug, um mit dem Dampf zu wandern und den ganzen Kreislauf zu schützen – anders als eine nichtflüchtige Base, die im Kessel bliebe."
+    },
+    "myrcene": {
+      "name": "Myrcen",
+      "simple": "Hopfen, Lorbeer und Mango. Es lässt Bier nach Bier riechen.",
+      "school": "Myrcen ist der häufigste Duft im Hopfen. Licht und Luft zerstören es, deshalb verliert altes Bier seine Frische.",
+      "advanced": "Es ist das einfachste offenkettige Monoterpen, aus dem Pflanzen die ringförmigen bauen. Im Hopfen geht es beim Lagern zuerst verloren – daher wird Aromahopfen spät zugegeben."
     },
     "naphthalene": {
       "name": "Naphthalin",
@@ -659,11 +833,23 @@
       "school": "Naphthalin sind zwei verschmolzene Benzolringe. Es verdunstet aus dem Festen, deshalb verschwindet eine Kugel langsam.",
       "advanced": "Zehn Kohlenstoffatome teilen sich eine Elektronenwolke über beide Ringe. Der Dampfdruck ist für einen Feststoff hoch, etwa 10 Pa bei Raumtemperatur – daher der Geruch."
     },
+    "naproxen": {
+      "name": "Naproxen",
+      "simple": "Ein Schmerzmittel, das länger hält als Ibuprofen.",
+      "school": "Naproxen blockiert das Enzym, das die Signale für Schmerz und Schwellung macht. Es bleibt länger im Körper, zweimal täglich reicht.",
+      "advanced": "Es hemmt COX-1 und COX-2 unselektiv, Halbwertszeit 14 Stunden. Nur die S-Form wirkt; verkauft wird allein diese."
+    },
     "neon": {
       "name": "Neon",
       "simple": "Das rote Licht alter Leuchtreklamen.",
       "school": "Strom durch das Gas lässt es sein eigenes rotoranges Licht aussenden. Jede andere Farbe solcher Schilder kommt von einem anderen Gas oder einer Beschichtung.",
       "advanced": "Seine Linien liegen bei 585 bis 703 nm. Es ist das reaktionsträgste von allen: Keine einzige stabile Verbindung ist bekannt."
+    },
+    "nerolidol": {
+      "name": "Nerolidol",
+      "simple": "Frische Rinde und Blüten. Eine angegriffene Pflanze ruft damit um Hilfe.",
+      "school": "Beißt eine Raupe ins Blatt, gibt die Pflanze Nerolidol ab. Wespen, die Raupen fressen, riechen es und kommen.",
+      "advanced": "Es ist ein durch Fraß ausgelöster Duftstoff: Der Schaden schaltet die Synthase an, und die Wespe wird zur gefressenen Pflanze gelockt, nicht zur Raupe selbst."
     },
     "nicotinamide": {
       "name": "Nicotinamid",
@@ -707,6 +893,18 @@
       "school": "Die Eierstöcke bilden es. Es steuert den Zyklus, baut die Gebärmutterschleimhaut auf und hält die Knochen fest.",
       "advanced": "Nur eine Hydroxylgruppe unterscheidet es von Testosteron, aus dem der Körper es bildet. Nach den Wechseljahren fällt es, und die Knochen verlieren Substanz."
     },
+    "oleicAcid": {
+      "name": "Ölsäure",
+      "simple": "Olivenöl. Ein einziger Knick in der Kette macht es flüssig.",
+      "school": "Ein gerades Fett packt sich dicht und ist fest. Der eine Knick der Ölsäure verhindert das – deshalb bleibt das Öl flüssig.",
+      "advanced": "Die cis-Doppelbindung an C9 knickt die Kette um 30°. Hydriert ergibt sie Stearinsäure, die fest ist; schlecht hydriert die trans-Form, die sich packt wie ein gesättigtes Fett."
+    },
+    "omega3": {
+      "name": "Omega-3 (EPA)",
+      "simple": "Fischöl. Die Fische holen es von Algen, nicht umgekehrt.",
+      "school": "Fünf Knicke machen dieses Fett sehr beweglich – deshalb bleiben Kaltwasserfische im eisigen Wasser geschmeidig.",
+      "advanced": "Eicosapentaensäure ist der Anfang der Resolvine, die Entzündung beenden statt auslösen. Algen stellen sie her, der Fisch speichert sie nur."
+    },
     "omeprazole": {
       "name": "Omeprazol",
       "simple": "Es stoppt Sodbrennen, indem es die Säurepumpe des Magens abschaltet.",
@@ -731,6 +929,12 @@
       "school": "Ozon ist Sauerstoff mit drei statt zwei Atomen. In der Ozonschicht in 15 bis 35 km Höhe schluckt es ultraviolettes Licht. Am Boden entsteht es aus Abgasen in der Sonne.",
       "advanced": "O₃ ist gewinkelt (117°) und hat zwei gleiche Bindungen der Ordnung 1,5; die Zeichnung zeigt eine der beiden Grenzstrukturen. Es absorbiert zwischen 200 und 310 nm in der Hartley-Bande."
     },
+    "palmiticAcid": {
+      "name": "Palmitinsäure",
+      "simple": "Das häufigste Fett der Natur, und das, was der Körper selbst baut.",
+      "school": "Eine gerade Kette ohne Knick packt sich dicht, deshalb ist Palmitinsäure bei Zimmertemperatur fest.",
+      "advanced": "Die Fettsäuresynthase hört bei sechzehn Kohlenstoffen auf, deshalb ist sie der Endpunkt der Synthese in jedem Tier. Alles Längere oder Ungesättigte entsteht daraus."
+    },
     "paracetamol": {
       "name": "Paracetamol",
       "simple": "Gegen Schmerz und Fieber. Eines der meistgenutzten Medikamente überhaupt.",
@@ -749,6 +953,12 @@
       "school": "Phenol ist Benzol mit einer OH-Gruppe. Diese Gruppe macht es zu einer schwachen Säure und lässt es Keime töten.",
       "advanced": "Der Ring stabilisiert das Phenolat, deshalb ist es etwa millionenfach saurer als ein Alkohol. Lister versprühte es 1867 im OP und senkte die Todesfälle stark."
     },
+    "phosgene": {
+      "name": "Phosgen",
+      "simple": "Ein Kampfgas, das nach frischem Heu riecht. Es steckt auch in jedem Polycarbonat.",
+      "school": "Phosgen tötete die meisten Gastoten des Ersten Weltkriegs. Heute wird es in geschlossenen Anlagen hergestellt und sofort verbraucht, nie gelagert.",
+      "advanced": "Es reagiert mit dem Wasser der Lunge zu Salzsäure, Stunden nach dem Einatmen. Die Industrie braucht es für Polycarbonat und Isocyanate, deshalb entsteht es vor Ort in der Menge, die gerade verbraucht wird."
+    },
     "phosphine": {
       "name": "Phosphin",
       "simple": "Ein sehr giftiges Gas, das nach Knoblauch riecht und im Sumpf leuchtet.",
@@ -761,11 +971,41 @@
       "school": "Eine schwächere Säure als die anderen Mineralsäuren. Aus ihr entsteht auch Phosphatdünger, und sie hält Rost auf.",
       "advanced": "Drei Protonen, abgegeben bei pH 2,1, 7,2 und 12,3. Das mittlere ist der Grund, warum Phosphat Blut und Zellen so gut puffert."
     },
+    "phthalicAcid": {
+      "name": "Phthalsäure",
+      "simple": "Ihre Ester machen Plastik weich – und das ist das Problem.",
+      "school": "Weichmacher entstehen daraus. Sie schieben sich zwischen die Ketten von PVC und lassen sie gleiten, das macht Kunststoff biegsam.",
+      "advanced": "Sie sind nicht ans Polymer gebunden und wandern mit der Zeit heraus – der Geruch eines neuen Autos, und der Grund, warum einige in Spielzeug beschränkt sind."
+    },
+    "pinene": {
+      "name": "Pinen",
+      "simple": "Der Duft eines Nadelwaldes. Daraus besteht auch Terpentin.",
+      "school": "Kiefern geben so viel Pinen ab, dass an heißen Tagen ein Dunst über dem Wald steht – die Moleküle treffen die Luft und werden zu winzigen Tröpfchen.",
+      "advanced": "An der Luft oxidiert bildet es sekundäres organisches Aerosol, den blauen Dunst über bewaldeten Hügeln. Es ist der Anfang des industriellen Wegs zum Kampfer."
+    },
+    "piperidine": {
+      "name": "Piperidin",
+      "simple": "Der Ring aus dem Pfeffer, und aus sehr vielen Medikamenten.",
+      "school": "Piperidin ist ein Sechsring mit einem Stickstoff. Es gab dem Pfeffer den Namen und ist Baustein unzähliger Wirkstoffe.",
+      "advanced": "Üblich ist die Sesselform mit dem freien Paar äquatorial. Es ist eine starke, nukleophile Base, genutzt für die Knoevenagel-Kondensation."
+    },
     "piperine": {
       "name": "Piperin",
       "simple": "Der Biss von schwarzem Pfeffer.",
       "school": "Piperin lässt die Zunge Hitze fühlen, ist aber ein anderes Molekül als das im Chili, und das Gefühl vergeht schneller.",
       "advanced": "Wie Capsaicin öffnet es TRPV1, mit geringerer Affinität. Es bremst außerdem das Leberenzym CYP3A4, weshalb Pfeffer den Blutspiegel mancher Medikamente hebt."
+    },
+    "progesterone": {
+      "name": "Progesteron",
+      "simple": "Das Hormon, das eine Schwangerschaft möglich macht und hält.",
+      "school": "Progesteron bereitet die Gebärmutter vor und hält sie ruhig, damit eine Schwangerschaft nicht abgestoßen wird.",
+      "advanced": "Es kommt aus dem Gelbkörper und später aus der Plazenta. Sein Abfall am Ende ist eines der Signale für die Geburt; die Pille hält es hoch, damit kein Ei springt."
+    },
+    "proline": {
+      "name": "Prolin",
+      "simple": "Der Sonderling: Es knickt die Eiweißkette, wo es sitzt.",
+      "school": "Prolin ist die einzige Aminosäure, deren Seitenkette zum eigenen Rückgrat zurückführt. Dieser Ring verhindert, dass die Kette gerade läuft.",
+      "advanced": "Sein Ring nimmt den Amidwasserstoff weg, deshalb kann es keine Wasserstoffbrücke geben und bricht Helices. Kollagen besteht fast zu einem Drittel aus Prolin und Hydroxyprolin."
     },
     "propane": {
       "name": "Propan",
@@ -785,11 +1025,23 @@
       "school": "Der Körper baut ihn in acht Schritten und setzt ganz zuletzt ein Eisenatom hinein. Der Ring hält dieses Eisen an seinem Platz.",
       "advanced": "Vier Stickstoffatome zeigen nach innen und greifen das Eisen. Blei blockiert den letzten Schritt, daran zeigt sich eine Bleivergiftung."
     },
+    "pyridine": {
+      "name": "Pyridin",
+      "simple": "Wie Benzol, aber mit einem Stickstoff. Es riecht scheußlich.",
+      "school": "Tausche einen Kohlenstoff des Benzols gegen Stickstoff, und du hast Pyridin. Der Ring bleibt flach, Geruch und Chemie ändern sich völlig.",
+      "advanced": "Das freie Elektronenpaar liegt in der Ringebene, nicht im Pi-System, deshalb bleibt der Ring aromatisch und das Molekül ist eine Base. Es ist die Mutter von Niacin und unzähligen Medikamenten."
+    },
     "quinine": {
       "name": "Chinin",
       "simple": "Gegen Malaria, und es macht Tonic Water bitter.",
       "school": "Es stammt aus der Rinde des Chinarindenbaums und war das erste wirksame Mittel gegen Malaria. Unter UV-Licht leuchtet es blau.",
       "advanced": "Es tötet den Parasiten in der roten Blutzelle, indem es ihn hindert, freigesetztes Häm wegzupacken. Das Leuchten dient zum Prüfen von Lampen."
+    },
+    "ranitidine": {
+      "name": "Ranitidin",
+      "simple": "Es stoppte einmal Magensäure. 2020 kam es vom Markt.",
+      "school": "Ranitidin blockierte einen anderen Fühler als heutige Mittel. Es wurde zurückgezogen, nachdem man eine krebserregende Verunreinigung darin fand.",
+      "advanced": "Im H2-Blocker fand sich NDMA, das aus dem Molekül selbst über Zeit und Wärme entsteht. Deshalb war der Rückruf weltweit und endgültig."
     },
     "riboflavin": {
       "name": "Riboflavin",
@@ -797,11 +1049,23 @@
       "school": "Riboflavin trägt Wasserstoff von einem Molekül zum anderen, damit die Zelle Energie aus dem Essen holt.",
       "advanced": "Als FMN und FAD nimmt es ein oder zwei Elektronen auf einmal – selten, und genau deshalb stehen Flavine dort, wo Ein- und Zweielektronenchemie sich treffen."
     },
+    "ribose": {
+      "name": "Ribose",
+      "simple": "Der Zucker im Rückgrat der RNA. Die DNA nimmt einen Sauerstoff weniger.",
+      "school": "Ribose ist das R in RNA. Die DNA nutzt Desoxyribose, der ein Sauerstoff fehlt – und dieser eine Unterschied macht die DNA haltbarer.",
+      "advanced": "Die 2'-OH-Gruppe greift das eigene Rückgrat an, deshalb zerfällt RNA in Stunden, wo DNA Jahrtausende hält. Darum ist das Archiv DNA und die Arbeitskopie RNA."
+    },
     "saccharin": {
       "name": "Saccharin",
       "simple": "Der älteste Süßstoff, 1879 zufällig gefunden von einem Chemiker, der sich die Hände nicht wusch.",
       "school": "Saccharin ist 300-mal süßer als Zucker und verlässt den Körper unverändert. In größerer Menge schmeckt es etwas bitter nach.",
       "advanced": "Der bittere Nachgeschmack kommt von den Bitterfühlern T2R31 und T2R43, die es mittrifft. Diese Gene sind verschieden, deshalb schmecken es manche und andere nicht."
+    },
+    "safrole": {
+      "name": "Safrol",
+      "simple": "Sassafras: der alte Duft von Root Beer, im Essen heute verboten.",
+      "school": "Safrol schmeckte gut, schädigt aber die Leber. Seit 1960 ist es in den meisten Ländern im Essen nicht mehr erlaubt.",
+      "advanced": "Die Leber macht daraus 1-Hydroxysafrol und dann einen Ester, der die DNA angreift. Es ist außerdem überwacht, weil MDMA daraus hergestellt wird."
     },
     "salbutamol": {
       "name": "Salbutamol",
@@ -827,11 +1091,23 @@
       "school": "Silan ist der Siliziumbruder des Methans. Die Silizium-Wasserstoff-Bindung ist viel schwächer, deshalb brennt es sofort.",
       "advanced": "So wird Silizium auf einem Chip abgeschieden: Bei 600 °C zerfällt es auf dem Wafer und hinterlässt eine Schicht. Siliziumketten bleiben kurz – deshalb baut das Leben auf Kohlenstoff."
     },
+    "sildenafil": {
+      "name": "Sildenafil",
+      "simple": "Gedacht fürs Herz. Es stellte sich etwas anderes heraus.",
+      "school": "Die Studie gegen Angina scheiterte, aber die Männer wollten die Tabletten nicht zurückgeben. So fand man die Wirkung.",
+      "advanced": "Es hemmt PDE5, cGMP bleibt hoch und die glatte Muskulatur entspannt. Gegen Lungenhochdruck wird es weiter eingesetzt – die Herzindikation, auf Umwegen erreicht."
+    },
     "silica": {
       "name": "Siliziumdioxid",
       "simple": "Sand, Quarz und Glas bestehen alle daraus.",
       "school": "Jedes Siliziumatom hält vier Sauerstoffatome, jeder Sauerstoff verbindet zwei Siliziums. Dieses Netz zieht sich durch das ganze Korn.",
       "advanced": "Im Quarz ist das Netz geordnet, im Glas nicht – dieselben Bindungen, ohne Gitter eingefroren. Deshalb hat Glas keinen Schmelzpunkt, sondern wird nur langsam weich."
+    },
+    "sorbitol": {
+      "name": "Sorbit",
+      "simple": "Zuckerfreier Kaugummi. Er kühlt die Zunge und füttert keine Karies.",
+      "school": "Sorbit schmeckt süß, aber die Bakterien im Mund können nichts damit anfangen – also macht er keine Löcher.",
+      "advanced": "Das Auflösen entzieht dem Mund Wärme, daher die Kühle. Der Darm nimmt ihn langsam auf, der Rest zieht Wasser nach – deshalb wirkt zu viel abführend."
     },
     "styrene": {
       "name": "Styrol",
@@ -857,11 +1133,23 @@
       "school": "Von ihr wird mehr hergestellt als von jeder anderen Chemikalie. Sie entzieht Wasser, darum wird Zucker darin zu einer Säule aus Kohlenstoff.",
       "advanced": "Verdünnen heißt Säure ins Wasser, nie umgekehrt: Die Hitze würde sie herausspritzen. Zwei Protonen, das erste vollständig abgegeben."
     },
+    "terpineol": {
+      "name": "Terpineol",
+      "simple": "Flieder. Es riecht blumig und steckt in fast jedem Parfüm.",
+      "school": "Terpineol lässt sich billig aus Kiefernöl gewinnen, deshalb steckt es in so vielen Seifen und Düften.",
+      "advanced": "Es gibt vier Isomere; das Alpha trägt die Fliedernote. Industriell entsteht es durch Wasseranlagerung an Pinen – aus Waldduft wird Blütenduft."
+    },
     "testosterone": {
       "name": "Testosteron",
       "simple": "Das Hormon, das die Stimme tief und den Bart wachsen lässt.",
       "school": "Es entsteht in den Hoden und in kleineren Mengen bei Frauen in den Eierstöcken. Es baut Muskeln und Knochen auf und löst bei Jungen die Pubertät aus.",
       "advanced": "Es geht in die Zelle und schaltet Gene an. Ein Teil wird zu Östradiol umgebaut, darum wirkt es auch über diesen Weg."
+    },
+    "tetracycline": {
+      "name": "Tetracyclin",
+      "simple": "Es färbt wachsende Zähne, deshalb bekommen Kinder es nicht.",
+      "school": "Tetracyclin hindert Bakterien am Eiweißbau. Es bindet auch Kalzium – darum färbt es Zähne, die noch entstehen.",
+      "advanced": "Es blockiert die A-Stelle des 30S-Ribosoms. Der Kalzium-Chelat ist auch der Grund, warum Milch dazu die Aufnahme verhindert."
     },
     "theobromine": {
       "name": "Theobromin",
@@ -869,11 +1157,23 @@
       "school": "Ein Verwandter des Koffeins, schwächer und länger wirksam. Kakao enthält weit mehr davon als Koffein.",
       "advanced": "Hunde und Katzen bauen ihn sehr langsam ab, darum vergiftet Schokolade sie. Beim Menschen beträgt die Halbwertszeit 7 bis 12 Stunden."
     },
+    "thf": {
+      "name": "THF",
+      "simple": "Ein Ring aus vier Kohlenstoffen und einem Sauerstoff, und das Lösungsmittel für Kunststoffe.",
+      "school": "THF löst PVC und viele andere Kunststoffe. An der Luft bildet es langsam Peroxide, die explodieren können.",
+      "advanced": "Der Ethersauerstoff macht es zur guten Lewis-Base, deshalb laufen Grignard-Reaktionen darin. Alte Flaschen müssen vor dem Trockendestillieren auf Peroxid geprüft werden."
+    },
     "thiamine": {
       "name": "Thiamin",
       "simple": "Vitamin B1. Ohne es spielen die Nerven verrückt – die Krankheit heißt Beriberi.",
       "school": "Thiamin hilft der Zelle, Zucker abzubauen. Nerven brauchen viel Zucker, deshalb leiden sie zuerst.",
       "advanced": "Thiaminpyrophosphat ist Cofaktor der Pyruvat-Dehydrogenase und der Transketolase. Poliertem Reis fehlt es mit dem Silberhäutchen – so wurde Beriberi erklärt."
+    },
+    "thymol": {
+      "name": "Thymol",
+      "simple": "Thymian. Es tötet Keime, deshalb steckt es in Mundwasser.",
+      "school": "Thymol reißt Löcher in die Haut eines Keims. Daran gewöhnt man sich schwer, deshalb ist Resistenz dagegen selten.",
+      "advanced": "Es lagert sich in die Membran ein und lässt Ionen auslaufen. Imker nutzen es gegen die Varroamilbe, weil die Milbe bei einer Dosis stirbt, die die Biene übersteht."
     },
     "thyroxine": {
       "name": "Thyroxin",
@@ -887,11 +1187,23 @@
       "school": "Benzol mit einem Kohlenstoff mehr und weit weniger gefährlich, weil der Körper es abbauen kann. Es löst Farbe, Kleber und Gummi.",
       "advanced": "Die Methylgruppe ist der Ausweg: Der Körper macht daraus Benzoesäure und scheidet sie aus. Das ist der ganze Unterschied zu Benzol."
     },
+    "tryptophan": {
+      "name": "Tryptophan",
+      "simple": "Die Aminosäure, aus der der Körper Serotonin und Melatonin macht.",
+      "school": "Tryptophan muss aus dem Essen kommen. Daraus baut der Körper die Moleküle für Stimmung und Schlaf.",
+      "advanced": "Es ist die seltenste der zwanzig und die größte. Sein Indolring absorbiert bei 280 nm – so misst man Eiweiß in der Küvette."
+    },
     "tungsten": {
       "name": "Wolfram",
       "simple": "Es schmilzt höher als alles andere: 3.422 °C. Es war der Draht in Glühbirnen.",
       "school": "Nichts sonst bleibt bei dieser Hitze fest, darum glühte es hundert Jahre lang in Birnen, ohne zu schmelzen.",
       "advanced": "Mit Kohlenstoff ergibt es Wolframcarbid, fast so hart wie Diamant; damit sind Bohrer und Schneidwerkzeuge bestückt."
+    },
+    "tyrosine": {
+      "name": "Tyrosin",
+      "simple": "Daraus entstehen Dopamin, Adrenalin und die Farbe deiner Haut.",
+      "school": "Tyrosin ist der Anfang einer ganzen Familie: Botenstoffe, das Schilddrüsenhormon und Melanin.",
+      "advanced": "Tyrosinase macht daraus Melanin; dasselbe Enzym bräunt einen angeschnittenen Apfel. Beim Albinismus fehlt es oder ist schwach."
     },
     "urea": {
       "name": "Harnstoff",
