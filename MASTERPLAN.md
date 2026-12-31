@@ -87,6 +87,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-31: A register of everything (src/index/), built from the lists the features already export, so a new topic or substance appears in it by itself. The letter filter became SlAlphabet in the UI library, as two features need it and no feature may import another.
 - 2026-12-30: 70 more substances, their shapes pulled from PubChem by compound id and centred (src/molecules/molecules.json, 72 KB). The list browses with search, letters, state and pages (src/substances/browsing.ts); the glass shows the states at a temperature one sets. Melting and boiling points were read by hand, as parsing PubChem's free text gave wrong values.
 - 2026-12-30: The service worker is registered by src/offline/serviceWorker.ts, not by the plugin: GitHub Pages serves unknown paths with status 404, and a browser refuses to register a worker from such a page.
 - 2026-12-30: GitHub Pages publishes every push to main (ADR-008). The build takes its base path from BASE_PATH, and 404.html is a copy of index.html so that the router gets every path. Accounts with Supabase come next; until then the progress stays in the browser. No plugin system: the public interface for one is not there yet, and topics bring their own 3D models, which data alone cannot carry.

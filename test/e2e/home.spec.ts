@@ -39,6 +39,7 @@ test('switches the theme', async ({ page }) => {
 // one test per page, so the time limit does not depend on how many pages there are
 for (const path of [
   '/',
+  '/index',
   '/exercises/build',
   '/exercises/balance',
   '/exercises/gene',

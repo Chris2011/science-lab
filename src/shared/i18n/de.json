@@ -11,7 +11,8 @@
   "nav": {
     "label": "Fächer",
     "language": "Sprache",
-    "skip": "Zum Inhalt springen"
+    "skip": "Zum Inhalt springen",
+    "register": "A bis Z"
   },
   "level": {
     "label": "Wie tief sollen die Erklärungen gehen?",

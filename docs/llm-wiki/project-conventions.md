@@ -16,7 +16,9 @@ Code is grouped by **feature**, not by layer ([ADR-001](../adr/001-package-by-fe
 | `src/app/router.ts` | The routes; each page lives in its feature folder and loads on demand |
 | `src/home/` | The start page |
 | `src/exercises/` | Generated exercises, one folder per subject: one generator with its check and one view per kind |
-| `src/settings/` | App settings (level, language, theme) |
+| `src/settings/` | App settings (level, language, theme) and clearing the progress |
+| `src/index/` | The register from A to Z: one list built from what the other features export |
+| `src/offline/` | Registering the service worker |
 | `src/topics/` | The list of topics and what every topic page shares: `TopicPage`, `LevelText`, `TopicQuiz`, and the solved questions (`progress.ts`, browser storage only) |
 | `src/elements/`, `src/orbitals/`, `src/molecules/`, `src/substances/`, `src/bonding/`, `src/reactions/`, `src/acids/`, `src/battery/`, `src/states/`, `src/rates/`, `src/carbon/`, `src/solutions/`, `src/equilibrium/` | Chemistry |
 | `src/cell/`, `src/leaf/`, `src/blood/`, `src/body/`, `src/nerves/`, `src/immunity/`, `src/dna/`, `src/protein/`, `src/division/`, `src/heredity/`, `src/evolution/`, `src/ecosystems/`, `src/senses/` | Biology |
