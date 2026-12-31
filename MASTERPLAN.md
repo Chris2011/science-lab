@@ -87,6 +87,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-31: 51 more substances (185 in all). This round only took what PubChem has a real 3D record for: of 75 asked for, 6 had none (stearic acid, SO2, CO, N2O, cyanide, boric acid) and were dropped rather than drawn flat, 16 were already here. The fetch now also rejects a record whose z is all zero, which is a flat one in disguise.
 - 2026-12-31: Accounts with Supabase (ADR-009), off unless the build has the two keys. The merge is union and maximum, so no clock is needed and nothing offline is lost. The library is behind a dynamic import, so a build without keys does not ship it. What the user still has to do is in supabase/README.md.
 - 2026-12-31: 43 more substances (133 in all): tastes, vitamins, transmitters, medicines, solvents, fuels, dyes. Shapes from PubChem by compound id; melting and boiling points by hand again, as the free text still parses wrong. Four wanted ones had no 3D record (B12, insulin, an endorphin piece, lycopene) and were left out rather than drawn flat.
 - 2026-12-31: A register of everything (src/index/), built from the lists the features already export, so a new topic or substance appears in it by itself. The letter filter became SlAlphabet in the UI library, as two features need it and no feature may import another.
