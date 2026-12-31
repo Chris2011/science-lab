@@ -87,6 +87,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-31: 43 more substances (133 in all): tastes, vitamins, transmitters, medicines, solvents, fuels, dyes. Shapes from PubChem by compound id; melting and boiling points by hand again, as the free text still parses wrong. Four wanted ones had no 3D record (B12, insulin, an endorphin piece, lycopene) and were left out rather than drawn flat.
 - 2026-12-31: A register of everything (src/index/), built from the lists the features already export, so a new topic or substance appears in it by itself. The letter filter became SlAlphabet in the UI library, as two features need it and no feature may import another.
 - 2026-12-30: 70 more substances, their shapes pulled from PubChem by compound id and centred (src/molecules/molecules.json, 72 KB). The list browses with search, letters, state and pages (src/substances/browsing.ts); the glass shows the states at a temperature one sets. Melting and boiling points were read by hand, as parsing PubChem's free text gave wrong values.
 - 2026-12-30: The service worker is registered by src/offline/serviceWorker.ts, not by the plugin: GitHub Pages serves unknown paths with status 404, and a browser refuses to register a worker from such a page.

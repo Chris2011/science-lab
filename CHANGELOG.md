@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Looking inside things holds 133 substances now instead of 90: tastes and sweeteners, vitamins, the brain's own messengers, ten medicines, solvents, fuels and two dyes, each with its shape from PubChem.
 - The README shows what the app looks like and links to the published site.
 - A register from A to Z: all 278 pages of the app in one list, grouped by letter, with a search over names, formulas and symbols and a filter for topics, paths, substances, elements and exercises.
 - Looking inside things holds 90 substances now instead of 20: food, medicines, the body's own, household, fuels, plastics and six more metals, each with its shape from PubChem.
