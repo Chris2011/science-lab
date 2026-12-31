@@ -46,6 +46,7 @@
   "dependencies": {
     "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
     "@lucide/vue": "^1.89.0",
+    "@supabase/supabase-js": "^2.121.0",
     "@vueuse/core": "^15.0.0",
     "pinia": "^4.1.0",
     "three": "^0.188.0",

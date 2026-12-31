@@ -34,6 +34,9 @@ jobs:
         run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          # Both unset: the build simply has no accounts, and everything else works (ADR-009).
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
       # the router keeps the path in the URL, and Pages has no server that could rewrite it
       - name: Serve every unknown path with the app itself
         run: cp dist/index.html dist/404.html
