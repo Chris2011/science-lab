@@ -87,6 +87,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2026-12-31: Accounts with Supabase (ADR-009), off unless the build has the two keys. The merge is union and maximum, so no clock is needed and nothing offline is lost. The library is behind a dynamic import, so a build without keys does not ship it. What the user still has to do is in supabase/README.md.
 - 2026-12-31: 43 more substances (133 in all): tastes, vitamins, transmitters, medicines, solvents, fuels, dyes. Shapes from PubChem by compound id; melting and boiling points by hand again, as the free text still parses wrong. Four wanted ones had no 3D record (B12, insulin, an endorphin piece, lycopene) and were left out rather than drawn flat.
 - 2026-12-31: A register of everything (src/index/), built from the lists the features already export, so a new topic or substance appears in it by itself. The letter filter became SlAlphabet in the UI library, as two features need it and no feature may import another.
 - 2026-12-30: 70 more substances, their shapes pulled from PubChem by compound id and centred (src/molecules/molecules.json, 72 KB). The list browses with search, letters, state and pages (src/substances/browsing.ts); the glass shows the states at a temperature one sets. Melting and boiling points were read by hand, as parsing PubChem's free text gave wrong values.

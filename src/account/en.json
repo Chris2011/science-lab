@@ -1,0 +1,13 @@
+{
+  "account": {
+    "title": "Your account",
+    "lead": "Sign in with GitHub and your progress follows you to another browser or another device.",
+    "whatLeaves": "Only two things are stored: which quiz questions you have answered right, and how far you have come with each kind of exercise. No name, no email, nothing about when you read what. You can delete it again at any time.",
+    "signIn": "Sign in with GitHub",
+    "signedIn": "You are signed in. Your progress is brought together with the copy on the server whenever you open this page.",
+    "sync": "Bring together now",
+    "synced": "Both copies now hold everything.",
+    "signOut": "Sign out",
+    "forget": "Delete the copy on the server"
+  }
+}

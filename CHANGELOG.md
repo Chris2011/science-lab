@@ -4,6 +4,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 
 ## Unreleased
 
+- Optional sign-in with GitHub: your progress then follows you to another browser or device. Both copies are merged, never overwritten, so nothing done offline is lost. Only the solved questions and the exercise levels are stored, and one button deletes them again. Without the keys of the build the feature does not exist at all, and the library is not even fetched.
 - Looking inside things holds 133 substances now instead of 90: tastes and sweeteners, vitamins, the brain's own messengers, ten medicines, solvents, fuels and two dyes, each with its shape from PubChem.
 - The README shows what the app looks like and links to the published site.
 - A register from A to Z: all 278 pages of the app in one list, grouped by letter, with a search over names, formulas and symbols and a filter for topics, paths, substances, elements and exercises.

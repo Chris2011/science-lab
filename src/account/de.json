@@ -1,0 +1,13 @@
+{
+  "account": {
+    "title": "Dein Konto",
+    "lead": "Melde dich mit GitHub an, dann folgt dein Fortschritt dir in einen anderen Browser oder auf ein anderes Gerät.",
+    "whatLeaves": "Gespeichert wird nur zweierlei: welche Quizfragen du richtig beantwortet hast und wie weit du bei jeder Aufgabenart bist. Kein Name, keine E-Mail, nichts darüber, wann du was gelesen hast. Du kannst es jederzeit wieder löschen.",
+    "signIn": "Mit GitHub anmelden",
+    "signedIn": "Du bist angemeldet. Dein Fortschritt wird mit der Kopie auf dem Server zusammengeführt, sobald du diese Seite öffnest.",
+    "sync": "Jetzt zusammenführen",
+    "synced": "Beide Kopien haben jetzt alles.",
+    "signOut": "Abmelden",
+    "forget": "Kopie auf dem Server löschen"
+  }
+}
