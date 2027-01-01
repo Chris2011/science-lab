@@ -2392,6 +2392,558 @@
       "simple": "A wood sugar with five carbons instead of six.",
       "school": "Xylose is the main sugar in the hemicellulose of straw and wood. Yeast cannot ferment it easily, which is one reason making fuel from straw is hard.",
       "advanced": "Pentose fermentation requires engineered xylose isomerase or reductase-dehydrogenase routes in S. cerevisiae. The D-xylose absorption test historically assessed small-bowel mucosal function."
+    },
+    "abscisicAcid": {
+      "name": "Abscisic acid",
+      "simple": "The hormone a plant makes when it is thirsty. It shuts the pores in the leaves.",
+      "school": "When the soil dries out, the roots send abscisic acid up to the leaves. The leaf pores close, so less water escapes, but the plant also takes in less carbon dioxide and grows more slowly.",
+      "advanced": "ABA binds PYR/PYL receptors, which inhibit PP2C phosphatases and free SnRK2 kinases to phosphorylate SLAC1 anion channels. It also enforces seed dormancy, held in balance against gibberellin."
+    },
+    "acesulfame": {
+      "name": "Acesulfame K",
+      "simple": "A sweetener about two hundred times sweeter than sugar, with a slightly bitter edge.",
+      "school": "Acesulfame passes through the body unchanged, so it has no calories. It is usually mixed with other sweeteners, because each one covers the other's aftertaste.",
+      "advanced": "It activates the T1R2-T1R3 sweet receptor and, at higher concentrations, T2R bitter receptors, which produces the metallic finish. It is not metabolised and is excreted renally intact."
+    },
+    "aflatoxinB1": {
+      "name": "Aflatoxin B1",
+      "simple": "A mould poison on damp peanuts and maize. One of the strongest causes of liver cancer known.",
+      "school": "The mould Aspergillus grows on badly stored nuts and grain and makes aflatoxin. It cannot be cooked away, so the only protection is keeping the harvest dry and sorting out bad kernels.",
+      "advanced": "CYP3A4 and CYP1A2 form the 8,9-exo-epoxide, which attacks guanine N7 and causes the AGG to AGT transversion at TP53 codon 249 typical of hepatocellular carcinoma in high-exposure regions."
+    },
+    "alanine": {
+      "name": "Alanine",
+      "simple": "The simplest amino acid after glycine, and a way for muscle to send waste nitrogen to the liver.",
+      "school": "When muscle burns protein, the leftover nitrogen has to go somewhere. It is packed onto alanine, sent through the blood to the liver, and turned into urea there.",
+      "advanced": "The glucose-alanine cycle moves amino nitrogen and a carbon skeleton to the liver: ALT transaminates pyruvate to alanine in muscle and reverses it in the liver for gluconeogenesis."
+    },
+    "alizarin": {
+      "name": "Alizarin",
+      "simple": "The red of madder root, the dye of old army coats and Turkish carpets.",
+      "school": "For thousands of years alizarin was dug out of madder roots. In 1869 it became the first natural dye built in a laboratory, and the madder fields disappeared within a few years.",
+      "advanced": "It is 1,2-dihydroxyanthraquinone. The adjacent hydroxyls chelate aluminium or iron in a mordant lake, which fixes it to the fibre and sets the shade: red with alum, purple-brown with iron."
+    },
+    "amygdalin": {
+      "name": "Amygdalin",
+      "simple": "The substance in bitter almonds and apricot kernels that releases cyanide when chewed.",
+      "school": "Amygdalin itself is harmless, but chewing breaks it open and an enzyme sets hydrogen cyanide free. A handful of bitter apricot kernels can poison an adult.",
+      "advanced": "Beta-glucosidase releases mandelonitrile, which dissociates to benzaldehyde and HCN. Sold as laetrile, it failed NCI-sponsored trials and caused cyanide poisoning, especially when taken by mouth with beta-glucosidase-rich food."
+    },
+    "anabasine": {
+      "name": "Anabasine",
+      "simple": "A nicotine-like substance in tree tobacco, once used as an insecticide.",
+      "school": "Anabasine acts on the same nerve switches as nicotine and was sprayed against aphids before modern insecticides. It is still measured to check whether someone really stopped smoking.",
+      "advanced": "It is a nicotinic acetylcholine receptor agonist. Because it is absent from nicotine replacement products but present in tobacco, urinary anabasine distinguishes continued tobacco use from NRT during abstinence trials."
+    },
+    "apiole": {
+      "name": "Apiole",
+      "simple": "A parsley oil substance once used, dangerously, to try to end pregnancies.",
+      "school": "Apiole is in parsley seed oil. In the nineteenth century it was taken in large amounts to force a miscarriage, which caused liver and kidney failure and a number of deaths.",
+      "advanced": "It is a methylenedioxy-substituted allylbenzene related to safrole and myristicin. The methylenedioxyphenyl group forms a CYP-inhibiting metabolic intermediate complex, and high doses cause hepatic and renal necrosis."
+    },
+    "arecoline": {
+      "name": "Arecoline",
+      "simple": "The stimulant in betel nut, chewed by hundreds of millions of people.",
+      "school": "Betel nut makes people alert and warm and stains the mouth red. It is also the reason for very high rates of mouth cancer wherever it is chewed.",
+      "advanced": "It is a muscarinic agonist with partial nicotinic activity. Areca nut chewing is an IARC Group 1 carcinogen, with nitrosation products of arecoline implicated and oral submucous fibrosis as the precursor lesion."
+    },
+    "artemisinin": {
+      "name": "Artemisinin",
+      "simple": "The malaria drug found in sweet wormwood, from a 1600-year-old Chinese recipe.",
+      "school": "Tu Youyou searched old medical texts and found a note that the herb should be soaked in cold water, not boiled. Heat destroyed the active substance, which is why earlier attempts failed. She won the Nobel Prize for it.",
+      "advanced": "Its endoperoxide bridge is cleaved by haem iron in the parasite, generating carbon-centred radicals that alkylate parasite proteins. Artemisinin is always given in combination therapy to slow kelch13-mediated resistance."
+    },
+    "aspartate": {
+      "name": "Aspartate",
+      "simple": "An amino acid that also carries messages between nerve cells.",
+      "school": "Aspartate builds proteins, hands nitrogen into the urea cycle, and works as an excitatory signal in the brain. One amino acid doing three quite different jobs.",
+      "advanced": "It donates the second urea nitrogen via argininosuccinate synthase and shuttles reducing equivalents through the malate-aspartate shuttle. As a transmitter it is a weaker NMDA agonist than glutamate."
+    },
+    "azulene": {
+      "name": "Azulene",
+      "simple": "A deep blue hydrocarbon, made only of carbon and hydrogen. It colours chamomile oil.",
+      "school": "Almost all blue things in nature get their colour from nitrogen or metals. Azulene is blue with neither: two fused rings of five and seven carbons, which is enough.",
+      "advanced": "Its five- and seven-membered rings give a large ground-state dipole and an unusually small HOMO-LUMO gap. It famously breaks Kasha's rule, fluorescing from S2 rather than S1."
+    },
+    "bergapten": {
+      "name": "Bergapten",
+      "simple": "The substance in bergamot and celery that makes skin burn in sunlight.",
+      "school": "Handling celery or wild parsnip and then going into the sun can leave blistering streaks on the skin. Bergapten is why: it only becomes reactive once ultraviolet light hits it.",
+      "advanced": "It is 5-methoxypsoralen. UVA excitation lets it form cyclobutane adducts with thymine and crosslink DNA strands, the basis of both phytophotodermatitis and PUVA therapy for psoriasis."
+    },
+    "betanin": {
+      "name": "Betanin",
+      "simple": "The red of beetroot. Some people pass it through unchanged, and the toilet turns pink.",
+      "school": "Betanin is not related to the red in berries at all: it contains nitrogen and belongs to a different pigment family. Beetroot and cactus fruit use it, strawberries do not.",
+      "advanced": "It is a betacyanin, built from betalamic acid and cyclo-DOPA glucoside; betalains and anthocyanins never occur in the same plant. Beeturia affects roughly 10-14 % of people and reflects variation in gut handling rather than disease."
+    },
+    "bicuculline": {
+      "name": "Bicuculline",
+      "simple": "A plant poison that causes convulsions by switching off the brain's brake.",
+      "school": "The brain has a substance that quietens nerve cells. Bicuculline blocks exactly that, so nothing holds the cells back and seizures follow. Laboratories use it to study epilepsy.",
+      "advanced": "It is a competitive GABA-A antagonist, the standard pharmacological tool for distinguishing GABA-A from bicuculline-insensitive GABA-B responses."
+    },
+    "bisabolol": {
+      "name": "Bisabolol",
+      "simple": "The soothing part of chamomile oil, used in creams for irritated skin.",
+      "school": "Chamomile helps inflamed skin mostly because of bisabolol. It is also in candeia wood, which is where most of the commercial supply now comes from.",
+      "advanced": "The natural (-)-alpha form is pharmacologically preferred over the synthetic racemate. It inhibits 5-lipoxygenase and COX-2 and enhances the skin penetration of co-applied actives."
+    },
+    "bixin": {
+      "name": "Bixin",
+      "simple": "The orange of annatto seeds, the colour of cheddar and of many margarines.",
+      "school": "Annatto seeds colour food orange without tasting of much. It is one of the oldest food dyes still in everyday use, from Central and South America.",
+      "advanced": "It is a cleaved apocarotenoid diapocarotenoate with one methyl ester, making it oil-soluble; saponification gives water-soluble norbixin for cheese brines. It is a rare non-vitamin-A carotenoid colour."
+    },
+    "caprylicAcid": {
+      "name": "Caprylic acid",
+      "simple": "A goaty-smelling fat from coconut and goat milk, which the body burns very fast.",
+      "school": "Most fats have to go a long way round before they can be burned. Caprylic acid is short enough to go straight into the mitochondria, which is why it raises ketones within an hour.",
+      "advanced": "As a medium-chain fatty acid it is absorbed via the portal vein and enters mitochondria independently of the carnitine shuttle, giving rapid ketogenesis. Its name comes from capra, the goat."
+    },
+    "carnosine": {
+      "name": "Carnosine",
+      "simple": "A pair of amino acids packed into muscle, which mops up acid during hard effort.",
+      "school": "Sprinting makes muscle acidic within seconds. Carnosine soaks up the acid, which is part of why it is so much more concentrated in sprinters than in endurance athletes.",
+      "advanced": "The beta-alanyl-L-histidine dipeptide has an imidazole pKa near 6.8, ideal for intramuscular buffering. Beta-alanine is rate-limiting for its synthesis, the rationale behind beta-alanine supplementation."
+    },
+    "cathinone": {
+      "name": "Cathinone",
+      "simple": "The stimulant in fresh khat leaves. It breaks down within days of picking.",
+      "school": "Khat leaves are chewed in East Africa and Arabia. They have to be fresh: cathinone decays quickly into a weaker substance, which is why the leaves are flown out the same day.",
+      "advanced": "It is the beta-keto analogue of amphetamine and a substrate-type releaser at DAT and NET. On wilting it is reduced to cathine, which is far less potent, creating the supply-chain urgency."
+    },
+    "chrysin": {
+      "name": "Chrysin",
+      "simple": "A yellow substance in passion flower and honey, sold to raise testosterone. It does not.",
+      "school": "In a test tube chrysin blocks the enzyme that turns testosterone into oestrogen, which is why it is sold to bodybuilders. In the body almost none of it gets past the gut wall.",
+      "advanced": "It is a potent aromatase inhibitor in vitro but has oral bioavailability near 0.003 % due to extensive intestinal UGT and SULT conjugation, a textbook case of first-pass metabolism defeating in vitro promise."
+    },
+    "cineole": {
+      "name": "Cineole",
+      "simple": "The clear, cooling smell of eucalyptus. It opens a blocked nose.",
+      "school": "Cineole is what you smell in eucalyptus oil and in cough sweets. It does not really clear mucus, but it triggers the cold receptors in the nose, so breathing feels easier.",
+      "advanced": "It is 1,8-cineole, a bicyclic ether. It activates TRPM8, which produces the sensation of airflow without measurable change in nasal resistance, and has genuine anti-inflammatory effects in airway epithelium."
+    },
+    "citrinin": {
+      "name": "Citrinin",
+      "simple": "A yellow mould poison that damages kidneys. It turns up in red yeast rice.",
+      "school": "Red yeast rice is sold as a natural way to lower cholesterol, and it does contain a statin. But the same mould can also make citrinin, which harms the kidneys, and the amount varies from batch to batch.",
+      "advanced": "It is a nephrotoxic polyketide from Penicillium and Monascus that disrupts mitochondrial respiration in proximal tubule cells. It often co-occurs with ochratoxin A and has a strictly regulated limit in red yeast rice supplements."
+    },
+    "coniferylAlcohol": {
+      "name": "Coniferyl alcohol",
+      "simple": "One of the three building blocks of wood.",
+      "school": "Wood is lignin and cellulose. Lignin is built from just three alcohols, joined almost at random, and coniferyl alcohol is the main one in conifers. That randomness is why lignin is so hard to break down.",
+      "advanced": "It is the guaiacyl monolignol. Peroxidase and laccase generate phenoxy radicals that couple combinatorially, so lignin has no defined primary sequence, which frustrates both enzymes and biorefineries."
+    },
+    "cyanidin": {
+      "name": "Cyanidin",
+      "simple": "The red of cherries, red cabbage and autumn leaves. It changes colour with acid.",
+      "school": "Cyanidin is red in acid and blue in alkali, which is why red cabbage turns blue in hard water and red again with vinegar. The same substance colours cherries, blackberries and red apples.",
+      "advanced": "The flavylium cation dominates below pH 3; rising pH gives the colourless hemiketal, then the blue quinoidal base. Co-pigmentation and metal chelation stabilise the blue forms in living petals."
+    },
+    "cycloserine": {
+      "name": "Cycloserine",
+      "simple": "An old tuberculosis antibiotic, now also tried to help fear therapy work.",
+      "school": "Cycloserine stops bacteria building their wall. Quite separately, small doses seem to help the brain unlearn fear, so it is given alongside therapy for phobias.",
+      "advanced": "It inhibits alanine racemase and D-Ala-D-Ala ligase. As a partial NMDA glycine-site agonist it facilitates extinction learning, though trials as an exposure-therapy adjunct have given mixed results."
+    },
+    "daunorubicin": {
+      "name": "Daunorubicin",
+      "simple": "A red cancer drug from soil bacteria. It stains urine red and can harm the heart.",
+      "school": "Daunorubicin is one of the oldest leukaemia drugs. Its red colour is visible in the infusion bag and in the urine afterwards. The total lifetime dose has to be counted, because too much damages the heart permanently.",
+      "advanced": "It intercalates DNA and poisons topoisomerase II. Cardiotoxicity arises from iron-mediated redox cycling of the quinone and from topoisomerase 2-beta in cardiomyocytes; dexrazoxane reduces it."
+    },
+    "delphinidin": {
+      "name": "Delphinidin",
+      "simple": "The blue-violet of delphiniums, aubergine skin and dark grapes.",
+      "school": "Delphinidin carries the most hydroxyl groups of the common flower pigments, and each one pushes the colour further towards blue. Roses lack the enzyme to make it, which is why there were no blue roses.",
+      "advanced": "Flavonoid 3',5'-hydroxylase produces the delphinidin branch. Rosa lacks a functional F3'5'H; transgenic blue roses express a pansy F3'5'H but the vacuolar pH keeps the result mauve rather than blue."
+    },
+    "emodin": {
+      "name": "Emodin",
+      "simple": "The orange substance in rhubarb root and senna that makes them work as a laxative.",
+      "school": "Rhubarb root and senna leaves have been laxatives for centuries. Emodin and its relatives irritate the lining of the gut, which pushes everything along faster. Long use stops the bowel working on its own.",
+      "advanced": "Anthraquinone glycosides pass intact to the colon, where bacterial glycosidases release the aglycone, which stimulates enteric neurons and blocks Na/K-ATPase-driven water absorption. Chronic use causes pseudomelanosis coli."
+    },
+    "enterodiol": {
+      "name": "Enterodiol",
+      "simple": "A substance your gut bacteria make out of flaxseed. The plant never contains it.",
+      "school": "Flaxseed contains a compound that does nothing on its own. Gut bacteria convert it into enterodiol and enterolactone, which act weakly like oestrogen. Without those bacteria, nothing happens.",
+      "advanced": "Colonic microbiota deglycosylate and demethylate secoisolariciresinol diglucoside to the mammalian lignans. Production varies widely between individuals and collapses after broad-spectrum antibiotics, confounding epidemiology."
+    },
+    "fisetin": {
+      "name": "Fisetin",
+      "simple": "A yellow dye from smoke tree, now studied for clearing out worn-out cells.",
+      "school": "As bodies age, some cells stop dividing but refuse to die, and they poison their neighbours. Fisetin kills those cells preferentially in animal studies. Whether it does so in people is still open.",
+      "advanced": "It is a senolytic acting partly through PI3K/AKT and BCL-2 family inhibition. Mouse lifespan extension has been reported; human trials are small and early, and oral bioavailability is poor."
+    },
+    "galantamine": {
+      "name": "Galantamine",
+      "simple": "An Alzheimer's drug from snowdrop bulbs.",
+      "school": "Galantamine slows the breakdown of a messenger that memory depends on, so a little more of it stays between the nerve cells. It does not stop the disease, it softens the symptoms for a while.",
+      "advanced": "It inhibits acetylcholinesterase and allosterically potentiates nicotinic receptors, a dual action distinguishing it from donepezil. The industrial source is now synthesis rather than Galanthus bulbs."
+    },
+    "gentisicAcid": {
+      "name": "Gentisic acid",
+      "simple": "A substance from gentian root, and one of the things aspirin becomes in the body.",
+      "school": "When you take aspirin, the body turns part of it into gentisic acid. It is also used in laboratories as a matrix for weighing molecules with a mass spectrometer.",
+      "advanced": "It is 2,5-dihydroxybenzoic acid, a minor salicylate metabolite, and the standard MALDI matrix DHB for peptides and glycans, where it gives soft ionisation and tolerates salt."
+    },
+    "gibberellinA3": {
+      "name": "Gibberellic acid",
+      "simple": "The plant hormone that makes stems shoot up. It was found in a rice disease.",
+      "school": "A fungus makes rice seedlings grow absurdly tall and then fall over. The substance responsible turned out to be a plant's own growth hormone. Growers now spray it to make seedless grapes larger.",
+      "advanced": "GA promotes DELLA protein degradation via the GID1 receptor and SCF-SLY1 complex. Green Revolution semidwarf wheat and rice carry GA-insensitive Rht and sd1 alleles, which is why they resist lodging."
+    },
+    "glucosamine": {
+      "name": "Glucosamine",
+      "simple": "A sugar with a nitrogen, sold for aching joints. The evidence is thin.",
+      "school": "Glucosamine is a real building block of cartilage, which is why it sounds plausible as a supplement. Large trials have mostly found it no better than a dummy pill for knee pain.",
+      "advanced": "It is the precursor of UDP-GlcNAc for glycosaminoglycan synthesis. GAIT and subsequent meta-analyses found no benefit over placebo except possibly in moderate-to-severe pain subgroups; most dietary glucosamine is catabolised before reaching cartilage."
+    },
+    "glucuronicAcid": {
+      "name": "Glucuronic acid",
+      "simple": "The handle the liver attaches to poisons so the kidneys can throw them out.",
+      "school": "Many substances are too greasy to leave the body in urine. The liver sticks glucuronic acid onto them, which makes them water-soluble, and out they go. Most medicines leave this way.",
+      "advanced": "UGT enzymes transfer it from UDP-glucuronic acid. Newborns lack UGT1A1 capacity, causing physiological jaundice; morphine-6-glucuronide is the rare case where the conjugate is more active than the parent."
+    },
+    "guaifenesin": {
+      "name": "Guaifenesin",
+      "simple": "The cough syrup ingredient meant to loosen thick mucus.",
+      "school": "Guaifenesin is supposed to make mucus thinner so coughing clears it. The effect is modest, and drinking enough water does much of the same work.",
+      "advanced": "It is a glyceryl guaiacolate acting as a vagally mediated secretomotor agent. Trial evidence for sputum rheology change is weak; it is also a known source of false-positive amphetamine immunoassays at high dose."
+    },
+    "harmine": {
+      "name": "Harmine",
+      "simple": "A substance from Syrian rue and ayahuasca vine that stops the gut destroying other drugs.",
+      "school": "Ayahuasca is two plants. One carries the active substance, which the gut would normally destroy at once. The other carries harmine, which blocks that destruction, so the first one works when drunk.",
+      "advanced": "It is a reversible MAO-A inhibitor, allowing orally ingested DMT to reach the circulation. It also inhibits DYRK1A, which has made it a lead for beta-cell regeneration research."
+    },
+    "hydroxytyrosol": {
+      "name": "Hydroxytyrosol",
+      "simple": "The bitter, peppery substance in good olive oil.",
+      "school": "The bite at the back of the throat from fresh olive oil comes from substances like this one. It disappears as the oil ages, which is why old oil tastes flat.",
+      "advanced": "It is a catechol with exceptionally high radical-scavenging capacity. The EU permits a health claim for olive oil polyphenols at 5 mg per 20 g, and most of it exists in the oil as the secoiridoid oleuropein aglycone."
+    },
+    "hyoscyamine": {
+      "name": "Hyoscyamine",
+      "simple": "The poison of henbane and deadly nightshade. Used in tiny doses to quiet cramps.",
+      "school": "Hyoscyamine blocks the nerves that make the gut squeeze and the pupils narrow. Renaissance women dropped it in their eyes to widen the pupils, which is where belladonna, beautiful lady, comes from.",
+      "advanced": "It is the levorotatory enantiomer of atropine and the actual active one; racemisation during extraction gives atropine. As a muscarinic antagonist it causes the classic anticholinergic toxidrome."
+    },
+    "hypoxanthine": {
+      "name": "Hypoxanthine",
+      "simple": "A step on the way from worn-out DNA letters to uric acid.",
+      "school": "When the body recycles its genetic letters, hypoxanthine appears. It is either rebuilt into new DNA or oxidised twice and excreted as uric acid. Gout medicines block that second route.",
+      "advanced": "HGPRT salvages it to IMP; its absence causes Lesch-Nyhan syndrome. Xanthine oxidase oxidises it to xanthine then urate, the step allopurinol inhibits."
+    },
+    "indoleAcetic": {
+      "name": "Auxin",
+      "simple": "The plant hormone that makes shoots bend towards the light.",
+      "school": "Light on one side of a shoot pushes auxin to the shady side. That side grows faster, so the shoot bends towards the light. Darwin worked this out with his son in 1880, without knowing the substance.",
+      "advanced": "Indole-3-acetic acid is transported polarly by PIN efflux carriers; phototropin-mediated lateral redistribution underlies the Cholodny-Went mechanism. Auxin binds TIR1, an F-box protein, triggering Aux/IAA repressor degradation."
+    },
+    "isoquinoline": {
+      "name": "Isoquinoline",
+      "simple": "A double ring that forms the skeleton of morphine, papaverine and many other plant drugs.",
+      "school": "Isoquinoline itself comes from coal tar and smells of almonds. Its shape is the frame on which poppies build morphine and codeine.",
+      "advanced": "It is the benzo[c] isomer of quinoline, slightly more basic because the nitrogen lone pair is less hindered. The Bischler-Napieralski and Pictet-Spengler reactions build the benzylisoquinoline alkaloid scaffold."
+    },
+    "jasmonicAcid": {
+      "name": "Jasmonic acid",
+      "simple": "The alarm hormone of plants. A caterpillar bite sets it off.",
+      "school": "When something chews a leaf, the plant makes jasmonic acid. Defences switch on in that leaf and in leaves that were never touched, because a scented version of it drifts to the neighbours.",
+      "advanced": "Wounding releases linolenic acid to the octadecanoid pathway. Jasmonoyl-isoleucine promotes JAZ repressor degradation via COI1. Volatile methyl jasmonate carries the signal between plants and is used commercially to deepen grape colour."
+    },
+    "juglone": {
+      "name": "Juglone",
+      "simple": "The substance walnut trees use to poison the plants around them.",
+      "school": "Little grows under a walnut tree. Its roots and leaves release juglone, which stops tomatoes and many other plants from growing. It also stains hands brown for days.",
+      "advanced": "It is 5-hydroxy-1,4-naphthoquinone, an allelopathic redox cycler that generates superoxide and inhibits photosynthetic electron transport. Sensitivity varies sharply between species, with Solanaceae being among the worst affected."
+    },
+    "lupanine": {
+      "name": "Lupanine",
+      "simple": "The bitter poison in lupin beans, soaked out before they can be eaten.",
+      "school": "Lupin seeds are high in protein but bitter and toxic. Traditionally they are soaked in running water for days. Modern sweet lupin varieties were bred to make almost none.",
+      "advanced": "It is a quinolizidine alkaloid and a weak nicotinic antagonist. Debittering wastewater is a notable environmental load; sweet cultivars carry recessive low-alkaloid loci that also reduce pest resistance."
+    },
+    "lysergol": {
+      "name": "Lysergol",
+      "simple": "A relative of the ergot alkaloids, found in morning glory seeds.",
+      "school": "Morning glory and Hawaiian baby woodrose seeds carry a family of substances related to the ergot fungus that once poisoned whole villages. Lysergol is one of the milder members.",
+      "advanced": "It shares the ergoline skeleton. Unlike the amide alkaloids it is only weakly active at 5-HT2A, and it is mainly of interest as a synthetic intermediate and as a permeability enhancer in formulation research."
+    },
+    "malvidin": {
+      "name": "Malvidin",
+      "simple": "The main colour of red wine and dark grape skin.",
+      "school": "Most of what makes red wine red is malvidin. As wine ages, the pigment binds to tannins, the colour shifts from purple to brick, and it stops fading in the light.",
+      "advanced": "It is the 3,5-dimethoxy anthocyanidin, the dominant one in Vitis vinifera. Ageing forms pyranoanthocyanins and direct flavanol adducts, which are pH-stable and bleach-resistant, explaining the colour shift of mature wine."
+    },
+    "mangiferin": {
+      "name": "Mangiferin",
+      "simple": "A yellow substance in mango leaves and bark, joined to its sugar by a carbon bond.",
+      "school": "Most plant substances carry their sugar on an oxygen bridge, which the gut can cut. Mangiferin's sugar is held by carbon, which almost nothing can break, so it survives digestion intact.",
+      "advanced": "The C-glycosidic bond resists glycosidases and acid hydrolysis, so absorption depends on specific gut bacteria able to cleave C-glycosides. This gives it an unusually long residence and distinct metabolite profile."
+    },
+    "menadione": {
+      "name": "Menadione",
+      "simple": "Vitamin K3, a synthetic stand-in the body converts into the real thing.",
+      "school": "Menadione is not a natural vitamin: it lacks the long tail that natural vitamin K has. The body attaches one itself. In large doses it damages red blood cells, so it is not given to people any more.",
+      "advanced": "UBIAD1 prenylates it to menaquinone-4 in tissues. As a redox-cycling quinone it depletes glutathione and causes haemolysis and kernicterus in neonates, which is why phytomenadione replaced it clinically; it remains in animal feed."
+    },
+    "mycophenolicAcid": {
+      "name": "Mycophenolic acid",
+      "simple": "A transplant drug from mould, which starves the immune cells that attack the new organ.",
+      "school": "Mycophenolic acid blocks one particular enzyme. Most cells have a second route around it, but the immune cells that reject a transplant do not, so they are hit much harder than anything else.",
+      "advanced": "It inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on de novo purine synthesis rather than salvage, giving the selectivity. It is strongly teratogenic, requiring pregnancy prevention programmes."
+    },
+    "myricetin": {
+      "name": "Myricetin",
+      "simple": "A yellow pigment in walnuts, berries and tea, with six hydroxyl groups.",
+      "school": "Myricetin carries more hydroxyl groups than most plant pigments, which makes it a strong antioxidant in a test tube. In the body most of it is modified in the gut wall before it arrives anywhere.",
+      "advanced": "The pyrogallol B ring raises radical-scavenging capacity but also makes it prone to autoxidation and to generating hydrogen peroxide in cell culture media, a frequent artefact in flavonoid cell studies."
+    },
+    "naringin": {
+      "name": "Naringin",
+      "simple": "The bitterness of grapefruit, in its sugar-carrying form.",
+      "school": "Naringin is what you actually taste in grapefruit peel and juice. An enzyme can cut off one of its sugars, and the bitterness disappears. Juice makers use this to make grapefruit juice milder.",
+      "advanced": "Naringinase, a combined rhamnosidase and glucosidase, debitters juice. The rhamnose linkage is what confers bitterness: the neohesperidoside is bitter, the rutinoside is tasteless, a textbook structure-taste relationship."
+    },
+    "nootkatone": {
+      "name": "Nootkatone",
+      "simple": "The smell of grapefruit, and a tick repellent that is safe enough to eat.",
+      "school": "Nootkatone is the main grapefruit aroma. It also kills ticks and mosquitoes on contact, and because it is already a food flavour, it cleared safety review quickly.",
+      "advanced": "It is a sesquiterpene ketone registered by the EPA in 2020 as a biopesticide. It acts on octopamine receptors, which insects and arachnids have and vertebrates do not, giving a wide safety margin."
+    },
+    "norharman": {
+      "name": "Norharman",
+      "simple": "A substance formed in coffee roasting, grilled meat and cigarette smoke.",
+      "school": "Norharman appears whenever protein is heated hard: on the grill, in the roasting drum, in burning tobacco. On its own it does little, but it makes other substances in smoke more harmful.",
+      "advanced": "It is a beta-carboline that is not itself mutagenic but is a co-mutagen, activating aromatic amines with S9. It also inhibits MAO, contributing to the mild MAO inhibition measurable in heavy smokers."
+    },
+    "ochratoxinA": {
+      "name": "Ochratoxin A",
+      "simple": "A mould poison in stored grain, coffee and dried fruit that damages kidneys.",
+      "school": "Ochratoxin survives roasting and baking, so it passes into coffee, bread and wine. The amounts are small, but it leaves the body very slowly, so it builds up.",
+      "advanced": "It has a human half-life around 35 days due to enterohepatic recycling and tight albumin binding. It is nephrotoxic and an IARC Group 2B carcinogen, implicated in Balkan endemic nephropathy."
+    },
+    "oleuropein": {
+      "name": "Oleuropein",
+      "simple": "What makes a raw olive inedibly bitter. Curing destroys it.",
+      "school": "A fresh olive straight from the tree is almost impossible to eat. Weeks in brine or lye break oleuropein down, and only then does the olive become food. The same substance makes fresh olive oil peppery.",
+      "advanced": "It is a secoiridoid glucoside hydrolysed by endogenous beta-glucosidase during curing to hydroxytyrosol and elenolic acid. Lye curing accelerates this chemically; its aglycone dominates the polyphenol fraction of virgin oil."
+    },
+    "orcinol": {
+      "name": "Orcinol",
+      "simple": "A substance from lichens, the start of the purple dye of the ancient Mediterranean.",
+      "school": "Certain lichens soaked in stale urine and exposed to air give a purple dye called orchil, used when real Tyrian purple was too expensive. Orcinol is the molecule it starts from.",
+      "advanced": "Ammoniacal oxidation converts it to the orcein phenoxazone chromophores. Litmus derives from the same lichen chemistry, and orcein remains a histological stain for elastic fibres."
+    },
+    "oxalate": {
+      "name": "Oxalate",
+      "simple": "The sharp substance in rhubarb leaves and spinach. It forms most kidney stones.",
+      "school": "Oxalate grabs calcium and makes crystals that will not dissolve. In rhubarb leaves there is enough to be poisonous. In kidneys, those crystals become stones.",
+      "advanced": "Calcium oxalate accounts for roughly 80 % of kidney stones. Dietary calcium taken with meals binds it in the gut and lowers urinary oxalate; Oxalobacter formigenes degrades it, and its loss after antibiotics raises stone risk."
+    },
+    "papaverine": {
+      "name": "Papaverine",
+      "simple": "A poppy substance that relaxes blood vessels instead of dulling pain.",
+      "school": "The opium poppy makes several quite different substances. Morphine kills pain, papaverine does not: it loosens smooth muscle, so blood vessels widen.",
+      "advanced": "It is a non-narcotic benzylisoquinoline and a non-selective phosphodiesterase inhibitor raising cAMP and cGMP. It was the mainstay of intracavernosal injection therapy before prostaglandin E1 and oral PDE5 inhibitors."
+    },
+    "patulin": {
+      "name": "Patulin",
+      "simple": "A mould poison in bruised apples. It survives pressing into juice.",
+      "school": "A rotten patch on an apple carries patulin, and it spreads further into the fruit than the brown area suggests. Cutting out the bad bit is not enough for juice, which is why limits are set on apple juice.",
+      "advanced": "It is a Penicillium expansum lactone that reacts with protein thiols. It is relatively heat-stable but degraded by fermentation, so cider contains little; the EU limit for apple juice is 50 µg/kg and 10 µg/kg for infant products."
+    },
+    "pelargonidin": {
+      "name": "Pelargonidin",
+      "simple": "The orange-red of strawberries, radishes and geraniums.",
+      "school": "Pelargonidin has the fewest hydroxyl groups of the common flower pigments, and that is why its colour sits at the orange end. Add hydroxyls and the same family turns red, then purple, then blue.",
+      "advanced": "With a single B-ring hydroxyl it is the least bathochromically shifted anthocyanidin. Engineering pelargonidin into species lacking DFR specificity for dihydrokaempferol produced the first orange petunias and carnations."
+    },
+    "phenylethylamine": {
+      "name": "Phenylethylamine",
+      "simple": "A substance in chocolate, often called the love molecule. The body destroys it too fast for that.",
+      "school": "Phenylethylamine does release the brain's reward messengers, and it is in chocolate. But an enzyme in the gut and liver breaks down almost all of it before it reaches the brain.",
+      "advanced": "It is a trace amine and TAAR1 agonist that releases dopamine, but MAO-B degrades it with a half-life of minutes, giving negligible oral CNS exposure. Endogenous PEA rises with exercise."
+    },
+    "phloridzin": {
+      "name": "Phloridzin",
+      "simple": "An apple bark substance that makes the kidneys dump sugar into urine.",
+      "school": "Phloridzin was used for a century to give laboratory animals sugar in the urine without diabetes. That mechanism became a whole class of modern diabetes drugs.",
+      "advanced": "It is a non-selective SGLT1 and SGLT2 inhibitor. Its poor oral bioavailability and gut SGLT1 inhibition made it unusable clinically, but it is the direct structural ancestor of the gliflozins."
+    },
+    "physostigmine": {
+      "name": "Physostigmine",
+      "simple": "The Calabar bean poison, used in West African trials by ordeal, and now an antidote.",
+      "school": "The accused were made to swallow Calabar beans. Those who drank it quickly often vomited and lived. Today the same substance is the antidote for poisoning by deadly nightshade.",
+      "advanced": "It is a carbamate acetylcholinesterase inhibitor that, unlike quaternary agents, crosses the blood-brain barrier, making it the antidote for central anticholinergic syndrome. Its carbamylated enzyme hydrolyses slowly but spontaneously."
+    },
+    "pilocarpine": {
+      "name": "Pilocarpine",
+      "simple": "A jaborandi leaf substance that makes the pupil small and the mouth water.",
+      "school": "Pilocarpine does the opposite of belladonna: it narrows the pupil and starts the glands working. Eye doctors use it for glaucoma, and it helps people whose mouth is dry after radiotherapy.",
+      "advanced": "It is a muscarinic agonist that contracts the ciliary muscle, opening the trabecular meshwork to lower intraocular pressure. Systemically it is licensed for xerostomia and Sjögren syndrome."
+    },
+    "piperonal": {
+      "name": "Piperonal",
+      "simple": "A sweet smell of heliotrope and vanilla, used in perfume and in cherry flavour.",
+      "school": "Piperonal smells like a mixture of vanilla and almond. It is made from the oil of sassafras, which is why its trade is watched closely.",
+      "advanced": "It is the methylenedioxy aldehyde also called heliotropin, obtained by oxidation of safrole or isosafrole. Both precursor and product are controlled substances in many countries because of amphetamine routes."
+    },
+    "plumbagin": {
+      "name": "Plumbagin",
+      "simple": "A yellow substance from leadwort root, sharp enough to blister skin.",
+      "school": "Plumbagin has been used in traditional medicine for skin complaints, but it is caustic: it blisters on contact. It also colours the roots of the plant bright yellow.",
+      "advanced": "It is a 1,4-naphthoquinone that redox cycles and alkylates thiols, inhibiting NF-kB and STAT3. The same electrophilicity that gives the anticancer activity in vitro produces its vesicant and mutagenic properties."
+    },
+    "proanthocyanidin": {
+      "name": "Proanthocyanidin",
+      "simple": "The tannin in grape seed and cranberry. Boiling it in acid turns it red.",
+      "school": "These are chains of smaller units. They give red wine its grip and the drying feel in the mouth. Heat them with acid and they fall apart into red pigment, which is where the name comes from.",
+      "advanced": "Condensed tannins of flavan-3-ol units; acid-catalysed cleavage yields anthocyanidins. The A-type linkage in cranberry, with an extra ether bond, is what inhibits P-fimbriated E. coli adhesion, unlike B-type from grape."
+    },
+    "pterostilbene": {
+      "name": "Pterostilbene",
+      "simple": "A blueberry relative of resveratrol that the body keeps around far longer.",
+      "school": "Resveratrol is famous but disappears from the blood within minutes. Pterostilbene is almost the same molecule with two small changes that stop the body disposing of it so fast.",
+      "advanced": "Its two methoxy groups block the sulfation and glucuronidation that clear resveratrol, raising oral bioavailability from about 20 % to 80 %. It remains understudied in humans despite the better pharmacokinetics."
+    },
+    "purine": {
+      "name": "Purine",
+      "simple": "The double ring at the heart of two of the four DNA letters.",
+      "school": "DNA's letters come in two shapes. The smaller ones have one ring, the larger ones two. That larger double ring is purine, and it is the frame of adenine and guanine.",
+      "advanced": "It is the parent imidazo-pyrimidine. Purine nucleotide synthesis is energetically expensive, built stepwise on PRPP, and its catabolism to urate is the reason purine-rich diets matter in gout."
+    },
+    "pyridoxine": {
+      "name": "Pyridoxine",
+      "simple": "Vitamin B6. Too little causes nerve damage, and so does far too much.",
+      "school": "B6 is needed for hundreds of reactions, above all for handling amino acids. It is unusual among vitamins: taking very large doses for months damages the nerves in the hands and feet.",
+      "advanced": "It is phosphorylated to pyridoxal 5-phosphate, the cofactor of transaminases, decarboxylases and ALA synthase. Megadose sensory neuropathy is thought to reflect competitive inhibition of PLP-dependent enzymes by unphosphorylated pyridoxine."
+    },
+    "pyrogallol": {
+      "name": "Pyrogallol",
+      "simple": "A ring with three hydroxyls in a row. It pulls oxygen out of the air so greedily it was used to measure it.",
+      "school": "An alkaline solution of pyrogallol absorbs oxygen from a gas sample almost completely, which made it the classical way to measure how much oxygen air contains. It also dyes hair black.",
+      "advanced": "Its autoxidation generates superoxide, the basis of the pyrogallol autoxidation assay for SOD activity. The 1,2,3-trihydroxy motif is also the core of gallotannins and of the green tea catechin B ring."
+    },
+    "quinicAcid": {
+      "name": "Quinic acid",
+      "simple": "The sour partner in coffee's main acid, and part of what makes dark roast taste bitter.",
+      "school": "Coffee's chlorogenic acid is caffeic acid joined to quinic acid. Roasting splits them, which frees quinic acid and changes the sourness and bitterness of the cup.",
+      "advanced": "It is a cyclitol carboxylic acid and an intermediate of the shikimate pathway. Roasting liberates it and forms quinic acid lactones, which are major contributors to the harsh bitterness of dark roasts."
+    },
+    "reserpine": {
+      "name": "Reserpine",
+      "simple": "An Indian snakeroot substance, the first real drug for high blood pressure.",
+      "school": "Reserpine empties the nerve endings of their messengers, which lowers blood pressure. It also caused deep depression in some people, and that observation helped build the first chemical theory of depression.",
+      "advanced": "It irreversibly inhibits VMAT2, depleting catecholamine and serotonin stores. Reserpine-induced depression was a cornerstone of the monoamine hypothesis, though the strength of that historical link is now disputed."
+    },
+    "rosmarinicAcid": {
+      "name": "Rosmarinic acid",
+      "simple": "The main antioxidant of rosemary, sage and lemon balm.",
+      "school": "Rosmarinic acid is why rosemary extract is used to keep fats from going rancid. It is built from two smaller acids, both of which the plant makes itself.",
+      "advanced": "It is the ester of caffeic acid and 3,4-dihydroxyphenyllactic acid, biosynthesised from two separate phenylpropanoid branches. It is approved in the EU as a natural antioxidant for oils and fats."
+    },
+    "scopolamine": {
+      "name": "Scopolamine",
+      "simple": "The travel-sickness patch behind the ear, and a poison that wipes out memory.",
+      "school": "In a small dose scopolamine stops seasickness. In a larger one it makes people confused and unable to form memories, which is why it has been misused in robberies.",
+      "advanced": "It is a tertiary muscarinic antagonist crossing the blood-brain barrier, blocking vestibular input at M1 receptors. The transdermal route gives steady low plasma levels; high doses cause a central anticholinergic delirium with amnesia."
+    },
+    "scopoletin": {
+      "name": "Scopoletin",
+      "simple": "A substance in chicory and noni fruit that glows blue in water.",
+      "school": "Scopoletin is one of the substances plants make when they are wounded, to stop fungus spreading. In a glass of water it shows a faint blue glow under sunlight.",
+      "advanced": "It is a 7-hydroxy-6-methoxycoumarin phytoalexin produced on pathogen attack and a root exudate involved in iron acquisition in Arabidopsis, where it mobilises Fe(III) in alkaline soil."
+    },
+    "sesamin": {
+      "name": "Sesamin",
+      "simple": "A substance in sesame seeds that keeps sesame oil from going rancid.",
+      "school": "Sesame oil keeps much longer than most plant oils. Sesamin and its relatives are the reason: they stop the fat reacting with oxygen, so the oil stays good for months.",
+      "advanced": "It is a furofuran lignan that also inhibits delta-5 desaturase, shifting the arachidonic acid to dihomo-gamma-linolenic acid balance, and inhibits CYP2C9, a documented interaction route."
+    },
+    "sparteine": {
+      "name": "Sparteine",
+      "simple": "A broom plant substance, once a heart drug and now a tool for testing drug metabolism.",
+      "school": "Some people break down certain medicines quickly, others slowly. Sparteine was the substance that revealed this: a minority of volunteers could not clear it, and that led to the discovery of the enzyme responsible.",
+      "advanced": "The sparteine oxidation polymorphism led to the identification of CYP2D6. As a chiral diamine it is also a standard ligand for asymmetric deprotonation with alkyllithiums, though supply of the natural (-) form is erratic."
+    },
+    "sucralose": {
+      "name": "Sucralose",
+      "simple": "Sugar with three chlorine atoms swapped in. Six hundred times sweeter, and not digestible.",
+      "school": "Sucralose is made out of real sugar, but three groups are replaced by chlorine. That is enough for the body to no longer recognise it as food, so it passes through while tasting very sweet.",
+      "advanced": "The three chlorines block glycosidic hydrolysis and transporter recognition; about 85 % is unabsorbed. It is heat-stable for baking but above roughly 120 °C in the presence of glycerol it can form chlorinated breakdown products."
+    },
+    "syringaldehyde": {
+      "name": "Syringaldehyde",
+      "simple": "A vanilla-like smell released from oak barrels into whisky and wine.",
+      "school": "Charring an oak barrel breaks down its lignin and frees vanilla-scented substances. Syringaldehyde is one of them, and it is part of why spirits taste of vanilla and smoke after years in wood.",
+      "advanced": "It is a syringyl lignin degradation product, released thermally during barrel toasting alongside vanillin and coniferaldehyde. Its ratio to vanillin distinguishes American from French oak in authenticity analysis."
+    },
+    "tangeretin": {
+      "name": "Tangeretin",
+      "simple": "A substance in tangerine peel with five methoxy groups, unusual among plant pigments.",
+      "school": "Most plant pigments carry free hydroxyl groups, which the body quickly packages and excretes. Tangeretin's are all capped with methyl, so it survives much further into the body.",
+      "advanced": "Polymethoxylated flavones resist phase II conjugation, giving far higher bioavailability than common flavonoids. Tangeretin also inhibits CYP1A2 and interferes with tamoxifen efficacy in animal models."
+    },
+    "taxifolin": {
+      "name": "Taxifolin",
+      "simple": "A substance from larch wood, the starting point the plant uses to build many pigments.",
+      "school": "Taxifolin sits at a crossroads: from it the plant can make yellow flavonols, red anthocyanins or tannins, depending on which enzyme acts next.",
+      "advanced": "Dihydroquercetin is the branch point substrate for flavonol synthase, dihydroflavonol 4-reductase and leucoanthocyanidin routes. Unlike quercetin it has a saturated C2-C3 bond and two stereocentres, so it lacks the planar conjugation."
+    },
+    "thujone": {
+      "name": "Thujone",
+      "simple": "The wormwood substance once blamed for absinthe driving artists mad. It was mostly the alcohol.",
+      "school": "Absinthe was banned across Europe because thujone supposedly caused hallucinations and madness. Later analysis of old bottles found far too little thujone for that. The drink was simply very strong spirit.",
+      "advanced": "It is a GABA-A antagonist at high concentration and is convulsant in animals. Analyses of pre-ban absinthe found thujone typically under 6 mg/L, well below psychoactive levels, making ethanol the plausible cause of absinthism."
+    },
+    "tyrosol": {
+      "name": "Tyrosol",
+      "simple": "A substance in olive oil and in wine, made by yeast during fermentation.",
+      "school": "Tyrosol is in olive oil, and yeast also makes it while fermenting wine and beer. It is one of the substances that keeps those drinks from oxidising as fast as they otherwise would.",
+      "advanced": "Yeast produces it from tyrosine by the Ehrlich pathway and uses it as a quorum-sensing molecule. In olive oil it occurs largely as the secoiridoid ligstroside aglycone."
+    },
+    "ursolicAcid": {
+      "name": "Ursolic acid",
+      "simple": "The waxy substance on apple peel and in rosemary, which makes the fruit shiny.",
+      "school": "Run your thumb over an apple and the shine comes up. That wax is largely ursolic acid, and it is what stops the fruit drying out on the tree.",
+      "advanced": "It is a pentacyclic triterpenoid of the cuticular wax. Reported skeletal muscle hypertrophy via IGF-1 signalling in mice has driven supplement sales, but oral bioavailability is extremely poor and human data are absent."
+    },
+    "vanillylAlcohol": {
+      "name": "Vanillyl alcohol",
+      "simple": "A step between vanillin and the hot substance in chilli.",
+      "school": "Vanilla and chilli heat are chemically close relatives. The same ring sits in both, and vanillyl alcohol is one of the stations on the path between them.",
+      "advanced": "The vanillyl moiety is the pharmacophore recognised by TRPV1; capsaicin, zingerone and vanillin all share it. Vanillyl alcohol is also a fermentation intermediate in microbial vanillin production from ferulic acid."
+    },
+    "violaxanthin": {
+      "name": "Violaxanthin",
+      "simple": "An orange pigment in leaves that protects them when the sun is too bright.",
+      "school": "Too much sunlight would damage a leaf. When that happens the leaf converts violaxanthin into another pigment within minutes, which turns the excess energy into harmless heat, and converts it back at dusk.",
+      "advanced": "The xanthophyll cycle de-epoxidises it to antheraxanthin and zeaxanthin under a low thylakoid lumen pH, enabling qE non-photochemical quenching. The reverse epoxidation is slower, which is why NPQ relaxation lags."
+    },
+    "yohimbine": {
+      "name": "Yohimbine",
+      "simple": "A West African tree bark substance sold for libido. It raises blood pressure and anxiety.",
+      "school": "Yohimbine blocks a brake on the body's alarm system, so more of the alarm messenger is released. That is why it can cause racing heart, sweating and panic, and why it is not a harmless supplement.",
+      "advanced": "It is a selective alpha-2 adrenoceptor antagonist, increasing noradrenaline release. It is used experimentally to provoke panic in anxiety research; unregulated supplements frequently contain doses far above the labelled amount."
+    },
+    "zearalenone": {
+      "name": "Zearalenone",
+      "simple": "A mould poison in maize that acts like the female sex hormone.",
+      "school": "Zearalenone is not a hormone at all, but it fits the oestrogen receptor well enough. In pigs fed mouldy maize it causes swelling and infertility, which is how it was first noticed.",
+      "advanced": "It is a resorcylic acid lactone binding ER-alpha and ER-beta. Its reduced metabolite alpha-zearalenol is more potent still; the related zeranol was used as a growth promoter in cattle and is banned in the EU."
+    },
+    "zingerone": {
+      "name": "Zingerone",
+      "simple": "The sweet, mild heat of cooked ginger.",
+      "school": "Raw ginger is sharp. Cooking turns its hot substance into zingerone, which is much milder and slightly sweet. That is why gingerbread does not burn the mouth.",
+      "advanced": "It forms by retro-aldol cleavage of gingerol on heating, losing the long alkyl chain that gives TRPV1 its high affinity. It shares the vanillyl pharmacophore but is roughly a thousandfold weaker than capsaicin."
     }
   }
 }

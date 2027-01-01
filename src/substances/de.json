@@ -2392,6 +2392,558 @@
       "simple": "Ein Holzzucker mit fünf statt sechs Kohlenstoffen.",
       "school": "Xylose ist der Hauptzucker der Hemicellulose in Stroh und Holz. Hefe kann sie kaum vergären, was mit ein Grund ist, warum Treibstoff aus Stroh schwierig ist.",
       "advanced": "Die Pentosevergärung verlangt konstruierte Xyloseisomerase- oder Reduktase-Dehydrogenase-Wege in S. cerevisiae. Der D-Xylose-Resorptionstest prüfte früher die Schleimhautfunktion des Dünndarms."
+    },
+    "abscisicAcid": {
+      "name": "Abscisinsäure",
+      "simple": "Das Hormon, das eine Pflanze bildet, wenn sie Durst hat. Es schließt die Poren der Blätter.",
+      "school": "Trocknet der Boden aus, schicken die Wurzeln Abscisinsäure in die Blätter. Die Blattporen schließen sich, es entweicht weniger Wasser – aber die Pflanze nimmt auch weniger Kohlendioxid auf und wächst langsamer.",
+      "advanced": "ABA bindet an PYR/PYL-Rezeptoren, die PP2C-Phosphatasen hemmen und SnRK2-Kinasen freigeben, welche SLAC1-Anionenkanäle phosphorylieren. Sie erzwingt auch die Samenruhe, im Gleichgewicht gegen Gibberellin."
+    },
+    "acesulfame": {
+      "name": "Acesulfam K",
+      "simple": "Ein Süßstoff, etwa zweihundertmal süßer als Zucker, mit leicht bitterem Rand.",
+      "school": "Acesulfam geht unverändert durch den Körper und hat deshalb keine Kalorien. Meist wird es mit anderen Süßstoffen gemischt, weil jeder den Nachgeschmack des anderen überdeckt.",
+      "advanced": "Es aktiviert den Süßrezeptor T1R2-T1R3 und bei höherer Konzentration T2R-Bitterrezeptoren, was den metallischen Abgang erzeugt. Es wird nicht verstoffwechselt und unverändert renal ausgeschieden."
+    },
+    "aflatoxinB1": {
+      "name": "Aflatoxin B1",
+      "simple": "Ein Schimmelgift auf feuchten Erdnüssen und Mais. Eine der stärksten bekannten Ursachen für Leberkrebs.",
+      "school": "Der Schimmel Aspergillus wächst auf schlecht gelagerten Nüssen und Getreide und bildet Aflatoxin. Kochen hilft nicht, nur trockene Lagerung und Aussortieren schlechter Kerne.",
+      "advanced": "CYP3A4 und CYP1A2 bilden das 8,9-exo-Epoxid, das Guanin-N7 angreift und die für hepatozelluläre Karzinome typische AGG-zu-AGT-Transversion an TP53-Codon 249 verursacht."
+    },
+    "alanine": {
+      "name": "Alanin",
+      "simple": "Die einfachste Aminosäure nach Glycin, und der Weg, auf dem der Muskel Stickstoffabfall zur Leber schickt.",
+      "school": "Verbrennt der Muskel Eiweiß, muss der übrige Stickstoff irgendwohin. Er wird auf Alanin gepackt, durchs Blut zur Leber geschickt und dort zu Harnstoff verarbeitet.",
+      "advanced": "Der Glucose-Alanin-Zyklus transportiert Aminostickstoff und ein Kohlenstoffgerüst zur Leber: Die ALT transaminiert im Muskel Pyruvat zu Alanin und kehrt die Reaktion in der Leber für die Gluconeogenese um."
+    },
+    "alizarin": {
+      "name": "Alizarin",
+      "simple": "Das Rot der Krappwurzel, der Farbstoff alter Uniformröcke und türkischer Teppiche.",
+      "school": "Jahrtausendelang wurde Alizarin aus Krappwurzeln gegraben. 1869 war es der erste Naturfarbstoff, der im Labor nachgebaut wurde, und die Krappfelder verschwanden binnen weniger Jahre.",
+      "advanced": "Es ist 1,2-Dihydroxyanthrachinon. Die benachbarten Hydroxylgruppen chelatieren Aluminium oder Eisen zum Beizenlack, der es auf der Faser fixiert und den Ton bestimmt: rot mit Alaun, purpurbraun mit Eisen."
+    },
+    "amygdalin": {
+      "name": "Amygdalin",
+      "simple": "Der Stoff in Bittermandeln und Aprikosenkernen, der beim Kauen Blausäure freisetzt.",
+      "school": "Amygdalin selbst ist harmlos, doch das Kauen bricht es auf, und ein Enzym setzt Blausäure frei. Eine Handvoll bitterer Aprikosenkerne kann einen Erwachsenen vergiften.",
+      "advanced": "Beta-Glucosidase setzt Mandelonitril frei, das in Benzaldehyd und HCN zerfällt. Als Laetrile verkauft, scheiterte es in NCI-Studien und verursachte Cyanidvergiftungen, besonders oral zusammen mit beta-glucosidasereicher Kost."
+    },
+    "anabasine": {
+      "name": "Anabasin",
+      "simple": "Ein nikotinähnlicher Stoff im Baumtabak, früher als Insektenmittel genutzt.",
+      "school": "Anabasin wirkt an denselben Nervenschaltern wie Nikotin und wurde vor den modernen Mitteln gegen Blattläuse gespritzt. Heute misst man es, um zu prüfen, ob jemand wirklich mit dem Rauchen aufgehört hat.",
+      "advanced": "Es ist ein Agonist nikotinischer Acetylcholinrezeptoren. Da es in Nikotinersatzprodukten fehlt, im Tabak aber vorkommt, trennt Anabasin im Urin fortgesetzten Tabakkonsum von reiner Substitution."
+    },
+    "apiole": {
+      "name": "Apiol",
+      "simple": "Ein Petersilienölstoff, der früher – gefährlich – zum Abbruch von Schwangerschaften genutzt wurde.",
+      "school": "Apiol steckt im Petersiliensamenöl. Im 19. Jahrhundert wurde es in großen Mengen eingenommen, um eine Fehlgeburt zu erzwingen, was zu Leber- und Nierenversagen und mehreren Todesfällen führte.",
+      "advanced": "Es ist ein methylendioxysubstituiertes Allylbenzol, verwandt mit Safrol und Myristicin. Die Methylendioxyphenylgruppe bildet einen CYP-hemmenden metabolischen Intermediärkomplex; hohe Dosen verursachen Leber- und Nierennekrosen."
+    },
+    "arecoline": {
+      "name": "Arecolin",
+      "simple": "Das Anregungsmittel der Betelnuss, von hunderten Millionen Menschen gekaut.",
+      "school": "Betelnuss macht wach und warm und färbt den Mund rot. Sie ist zugleich der Grund für sehr hohe Mundkrebsraten überall dort, wo sie gekaut wird.",
+      "advanced": "Es ist ein muskarinischer Agonist mit partieller nikotinischer Wirkung. Arecanusskauen ist ein IARC-Gruppe-1-Karzinogen; Nitrosierungsprodukte des Arecolins gelten als beteiligt, die orale submuköse Fibrose als Vorläuferläsion."
+    },
+    "artemisinin": {
+      "name": "Artemisinin",
+      "simple": "Das Malariamittel aus dem Einjährigen Beifuß, nach einem 1600 Jahre alten chinesischen Rezept.",
+      "school": "Tu Youyou durchsuchte alte medizinische Texte und fand den Hinweis, das Kraut in kaltem Wasser anzusetzen statt zu kochen. Hitze zerstörte den Wirkstoff – deshalb waren frühere Versuche gescheitert. Sie bekam dafür den Nobelpreis.",
+      "advanced": "Die Endoperoxidbrücke wird durch Häm-Eisen im Parasiten gespalten und erzeugt kohlenstoffzentrierte Radikale, die Parasitenproteine alkylieren. Artemisinin wird stets in Kombinationstherapie gegeben, um kelch13-vermittelte Resistenz zu bremsen."
+    },
+    "aspartate": {
+      "name": "Aspartat",
+      "simple": "Eine Aminosäure, die zugleich Nachrichten zwischen Nervenzellen überträgt.",
+      "school": "Aspartat baut Eiweiße, reicht Stickstoff in den Harnstoffzyklus und wirkt im Gehirn als erregendes Signal. Eine Aminosäure mit drei ganz verschiedenen Aufgaben.",
+      "advanced": "Es liefert über die Argininosuccinat-Synthase den zweiten Harnstoffstickstoff und transportiert Reduktionsäquivalente im Malat-Aspartat-Shuttle. Als Transmitter ist es ein schwächerer NMDA-Agonist als Glutamat."
+    },
+    "azulene": {
+      "name": "Azulen",
+      "simple": "Ein tiefblauer Kohlenwasserstoff, nur aus Kohlenstoff und Wasserstoff. Er färbt Kamillenöl.",
+      "school": "Fast alles Blaue in der Natur verdankt seine Farbe Stickstoff oder Metallen. Azulen ist blau ohne beides: zwei verschmolzene Ringe aus fünf und sieben Kohlenstoffen genügen.",
+      "advanced": "Fünf- und Siebenring erzeugen ein großes Grundzustandsdipolmoment und eine ungewöhnlich kleine HOMO-LUMO-Lücke. Es bricht bekanntermaßen Kashas Regel und fluoresziert aus S2 statt S1."
+    },
+    "bergapten": {
+      "name": "Bergapten",
+      "simple": "Der Stoff in Bergamotte und Sellerie, der die Haut in der Sonne verbrennen lässt.",
+      "school": "Wer Sellerie oder Bärenklau anfasst und dann in die Sonne geht, kann blasige Streifen auf der Haut bekommen. Bergapten ist der Grund: Es wird erst reaktiv, wenn ultraviolettes Licht darauf trifft.",
+      "advanced": "Es ist 5-Methoxypsoralen. UVA-Anregung lässt es Cyclobutanaddukte mit Thymin bilden und DNA-Stränge vernetzen – die Grundlage von Phytophotodermatitis wie von PUVA bei Psoriasis."
+    },
+    "betanin": {
+      "name": "Betanin",
+      "simple": "Das Rot der Roten Bete. Manche Menschen scheiden es unverändert aus, und die Toilette wird rosa.",
+      "school": "Betanin ist mit dem Rot der Beeren gar nicht verwandt: Es enthält Stickstoff und gehört zu einer anderen Farbstofffamilie. Rote Bete und Kaktusfeige nutzen es, Erdbeeren nicht.",
+      "advanced": "Es ist ein Betacyanin aus Betalaminsäure und Cyclo-DOPA-Glucosid; Betalaine und Anthocyane kommen nie in derselben Pflanze vor. Beeturie betrifft etwa 10–14 % der Menschen und spiegelt Unterschiede im Darmstoffwechsel, keine Krankheit."
+    },
+    "bicuculline": {
+      "name": "Bicucullin",
+      "simple": "Ein Pflanzengift, das Krämpfe auslöst, indem es die Bremse des Gehirns abschaltet.",
+      "school": "Das Gehirn hat einen Stoff, der Nervenzellen beruhigt. Bicucullin blockiert genau den, sodass nichts die Zellen zurückhält und Krämpfe folgen. Labore nutzen es, um Epilepsie zu untersuchen.",
+      "advanced": "Es ist ein kompetitiver GABA-A-Antagonist, das pharmakologische Standardwerkzeug zur Unterscheidung von GABA-A- und bicucullinunempfindlichen GABA-B-Antworten."
+    },
+    "bisabolol": {
+      "name": "Bisabolol",
+      "simple": "Der beruhigende Teil des Kamillenöls, in Cremes für gereizte Haut.",
+      "school": "Kamille hilft entzündeter Haut vor allem wegen Bisabolol. Es steckt auch im Candeia-Holz, aus dem heute der größte Teil der Handelsware stammt.",
+      "advanced": "Die natürliche (-)-alpha-Form wird gegenüber dem synthetischen Racemat bevorzugt. Es hemmt 5-Lipoxygenase und COX-2 und verbessert die Hautpenetration mitaufgetragener Wirkstoffe."
+    },
+    "bixin": {
+      "name": "Bixin",
+      "simple": "Das Orange der Annattosamen, die Farbe von Cheddar und vieler Margarinen.",
+      "school": "Annattosamen färben Lebensmittel orange, ohne viel Eigengeschmack. Es ist einer der ältesten noch alltäglich genutzten Lebensmittelfarbstoffe, aus Mittel- und Südamerika.",
+      "advanced": "Es ist ein gespaltenes Apocarotinoid-Diapocarotinoat mit einem Methylester und daher fettlöslich; Verseifung ergibt wasserlösliches Norbixin für Käselaken. Es ist eine seltene Carotinoidfarbe ohne Vitamin-A-Wirkung."
+    },
+    "caprylicAcid": {
+      "name": "Caprylsäure",
+      "simple": "Ein ziegenartig riechendes Fett aus Kokos und Ziegenmilch, das der Körper sehr schnell verbrennt.",
+      "school": "Die meisten Fette müssen einen weiten Umweg gehen, bevor sie verbrannt werden. Caprylsäure ist kurz genug, um direkt ins Mitochondrium zu gelangen, deshalb steigen die Ketone binnen einer Stunde.",
+      "advanced": "Als mittelkettige Fettsäure wird sie über die Pfortader resorbiert und gelangt unabhängig vom Carnitin-Shuttle ins Mitochondrium, was die rasche Ketogenese erklärt. Der Name kommt von capra, der Ziege."
+    },
+    "carnosine": {
+      "name": "Carnosin",
+      "simple": "Zwei Aminosäuren, im Muskel gebündelt, die bei harter Anstrengung Säure abfangen.",
+      "school": "Sprinten macht den Muskel binnen Sekunden sauer. Carnosin fängt die Säure ab – mit ein Grund, warum es bei Sprintern viel höher konzentriert ist als bei Ausdauersportlern.",
+      "advanced": "Das Dipeptid beta-Alanyl-L-Histidin hat einen Imidazol-pKa nahe 6,8, ideal zur intramuskulären Pufferung. Beta-Alanin begrenzt die Synthese – die Begründung für die Supplementierung damit."
+    },
+    "cathinone": {
+      "name": "Cathinon",
+      "simple": "Das Anregungsmittel frischer Kathblätter. Es zerfällt binnen Tagen nach der Ernte.",
+      "school": "Kathblätter werden in Ostafrika und Arabien gekaut. Sie müssen frisch sein: Cathinon zerfällt schnell zu einem schwächeren Stoff, weshalb die Blätter noch am selben Tag ausgeflogen werden.",
+      "advanced": "Es ist das beta-Keto-Analogon des Amphetamins und ein Substrattyp-Freisetzer an DAT und NET. Beim Welken wird es zu Cathin reduziert, das weit schwächer wirkt – daher der Zeitdruck in der Lieferkette."
+    },
+    "chrysin": {
+      "name": "Chrysin",
+      "simple": "Ein gelber Stoff aus Passionsblume und Honig, verkauft zur Testosteronsteigerung. Er wirkt nicht.",
+      "school": "Im Reagenzglas blockiert Chrysin das Enzym, das Testosteron in Östrogen umwandelt – deshalb wird es Bodybuildern verkauft. Im Körper kommt fast nichts davon durch die Darmwand.",
+      "advanced": "Es ist in vitro ein starker Aromatasehemmer, hat aber eine orale Bioverfügbarkeit nahe 0,003 % durch ausgeprägte intestinale UGT- und SULT-Konjugation – ein Lehrbuchfall, in dem der First-Pass-Effekt ein In-vitro-Versprechen zunichtemacht."
+    },
+    "cineole": {
+      "name": "Cineol",
+      "simple": "Der klare, kühlende Geruch des Eukalyptus. Er macht die Nase frei.",
+      "school": "Cineol ist das, was man in Eukalyptusöl und Hustenbonbons riecht. Es löst den Schleim nicht wirklich, reizt aber die Kälterezeptoren der Nase, sodass sich das Atmen freier anfühlt.",
+      "advanced": "Es ist 1,8-Cineol, ein bicyclischer Ether. Es aktiviert TRPM8 und erzeugt das Gefühl von Luftstrom ohne messbare Änderung des Nasenwiderstands; im Atemwegsepithel wirkt es tatsächlich entzündungshemmend."
+    },
+    "citrinin": {
+      "name": "Citrinin",
+      "simple": "Ein gelbes Schimmelgift, das die Nieren schädigt. Es steckt in rotem Reisschimmel.",
+      "school": "Roter Reisschimmel wird als natürlicher Cholesterinsenker verkauft, und er enthält tatsächlich ein Statin. Derselbe Schimmel kann aber auch Citrinin bilden, das die Nieren angreift, und die Menge schwankt von Charge zu Charge.",
+      "advanced": "Es ist ein nephrotoxisches Polyketid aus Penicillium und Monascus, das die mitochondriale Atmung in Zellen des proximalen Tubulus stört. Es tritt oft zusammen mit Ochratoxin A auf und unterliegt in Rotschimmelreispräparaten einem strengen Grenzwert."
+    },
+    "coniferylAlcohol": {
+      "name": "Coniferylalkohol",
+      "simple": "Einer der drei Bausteine des Holzes.",
+      "school": "Holz ist Lignin und Cellulose. Lignin wird aus nur drei Alkoholen gebaut, fast zufällig verknüpft, und Coniferylalkohol ist der wichtigste bei Nadelbäumen. Diese Zufälligkeit macht Lignin so schwer abbaubar.",
+      "advanced": "Es ist das Guaiacyl-Monolignol. Peroxidase und Laccase erzeugen Phenoxyradikale, die kombinatorisch kuppeln, sodass Lignin keine definierte Primärsequenz hat – was Enzyme wie Bioraffinerien gleichermaßen behindert."
+    },
+    "cyanidin": {
+      "name": "Cyanidin",
+      "simple": "Das Rot von Kirschen, Rotkohl und Herbstlaub. Es wechselt die Farbe mit der Säure.",
+      "school": "Cyanidin ist rot in Säure und blau in Lauge – deshalb wird Rotkohl in hartem Wasser blau und mit Essig wieder rot. Derselbe Stoff färbt Kirschen, Brombeeren und rote Äpfel.",
+      "advanced": "Unterhalb pH 3 dominiert das Flavyliumkation; steigender pH ergibt das farblose Hemiketal, dann die blaue chinoide Base. In lebenden Blüten stabilisieren Kopigmentierung und Metallchelatierung die blauen Formen."
+    },
+    "cycloserine": {
+      "name": "Cycloserin",
+      "simple": "Ein altes Tuberkulosemittel, heute auch erprobt, um Angsttherapie wirksamer zu machen.",
+      "school": "Cycloserin hindert Bakterien am Bau ihrer Wand. Ganz unabhängig davon scheinen kleine Dosen dem Gehirn zu helfen, Angst zu verlernen – deshalb gibt man es begleitend zur Therapie von Phobien.",
+      "advanced": "Es hemmt Alaninracemase und D-Ala-D-Ala-Ligase. Als partieller Agonist an der NMDA-Glycinstelle erleichtert es Extinktionslernen, doch Studien als Zusatz zur Expositionstherapie ergaben gemischte Ergebnisse."
+    },
+    "daunorubicin": {
+      "name": "Daunorubicin",
+      "simple": "Ein rotes Krebsmittel aus Bodenbakterien. Es färbt den Urin rot und kann das Herz schädigen.",
+      "school": "Daunorubicin ist eines der ältesten Leukämiemittel. Seine rote Farbe sieht man im Infusionsbeutel und danach im Urin. Die Gesamtdosis eines Lebens muss mitgezählt werden, denn zu viel schädigt das Herz dauerhaft.",
+      "advanced": "Es interkaliert in die DNA und vergiftet Topoisomerase II. Die Kardiotoxizität entsteht durch eisenvermitteltes Redoxcycling des Chinons und über Topoisomerase 2-beta in Kardiomyozyten; Dexrazoxan mindert sie."
+    },
+    "delphinidin": {
+      "name": "Delphinidin",
+      "simple": "Das Blauviolett des Rittersporns, der Auberginenschale und dunkler Trauben.",
+      "school": "Delphinidin trägt die meisten Hydroxylgruppen der gängigen Blütenfarbstoffe, und jede schiebt die Farbe weiter Richtung Blau. Rosen fehlt das Enzym dafür – deshalb gab es keine blauen Rosen.",
+      "advanced": "Die Flavonoid-3',5'-Hydroxylase erzeugt den Delphinidinast. Rosa besitzt keine funktionelle F3'5'H; transgene blaue Rosen exprimieren eine Stiefmütterchen-F3'5'H, doch der vakuoläre pH lässt das Ergebnis malvenfarben statt blau erscheinen."
+    },
+    "emodin": {
+      "name": "Emodin",
+      "simple": "Der orange Stoff in Rhabarberwurzel und Senna, der sie abführend macht.",
+      "school": "Rhabarberwurzel und Sennesblätter sind seit Jahrhunderten Abführmittel. Emodin und seine Verwandten reizen die Darmschleimhaut, sodass alles schneller weitergeschoben wird. Langer Gebrauch bringt den Darm dazu, von allein nichts mehr zu tun.",
+      "advanced": "Anthrachinonglykoside gelangen unversehrt ins Kolon, wo bakterielle Glykosidasen das Aglykon freisetzen, das enterische Neurone stimuliert und die Na/K-ATPase-getriebene Wasserresorption blockiert. Chronischer Gebrauch führt zur Pseudomelanosis coli."
+    },
+    "enterodiol": {
+      "name": "Enterodiol",
+      "simple": "Ein Stoff, den deine Darmbakterien aus Leinsamen machen. Die Pflanze selbst enthält ihn nie.",
+      "school": "Leinsamen enthält eine Verbindung, die für sich nichts tut. Darmbakterien machen daraus Enterodiol und Enterolacton, die schwach wie Östrogen wirken. Ohne diese Bakterien passiert nichts.",
+      "advanced": "Die Kolonmikrobiota deglykosyliert und demethyliert Secoisolariciresinoldiglucosid zu den Säugerlignanen. Die Bildung schwankt stark zwischen Personen und bricht nach Breitbandantibiotika ein, was die Epidemiologie verzerrt."
+    },
+    "fisetin": {
+      "name": "Fisetin",
+      "simple": "Ein gelber Farbstoff aus dem Perückenstrauch, heute erforscht zum Ausräumen verbrauchter Zellen.",
+      "school": "Mit dem Alter hören manche Zellen auf, sich zu teilen, sterben aber nicht und vergiften ihre Nachbarn. Fisetin tötet im Tierversuch bevorzugt solche Zellen. Ob es das beim Menschen tut, ist offen.",
+      "advanced": "Es ist ein Senolytikum, das teils über PI3K/AKT und die Hemmung der BCL-2-Familie wirkt. Eine Lebensverlängerung bei Mäusen wurde berichtet; Humanstudien sind klein und früh, die orale Bioverfügbarkeit ist schlecht."
+    },
+    "galantamine": {
+      "name": "Galantamin",
+      "simple": "Ein Alzheimermittel aus Schneeglöckchenzwiebeln.",
+      "school": "Galantamin bremst den Abbau eines Botenstoffs, von dem das Gedächtnis abhängt, sodass etwas mehr davon zwischen den Nervenzellen bleibt. Es stoppt die Krankheit nicht, es mildert die Beschwerden eine Zeit lang.",
+      "advanced": "Es hemmt die Acetylcholinesterase und potenziert nikotinische Rezeptoren allosterisch – eine Doppelwirkung, die es von Donepezil unterscheidet. Industriell stammt es heute aus Synthese, nicht aus Galanthus-Zwiebeln."
+    },
+    "gentisicAcid": {
+      "name": "Gentisinsäure",
+      "simple": "Ein Stoff aus der Enzianwurzel, und eines der Abbauprodukte von Aspirin im Körper.",
+      "school": "Nimmt man Aspirin, macht der Körper aus einem Teil davon Gentisinsäure. Im Labor dient sie außerdem als Matrix, um Moleküle im Massenspektrometer zu wiegen.",
+      "advanced": "Es ist 2,5-Dihydroxybenzoesäure, ein Nebenmetabolit der Salicylate, und die Standard-MALDI-Matrix DHB für Peptide und Glykane, die sanft ionisiert und salztolerant ist."
+    },
+    "gibberellinA3": {
+      "name": "Gibberellinsäure",
+      "simple": "Das Pflanzenhormon, das Stängel in die Höhe schießen lässt. Gefunden in einer Reiskrankheit.",
+      "school": "Ein Pilz lässt Reiskeimlinge absurd hoch wachsen und dann umfallen. Der verantwortliche Stoff erwies sich als körpereigenes Wachstumshormon der Pflanze. Winzer sprühen es heute, um kernlose Trauben größer zu machen.",
+      "advanced": "GA fördert den Abbau von DELLA-Proteinen über den GID1-Rezeptor und den SCF-SLY1-Komplex. Halbzwergweizen und -reis der Grünen Revolution tragen GA-insensitive Rht- und sd1-Allele und kippen deshalb nicht um."
+    },
+    "glucosamine": {
+      "name": "Glucosamin",
+      "simple": "Ein Zucker mit Stickstoff, verkauft gegen Gelenkschmerzen. Die Belege sind dünn.",
+      "school": "Glucosamin ist tatsächlich ein Baustein des Knorpels, deshalb klingt es als Nahrungsergänzung plausibel. Große Studien fanden es bei Knieschmerzen meist nicht besser als eine Scheintablette.",
+      "advanced": "Es ist der Vorläufer von UDP-GlcNAc für die Glykosaminoglykansynthese. GAIT und folgende Metaanalysen fanden keinen Vorteil gegenüber Placebo außer eventuell bei mittelstarken bis starken Schmerzen; der größte Teil wird vor Erreichen des Knorpels katabolisiert."
+    },
+    "glucuronicAcid": {
+      "name": "Glucuronsäure",
+      "simple": "Der Griff, den die Leber an Gifte hängt, damit die Nieren sie hinauswerfen können.",
+      "school": "Viele Stoffe sind zu fettig, um mit dem Urin den Körper zu verlassen. Die Leber klebt Glucuronsäure daran, das macht sie wasserlöslich, und weg sind sie. Die meisten Medikamente gehen diesen Weg.",
+      "advanced": "UGT-Enzyme übertragen sie von UDP-Glucuronsäure. Neugeborenen fehlt UGT1A1-Kapazität, daher der physiologische Ikterus; Morphin-6-glucuronid ist der seltene Fall, in dem das Konjugat aktiver ist als die Muttersubstanz."
+    },
+    "guaifenesin": {
+      "name": "Guaifenesin",
+      "simple": "Der Hustensaftbestandteil, der zähen Schleim lösen soll.",
+      "school": "Guaifenesin soll den Schleim dünner machen, damit Husten ihn herausbefördert. Die Wirkung ist bescheiden, und ausreichend trinken leistet vieles davon ebenso.",
+      "advanced": "Es ist ein Glycerylguaiacolat und wirkt als vagal vermitteltes Sekretolytikum. Die Studienlage zur Sputumrheologie ist schwach; in hoher Dosis ist es eine bekannte Quelle falsch positiver Amphetamin-Immunoassays."
+    },
+    "harmine": {
+      "name": "Harmin",
+      "simple": "Ein Stoff aus Steppenraute und Ayahuasca-Liane, der verhindert, dass der Darm andere Wirkstoffe zerstört.",
+      "school": "Ayahuasca sind zwei Pflanzen. Eine trägt den Wirkstoff, den der Darm sonst sofort zerstören würde. Die andere trägt Harmin, das diese Zerstörung blockiert, sodass die erste getrunken überhaupt wirkt.",
+      "advanced": "Es ist ein reversibler MAO-A-Hemmer und lässt oral aufgenommenes DMT in den Kreislauf gelangen. Es hemmt außerdem DYRK1A, weshalb es eine Leitstruktur der Betazell-Regenerationsforschung ist."
+    },
+    "hydroxytyrosol": {
+      "name": "Hydroxytyrosol",
+      "simple": "Der bittere, pfeffrige Stoff in gutem Olivenöl.",
+      "school": "Das Kratzen im Hals bei frischem Olivenöl stammt von Stoffen wie diesem. Es verschwindet, wenn das Öl altert – deshalb schmeckt altes Öl flach.",
+      "advanced": "Es ist ein Catechol mit außergewöhnlich hoher Radikalfängerkapazität. Die EU erlaubt für Olivenölpolyphenole eine Gesundheitsangabe ab 5 mg je 20 g; im Öl liegt es überwiegend als Secoiridoid-Oleuropein-Aglykon vor."
+    },
+    "hyoscyamine": {
+      "name": "Hyoscyamin",
+      "simple": "Das Gift von Bilsenkraut und Tollkirsche. In winzigen Dosen gegen Krämpfe.",
+      "school": "Hyoscyamin blockiert die Nerven, die den Darm zusammenziehen und die Pupille verengen. Frauen der Renaissance träufelten es sich in die Augen, um die Pupillen zu weiten – daher belladonna, schöne Frau.",
+      "advanced": "Es ist das linksdrehende Enantiomer des Atropins und das eigentlich wirksame; Racemisierung bei der Extraktion ergibt Atropin. Als Muskarinantagonist erzeugt es das klassische anticholinerge Toxidrom."
+    },
+    "hypoxanthine": {
+      "name": "Hypoxanthin",
+      "simple": "Eine Station auf dem Weg von verbrauchten DNA-Buchstaben zur Harnsäure.",
+      "school": "Wenn der Körper seine Erbgutbuchstaben recycelt, entsteht Hypoxanthin. Es wird entweder zu neuer DNA umgebaut oder zweimal oxidiert und als Harnsäure ausgeschieden. Gichtmittel blockieren den zweiten Weg.",
+      "advanced": "Die HGPRT rettet es zu IMP; ihr Fehlen verursacht das Lesch-Nyhan-Syndrom. Die Xanthinoxidase oxidiert es zu Xanthin und weiter zu Urat – der Schritt, den Allopurinol hemmt."
+    },
+    "indoleAcetic": {
+      "name": "Auxin",
+      "simple": "Das Pflanzenhormon, das Triebe zum Licht biegen lässt.",
+      "school": "Licht auf einer Seite des Triebs schiebt Auxin auf die Schattenseite. Diese Seite wächst schneller, also biegt sich der Trieb zum Licht. Darwin fand das 1880 mit seinem Sohn heraus, ohne den Stoff zu kennen.",
+      "advanced": "Indol-3-essigsäure wird polar durch PIN-Effluxträger transportiert; die phototropinvermittelte laterale Umverteilung liegt dem Cholodny-Went-Mechanismus zugrunde. Auxin bindet TIR1, ein F-Box-Protein, und löst den Abbau der Aux/IAA-Repressoren aus."
+    },
+    "isoquinoline": {
+      "name": "Isochinolin",
+      "simple": "Ein Doppelring, der das Gerüst von Morphin, Papaverin und vielen anderen Pflanzenwirkstoffen bildet.",
+      "school": "Isochinolin selbst stammt aus Steinkohlenteer und riecht nach Mandeln. Seine Form ist das Gerüst, auf dem Mohn Morphin und Codein aufbaut.",
+      "advanced": "Es ist das Benzo[c]-Isomer des Chinolins und etwas basischer, weil das freie Elektronenpaar des Stickstoffs weniger abgeschirmt ist. Bischler-Napieralski- und Pictet-Spengler-Reaktion bauen das Benzylisochinolin-Alkaloidgerüst auf."
+    },
+    "jasmonicAcid": {
+      "name": "Jasmonsäure",
+      "simple": "Das Alarmhormon der Pflanzen. Ein Raupenbiss löst es aus.",
+      "school": "Frisst etwas an einem Blatt, bildet die Pflanze Jasmonsäure. Die Abwehr schaltet sich in diesem Blatt ein und auch in Blättern, die nie berührt wurden, weil eine duftende Variante zu den Nachbarn hinüberzieht.",
+      "advanced": "Verwundung setzt Linolensäure in den Octadecanoidweg frei. Jasmonoyl-Isoleucin fördert über COI1 den Abbau der JAZ-Repressoren. Flüchtiges Methyljasmonat trägt das Signal zwischen Pflanzen und wird kommerziell zur Farbvertiefung von Trauben genutzt."
+    },
+    "juglone": {
+      "name": "Juglon",
+      "simple": "Der Stoff, mit dem Walnussbäume die Pflanzen um sich herum vergiften.",
+      "school": "Unter einem Walnussbaum wächst wenig. Wurzeln und Blätter geben Juglon ab, das Tomaten und viele andere Pflanzen am Wachsen hindert. Es färbt auch die Hände tagelang braun.",
+      "advanced": "Es ist 5-Hydroxy-1,4-naphthochinon, ein allelopathischer Redoxcycler, der Superoxid erzeugt und den photosynthetischen Elektronentransport hemmt. Die Empfindlichkeit schwankt stark zwischen Arten, Solanaceae gehören zu den empfindlichsten."
+    },
+    "lupanine": {
+      "name": "Lupanin",
+      "simple": "Das bittere Gift der Lupinenbohne, vor dem Essen herausgewässert.",
+      "school": "Lupinensamen sind eiweißreich, aber bitter und giftig. Traditionell werden sie tagelang in fließendem Wasser gewässert. Moderne Süßlupinen wurden so gezüchtet, dass sie fast nichts davon bilden.",
+      "advanced": "Es ist ein Chinolizidinalkaloid und schwacher nikotinischer Antagonist. Das Entbitterungsabwasser ist eine merkliche Umweltlast; Süßsorten tragen rezessive Niedrigalkaloid-Loci, die zugleich die Schädlingsresistenz senken."
+    },
+    "lysergol": {
+      "name": "Lysergol",
+      "simple": "Ein Verwandter der Mutterkornalkaloide, in Prunkwindensamen.",
+      "school": "Prunkwinde und Hawaiianische Holzrose tragen eine Stofffamilie, die mit dem Mutterkornpilz verwandt ist, der einst ganze Dörfer vergiftete. Lysergol ist eines der milderen Mitglieder.",
+      "advanced": "Es teilt das Ergolingerüst. Anders als die Amidalkaloide wirkt es nur schwach an 5-HT2A und ist vor allem als Syntheseintermediat und als Permeabilitätsverstärker in der Formulierungsforschung von Interesse."
+    },
+    "malvidin": {
+      "name": "Malvidin",
+      "simple": "Die Hauptfarbe von Rotwein und dunkler Traubenschale.",
+      "school": "Das meiste, was Rotwein rot macht, ist Malvidin. Mit dem Alter bindet der Farbstoff an Gerbstoffe, die Farbe geht von Violett nach Ziegelrot, und sie bleicht im Licht nicht mehr aus.",
+      "advanced": "Es ist das 3,5-Dimethoxy-Anthocyanidin und das dominierende in Vitis vinifera. Beim Reifen entstehen Pyranoanthocyane und direkte Flavanoladdukte, die pH-stabil und bleichresistent sind – daher der Farbumschlag gereifter Weine."
+    },
+    "mangiferin": {
+      "name": "Mangiferin",
+      "simple": "Ein gelber Stoff in Mangoblättern und -rinde, über eine Kohlenstoffbindung mit seinem Zucker verbunden.",
+      "school": "Die meisten Pflanzenstoffe tragen ihren Zucker über eine Sauerstoffbrücke, die der Darm durchtrennen kann. Mangiferins Zucker hängt an Kohlenstoff, und den bricht fast nichts – es übersteht die Verdauung unversehrt.",
+      "advanced": "Die C-glykosidische Bindung widersteht Glykosidasen und saurer Hydrolyse, sodass die Resorption von speziellen Darmbakterien abhängt, die C-Glykoside spalten können. Daraus folgen eine ungewöhnlich lange Verweildauer und ein eigenes Metabolitenprofil."
+    },
+    "menadione": {
+      "name": "Menadion",
+      "simple": "Vitamin K3, ein künstlicher Ersatz, den der Körper in das echte Vitamin umwandelt.",
+      "school": "Menadion ist kein natürliches Vitamin: Ihm fehlt der lange Schwanz, den natürliches Vitamin K hat. Den hängt der Körper selbst an. In großen Dosen schädigt es rote Blutkörperchen, deshalb wird es Menschen nicht mehr gegeben.",
+      "advanced": "UBIAD1 prenyliert es in Geweben zu Menachinon-4. Als redoxcyclendes Chinon verbraucht es Glutathion und verursacht beim Neugeborenen Hämolyse und Kernikterus, weshalb Phytomenadion es klinisch ersetzt hat; im Futtermittel bleibt es."
+    },
+    "mycophenolicAcid": {
+      "name": "Mycophenolsäure",
+      "simple": "Ein Transplantationsmittel aus Schimmel, das genau die Immunzellen aushungert, die das neue Organ angreifen.",
+      "school": "Mycophenolsäure blockiert ein bestimmtes Enzym. Die meisten Zellen haben einen zweiten Weg darum herum, die abstoßenden Immunzellen nicht – deshalb trifft es sie viel härter als alles andere.",
+      "advanced": "Sie hemmt die Inosinmonophosphat-Dehydrogenase. Lymphozyten sind auf die De-novo-Purinsynthese statt auf den Salvage-Weg angewiesen, daher die Selektivität. Sie ist stark teratogen und erfordert Schwangerschaftsverhütungsprogramme."
+    },
+    "myricetin": {
+      "name": "Myricetin",
+      "simple": "Ein gelber Farbstoff in Walnüssen, Beeren und Tee, mit sechs Hydroxylgruppen.",
+      "school": "Myricetin trägt mehr Hydroxylgruppen als die meisten Pflanzenfarbstoffe, was es im Reagenzglas zu einem starken Antioxidans macht. Im Körper wird das meiste davon schon in der Darmwand verändert.",
+      "advanced": "Der Pyrogallol-B-Ring erhöht die Radikalfängerkapazität, macht es aber auch autoxidationsanfällig und lässt es in Zellkulturmedien Wasserstoffperoxid erzeugen – ein häufiges Artefakt in Flavonoid-Zellstudien."
+    },
+    "naringin": {
+      "name": "Naringin",
+      "simple": "Die Bitterkeit der Grapefruit, in ihrer zuckertragenden Form.",
+      "school": "Naringin ist das, was man in Grapefruitschale und -saft tatsächlich schmeckt. Ein Enzym kann einen seiner Zucker abschneiden, und die Bitterkeit verschwindet. Safthersteller nutzen das, um Grapefruitsaft milder zu machen.",
+      "advanced": "Naringinase, eine kombinierte Rhamnosidase und Glucosidase, entbittert Saft. Die Rhamnosebindung verleiht die Bitterkeit: Das Neohesperidosid ist bitter, das Rutinosid geschmacklos – eine Lehrbuch-Struktur-Geschmacks-Beziehung."
+    },
+    "nootkatone": {
+      "name": "Nootkaton",
+      "simple": "Der Geruch der Grapefruit, und ein Zeckenmittel, das man essen könnte.",
+      "school": "Nootkaton ist das Hauptaroma der Grapefruit. Es tötet Zecken und Mücken bei Kontakt, und weil es ohnehin ein Lebensmittelaroma ist, war die Sicherheitsprüfung schnell durch.",
+      "advanced": "Es ist ein Sesquiterpenketon, 2020 von der EPA als Biopestizid registriert. Es wirkt an Octopaminrezeptoren, die Insekten und Spinnentiere besitzen, Wirbeltiere aber nicht – daher der große Sicherheitsabstand."
+    },
+    "norharman": {
+      "name": "Norharman",
+      "simple": "Ein Stoff, der beim Kaffeerösten, Grillen und im Zigarettenrauch entsteht.",
+      "school": "Norharman entsteht, wo immer Eiweiß stark erhitzt wird: auf dem Grill, in der Rösttrommel, im brennenden Tabak. Für sich allein tut es wenig, aber es macht andere Stoffe im Rauch schädlicher.",
+      "advanced": "Es ist ein beta-Carbolin, selbst nicht mutagen, aber ko-mutagen: Es aktiviert aromatische Amine mit S9. Es hemmt außerdem MAO und trägt zur messbaren leichten MAO-Hemmung bei starken Rauchern bei."
+    },
+    "ochratoxinA": {
+      "name": "Ochratoxin A",
+      "simple": "Ein Schimmelgift in gelagertem Getreide, Kaffee und Trockenobst, das die Nieren schädigt.",
+      "school": "Ochratoxin übersteht Rösten und Backen und gelangt so in Kaffee, Brot und Wein. Die Mengen sind klein, aber es verlässt den Körper sehr langsam und reichert sich an.",
+      "advanced": "Es hat beim Menschen eine Halbwertszeit um 35 Tage durch enterohepatischen Kreislauf und starke Albuminbindung. Es ist nephrotoxisch und ein IARC-Gruppe-2B-Karzinogen, in Verbindung gebracht mit der Balkannephropathie."
+    },
+    "oleuropein": {
+      "name": "Oleuropein",
+      "simple": "Was eine rohe Olive ungenießbar bitter macht. Das Einlegen zerstört es.",
+      "school": "Eine frische Olive direkt vom Baum ist kaum essbar. Wochen in Salzlake oder Lauge bauen Oleuropein ab, und erst dann wird die Olive zum Nahrungsmittel. Derselbe Stoff macht frisches Olivenöl pfeffrig.",
+      "advanced": "Es ist ein Secoiridoidglucosid, das beim Einlegen von pflanzeneigener beta-Glucosidase zu Hydroxytyrosol und Elenolsäure hydrolysiert wird. Laugenbehandlung beschleunigt das chemisch; sein Aglykon dominiert die Polyphenolfraktion nativen Öls."
+    },
+    "orcinol": {
+      "name": "Orcin",
+      "simple": "Ein Stoff aus Flechten, der Anfang des Purpurfarbstoffs des antiken Mittelmeerraums.",
+      "school": "Bestimmte Flechten, in abgestandenem Urin eingeweicht und der Luft ausgesetzt, ergeben einen Purpurfarbstoff namens Orseille, genutzt wenn echter Purpur zu teuer war. Orcin ist das Molekül am Anfang.",
+      "advanced": "Ammoniakalische Oxidation wandelt es in die Phenoxazon-Chromophore des Orceins um. Lackmus stammt aus derselben Flechtenchemie, und Orcein bleibt ein histologischer Farbstoff für elastische Fasern."
+    },
+    "oxalate": {
+      "name": "Oxalat",
+      "simple": "Der scharfe Stoff in Rhabarberblättern und Spinat. Er bildet die meisten Nierensteine.",
+      "school": "Oxalat greift sich Calcium und bildet Kristalle, die sich nicht auflösen. In Rhabarberblättern steckt genug davon, um giftig zu sein. In den Nieren werden diese Kristalle zu Steinen.",
+      "advanced": "Calciumoxalat macht rund 80 % der Nierensteine aus. Calcium zu den Mahlzeiten bindet es im Darm und senkt das Urinoxalat; Oxalobacter formigenes baut es ab, und sein Verlust nach Antibiotika erhöht das Steinrisiko."
+    },
+    "papaverine": {
+      "name": "Papaverin",
+      "simple": "Ein Mohnstoff, der Blutgefäße entspannt, statt Schmerz zu dämpfen.",
+      "school": "Der Schlafmohn bildet mehrere ganz verschiedene Stoffe. Morphin tötet Schmerz, Papaverin nicht: Es lockert glatte Muskulatur, sodass sich Gefäße weiten.",
+      "advanced": "Es ist ein nicht narkotisches Benzylisochinolin und unselektiver Phosphodiesterasehemmer, der cAMP und cGMP erhöht. Es war die Hauptstütze der intrakavernösen Injektionstherapie vor Prostaglandin E1 und den oralen PDE5-Hemmern."
+    },
+    "patulin": {
+      "name": "Patulin",
+      "simple": "Ein Schimmelgift in angefaulten Äpfeln. Es übersteht das Pressen zu Saft.",
+      "school": "Eine faule Stelle am Apfel trägt Patulin, und es reicht weiter ins Obst hinein, als die braune Stelle vermuten lässt. Für Saft reicht Wegschneiden nicht, deshalb gibt es Grenzwerte für Apfelsaft.",
+      "advanced": "Es ist ein Lacton von Penicillium expansum, das mit Proteinthiolen reagiert. Es ist relativ hitzestabil, wird aber durch Gärung abgebaut, weshalb Cidre wenig enthält; der EU-Grenzwert liegt bei 50 µg/kg für Apfelsaft und 10 µg/kg für Säuglingsnahrung."
+    },
+    "pelargonidin": {
+      "name": "Pelargonidin",
+      "simple": "Das Orangerot von Erdbeeren, Radieschen und Geranien.",
+      "school": "Pelargonidin hat die wenigsten Hydroxylgruppen der gängigen Blütenfarbstoffe, deshalb liegt seine Farbe am orangen Ende. Mit jeder weiteren Gruppe wird dieselbe Familie rot, dann violett, dann blau.",
+      "advanced": "Mit nur einer Hydroxylgruppe am B-Ring ist es das am wenigsten bathochrom verschobene Anthocyanidin. Pelargonidin in Arten einzubauen, deren DFR Dihydrokämpferol nicht akzeptiert, ergab die ersten orangen Petunien und Nelken."
+    },
+    "phenylethylamine": {
+      "name": "Phenylethylamin",
+      "simple": "Ein Stoff in Schokolade, oft Liebesmolekül genannt. Der Körper zerstört ihn dafür zu schnell.",
+      "school": "Phenylethylamin setzt tatsächlich die Belohnungsbotenstoffe des Gehirns frei, und es steckt in Schokolade. Aber ein Enzym in Darm und Leber baut fast alles ab, bevor es das Gehirn erreicht.",
+      "advanced": "Es ist ein Spurenamin und TAAR1-Agonist, der Dopamin freisetzt, doch MAO-B baut es mit einer Halbwertszeit von Minuten ab, sodass die orale ZNS-Exposition vernachlässigbar ist. Körpereigenes PEA steigt bei Bewegung."
+    },
+    "phloridzin": {
+      "name": "Phlorizin",
+      "simple": "Ein Apfelrindenstoff, der die Nieren dazu bringt, Zucker in den Urin abzugeben.",
+      "school": "Phlorizin wurde ein Jahrhundert lang genutzt, um Versuchstieren Zucker im Urin ohne Diabetes zu machen. Aus diesem Mechanismus wurde eine ganze Klasse moderner Diabetesmittel.",
+      "advanced": "Es ist ein unselektiver SGLT1- und SGLT2-Hemmer. Schlechte orale Bioverfügbarkeit und die intestinale SGLT1-Hemmung machten es klinisch unbrauchbar, doch es ist der direkte strukturelle Vorfahr der Gliflozine."
+    },
+    "physostigmine": {
+      "name": "Physostigmin",
+      "simple": "Das Gift der Kalabarbohne, in westafrikanischen Gottesurteilen genutzt, heute ein Gegengift.",
+      "school": "Die Angeklagten mussten Kalabarbohnen schlucken. Wer rasch trank, erbrach oft und überlebte. Heute ist derselbe Stoff das Gegenmittel bei Tollkirschenvergiftung.",
+      "advanced": "Es ist ein Carbamat-Acetylcholinesterasehemmer, der anders als quaternäre Wirkstoffe die Blut-Hirn-Schranke überwindet und deshalb das Antidot beim zentralen anticholinergen Syndrom ist. Das carbamylierte Enzym hydrolysiert langsam, aber spontan."
+    },
+    "pilocarpine": {
+      "name": "Pilocarpin",
+      "simple": "Ein Jaborandiblattstoff, der die Pupille eng macht und den Mund wässern lässt.",
+      "school": "Pilocarpin tut das Gegenteil von Belladonna: Es verengt die Pupille und bringt die Drüsen in Gang. Augenärzte nutzen es beim Glaukom, und es hilft Menschen mit trockenem Mund nach Bestrahlung.",
+      "advanced": "Es ist ein muskarinischer Agonist, der den Ziliarmuskel kontrahiert und das Trabekelwerk öffnet, um den Augeninnendruck zu senken. Systemisch ist es bei Xerostomie und Sjögren-Syndrom zugelassen."
+    },
+    "piperonal": {
+      "name": "Piperonal",
+      "simple": "Ein süßer Duft nach Heliotrop und Vanille, in Parfüm und Kirscharoma.",
+      "school": "Piperonal riecht wie eine Mischung aus Vanille und Mandel. Es wird aus Sassafrasöl hergestellt, weshalb sein Handel genau beobachtet wird.",
+      "advanced": "Es ist der Methylendioxyaldehyd, auch Heliotropin genannt, gewonnen durch Oxidation von Safrol oder Isosafrol. Vorläufer wie Produkt unterliegen in vielen Ländern der Überwachung wegen möglicher Amphetaminrouten."
+    },
+    "plumbagin": {
+      "name": "Plumbagin",
+      "simple": "Ein gelber Stoff aus der Bleiwurzwurzel, scharf genug, um Blasen zu ziehen.",
+      "school": "Plumbagin wurde in der Volksmedizin gegen Hautleiden genutzt, ist aber ätzend: Es zieht bei Kontakt Blasen. Es färbt auch die Wurzeln der Pflanze leuchtend gelb.",
+      "advanced": "Es ist ein 1,4-Naphthochinon, das redoxcyclet und Thiole alkyliert, wodurch es NF-kB und STAT3 hemmt. Dieselbe Elektrophilie, die in vitro die Antitumorwirkung erzeugt, bedingt seine blasenziehenden und mutagenen Eigenschaften."
+    },
+    "proanthocyanidin": {
+      "name": "Proanthocyanidin",
+      "simple": "Der Gerbstoff in Traubenkern und Cranberry. In Säure gekocht wird er rot.",
+      "school": "Das sind Ketten aus kleineren Einheiten. Sie geben Rotwein seinen Griff und das trockene Mundgefühl. Erhitzt man sie mit Säure, zerfallen sie zu rotem Farbstoff – daher der Name.",
+      "advanced": "Kondensierte Tannine aus Flavan-3-ol-Einheiten; säurekatalysierte Spaltung ergibt Anthocyanidine. Die A-Typ-Verknüpfung der Cranberry mit zusätzlicher Etherbindung hemmt die Adhäsion P-fimbrierter E. coli, anders als der B-Typ aus Traube."
+    },
+    "pterostilbene": {
+      "name": "Pterostilben",
+      "simple": "Ein Heidelbeerverwandter des Resveratrols, den der Körper weit länger behält.",
+      "school": "Resveratrol ist berühmt, verschwindet aber binnen Minuten aus dem Blut. Pterostilben ist fast dasselbe Molekül mit zwei kleinen Änderungen, die den Körper am schnellen Entsorgen hindern.",
+      "advanced": "Seine zwei Methoxygruppen blockieren die Sulfatierung und Glucuronidierung, die Resveratrol eliminieren, und heben die orale Bioverfügbarkeit von etwa 20 % auf 80 %. Trotz der besseren Pharmakokinetik ist es am Menschen wenig untersucht."
+    },
+    "purine": {
+      "name": "Purin",
+      "simple": "Der Doppelring im Kern zweier der vier DNA-Buchstaben.",
+      "school": "Die Buchstaben der DNA haben zwei Formen. Die kleineren haben einen Ring, die größeren zwei. Dieser größere Doppelring ist Purin, das Gerüst von Adenin und Guanin.",
+      "advanced": "Es ist das Stamm-Imidazopyrimidin. Die Purinnucleotidsynthese ist energetisch teuer, wird schrittweise auf PRPP aufgebaut, und ihr Abbau zu Urat ist der Grund, warum purinreiche Kost bei Gicht zählt."
+    },
+    "pyridoxine": {
+      "name": "Pyridoxin",
+      "simple": "Vitamin B6. Zu wenig schädigt die Nerven – und viel zu viel ebenso.",
+      "school": "B6 wird für hunderte Reaktionen gebraucht, vor allem für den Umgang mit Aminosäuren. Es ist unter den Vitaminen ungewöhnlich: Sehr hohe Dosen über Monate schädigen die Nerven in Händen und Füßen.",
+      "advanced": "Es wird zu Pyridoxal-5-phosphat phosphoryliert, dem Cofaktor von Transaminasen, Decarboxylasen und der ALA-Synthase. Die sensorische Neuropathie bei Megadosen wird auf kompetitive Hemmung PLP-abhängiger Enzyme durch unphosphoryliertes Pyridoxin zurückgeführt."
+    },
+    "pyrogallol": {
+      "name": "Pyrogallol",
+      "simple": "Ein Ring mit drei Hydroxylgruppen in Reihe. Er zieht Sauerstoff so gierig aus der Luft, dass man ihn damit maß.",
+      "school": "Eine alkalische Pyrogallollösung nimmt den Sauerstoff einer Gasprobe nahezu vollständig auf – das war der klassische Weg, den Sauerstoffgehalt der Luft zu bestimmen. Es färbt auch Haare schwarz.",
+      "advanced": "Seine Autoxidation erzeugt Superoxid, die Grundlage des Pyrogallol-Autoxidationstests für SOD-Aktivität. Das 1,2,3-Trihydroxymotiv bildet zugleich den Kern der Gallotannine und des B-Rings der Grüntee-Catechine."
+    },
+    "quinicAcid": {
+      "name": "Chinasäure",
+      "simple": "Der saure Partner in der Hauptsäure des Kaffees, und Teil dessen, was dunkle Röstung bitter macht.",
+      "school": "Die Chlorogensäure des Kaffees ist Kaffeesäure, verbunden mit Chinasäure. Das Rösten trennt beide, setzt Chinasäure frei und verändert Säure und Bitterkeit der Tasse.",
+      "advanced": "Sie ist eine Cyclitolcarbonsäure und Zwischenstufe des Shikimatwegs. Rösten setzt sie frei und bildet Chinasäurelactone, wesentliche Träger der harschen Bitterkeit dunkler Röstungen."
+    },
+    "reserpine": {
+      "name": "Reserpin",
+      "simple": "Ein Stoff der indischen Schlangenwurzel, das erste echte Mittel gegen Bluthochdruck.",
+      "school": "Reserpin leert die Nervenenden von ihren Botenstoffen, was den Blutdruck senkt. Es löste bei manchen Menschen auch schwere Depressionen aus, und diese Beobachtung half, die erste chemische Theorie der Depression zu bauen.",
+      "advanced": "Es hemmt VMAT2 irreversibel und entleert die Katecholamin- und Serotoninspeicher. Die reserpininduzierte Depression war ein Eckpfeiler der Monoaminhypothese, auch wenn die Stärke dieses historischen Zusammenhangs heute bestritten wird."
+    },
+    "rosmarinicAcid": {
+      "name": "Rosmarinsäure",
+      "simple": "Das wichtigste Antioxidans von Rosmarin, Salbei und Melisse.",
+      "school": "Rosmarinsäure ist der Grund, warum Rosmarinextrakt Fette vor dem Ranzigwerden schützt. Sie ist aus zwei kleineren Säuren gebaut, die die Pflanze beide selbst herstellt.",
+      "advanced": "Sie ist der Ester aus Kaffeesäure und 3,4-Dihydroxyphenylmilchsäure, biosynthetisiert aus zwei getrennten Phenylpropanoidästen. In der EU ist sie als natürliches Antioxidans für Öle und Fette zugelassen."
+    },
+    "scopolamine": {
+      "name": "Scopolamin",
+      "simple": "Das Reisepflaster hinter dem Ohr, und ein Gift, das das Gedächtnis auslöscht.",
+      "school": "In kleiner Dosis stoppt Scopolamin die Seekrankheit. In größerer macht es verwirrt und unfähig, Erinnerungen zu bilden – deshalb wurde es bei Raubüberfällen missbraucht.",
+      "advanced": "Es ist ein tertiärer Muskarinantagonist, der die Blut-Hirn-Schranke überwindet und vestibuläre Eingänge an M1-Rezeptoren blockiert. Transdermal ergibt es gleichmäßig niedrige Plasmaspiegel; hohe Dosen verursachen ein zentrales anticholinerges Delir mit Amnesie."
+    },
+    "scopoletin": {
+      "name": "Scopoletin",
+      "simple": "Ein Stoff in Wegwarte und Nonifrucht, der in Wasser blau schimmert.",
+      "school": "Scopoletin gehört zu den Stoffen, die Pflanzen bei Verletzung bilden, um Pilzbefall zu stoppen. In einem Glas Wasser zeigt es im Sonnenlicht einen schwachen blauen Schimmer.",
+      "advanced": "Es ist ein 7-Hydroxy-6-methoxycumarin-Phytoalexin, gebildet bei Pathogenbefall, und ein Wurzelexsudat der Eisenaufnahme bei Arabidopsis, wo es Fe(III) in alkalischem Boden mobilisiert."
+    },
+    "sesamin": {
+      "name": "Sesamin",
+      "simple": "Ein Stoff in Sesamsamen, der Sesamöl vor dem Ranzigwerden bewahrt.",
+      "school": "Sesamöl hält viel länger als die meisten Pflanzenöle. Sesamin und seine Verwandten sind der Grund: Sie hindern das Fett daran, mit Sauerstoff zu reagieren, sodass das Öl monatelang gut bleibt.",
+      "advanced": "Es ist ein Furofuran-Lignan, das zudem die Delta-5-Desaturase hemmt und damit das Verhältnis von Arachidonsäure zu Dihomo-gamma-Linolensäure verschiebt, und CYP2C9 hemmt – ein dokumentierter Interaktionsweg."
+    },
+    "sparteine": {
+      "name": "Spartein",
+      "simple": "Ein Ginsterstoff, einst Herzmittel, heute Werkzeug zur Prüfung des Arzneistoffabbaus.",
+      "school": "Manche Menschen bauen bestimmte Medikamente schnell ab, andere langsam. Spartein war der Stoff, der das offenlegte: Eine Minderheit der Probanden konnte es nicht abbauen, und das führte zur Entdeckung des verantwortlichen Enzyms.",
+      "advanced": "Der Sparteinoxidationspolymorphismus führte zur Identifizierung von CYP2D6. Als chirales Diamin ist es zugleich Standardligand für asymmetrische Deprotonierungen mit Alkyllithiumverbindungen, wenngleich die Versorgung mit der natürlichen (-)-Form schwankt."
+    },
+    "sucralose": {
+      "name": "Sucralose",
+      "simple": "Zucker mit drei eingetauschten Chloratomen. Sechshundertmal süßer und unverdaulich.",
+      "school": "Sucralose wird aus echtem Zucker hergestellt, doch drei Gruppen sind durch Chlor ersetzt. Das genügt, damit der Körper sie nicht mehr als Nahrung erkennt – sie geht durch und schmeckt dabei sehr süß.",
+      "advanced": "Die drei Chloratome blockieren die glykosidische Hydrolyse und die Transportererkennung; etwa 85 % werden nicht resorbiert. Sie ist backstabil, kann aber oberhalb von rund 120 °C in Gegenwart von Glycerin chlorierte Abbauprodukte bilden."
+    },
+    "syringaldehyde": {
+      "name": "Syringaldehyd",
+      "simple": "Ein vanilleartiger Duft, der aus Eichenfässern in Whisky und Wein übergeht.",
+      "school": "Das Ausbrennen eines Eichenfasses zerlegt sein Lignin und setzt vanilleduftende Stoffe frei. Syringaldehyd ist einer davon und mit ein Grund, warum Spirituosen nach Jahren im Holz nach Vanille und Rauch schmecken.",
+      "advanced": "Es ist ein Abbauprodukt des Syringyl-Lignins, thermisch beim Toasten der Fässer freigesetzt, neben Vanillin und Coniferylaldehyd. Sein Verhältnis zu Vanillin unterscheidet in der Authentizitätsanalyse amerikanische von französischer Eiche."
+    },
+    "tangeretin": {
+      "name": "Tangeretin",
+      "simple": "Ein Stoff aus Mandarinenschale mit fünf Methoxygruppen, ungewöhnlich unter Pflanzenfarbstoffen.",
+      "school": "Die meisten Pflanzenfarbstoffe tragen freie Hydroxylgruppen, die der Körper rasch verpackt und ausscheidet. Tangeretins sind alle mit Methyl verschlossen, deshalb kommt es viel weiter in den Körper hinein.",
+      "advanced": "Polymethoxylierte Flavone widerstehen der Phase-II-Konjugation und haben daher weit höhere Bioverfügbarkeit als übliche Flavonoide. Tangeretin hemmt zudem CYP1A2 und beeinträchtigt im Tiermodell die Wirkung von Tamoxifen."
+    },
+    "taxifolin": {
+      "name": "Taxifolin",
+      "simple": "Ein Stoff aus Lärchenholz, von dem aus die Pflanze viele Farbstoffe baut.",
+      "school": "Taxifolin steht an einer Weggabelung: Von ihm aus kann die Pflanze gelbe Flavonole, rote Anthocyane oder Gerbstoffe machen, je nachdem, welches Enzym als Nächstes zugreift.",
+      "advanced": "Dihydroquercetin ist das Verzweigungssubstrat für Flavonolsynthase, Dihydroflavonol-4-Reduktase und die Leucoanthocyanidinwege. Anders als Quercetin hat es eine gesättigte C2-C3-Bindung und zwei Stereozentren, also keine planare Konjugation."
+    },
+    "thujone": {
+      "name": "Thujon",
+      "simple": "Der Wermutstoff, dem man nachsagte, Absinth habe Künstler verrückt gemacht. Es war meist der Alkohol.",
+      "school": "Absinth wurde in ganz Europa verboten, weil Thujon angeblich Halluzinationen und Wahnsinn auslöse. Spätere Analysen alter Flaschen fanden dafür viel zu wenig Thujon. Das Getränk war schlicht sehr hochprozentig.",
+      "advanced": "Es ist in hoher Konzentration ein GABA-A-Antagonist und im Tierversuch krampfauslösend. Analysen von Absinth aus der Zeit vor dem Verbot fanden meist unter 6 mg/L, weit unter psychoaktiven Werten – womit Ethanol die plausible Ursache des Absinthismus ist."
+    },
+    "tyrosol": {
+      "name": "Tyrosol",
+      "simple": "Ein Stoff in Olivenöl und Wein, von Hefe bei der Gärung gebildet.",
+      "school": "Tyrosol steckt in Olivenöl, und Hefe bildet es auch beim Vergären von Wein und Bier. Es gehört zu den Stoffen, die diese Getränke langsamer oxidieren lassen.",
+      "advanced": "Hefe bildet es über den Ehrlich-Weg aus Tyrosin und nutzt es als Quorum-Sensing-Molekül. Im Olivenöl liegt es weitgehend als Secoiridoid-Ligstrosid-Aglykon vor."
+    },
+    "ursolicAcid": {
+      "name": "Ursolsäure",
+      "simple": "Der wachsige Stoff auf der Apfelschale und im Rosmarin, der die Frucht glänzen lässt.",
+      "school": "Reibt man mit dem Daumen über einen Apfel, kommt der Glanz hoch. Dieses Wachs ist größtenteils Ursolsäure, und sie verhindert, dass die Frucht am Baum austrocknet.",
+      "advanced": "Sie ist ein pentacyclisches Triterpenoid des Cuticularwachses. Berichtete Muskelhypertrophie über IGF-1-Signalwege bei Mäusen hat den Supplementverkauf angetrieben, doch die orale Bioverfügbarkeit ist äußerst schlecht und Humandaten fehlen."
+    },
+    "vanillylAlcohol": {
+      "name": "Vanillylalkohol",
+      "simple": "Eine Station zwischen Vanillin und dem Scharfstoff der Chili.",
+      "school": "Vanille und Chilischärfe sind chemisch nahe Verwandte. Derselbe Ring sitzt in beiden, und Vanillylalkohol ist eine der Stationen auf dem Weg dazwischen.",
+      "advanced": "Die Vanillyleinheit ist das von TRPV1 erkannte Pharmakophor; Capsaicin, Zingeron und Vanillin teilen es. Vanillylalkohol ist zugleich Fermentationsintermediat bei der mikrobiellen Vanillinherstellung aus Ferulasäure."
+    },
+    "violaxanthin": {
+      "name": "Violaxanthin",
+      "simple": "Ein oranger Farbstoff in Blättern, der sie bei zu greller Sonne schützt.",
+      "school": "Zu viel Sonnenlicht würde ein Blatt schädigen. Dann wandelt das Blatt Violaxanthin binnen Minuten in einen anderen Farbstoff um, der die überschüssige Energie in harmlose Wärme verwandelt, und abends zurück.",
+      "advanced": "Der Xanthophyllzyklus deepoxidiert es bei niedrigem Thylakoidlumen-pH zu Antheraxanthin und Zeaxanthin und ermöglicht so das qE-Quenching. Die Rückepoxidierung ist langsamer, weshalb die NPQ-Relaxation hinterherhinkt."
+    },
+    "yohimbine": {
+      "name": "Yohimbin",
+      "simple": "Ein westafrikanischer Baumrindenstoff, verkauft für die Libido. Er treibt Blutdruck und Angst hoch.",
+      "school": "Yohimbin löst eine Bremse des körpereigenen Alarmsystems, sodass mehr Alarmbotenstoff freigesetzt wird. Deshalb kann es Herzrasen, Schwitzen und Panik auslösen, und deshalb ist es kein harmloses Nahrungsergänzungsmittel.",
+      "advanced": "Es ist ein selektiver alpha-2-Adrenozeptorantagonist und steigert die Noradrenalinfreisetzung. In der Angstforschung wird es experimentell zur Panikprovokation genutzt; unregulierte Präparate enthalten häufig weit mehr als deklariert."
+    },
+    "zearalenone": {
+      "name": "Zearalenon",
+      "simple": "Ein Schimmelgift im Mais, das wie das weibliche Geschlechtshormon wirkt.",
+      "school": "Zearalenon ist gar kein Hormon, passt aber gut genug in den Östrogenrezeptor. Bei Schweinen, die verschimmelten Mais fressen, verursacht es Schwellungen und Unfruchtbarkeit – so fiel es zuerst auf.",
+      "advanced": "Es ist ein Resorcylsäurelacton, das ER-alpha und ER-beta bindet. Sein reduzierter Metabolit alpha-Zearalenol ist noch stärker; das verwandte Zeranol wurde als Masthilfsmittel bei Rindern eingesetzt und ist in der EU verboten."
+    },
+    "zingerone": {
+      "name": "Zingeron",
+      "simple": "Die süße, milde Schärfe gekochten Ingwers.",
+      "school": "Roher Ingwer ist scharf. Kochen wandelt seinen Scharfstoff in Zingeron um, das viel milder und leicht süß ist. Deshalb brennt Lebkuchen nicht im Mund.",
+      "advanced": "Es entsteht beim Erhitzen durch Retro-Aldol-Spaltung von Gingerol, wobei die lange Alkylkette verloren geht, die TRPV1 die hohe Affinität gibt. Es teilt das Vanillylpharmakophor, ist aber rund tausendfach schwächer als Capsaicin."
     }
   }
 }
