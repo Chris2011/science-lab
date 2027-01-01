@@ -13,6 +13,8 @@ Short records of decisions that shape the code: why it is built this way, so nob
 | [006](006-docker.md) | Docker image with nginx | accepted |
 | [007](007-three-scenes.md) | 3D scenes with Three.js, data from PubChem | accepted |
 | [008](008-publishing.md) | Published on GitHub Pages, progress stays in the browser for now | accepted |
+| [009](009-accounts.md) | Signing in with Supabase, and progress that follows you | accepted |
+| [010](010-data-per-page.md) | Substance data fetched per page, not with the app | accepted |
 
 ## Template
 
