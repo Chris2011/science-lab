@@ -87,6 +87,7 @@ The first release is done when the base stands, reads well at all three levels i
 
 Newest first: date, what, notes.
 
+- 2027-01-01: 91 more substances (373 in all). Of 96 asked for, 3 had no 3D record and 2 CIDs were the wrong compound, both caught by the formula check: CID 5282380 is not indigo carmine and CID 7311 is not syringol. One more, nicotinic acid, already had its molecule from an earlier round and only needed the substance entry.
 - 2027-01-01: 51 more substances (282 in all). Of 70 asked for, 9 had no 3D record, 6 were already here and 3 CIDs were the wrong compound. The formula check then caught two more: CID 26808 is mercaptobenzothiazole, not the skunk thiol it was asked for, and dAMP has seven oxygens, not six. That test has now found a wrong CID in every round – it is the one that earns its keep.
 - 2027-01-01: 46 more substances (231 in all). Of 70 asked for, 10 had no 3D record and were dropped, 7 were already here, 2 CIDs turned out to be the wrong compound (caught by the formula check). Five controlled drugs were left out on purpose: this is a school tool, and a precursor page helps nobody learn.
 - 2026-12-31: 51 more substances (185 in all). This round only took what PubChem has a real 3D record for: of 75 asked for, 6 had none (stearic acid, SO2, CO, N2O, cyanide, boric acid) and were dropped rather than drawn flat, 16 were already here. The fetch now also rejects a record whose z is all zero, which is a flat one in disguise.
