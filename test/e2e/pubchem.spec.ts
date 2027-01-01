@@ -36,7 +36,7 @@ test('searches PubChem and offers the substance that is also here', async ({ pag
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Every substance there is');
 
   await page.getByRole('searchbox', { name: 'Search PubChem' }).fill('caffeine');
-  await expect(page.getByRole('heading', { name: 'Caffeine' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 3, name: 'Caffeine' })).toBeVisible();
   await expect(page.getByText('194.19 g/mol')).toBeVisible();
 
   // caffeine is one of the substances here, so the hit links into the 3D view
@@ -50,7 +50,7 @@ test('says so when PubChem has nothing, without breaking the page', async ({ pag
   );
   await page.goto('/pubchem');
   await page.getByRole('searchbox', { name: 'Search PubChem' }).fill('zzzznothing');
-  await expect(page.getByRole('heading', { name: /PubChem has nothing/ })).toBeVisible();
+  await expect(page.getByText(/PubChem has nothing/)).toBeVisible();
 });
 
 test('tells the reader when PubChem cannot be reached', async ({ page }) => {
