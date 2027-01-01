@@ -1846,6 +1846,552 @@
       "simple": "You drink it, you swim in it, and more than half of you is water.",
       "school": "Water sticks to itself: its molecules have a positive and a negative side and attract each other. That is why drops are round and insects can walk on ponds.",
       "advanced": "Hydrogen bonds give water its high boiling point, its large heat capacity and its greatest density at 4 °C. That is why ice floats and lakes do not freeze from the bottom."
+    },
+    "allantoin": {
+      "name": "Allantoin",
+      "simple": "A soothing substance in snail slime and comfrey root, used in skin creams.",
+      "school": "Most mammals make allantoin when they break down uric acid, so it leaves the body in urine. Humans lost that enzyme, which is why we get gout and cows do not.",
+      "advanced": "Urate oxidase turns urate into 5-hydroxyisourate, which decays to allantoin. The gene is a pseudogene in hominoids; the resulting high serum urate is both an antioxidant advantage and the cause of monosodium urate crystal deposition."
+    },
+    "alloxan": {
+      "name": "Alloxan",
+      "simple": "A white powder that destroys exactly the cells in the pancreas that make insulin.",
+      "school": "Because it kills only beta cells, researchers use alloxan to give laboratory animals diabetes and then test treatments on them.",
+      "advanced": "Alloxan enters beta cells through GLUT2 and cycles redox with dialuric acid, generating superoxide and hydroxyl radicals. Beta cells have unusually low catalase and glutathione peroxidase, which makes the damage selective."
+    },
+    "anthracene": {
+      "name": "Anthracene",
+      "simple": "Three benzene rings in a row. It glows blue under a UV lamp.",
+      "school": "Anthracene comes out of coal tar and is the starting material for many dyes. Under ultraviolet light it takes up energy and gives it back as blue light.",
+      "advanced": "The linear acene has a small singlet-triplet gap and undergoes a reversible [4+4] photodimerisation at the meso positions, which makes it a textbook photochromic system and a singlet-fission candidate."
+    },
+    "apigenin": {
+      "name": "Apigenin",
+      "simple": "The pale yellow colour in chamomile tea and parsley.",
+      "school": "Apigenin is a flavone, one of the plant pigments that also protect leaves from too much sunlight. In tea it is part of what makes chamomile calming.",
+      "advanced": "Apigenin binds benzodiazepine sites on GABA-A receptors with micromolar affinity, which accounts for mild anxiolysis without sedation, and inhibits CYP1A2, a route for herb-drug interactions."
+    },
+    "arbutin": {
+      "name": "Arbutin",
+      "simple": "A sugar-bound substance in bearberry leaves that lightens skin spots.",
+      "school": "Arbutin is hydroquinone with a glucose stuck to it. The sugar makes it gentler: the body releases the active part slowly.",
+      "advanced": "Arbutin is a competitive tyrosinase inhibitor; alpha-arbutin binds far more tightly than the natural beta form. Gut and skin glucosidases free hydroquinone, which is why regulators cap the concentration."
+    },
+    "asparagine": {
+      "name": "Asparagine",
+      "simple": "An amino acid first found in asparagus juice, which is where it got its name.",
+      "school": "Asparagine is one of the twenty building blocks of proteins. When food is baked or fried, asparagine plus sugar makes acrylamide, the reason for the advice not to burn your toast.",
+      "advanced": "Asparagine is the attachment point of N-linked glycosylation at Asn-X-Ser/Thr sequons. Some leukaemia cells cannot synthesise it, so asparaginase starves them selectively."
+    },
+    "benzocaine": {
+      "name": "Benzocaine",
+      "simple": "The numbing substance in sore-throat lozenges and teething gels.",
+      "school": "Benzocaine blocks the nerves in the surface of the skin, so pain signals never start. It barely dissolves in water, which keeps it where you put it.",
+      "advanced": "It blocks voltage-gated sodium channels but, lacking an ionisable amine, acts mainly through the membrane-bound pathway. In infants it can oxidise haemoglobin to methaemoglobin, hence the under-two warning."
+    },
+    "benzophenone": {
+      "name": "Benzophenone",
+      "simple": "Two rings around a single carbon-oxygen bond. It soaks up ultraviolet light.",
+      "school": "Because it absorbs UV, benzophenone is added to plastics and packaging to keep sunlight from making them brittle. Chemists also use it to dry solvents.",
+      "advanced": "Intersystem crossing to the triplet is near unity, which makes benzophenone the standard triplet sensitiser and a hydrogen-abstracting photoinitiator. With sodium it forms the deep blue ketyl radical anion used as a dryness indicator."
+    },
+    "benzylAlcohol": {
+      "name": "Benzyl alcohol",
+      "simple": "A mild-smelling liquid in jasmine flowers, used as a preservative.",
+      "school": "Benzyl alcohol kills bacteria gently, so it keeps injections and cosmetics from spoiling. It smells faintly of almonds and flowers.",
+      "advanced": "It is oxidised to benzoic acid and conjugated with glycine to hippuric acid. Newborns conjugate slowly, so benzyl-alcohol-preserved flushes caused the historical gasping syndrome."
+    },
+    "biphenyl": {
+      "name": "Biphenyl",
+      "simple": "Two benzene rings joined directly. It was once rubbed on the paper around oranges to stop mould.",
+      "school": "Biphenyl does not burn easily and stays liquid when hot, so it carries heat in industrial plants. The two rings can twist against each other.",
+      "advanced": "The ground state is twisted about 44° in the gas phase and planar in the crystal, a balance of ortho-hydrogen repulsion against conjugation. Chlorinated derivatives are the persistent PCBs."
+    },
+    "bromobenzene": {
+      "name": "Bromobenzene",
+      "simple": "Benzene with one bromine atom. A heavy, sweet-smelling liquid.",
+      "school": "Chemists use bromobenzene to build bigger molecules: the bromine is a handle that other pieces can be attached to.",
+      "advanced": "It is the classic substrate for Grignard formation and for palladium-catalysed cross-coupling. In the liver CYP2E1 makes an epoxide that depletes glutathione and causes centrilobular necrosis."
+    },
+    "butyricAcid": {
+      "name": "Butyric acid",
+      "simple": "The sharp smell of rancid butter and of vomit.",
+      "school": "Gut bacteria make butyric acid from fibre, and the cells lining the colon use it as their main fuel. The smell is unpleasant, the substance is not.",
+      "advanced": "Butyrate is the preferred energy source of colonocytes and a class I HDAC inhibitor, linking dietary fibre to gene regulation and to the maintenance of the mucosal barrier."
+    },
+    "caffeicAcid": {
+      "name": "Caffeic acid",
+      "simple": "A plant acid in coffee, apples and thyme. Nothing to do with caffeine.",
+      "school": "Caffeic acid helps plants build their woody parts and protects them from sunlight. In coffee it is bound to another acid as chlorogenic acid.",
+      "advanced": "It sits on the phenylpropanoid route to lignin via caffeoyl-CoA O-methyltransferase. The catechol group makes it a good radical scavenger and a weak lipoxygenase inhibitor."
+    },
+    "carbamazepine": {
+      "name": "Carbamazepine",
+      "simple": "A tablet that stops epileptic seizures and a certain stabbing face pain.",
+      "school": "Carbamazepine calms over-excited nerves by keeping their sodium gates shut a little longer. It is also used for trigeminal neuralgia and in bipolar disorder.",
+      "advanced": "It stabilises the inactivated state of voltage-gated sodium channels and strongly induces CYP3A4, including its own metabolism. In HLA-B*15:02 carriers it carries a high risk of Stevens-Johnson syndrome."
+    },
+    "carvacrol": {
+      "name": "Carvacrol",
+      "simple": "The hot, spicy smell of oregano and thyme.",
+      "school": "Carvacrol punches holes in bacterial skins, which is why oregano oil preserves food. It is a close relative of thymol, with the same atoms arranged differently.",
+      "advanced": "Carvacrol permeabilises the cytoplasmic membrane and dissipates the proton motive force. It also activates TRPV3 and TRPA1, which explains the warm, pungent mouthfeel."
+    },
+    "cellobiose": {
+      "name": "Cellobiose",
+      "simple": "Two glucose rings joined the way they are in wood. Humans cannot digest it.",
+      "school": "Cellulose is a long chain of glucose. Cut it in half over and over and you get cellobiose. Our enzymes open the bonds in starch but not this one, which is why we cannot eat grass.",
+      "advanced": "The beta-1,4 linkage gives a ribbon-like chain stabilised by intramolecular hydrogen bonds. Human maltase cleaves alpha-1,4 only; cellobiose needs a beta-glucosidase, found in gut microbes and fungi."
+    },
+    "chlorobenzene": {
+      "name": "Chlorobenzene",
+      "simple": "Benzene with one chlorine atom. A clear liquid that dissolves oils and resins.",
+      "school": "Chlorobenzene was once the starting point for DDT and for phenol. Today it is mainly a solvent and a building block.",
+      "advanced": "The chlorine deactivates the ring to electrophiles but directs them ortho and para; nucleophilic substitution needs harsh conditions or a benzyne intermediate."
+    },
+    "chlorogenicAcid": {
+      "name": "Chlorogenic acid",
+      "simple": "The main acid in coffee beans. Roasting breaks much of it down.",
+      "school": "Chlorogenic acid is caffeic acid bound to quinic acid. Green coffee has a lot of it, dark roast much less, which is part of why roast level changes the taste.",
+      "advanced": "It slows intestinal glucose absorption by inhibiting glucose-6-phosphate translocase and is hydrolysed by colonic esterases. Roasting converts it to chlorogenic acid lactones and to quinides with their own bitterness."
+    },
+    "citronellal": {
+      "name": "Citronellal",
+      "simple": "The lemony smell of citronella oil, used to keep mosquitoes away.",
+      "school": "Citronellal is in lemon grass and eucalyptus. Mosquitoes avoid it, which is why it is in candles and sprays for the garden.",
+      "advanced": "The (R) enantiomer cyclises in an intramolecular carbonyl-ene reaction to isopulegol, the industrial route to menthol. It repels insects through the odorant receptor co-receptor Orco."
+    },
+    "coumarin": {
+      "name": "Coumarin",
+      "simple": "The smell of freshly cut hay, woodruff and tonka beans.",
+      "school": "Coumarin appears when certain plants are cut and start to wilt. It smells sweet but is hard on the liver in quantity, so it is limited in food.",
+      "advanced": "It is a 2H-chromen-2-one formed from cinnamic acid via ortho-hydroxylation and lactonisation. Fungal spoilage converts it to 4-hydroxycoumarin and dicoumarol, the vitamin K antagonist that led to warfarin."
+    },
+    "cresol": {
+      "name": "Cresol",
+      "simple": "A disinfectant smell, like old hospital soap.",
+      "school": "Cresols come from coal tar and kill germs. They exist in three versions with the extra group in different places on the ring.",
+      "advanced": "The ortho, meta and para isomers differ sharply in melting point and acidity. Para-cresol is a major colonic microbial product from tyrosine and a uraemic toxin as its sulfate conjugate."
+    },
+    "cyanuricAcid": {
+      "name": "Cyanuric acid",
+      "simple": "The powder that keeps the chlorine in a swimming pool from being destroyed by sunlight.",
+      "school": "Cyanuric acid holds chlorine loosely and releases it slowly, so the pool stays disinfected all day. Too much of it and the chlorine stops working.",
+      "advanced": "It forms a reversible equilibrium of N-chloro isocyanurates that buffers free hypochlorous acid. With melamine it builds an extensive hydrogen-bonded network, the insoluble complex behind the 2008 pet-food poisonings."
+    },
+    "cyclohexane": {
+      "name": "Cyclohexane",
+      "simple": "Six carbons in a ring, no double bonds. A petrol-like solvent.",
+      "school": "The ring is not flat: it folds into a chair shape so all the bonds sit at comfortable angles. Cyclohexane is the raw material for nylon.",
+      "advanced": "The chair conformers interconvert through a half-chair and twist-boat with a barrier near 43 kJ/mol, making axial and proton sites equivalent on the NMR timescale above -60 °C."
+    },
+    "cyclohexanone": {
+      "name": "Cyclohexanone",
+      "simple": "A ring of six carbons with one oxygen attached. It smells of acetone and peppermint.",
+      "school": "Cyclohexanone is made from cyclohexane and turned into nylon. Most of the world's production goes into fibres and plastics.",
+      "advanced": "Industrially it is oxidised with nitric acid to adipic acid, a process responsible for a notable share of anthropogenic nitrous oxide before abatement catalysts were fitted."
+    },
+    "daidzein": {
+      "name": "Daidzein",
+      "simple": "A substance in soybeans that acts a little like the hormone oestrogen.",
+      "school": "Daidzein is an isoflavone. Its shape is close enough to oestrogen that the body's receptors accept it, though far more weakly.",
+      "advanced": "It binds ER-beta preferentially over ER-alpha. Roughly a third of people carry gut bacteria that reduce it to equol, which is considerably more active, explaining much of the variation in soy studies."
+    },
+    "decanal": {
+      "name": "Decanal",
+      "simple": "The smell of orange peel, in a single molecule.",
+      "school": "Decanal is a chain of ten carbons with an aldehyde group at the end. It is in citrus peel and is used in perfumes for a fresh, waxy orange note.",
+      "advanced": "Medium-chain aldehydes like decanal have odour thresholds in the low parts per billion and oxidise readily to decanoic acid, which is why citrus oils go off."
+    },
+    "diethylEther": {
+      "name": "Diethyl ether",
+      "simple": "The first anaesthetic. It puts people to sleep and catches fire very easily.",
+      "school": "Ether was used in surgery from 1846 and made painless operations possible. It boils at 35 °C and its vapour is heavier than air, so it creeps along the floor to any flame.",
+      "advanced": "It potentiates GABA-A and inhibits NMDA receptors. On standing in air it forms explosive 1-hydroperoxy peroxides, so stabilised grades and peroxide testing are mandatory."
+    },
+    "diethylPhthalate": {
+      "name": "Diethyl phthalate",
+      "simple": "A softener for plastics, also used to make perfume last.",
+      "school": "Phthalates make stiff plastic bendy, and they hold scent molecules so they evaporate slowly. They do not bind to the plastic, so they slowly escape.",
+      "advanced": "Unlike the longer-chain phthalates it shows little anti-androgenic activity in rodent models, which is why it remains permitted in cosmetics while DEHP and DBP are restricted."
+    },
+    "dopaquinone": {
+      "name": "Dopaquinone",
+      "simple": "The orange-brown step on the way from an amino acid to the pigment in your skin and hair.",
+      "school": "When skin makes melanin, an enzyme turns dopa into dopaquinone. From there the path splits: with cysteine it becomes reddish pigment, without it, dark brown.",
+      "advanced": "Tyrosinase produces it by two-electron oxidation. Intramolecular cyclisation gives leucodopachrome and eumelanin; addition of cysteine gives cysteinyldopa and pheomelanin, the branch point that sets hair colour."
+    },
+    "ellagicAcid": {
+      "name": "Ellagic acid",
+      "simple": "The substance in pomegranates, walnuts and raspberries that puckers your mouth.",
+      "school": "Ellagic acid sits in plants bound into large tannins. The gut frees it, and bacteria turn it into other substances that the body can actually absorb.",
+      "advanced": "Dietary ellagitannins are hydrolysed to ellagic acid and converted by gut microbes to urolithins; only some people carry the bacteria for urolithin B, which divides study populations into metabotypes."
+    },
+    "ergosterol": {
+      "name": "Ergosterol",
+      "simple": "What fungi use instead of cholesterol. Sunlight turns it into vitamin D2.",
+      "school": "Every cell needs a stiffening substance in its skin. Animals use cholesterol, fungi use ergosterol. That difference is how antifungal medicines tell fungus from us.",
+      "advanced": "Azoles inhibit lanosterol 14-alpha-demethylase and polyenes bind ergosterol directly, both exploiting the sterol difference. UV-B opens the B ring to previtamin D2, which isomerises to ergocalciferol."
+    },
+    "erythritol": {
+      "name": "Erythritol",
+      "simple": "A sweetener that feels cold on the tongue and has almost no calories.",
+      "school": "Erythritol is a sugar alcohol. The body absorbs it but cannot use it, so it leaves in the urine unchanged. Unlike other sugar alcohols it rarely upsets the stomach.",
+      "advanced": "About 90 % is absorbed in the small intestine and excreted renally, so it escapes colonic fermentation. Its large negative heat of solution gives the cooling effect; recent work links high plasma levels to platelet reactivity."
+    },
+    "estriol": {
+      "name": "Estriol",
+      "simple": "The mild oestrogen that rises steeply during pregnancy.",
+      "school": "The placenta and the unborn baby make estriol together, so its level in the mother's blood says something about how the pregnancy is going.",
+      "advanced": "Fetal adrenal DHEA-S is 16-alpha-hydroxylated in the fetal liver and aromatised by the placenta, so estriol requires an intact fetoplacental unit; low levels are one marker in prenatal screening."
+    },
+    "ethylLactate": {
+      "name": "Ethyl lactate",
+      "simple": "A green solvent that smells faintly of butter and fruit.",
+      "school": "Ethyl lactate is made from corn sugar and breaks down harmlessly. It replaces harsher solvents in paints and in cleaning electronics.",
+      "advanced": "Being derived from lactic acid and ethanol it is fully biodegradable and non-ozone-depleting; it hydrolyses slowly in water, so formulations need pH control."
+    },
+    "fumaricAcid": {
+      "name": "Fumaric acid",
+      "simple": "A sharp-tasting acid used in sweets, and a step in how your cells make energy.",
+      "school": "Fumaric acid appears in the citric acid cycle in every one of your cells. The food industry uses it because it tastes sour and does not soak up water.",
+      "advanced": "It is the trans isomer of maleic acid; fumarase hydrates it stereospecifically to L-malate. Dimethyl fumarate activates Nrf2 and is used in multiple sclerosis and psoriasis."
+    },
+    "genistein": {
+      "name": "Genistein",
+      "simple": "The main soy substance that behaves a little like oestrogen.",
+      "school": "Genistein is in soybeans and red clover. It fits the body's oestrogen receptors weakly, and it also blocks certain signals that tell cells to divide.",
+      "advanced": "Beyond ER-beta binding it inhibits protein tyrosine kinases and topoisomerase II at micromolar concentrations, which is why its effects in cell culture rarely translate to dietary exposures."
+    },
+    "gingerol": {
+      "name": "Gingerol",
+      "simple": "The heat in fresh ginger.",
+      "school": "Gingerol is related to the hot substance in chilli, and it works on the same heat sensor in your mouth. Drying ginger turns it into shogaol, which is hotter still.",
+      "advanced": "It activates TRPV1. Dehydration on drying gives [6]-shogaol and cooking gives zingerone, which is why fresh, dried and cooked ginger taste so different."
+    },
+    "glyoxal": {
+      "name": "Glyoxal",
+      "simple": "The smallest molecule with two aldehyde groups. It hardens paper and leather.",
+      "school": "Glyoxal links long molecules together, which makes paper stronger and fabric crease-resistant. It is also formed when sugars break down in the body.",
+      "advanced": "It is a reactive dicarbonyl that glycates arginine and lysine residues, forming advanced glycation end products. Glyoxalase I and II detoxify it through a glutathione thiohemiacetal."
+    },
+    "guanidine": {
+      "name": "Guanidine",
+      "simple": "A very strong base, as alkaline as caustic soda.",
+      "school": "Guanidine grabs protons almost as eagerly as anything in chemistry. The same group sits in the amino acid arginine, which is why arginine is always positively charged.",
+      "advanced": "The guanidinium cation has a pKa near 13.6 because the positive charge is shared equally over three nitrogens. Concentrated guanidinium chloride and thiocyanate are the standard protein denaturants."
+    },
+    "hesperidin": {
+      "name": "Hesperidin",
+      "simple": "The substance that makes orange pith bitter and cloudy.",
+      "school": "Hesperidin sits mostly in the white layer under orange peel. It strengthens the walls of small blood vessels, which is why it is sold for heavy legs.",
+      "advanced": "Gut microbes hydrolyse the rutinoside to hesperetin before absorption. It inhibits phosphodiesterase and reduces capillary permeability, the basis of its use in chronic venous insufficiency."
+    },
+    "hippuricAcid": {
+      "name": "Hippuric acid",
+      "simple": "First found in horse urine, which is where the name comes from.",
+      "school": "The liver sticks glycine onto benzoic acid to make hippuric acid, so that it can be flushed out. Eating a lot of plant food raises it.",
+      "advanced": "Glycine N-acyltransferase conjugation is the classic phase II route for benzoates. Urinary hippurate is the standard biomonitoring marker for toluene exposure and a major microbiome-derived metabolite."
+    },
+    "homocysteine": {
+      "name": "Homocysteine",
+      "simple": "An amino acid that the body must keep low; too much damages blood vessels.",
+      "school": "Homocysteine sits between two amino acids. Vitamins B6, B12 and folate are needed to move it along. Without them it builds up.",
+      "advanced": "Remethylation needs methionine synthase with B12 and 5-methyl-THF; transsulfuration needs cystathionine beta-synthase with pyridoxal phosphate. Lowering it with vitamins has not reduced cardiovascular events in trials."
+    },
+    "hydroquinone": {
+      "name": "Hydroquinone",
+      "simple": "A skin-lightening substance, also the developer in black-and-white photography.",
+      "school": "Hydroquinone gives up electrons readily, which is exactly what is needed to turn exposed silver grains into black metal. In skin it blocks the making of pigment.",
+      "advanced": "It is the reduced partner of benzoquinone in a two-electron, two-proton couple. In melanocytes it inhibits tyrosinase and is cytotoxic to the cells, which is why long use can cause ochronosis."
+    },
+    "ibogaine": {
+      "name": "Ibogaine",
+      "simple": "A strong substance from an African shrub root, studied for breaking addiction.",
+      "school": "Ibogaine comes from the iboga plant and causes long waking dreams. Some reports say a single dose lifts withdrawal from opioids, but it also disturbs the heartbeat dangerously.",
+      "advanced": "It blocks hERG potassium channels, causing QT prolongation and deaths, and acts at NMDA, kappa-opioid and nicotinic sites. Its metabolite noribogaine has a long half-life; 18-MC is a less cardiotoxic analogue under study."
+    },
+    "ionone": {
+      "name": "Ionone",
+      "simple": "The smell of violets. It numbs your nose, so the scent seems to come and go.",
+      "school": "Ionone is made when the orange pigment of carrots breaks apart. Your smell receptors stop responding to it within seconds, which is why violets smell like they are flickering.",
+      "advanced": "Beta-ionone is a carotenoid cleavage product and the highest-affinity known ligand of OR5A1; a common variant of that receptor makes some people nearly blind to it. Rapid receptor desensitisation produces the characteristic intermittency."
+    },
+    "isoleucine": {
+      "name": "Isoleucine",
+      "simple": "One of the three branched amino acids in muscle, which the body cannot make itself.",
+      "school": "Isoleucine must come from food. Muscle burns it directly during hard work, unlike most amino acids, which have to go through the liver first.",
+      "advanced": "It is both glucogenic and ketogenic. Branched-chain aminotransferase and the BCKDH complex start its breakdown; a defect in BCKDH causes maple syrup urine disease."
+    },
+    "kaempferol": {
+      "name": "Kaempferol",
+      "simple": "A yellow plant pigment in kale, beans and tea.",
+      "school": "Kaempferol protects plant leaves from ultraviolet light. In people it is one of the flavonols whose intake is linked to lower heart disease in large studies.",
+      "advanced": "It is a 3-hydroxyflavone; the 3-OH and catechol-free B ring give it different conjugation from quercetin, favouring sulfation over glucuronidation and a shorter plasma half-life."
+    },
+    "kynurenine": {
+      "name": "Kynurenine",
+      "simple": "What the body makes from tryptophan when it is not making serotonin.",
+      "school": "Most tryptophan from food does not become serotonin: it goes down the kynurenine path instead, ending as a vitamin building block. Inflammation pushes more down that path.",
+      "advanced": "IDO1 and TDO2 open the indole ring. The branch to quinolinic acid yields an NMDA agonist and NAD precursor, while kynurenic acid antagonises NMDA, a balance implicated in depression and schizophrenia."
+    },
+    "lauricAcid": {
+      "name": "Lauric acid",
+      "simple": "The main fat in coconut and palm kernel oil. It is what makes soap lather.",
+      "school": "Lauric acid has twelve carbons, shorter than most fats. Boiled with lye it becomes soap that foams well, which is why coconut oil is in almost every bar.",
+      "advanced": "Its monoglyceride monolaurin disrupts lipid-enveloped viruses and Gram-positive membranes. Despite being called medium-chain, C12 is largely absorbed via chylomicrons rather than the portal vein."
+    },
+    "leucine": {
+      "name": "Leucine",
+      "simple": "The amino acid that tells muscle to start building.",
+      "school": "Of the twenty amino acids, leucine is the one that acts as a signal: when enough of it arrives, the cell switches protein building on. It must come from food.",
+      "advanced": "Leucine is sensed by sestrin2, relieving GATOR2 inhibition and activating mTORC1. It is purely ketogenic, breaking down to acetyl-CoA and acetoacetate."
+    },
+    "lipoicAcid": {
+      "name": "Lipoic acid",
+      "simple": "A small molecule with a sulfur ring that helps burn food for energy.",
+      "school": "Lipoic acid is bolted onto certain enzymes and swings like an arm, carrying pieces from one part to the next. It works in both water and fat, unusual for a vitamin-like substance.",
+      "advanced": "The lipoyl arm shuttles acyl groups in the pyruvate and alpha-ketoglutarate dehydrogenase complexes. Only the R enantiomer is the natural cofactor; the racemate is what is usually sold."
+    },
+    "luteolin": {
+      "name": "Luteolin",
+      "simple": "A yellow dye from weld, used on wool since antiquity.",
+      "school": "Luteolin was one of the main yellow dyes of the ancient world and is still found in celery and thyme. It also calms inflammation in cell studies.",
+      "advanced": "It inhibits phosphodiesterase 4 and interleukin-6 release. Mordanting with alum forms an aluminium chelate through the 3',4'-catechol and 5-OH/4-keto sites, fixing the colour to wool."
+    },
+    "malondialdehyde": {
+      "name": "Malondialdehyde",
+      "simple": "What is left when fats in the body go rancid. Used as a measure of damage.",
+      "school": "When unsaturated fats react with oxygen they fall apart, and malondialdehyde is one of the pieces. Measuring it tells a laboratory how much oxidative damage has happened.",
+      "advanced": "It arises from peroxidation of fatty acids with three or more double bonds and forms adducts with lysine and with deoxyguanosine. The TBARS assay measuring it is notoriously unspecific."
+    },
+    "mandelicAcid": {
+      "name": "Mandelic acid",
+      "simple": "An acid from bitter almonds, used as a gentle skin peel.",
+      "school": "Mandelic acid is a larger molecule than the usual fruit acids, so it enters the skin slowly and irritates less. It is also used against urinary infections.",
+      "advanced": "Its greater molecular size slows stratum corneum penetration compared with glycolic acid. Urinary mandelic acid is the standard biomarker for styrene exposure."
+    },
+    "mannitol": {
+      "name": "Mannitol",
+      "simple": "A sweetener, and the powder doctors give to pull water out of a swollen brain.",
+      "school": "Mannitol is not absorbed well from the gut, so it sweetens without much energy. Injected into a vein it stays in the blood and draws water towards it, which reduces pressure in the skull.",
+      "advanced": "It is an osmotic diuretic freely filtered and not reabsorbed. The intact blood-brain barrier excludes it, creating the osmotic gradient; repeated dosing risks rebound oedema once it leaks into damaged tissue."
+    },
+    "mannose": {
+      "name": "Mannose",
+      "simple": "A sugar that sticks to certain bladder bacteria and washes them out.",
+      "school": "Mannose looks almost like glucose, with one group flipped. E. coli grip it with their hairs, so swallowing mannose lets them grab the sugar instead of the bladder wall.",
+      "advanced": "It is the C2 epimer of glucose. Type 1 fimbrial FimH adhesin binds mannose, the basis of anti-adhesion prophylaxis. Mannose is also the core sugar of all N-glycans."
+    },
+    "mevalonicAcid": {
+      "name": "Mevalonic acid",
+      "simple": "The first real step towards cholesterol. Statins stop the body making it.",
+      "school": "Every cholesterol molecule in your body started as mevalonic acid. Statins block the enzyme just before this step, which is why they lower cholesterol.",
+      "advanced": "HMG-CoA reductase produces it in the committed, rate-limiting step. The pathway also supplies dolichol, ubiquinone and prenyl groups, which is the mechanistic basis of statin myopathy theories."
+    },
+    "myristicAcid": {
+      "name": "Myristic acid",
+      "simple": "A fat from nutmeg butter and coconut, also used to anchor proteins.",
+      "school": "Myristic acid has fourteen carbons. The body sticks it onto certain proteins like a greasy tail, so they stay attached to the inside of the cell membrane.",
+      "advanced": "N-myristoyltransferase attaches it co-translationally to N-terminal glycine, targeting proteins such as Src kinases and ARF GTPases to membranes. Dietarily it raises LDL more per gram than palmitic acid."
+    },
+    "naringenin": {
+      "name": "Naringenin",
+      "simple": "The bitter substance in grapefruit.",
+      "school": "Naringenin and its relatives are why grapefruit juice interferes with medicines: they block the liver enzyme that would normally break the drug down, so too much of it stays in the blood.",
+      "advanced": "The furanocoumarins rather than naringenin itself are the main CYP3A4 inactivators, but naringin inhibits OATP1A2 uptake transporters, reducing absorption of fexofenadine and some beta-blockers."
+    },
+    "nicotinicAcid": {
+      "name": "Nicotinic acid",
+      "simple": "Vitamin B3 in its acid form. A large dose makes the skin flush red.",
+      "school": "Without vitamin B3 the body gets pellagra: rough skin, diarrhoea and confusion. In large doses nicotinic acid lowers blood fats, but it makes the face burn for half an hour.",
+      "advanced": "It is converted to NAD through the Preiss-Handler route. The flush is prostaglandin D2 release via GPR109A on Langerhans cells; lipid lowering works but added no outcome benefit on statins in AIM-HIGH and HPS2-THRIVE."
+    },
+    "nitrobenzene": {
+      "name": "Nitrobenzene",
+      "simple": "An oily liquid that smells of marzipan and is quite poisonous.",
+      "school": "Nitrobenzene is the first step towards aniline and from there to most synthetic dyes. The almond smell is deceptive: it is taken up through the skin.",
+      "advanced": "The nitro group strongly deactivates the ring and directs meta. In vivo, nitroreduction gives nitrosobenzene and phenylhydroxylamine, which oxidise haemoglobin to methaemoglobin."
+    },
+    "orotate": {
+      "name": "Orotate",
+      "simple": "A ring the body builds on the way to making DNA letters.",
+      "school": "Before a cell can copy its DNA it has to build the letters. Orotate is the shared intermediate for cytosine, thymine and uracil.",
+      "advanced": "It is produced by dihydroorotate dehydrogenase in the inner mitochondrial membrane, the target of leflunomide and teriflunomide. Urinary orotic acid distinguishes OTC deficiency from CPS1 deficiency in urea cycle disorders."
+    },
+    "oxaloacetate": {
+      "name": "Oxaloacetate",
+      "simple": "The molecule that catches the fuel at the start of the cell's energy cycle.",
+      "school": "The citric acid cycle is a loop. Oxaloacetate is where each turn begins: it takes up the piece delivered from food and hands it round the circle.",
+      "advanced": "Its cytosolic concentration is very low, making citrate synthase effectively irreversible. It is also the gluconeogenic entry point via PEP carboxykinase and the reason oxaloacetate depletion in fasting drives ketogenesis."
+    },
+    "phenylalanine": {
+      "name": "Phenylalanine",
+      "simple": "An amino acid with a ring. Some babies cannot break it down, and must avoid it.",
+      "school": "Phenylalanine is in all protein food and in the sweetener aspartame, which is why drink cans carry a warning. In phenylketonuria the enzyme that converts it is missing and it builds up to harmful levels.",
+      "advanced": "Phenylalanine hydroxylase with tetrahydrobiopterin converts it to tyrosine. PKU is screened for at birth; sapropterin helps responsive variants, and pegvaliase degrades it with an engineered lyase."
+    },
+    "phloroglucinol": {
+      "name": "Phloroglucinol",
+      "simple": "A ring with three alcohol groups, used to relax cramping muscles in the gut.",
+      "school": "Phloroglucinol calms the smooth muscle that makes colic and period pain. Chemists also use it to test for certain sugars.",
+      "advanced": "It exists in equilibrium with its 1,3,5-cyclohexanetrione tautomer. Pharmacologically it is a non-atropinic spasmolytic acting on smooth muscle without anticholinergic side effects."
+    },
+    "phytol": {
+      "name": "Phytol",
+      "simple": "The long greasy tail of chlorophyll, which anchors it in the leaf.",
+      "school": "Chlorophyll has a flat green head and a long tail. The tail is phytol, and it holds the pigment in place inside the membrane where photosynthesis happens.",
+      "advanced": "It is a diterpene alcohol and the precursor of phytanic acid, which needs alpha-oxidation; a defect causes Refsum disease. It is also the side chain of vitamins E and K1."
+    },
+    "pipecolicAcid": {
+      "name": "Pipecolic acid",
+      "simple": "A six-ring cousin of proline, made when the body breaks down lysine.",
+      "school": "Pipecolic acid collects in the blood when certain rare inherited problems stop the body handling lysine properly, so doctors measure it as a clue.",
+      "advanced": "Raised plasma pipecolate marks peroxisomal biogenesis disorders and pyridoxine-dependent epilepsy due to ALDH7A1 deficiency. It is the structural core of the immunosuppressants tacrolimus and rapamycin."
+    },
+    "pyrene": {
+      "name": "Pyrene",
+      "simple": "Four rings fused into a sheet. It glows blue and is used to probe membranes.",
+      "school": "Pyrene appears in soot and smoke. Chemists like it because its glow changes when two molecules come close, which makes it a ruler for measuring distances.",
+      "advanced": "Its long-lived excited singlet forms an excimer with a red-shifted structureless band; the excimer-to-monomer ratio reports local concentration and viscosity, widely used in membrane and polymer studies."
+    },
+    "pyrocatechol": {
+      "name": "Pyrocatechol",
+      "simple": "A ring with two alcohol groups side by side. The pattern at the heart of adrenaline.",
+      "school": "Catechol is the shape that gives adrenaline, dopamine and noradrenaline their family name: catecholamines. On its own it is a building block for dyes and scents.",
+      "advanced": "The 1,2-dihydroxy pattern chelates metals strongly and is the substrate of catechol-O-methyltransferase, the enzyme entacapone inhibits to extend levodopa's effect."
+    },
+    "pyrrole": {
+      "name": "Pyrrole",
+      "simple": "A five-sided ring with a nitrogen. Four of them make the red of blood and the green of leaves.",
+      "school": "Pyrrole on its own is a simple liquid, but four joined in a circle form the ring that holds iron in haemoglobin and magnesium in chlorophyll.",
+      "advanced": "It is aromatic with the nitrogen lone pair in the ring, making it electron-rich and a very weak base that protonates at C2. Four pyrroles give the porphyrin macrocycle."
+    },
+    "quinoline": {
+      "name": "Quinoline",
+      "simple": "A benzene ring fused to a pyridine ring. The skeleton of many malaria drugs.",
+      "school": "Quinine, chloroquine and mefloquine all share the quinoline frame. On its own quinoline comes from coal tar and smells sharp.",
+      "advanced": "The pyridine nitrogen makes it a weak base and directs electrophilic substitution to the carbocyclic ring. The Skraup synthesis from aniline and glycerol is the classic route."
+    },
+    "raffinose": {
+      "name": "Raffinose",
+      "simple": "The sugar in beans that humans cannot digest, so gut bacteria get it instead.",
+      "school": "Raffinose is three sugars joined. We have no enzyme for the first bond, so it travels to the large intestine, where bacteria ferment it and make gas.",
+      "advanced": "Alpha-galactosidase is absent from the human small intestine; supplemental fungal alpha-galactosidase reduces flatulence. Raffinose family oligosaccharides also protect seeds during desiccation."
+    },
+    "retinal": {
+      "name": "Retinal",
+      "simple": "The molecule in your eye that changes shape when light hits it.",
+      "school": "Vision starts here. Retinal sits bent inside a protein; a photon straightens it, the protein moves, and a nerve signal leaves for the brain. Carrots supply the raw material.",
+      "advanced": "11-cis retinal is bound to opsin as a protonated Schiff base; photoisomerisation to all-trans in femtoseconds triggers the transducin cascade. The visual cycle regenerates 11-cis in the retinal pigment epithelium."
+    },
+    "rutin": {
+      "name": "Rutin",
+      "simple": "A yellow substance in buckwheat and capers, sold for fragile blood vessels.",
+      "school": "Rutin is quercetin with two sugars attached. The sugars make it dissolve better but also mean the body must cut them off before it can absorb anything.",
+      "advanced": "Colonic microbiota hydrolyse the rutinoside to quercetin, so absorption is delayed and variable. It inhibits protein disulfide isomerase, which is being explored for antithrombotic use."
+    },
+    "sarcosine": {
+      "name": "Sarcosine",
+      "simple": "A small amino acid found in muscle, first isolated from meat.",
+      "school": "Sarcosine is glycine with one extra group. The body makes it while handling choline, and it is also a step in how cells get their methyl groups.",
+      "advanced": "Sarcosine dehydrogenase returns it to glycine. As a glycine transporter GlyT1 inhibitor it raises synaptic glycine at NMDA receptors, trialled as an adjunct in schizophrenia."
+    },
+    "shikimicAcid": {
+      "name": "Shikimic acid",
+      "simple": "A plant acid from star anise, once the starting material for a flu medicine.",
+      "school": "Plants and bacteria use the shikimate path to build their aromatic rings. Animals cannot, which is why we must eat certain amino acids and why glyphosate kills plants but not us.",
+      "advanced": "EPSP synthase in this pathway is the target of glyphosate. Shikimic acid from Illicium verum was the original feedstock for oseltamivir before fermentation routes replaced it."
+    },
+    "sinapicAcid": {
+      "name": "Sinapic acid",
+      "simple": "An acid in mustard seed and rapeseed, part of what makes them bitter.",
+      "school": "Sinapic acid helps plants build their woody walls and protects seeds from sunlight. In rapeseed meal it limits how much can be fed to animals.",
+      "advanced": "It is a 3,5-dimethoxy-4-hydroxycinnamic acid on the phenylpropanoid route to syringyl lignin. Sinapine, its choline ester, is the main antinutrient in rapeseed protein isolates."
+    },
+    "sorbose": {
+      "name": "Sorbose",
+      "simple": "A rare sugar, used industrially on the way to making vitamin C.",
+      "school": "Making vitamin C cheaply starts with glucose, turns it into sorbitol, and then lets bacteria turn that into sorbose. The rest of the path is chemistry.",
+      "advanced": "Gluconobacter oxydans oxidises D-sorbitol to L-sorbose regioselectively, the key biotransformation of the Reichstein process for ascorbic acid."
+    },
+    "squalene": {
+      "name": "Squalene",
+      "simple": "An oil from shark liver and olives, and the backbone your body builds cholesterol from.",
+      "school": "Every steroid in your body, including cholesterol and the sex hormones, is folded up out of squalene. Your skin also secretes it to stay supple.",
+      "advanced": "Squalene epoxidase, the target of terbinafine, precedes the remarkable cyclisation by oxidosqualene cyclase that sets several stereocentres at once. It is also the adjuvant base of MF59 and AS03."
+    },
+    "succinicAcid": {
+      "name": "Succinic acid",
+      "simple": "An acid from amber, and one of the eight steps of the cell's energy cycle.",
+      "school": "Succinic acid is in the citric acid cycle, and the enzyme that handles it sits in the same membrane as the respiratory chain, so it feeds electrons in directly.",
+      "advanced": "Succinate dehydrogenase is both Complex II and a cycle enzyme. Succinate accumulated during ischaemia drives reverse electron transport and the reperfusion burst of reactive oxygen species."
+    },
+    "tartaricAcid": {
+      "name": "Tartaric acid",
+      "simple": "The acid of grapes, and the crystals at the bottom of a wine bottle.",
+      "school": "Tartaric acid makes wine taste fresh. Cooled wine drops it as cream of tartar, which bakers then use to make baking powder work.",
+      "advanced": "Pasteur separated its enantiomorphic crystals by hand in 1848, founding stereochemistry. The natural form is L-(+); the meso diastereomer is achiral despite two stereocentres."
+    },
+    "tetrahydrofolate": {
+      "name": "Tetrahydrofolate",
+      "simple": "The active form of folate, the vitamin that carries single carbon atoms around.",
+      "school": "The body cannot move single carbon atoms on their own, so it clips them onto tetrahydrofolate and carries them that way: to make DNA letters and to handle amino acids.",
+      "advanced": "Dihydrofolate reductase regenerates it, the target of methotrexate and trimethoprim. The methyl trap in B12 deficiency leaves folate stuck as 5-methyl-THF, which is why folate masks the anaemia but not the neuropathy."
+    },
+    "thiophene": {
+      "name": "Thiophene",
+      "simple": "A five-sided ring with a sulfur atom. It hides in crude oil and must be removed.",
+      "school": "Thiophene behaves so much like benzene that separating the two was once hard. Refineries strip it out, because burning sulfur makes acid rain.",
+      "advanced": "It is aromatic with sulfur contributing a lone pair. Hydrodesulfurisation over CoMo catalysts removes it; substituted benzothiophenes are the hardest to clear and set the limit for ultra-low-sulfur diesel."
+    },
+    "tocotrienol": {
+      "name": "Tocotrienol",
+      "simple": "The less common half of the vitamin E family, from rice bran and palm oil.",
+      "school": "Vitamin E is eight substances, not one. Four have a saturated tail and four, the tocotrienols, have double bonds in it, which lets them move more freely in a membrane.",
+      "advanced": "The unsaturated farnesyl tail gives better membrane distribution and, unlike tocopherols, suppresses HMG-CoA reductase. Alpha-tocopherol transfer protein prefers tocopherol, keeping plasma tocotrienol low."
+    },
+    "trehalose": {
+      "name": "Trehalose",
+      "simple": "The sugar that lets some animals dry out completely and come back to life.",
+      "school": "Tardigrades and resurrection plants fill themselves with trehalose before drying. It takes the place of water around their proteins, so nothing falls apart.",
+      "advanced": "The non-reducing alpha,alpha-1,1 linkage makes it chemically inert and a glass-former that vitrifies the cytoplasm. Human trehalase in the brush border cleaves it; deficiency causes mushroom intolerance."
+    },
+    "tyramine": {
+      "name": "Tyramine",
+      "simple": "A substance in aged cheese and cured meat that can set off a headache.",
+      "school": "Bacteria make tyramine as food ages. Normally an enzyme in the gut destroys it, but people on certain old antidepressants cannot, and then it pushes blood pressure dangerously high.",
+      "advanced": "It is an indirect sympathomimetic displacing noradrenaline from vesicles. With irreversible MAO-A inhibition, dietary tyramine causes hypertensive crisis, the cheese reaction; selective MAO-B inhibitors spare gut MAO-A at low dose."
+    },
+    "umbelliferone": {
+      "name": "Umbelliferone",
+      "simple": "A substance from carrot-family plants that glows bright blue under UV light.",
+      "school": "Umbelliferone absorbs ultraviolet light and gives it back as visible blue, which is why it is used in sunscreens and as an optical brightener.",
+      "advanced": "It is 7-hydroxycoumarin, the main human metabolite of coumarin via CYP2A6, and a standard probe for that enzyme. Its strongly pH-dependent fluorescence makes it a common ratiometric reporter."
+    },
+    "uridine": {
+      "name": "Uridine",
+      "simple": "One of the four letters of RNA, with its sugar attached.",
+      "school": "RNA uses uridine where DNA uses thymidine. The body can make it, but it also recycles it, and it is a building block for sugars used to build cell surfaces.",
+      "advanced": "UTP activates sugars as UDP-glucose and UDP-galactose for glycosylation and glycogen synthesis. Uridine rescue underlies uridine triacetate as an antidote for fluorouracil overdose."
+    },
+    "valine": {
+      "name": "Valine",
+      "simple": "A branched amino acid from food. One swap of it in haemoglobin causes sickle cell disease.",
+      "school": "In sickle cell disease a single glutamate in haemoglobin is replaced by valine. Valine repels water, so the molecules stick together and bend the red cells into crescents.",
+      "advanced": "The Glu6Val substitution creates a hydrophobic patch that binds the EF pocket of an adjacent deoxyhaemoglobin tetramer, polymerising into 14-strand fibres. Valine itself is purely glucogenic via succinyl-CoA."
+    },
+    "xylitol": {
+      "name": "Xylitol",
+      "simple": "A sweetener from birch wood that bacteria in your mouth cannot eat. Deadly to dogs.",
+      "school": "Mouth bacteria take up xylitol but cannot use it, so they make no acid and teeth are spared. In dogs it triggers a huge insulin release and is life-threatening even in small amounts.",
+      "advanced": "Streptococcus mutans imports it by the fructose PTS and accumulates xylitol-5-phosphate in a futile cycle. Canine pancreatic beta cells, unlike human ones, sense it as a secretagogue, causing hypoglycaemia and hepatic necrosis."
+    },
+    "xylose": {
+      "name": "Xylose",
+      "simple": "A wood sugar with five carbons instead of six.",
+      "school": "Xylose is the main sugar in the hemicellulose of straw and wood. Yeast cannot ferment it easily, which is one reason making fuel from straw is hard.",
+      "advanced": "Pentose fermentation requires engineered xylose isomerase or reductase-dehydrogenase routes in S. cerevisiae. The D-xylose absorption test historically assessed small-bowel mucosal function."
     }
   }
 }

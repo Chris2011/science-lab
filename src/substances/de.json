@@ -1846,6 +1846,552 @@
       "simple": "Du trinkst es, du schwimmst darin, und mehr als die Hälfte von dir ist Wasser.",
       "school": "Wasser haftet an sich selbst: Seine Moleküle haben eine positive und eine negative Seite und ziehen sich an. Deshalb sind Tropfen rund, und Insekten können auf Teichen laufen.",
       "advanced": "Wasserstoffbrücken geben Wasser den hohen Siedepunkt, die große Wärmekapazität und die größte Dichte bei 4 °C. Deshalb schwimmt Eis, und Seen frieren nicht von unten zu."
+    },
+    "allantoin": {
+      "name": "Allantoin",
+      "simple": "Ein beruhigender Stoff aus Schneckenschleim und Beinwellwurzel, in Hautcremes.",
+      "school": "Die meisten Säugetiere bauen Harnsäure zu Allantoin ab und scheiden es mit dem Urin aus. Menschen haben das Enzym dafür verloren, deshalb bekommen wir Gicht und Kühe nicht.",
+      "advanced": "Urat-Oxidase macht aus Urat 5-Hydroxyisoharnsäure, die zu Allantoin zerfällt. Bei Menschenaffen ist das Gen ein Pseudogen; der hohe Harnsäurespiegel wirkt antioxidativ, lässt aber Natriumuratkristalle ausfallen."
+    },
+    "alloxan": {
+      "name": "Alloxan",
+      "simple": "Ein weißes Pulver, das genau die Zellen der Bauchspeicheldrüse zerstört, die Insulin bilden.",
+      "school": "Weil es nur Betazellen tötet, macht man damit im Labor Tiere zuckerkrank und prüft daran Behandlungen.",
+      "advanced": "Alloxan gelangt über GLUT2 in die Betazelle und bildet mit Dialursäure einen Redoxzyklus mit Superoxid und Hydroxylradikalen. Betazellen haben wenig Katalase und Glutathionperoxidase, daher die Selektivität."
+    },
+    "anthracene": {
+      "name": "Anthracen",
+      "simple": "Drei Benzolringe in einer Reihe. Unter UV-Lampe leuchtet es blau.",
+      "school": "Anthracen kommt aus Steinkohlenteer und ist Ausgangsstoff vieler Farbstoffe. Unter ultraviolettem Licht nimmt es Energie auf und gibt sie als blaues Licht zurück.",
+      "advanced": "Das lineare Acen hat eine kleine Singulett-Triplett-Lücke und dimerisiert photochemisch reversibel [4+4] an den meso-Positionen – ein Lehrbuchfall für Photochromie und ein Kandidat für Singulettspaltung."
+    },
+    "apigenin": {
+      "name": "Apigenin",
+      "simple": "Das blassgelbe Gelb im Kamillentee und in Petersilie.",
+      "school": "Apigenin ist ein Flavon, einer der Pflanzenfarbstoffe, die Blätter auch vor zu viel Sonne schützen. Im Tee gehört es zu dem, was Kamille beruhigend macht.",
+      "advanced": "Apigenin bindet im mikromolaren Bereich an Benzodiazepinstellen des GABA-A-Rezeptors, was milde Angstlösung ohne Sedierung erklärt, und hemmt CYP1A2 – ein Weg für Wechselwirkungen mit Medikamenten."
+    },
+    "arbutin": {
+      "name": "Arbutin",
+      "simple": "Ein zuckergebundener Stoff aus Bärentraubenblättern, der Pigmentflecken aufhellt.",
+      "school": "Arbutin ist Hydrochinon mit einem Zucker daran. Der Zucker macht es sanfter: Der Körper setzt den Wirkteil langsam frei.",
+      "advanced": "Arbutin hemmt Tyrosinase kompetitiv; alpha-Arbutin bindet deutlich stärker als die natürliche beta-Form. Glucosidasen in Darm und Haut setzen Hydrochinon frei, weshalb Behörden die Konzentration begrenzen."
+    },
+    "asparagine": {
+      "name": "Asparagin",
+      "simple": "Eine Aminosäure, die zuerst im Spargelsaft gefunden wurde – daher der Name.",
+      "school": "Asparagin ist einer der zwanzig Bausteine der Eiweiße. Beim Backen und Braten entsteht aus Asparagin und Zucker Acrylamid, der Grund für den Rat, Toast nicht zu verbrennen.",
+      "advanced": "Asparagin ist der Ankerpunkt der N-Glykosylierung an Asn-X-Ser/Thr-Sequons. Manche Leukämiezellen können es nicht selbst bilden, daher hungert Asparaginase sie gezielt aus."
+    },
+    "benzocaine": {
+      "name": "Benzocain",
+      "simple": "Der betäubende Stoff in Halstabletten und Zahnungsgelen.",
+      "school": "Benzocain blockiert die Nerven in der Oberfläche, sodass Schmerzsignale gar nicht erst entstehen. Es löst sich kaum in Wasser und bleibt deshalb dort, wo man es aufträgt.",
+      "advanced": "Es blockiert spannungsabhängige Natriumkanäle, wirkt mangels ionisierbarem Amin aber vor allem über den membrangebundenen Weg. Bei Säuglingen kann es Hämoglobin zu Methämoglobin oxidieren – daher die Warnung unter zwei Jahren."
+    },
+    "benzophenone": {
+      "name": "Benzophenon",
+      "simple": "Zwei Ringe um eine Kohlenstoff-Sauerstoff-Bindung. Es schluckt ultraviolettes Licht.",
+      "school": "Weil es UV aufnimmt, setzt man Benzophenon Kunststoffen und Verpackungen zu, damit Sonnenlicht sie nicht brüchig macht. Chemiker trocknen damit auch Lösungsmittel.",
+      "advanced": "Das Intersystem Crossing zum Triplett läuft nahezu quantitativ ab, weshalb Benzophenon der Standard-Triplettsensibilisator und ein wasserstoffabstrahierender Photoinitiator ist. Mit Natrium entsteht das tiefblaue Ketylradikalanion als Trockenheitsindikator."
+    },
+    "benzylAlcohol": {
+      "name": "Benzylalkohol",
+      "simple": "Eine mild riechende Flüssigkeit aus Jasminblüten, verwendet als Konservierungsmittel.",
+      "school": "Benzylalkohol tötet Bakterien sanft ab und hält Spritzen und Kosmetik haltbar. Er riecht schwach nach Mandeln und Blüten.",
+      "advanced": "Er wird zu Benzoesäure oxidiert und mit Glycin zu Hippursäure konjugiert. Neugeborene konjugieren langsam, weshalb benzylalkoholhaltige Spüllösungen früher das Gasping-Syndrom auslösten."
+    },
+    "biphenyl": {
+      "name": "Biphenyl",
+      "simple": "Zwei Benzolringe direkt verbunden. Früher rieb man damit das Papier um Orangen ein, gegen Schimmel.",
+      "school": "Biphenyl brennt schlecht und bleibt auch heiß flüssig, deshalb transportiert es Wärme in Industrieanlagen. Die beiden Ringe können sich gegeneinander verdrehen.",
+      "advanced": "Im Gaszustand sind die Ringe etwa 44° verdreht, im Kristall planar – ein Gleichgewicht aus ortho-Wasserstoffabstoßung und Konjugation. Die chlorierten Derivate sind die langlebigen PCB."
+    },
+    "bromobenzene": {
+      "name": "Brombenzol",
+      "simple": "Benzol mit einem Bromatom. Eine schwere, süßlich riechende Flüssigkeit.",
+      "school": "Chemiker bauen damit größere Moleküle: Das Brom ist ein Griff, an dem andere Teile angesetzt werden.",
+      "advanced": "Es ist das klassische Substrat für Grignard-Verbindungen und palladiumkatalysierte Kreuzkupplungen. In der Leber bildet CYP2E1 ein Epoxid, das Glutathion verbraucht und zentrilobuläre Nekrosen auslöst."
+    },
+    "butyricAcid": {
+      "name": "Buttersäure",
+      "simple": "Der scharfe Geruch ranziger Butter und von Erbrochenem.",
+      "school": "Darmbakterien bilden Buttersäure aus Ballaststoffen, und die Zellen der Dickdarmwand verbrennen sie als Hauptbrennstoff. Der Geruch ist unangenehm, der Stoff nicht.",
+      "advanced": "Butyrat ist die bevorzugte Energiequelle der Kolonozyten und ein Klasse-I-HDAC-Hemmer – damit die Verbindung von Ballaststoffen zur Genregulation und zur Schleimhautbarriere."
+    },
+    "caffeicAcid": {
+      "name": "Kaffeesäure",
+      "simple": "Eine Pflanzensäure in Kaffee, Äpfeln und Thymian. Mit Koffein hat sie nichts zu tun.",
+      "school": "Kaffeesäure hilft Pflanzen beim Bau ihrer Holzteile und schützt sie vor Sonnenlicht. Im Kaffee ist sie als Chlorogensäure an eine zweite Säure gebunden.",
+      "advanced": "Sie liegt auf dem Phenylpropanoidweg zum Lignin über die Caffeoyl-CoA-O-Methyltransferase. Die Brenzcatechingruppe macht sie zu einem guten Radikalfänger und schwachen Lipoxygenasehemmer."
+    },
+    "carbamazepine": {
+      "name": "Carbamazepin",
+      "simple": "Eine Tablette gegen epileptische Anfälle und gegen einen bestimmten stechenden Gesichtsschmerz.",
+      "school": "Carbamazepin beruhigt überreizte Nerven, indem es ihre Natriumtore etwas länger geschlossen hält. Man nimmt es auch bei Trigeminusneuralgie und bei bipolarer Störung.",
+      "advanced": "Es stabilisiert den inaktivierten Zustand spannungsabhängiger Natriumkanäle und induziert CYP3A4 stark, auch den eigenen Abbau. Träger von HLA-B*15:02 haben ein hohes Risiko für ein Stevens-Johnson-Syndrom."
+    },
+    "carvacrol": {
+      "name": "Carvacrol",
+      "simple": "Der scharfe, würzige Geruch von Oregano und Thymian.",
+      "school": "Carvacrol schlägt Löcher in die Hülle von Bakterien, deshalb konserviert Oreganoöl Lebensmittel. Es ist ein naher Verwandter von Thymol, mit denselben Atomen anders angeordnet.",
+      "advanced": "Carvacrol permeabilisiert die Cytoplasmamembran und baut die protonenmotorische Kraft ab. Es aktiviert außerdem TRPV3 und TRPA1, was das warme, beißende Mundgefühl erklärt."
+    },
+    "cellobiose": {
+      "name": "Cellobiose",
+      "simple": "Zwei Traubenzuckerringe, verbunden wie im Holz. Menschen können sie nicht verdauen.",
+      "school": "Cellulose ist eine lange Kette aus Traubenzucker. Halbiert man sie immer weiter, bleibt Cellobiose übrig. Unsere Enzyme öffnen die Bindungen in Stärke, diese aber nicht – deshalb können wir kein Gras essen.",
+      "advanced": "Die beta-1,4-Bindung ergibt eine bandartige Kette, die intramolekulare Wasserstoffbrücken stabilisieren. Die menschliche Maltase spaltet nur alpha-1,4; Cellobiose braucht eine beta-Glucosidase aus Darmmikroben oder Pilzen."
+    },
+    "chlorobenzene": {
+      "name": "Chlorbenzol",
+      "simple": "Benzol mit einem Chloratom. Eine klare Flüssigkeit, die Öle und Harze löst.",
+      "school": "Chlorbenzol war einmal der Ausgangsstoff für DDT und für Phenol. Heute ist es vor allem Lösungsmittel und Baustein.",
+      "advanced": "Das Chlor desaktiviert den Ring gegenüber Elektrophilen, dirigiert sie aber ortho und para; nucleophile Substitution braucht harte Bedingungen oder ein Arin-Zwischenprodukt."
+    },
+    "chlorogenicAcid": {
+      "name": "Chlorogensäure",
+      "simple": "Die Hauptsäure der Kaffeebohne. Beim Rösten zerfällt ein großer Teil davon.",
+      "school": "Chlorogensäure ist Kaffeesäure, gebunden an Chinasäure. Grüner Kaffee enthält viel davon, dunkle Röstung wenig – mit ein Grund, warum der Röstgrad den Geschmack ändert.",
+      "advanced": "Sie bremst die Glucoseaufnahme im Darm über die Hemmung der Glucose-6-phosphat-Translocase und wird von Kolonesterasen hydrolysiert. Beim Rösten entstehen Chlorogensäurelactone und Chinide mit eigener Bitterkeit."
+    },
+    "citronellal": {
+      "name": "Citronellal",
+      "simple": "Der zitronige Geruch von Citronellaöl, das Mücken fernhält.",
+      "school": "Citronellal steckt in Zitronengras und Eukalyptus. Mücken meiden es, deshalb ist es in Kerzen und Sprays für den Garten.",
+      "advanced": "Das (R)-Enantiomer cyclisiert in einer intramolekularen Carbonyl-En-Reaktion zu Isopulegol, dem technischen Weg zum Menthol. Die Abwehrwirkung läuft über den Geruchsrezeptor-Korezeptor Orco."
+    },
+    "coumarin": {
+      "name": "Cumarin",
+      "simple": "Der Geruch von frisch gemähtem Heu, Waldmeister und Tonkabohnen.",
+      "school": "Cumarin entsteht, wenn bestimmte Pflanzen geschnitten werden und zu welken beginnen. Es riecht süß, belastet in Menge aber die Leber, deshalb ist es in Lebensmitteln begrenzt.",
+      "advanced": "Es ist ein 2H-Chromen-2-on, gebildet aus Zimtsäure über ortho-Hydroxylierung und Lactonisierung. Pilzbefall macht daraus 4-Hydroxycumarin und Dicumarol, den Vitamin-K-Antagonisten, der zum Warfarin führte."
+    },
+    "cresol": {
+      "name": "Kresol",
+      "simple": "Ein Desinfektionsgeruch, wie alte Krankenhausseife.",
+      "school": "Kresole kommen aus Steinkohlenteer und töten Keime. Es gibt sie in drei Varianten, je nachdem, wo die zusätzliche Gruppe am Ring sitzt.",
+      "advanced": "Die ortho-, meta- und para-Isomere unterscheiden sich stark in Schmelzpunkt und Acidität. para-Kresol ist ein wichtiges mikrobielles Abbauprodukt von Tyrosin und als Sulfatkonjugat ein Urämietoxin."
+    },
+    "cyanuricAcid": {
+      "name": "Cyanursäure",
+      "simple": "Das Pulver, das verhindert, dass Sonnenlicht das Chlor im Schwimmbad zerstört.",
+      "school": "Cyanursäure hält Chlor locker fest und gibt es langsam wieder ab, sodass das Becken den ganzen Tag desinfiziert bleibt. Zu viel davon, und das Chlor wirkt nicht mehr.",
+      "advanced": "Sie bildet ein reversibles Gleichgewicht aus N-Chlorisocyanuraten, das freie hypochlorige Säure puffert. Mit Melamin entsteht ein ausgedehntes Wasserstoffbrückennetz – der unlösliche Komplex hinter den Tierfuttervergiftungen von 2008."
+    },
+    "cyclohexane": {
+      "name": "Cyclohexan",
+      "simple": "Sechs Kohlenstoffe im Ring, ohne Doppelbindungen. Ein benzinartiges Lösungsmittel.",
+      "school": "Der Ring ist nicht flach: Er faltet sich zu einer Sesselform, sodass alle Bindungen bequeme Winkel haben. Cyclohexan ist der Rohstoff für Nylon.",
+      "advanced": "Die Sesselkonformere wandeln sich über Halbsessel und Twist-Boot mit einer Barriere um 43 kJ/mol um, sodass axiale und äquatoriale Protonen oberhalb von -60 °C im NMR äquivalent erscheinen."
+    },
+    "cyclohexanone": {
+      "name": "Cyclohexanon",
+      "simple": "Ein Ring aus sechs Kohlenstoffen mit einem Sauerstoff daran. Riecht nach Aceton und Pfefferminz.",
+      "school": "Cyclohexanon wird aus Cyclohexan hergestellt und zu Nylon weiterverarbeitet. Der größte Teil der Weltproduktion geht in Fasern und Kunststoffe.",
+      "advanced": "Technisch wird es mit Salpetersäure zu Adipinsäure oxidiert – ein Prozess, der vor dem Einbau von Abluftkatalysatoren einen merklichen Anteil des anthropogenen Lachgases verursachte."
+    },
+    "daidzein": {
+      "name": "Daidzein",
+      "simple": "Ein Stoff aus Sojabohnen, der ein wenig wie das Hormon Östrogen wirkt.",
+      "school": "Daidzein ist ein Isoflavon. Seine Form kommt der von Östrogen nahe genug, dass die Rezeptoren des Körpers es annehmen – wenn auch viel schwächer.",
+      "advanced": "Es bindet bevorzugt an ER-beta statt ER-alpha. Etwa ein Drittel der Menschen trägt Darmbakterien, die es zu Equol reduzieren, das deutlich aktiver ist – damit ein Großteil der Streuung in Sojastudien."
+    },
+    "decanal": {
+      "name": "Decanal",
+      "simple": "Der Geruch von Orangenschale, in einem einzigen Molekül.",
+      "school": "Decanal ist eine Kette aus zehn Kohlenstoffen mit einer Aldehydgruppe am Ende. Es steckt in Zitrusschalen und gibt Parfüms eine frische, wachsige Orangennote.",
+      "advanced": "Mittelkettige Aldehyde wie Decanal haben Geruchsschwellen im unteren ppb-Bereich und oxidieren leicht zu Decansäure – deshalb verderben Zitrusöle."
+    },
+    "diethylEther": {
+      "name": "Diethylether",
+      "simple": "Das erste Narkosemittel. Es schläfert ein und entzündet sich sehr leicht.",
+      "school": "Ether wurde ab 1846 in der Chirurgie eingesetzt und machte schmerzfreie Operationen möglich. Er siedet bei 35 °C, und sein Dampf ist schwerer als Luft, kriecht also am Boden zu jeder Flamme.",
+      "advanced": "Er verstärkt GABA-A und hemmt NMDA-Rezeptoren. An der Luft bildet er explosive 1-Hydroperoxyperoxide, weshalb stabilisierte Qualitäten und Peroxidtests Pflicht sind."
+    },
+    "diethylPhthalate": {
+      "name": "Diethylphthalat",
+      "simple": "Ein Weichmacher für Kunststoff, der auch Parfüm länger halten lässt.",
+      "school": "Phthalate machen steifen Kunststoff biegsam, und sie halten Duftmoleküle fest, sodass sie langsam verdunsten. Sie sind nicht fest gebunden und entweichen deshalb mit der Zeit.",
+      "advanced": "Anders als die langkettigen Phthalate zeigt es im Nagermodell kaum antiandrogene Wirkung, weshalb es in Kosmetik zugelassen bleibt, während DEHP und DBP beschränkt sind."
+    },
+    "dopaquinone": {
+      "name": "Dopachinon",
+      "simple": "Die orangebraune Zwischenstufe auf dem Weg von einer Aminosäure zum Farbstoff in Haut und Haar.",
+      "school": "Wenn die Haut Melanin bildet, macht ein Enzym aus Dopa das Dopachinon. Danach teilt sich der Weg: mit Cystein entsteht rötliches Pigment, ohne es dunkelbraunes.",
+      "advanced": "Tyrosinase erzeugt es durch Zweielektronenoxidation. Intramolekulare Cyclisierung führt über Leucodopachrom zu Eumelanin, die Addition von Cystein über Cysteinyldopa zu Phäomelanin – die Verzweigung, die die Haarfarbe festlegt."
+    },
+    "ellagicAcid": {
+      "name": "Ellagsäure",
+      "simple": "Der Stoff in Granatapfel, Walnuss und Himbeere, der den Mund zusammenzieht.",
+      "school": "Ellagsäure steckt in Pflanzen in große Gerbstoffe eingebaut. Der Darm setzt sie frei, und Bakterien machen daraus Stoffe, die der Körper überhaupt aufnehmen kann.",
+      "advanced": "Ellagitannine aus der Nahrung werden zu Ellagsäure hydrolysiert und von Darmmikroben zu Urolithinen umgesetzt; nur ein Teil der Menschen trägt die Bakterien für Urolithin B, was Studienpopulationen in Metabotypen teilt."
+    },
+    "ergosterol": {
+      "name": "Ergosterol",
+      "simple": "Was Pilze statt Cholesterin verwenden. Sonnenlicht macht daraus Vitamin D2.",
+      "school": "Jede Zelle braucht einen versteifenden Stoff in ihrer Hülle. Tiere nehmen Cholesterin, Pilze Ergosterol. Über diesen Unterschied erkennen Pilzmittel den Pilz und nicht uns.",
+      "advanced": "Azole hemmen die Lanosterol-14-alpha-Demethylase, Polyene binden Ergosterol direkt – beide nutzen den Sterolunterschied. UV-B öffnet den B-Ring zu Prävitamin D2, das zu Ergocalciferol isomerisiert."
+    },
+    "erythritol": {
+      "name": "Erythrit",
+      "simple": "Ein Süßstoff, der sich auf der Zunge kalt anfühlt und fast keine Kalorien hat.",
+      "school": "Erythrit ist ein Zuckeralkohol. Der Körper nimmt ihn auf, kann ihn aber nicht verwerten, und scheidet ihn unverändert im Urin aus. Anders als andere Zuckeralkohole verträgt ihn der Magen meist gut.",
+      "advanced": "Etwa 90 % werden im Dünndarm resorbiert und renal ausgeschieden, sodass die Kolonfermentation entfällt. Die stark negative Lösungsenthalpie erzeugt den Kühleffekt; neuere Arbeiten verbinden hohe Plasmaspiegel mit Thrombozytenreaktivität."
+    },
+    "estriol": {
+      "name": "Estriol",
+      "simple": "Das milde Östrogen, das in der Schwangerschaft stark ansteigt.",
+      "school": "Mutterkuchen und ungeborenes Kind bilden Estriol gemeinsam, deshalb sagt sein Spiegel im Blut der Mutter etwas über den Verlauf der Schwangerschaft aus.",
+      "advanced": "Fetales Nebennieren-DHEA-S wird in der fetalen Leber 16-alpha-hydroxyliert und von der Plazenta aromatisiert; Estriol setzt also eine intakte fetoplazentare Einheit voraus. Niedrige Werte sind ein Marker im Pränatalscreening."
+    },
+    "ethylLactate": {
+      "name": "Ethyllactat",
+      "simple": "Ein grünes Lösungsmittel, das schwach nach Butter und Frucht riecht.",
+      "school": "Ethyllactat wird aus Maiszucker hergestellt und baut sich rückstandsfrei ab. Es ersetzt schärfere Lösungsmittel in Farben und bei der Elektronikreinigung.",
+      "advanced": "Aus Milchsäure und Ethanol aufgebaut ist es vollständig biologisch abbaubar und nicht ozonschädigend; in Wasser hydrolysiert es langsam, weshalb Formulierungen pH-Kontrolle brauchen."
+    },
+    "fumaricAcid": {
+      "name": "Fumarsäure",
+      "simple": "Eine scharf schmeckende Säure in Süßwaren, zugleich ein Schritt der Energiegewinnung in der Zelle.",
+      "school": "Fumarsäure kommt im Citratzyklus jeder einzelnen Zelle vor. Die Lebensmittelindustrie nutzt sie, weil sie sauer schmeckt und kaum Wasser zieht.",
+      "advanced": "Sie ist das trans-Isomer der Maleinsäure; Fumarase hydratisiert sie stereospezifisch zu L-Malat. Dimethylfumarat aktiviert Nrf2 und wird bei multipler Sklerose und Psoriasis eingesetzt."
+    },
+    "genistein": {
+      "name": "Genistein",
+      "simple": "Der wichtigste Sojastoff, der sich ein wenig wie Östrogen verhält.",
+      "school": "Genistein steckt in Sojabohnen und Rotklee. Es passt schwach in die Östrogenrezeptoren des Körpers und blockiert außerdem bestimmte Signale, die Zellen zur Teilung auffordern.",
+      "advanced": "Neben der ER-beta-Bindung hemmt es Proteintyrosinkinasen und Topoisomerase II im mikromolaren Bereich – deshalb lassen sich Zellkulturbefunde kaum auf die Aufnahme über die Nahrung übertragen."
+    },
+    "gingerol": {
+      "name": "Gingerol",
+      "simple": "Die Schärfe in frischem Ingwer.",
+      "school": "Gingerol ist mit dem Scharfstoff der Chili verwandt und wirkt auf denselben Hitzesensor im Mund. Beim Trocknen wird daraus Shogaol, das noch schärfer ist.",
+      "advanced": "Es aktiviert TRPV1. Dehydratisierung beim Trocknen ergibt [6]-Shogaol, Erhitzen Zingeron – deshalb schmecken frischer, getrockneter und gekochter Ingwer so unterschiedlich."
+    },
+    "glyoxal": {
+      "name": "Glyoxal",
+      "simple": "Das kleinste Molekül mit zwei Aldehydgruppen. Es härtet Papier und Leder.",
+      "school": "Glyoxal verknüpft lange Moleküle miteinander, was Papier fester und Stoff knitterarm macht. Es entsteht auch, wenn Zucker im Körper zerfällt.",
+      "advanced": "Es ist ein reaktives Dicarbonyl, das Arginin- und Lysinreste glykiert und fortgeschrittene Glykierungsendprodukte bildet. Glyoxalase I und II entgiften es über ein Glutathion-Thiohalbacetal."
+    },
+    "guanidine": {
+      "name": "Guanidin",
+      "simple": "Eine sehr starke Base, so alkalisch wie Natronlauge.",
+      "school": "Guanidin greift sich Protonen fast so gierig wie kaum etwas in der Chemie. Dieselbe Gruppe sitzt in der Aminosäure Arginin, weshalb Arginin immer positiv geladen ist.",
+      "advanced": "Das Guanidiniumkation hat einen pKa um 13,6, weil die positive Ladung gleichmäßig über drei Stickstoffe verteilt ist. Konzentriertes Guanidiniumchlorid und -thiocyanat sind die Standarddenaturierungsmittel für Proteine."
+    },
+    "hesperidin": {
+      "name": "Hesperidin",
+      "simple": "Der Stoff, der die weiße Haut der Orange bitter und trüb macht.",
+      "school": "Hesperidin sitzt vor allem in der weißen Schicht unter der Orangenschale. Es festigt die Wände kleiner Blutgefäße, weshalb es gegen schwere Beine verkauft wird.",
+      "advanced": "Darmmikroben hydrolysieren das Rutinosid vor der Resorption zu Hesperetin. Es hemmt Phosphodiesterase und senkt die Kapillarpermeabilität – die Grundlage des Einsatzes bei chronischer Veneninsuffizienz."
+    },
+    "hippuricAcid": {
+      "name": "Hippursäure",
+      "simple": "Zuerst im Pferdeurin gefunden – daher der Name.",
+      "school": "Die Leber hängt Glycin an Benzoesäure und bildet so Hippursäure, damit sie ausgeschieden werden kann. Viel pflanzliche Kost lässt den Wert steigen.",
+      "advanced": "Die Konjugation durch Glycin-N-Acyltransferase ist der klassische Phase-II-Weg für Benzoate. Hippurat im Urin ist der Standardmarker für Toluolexposition und zugleich ein wichtiges Mikrobiom-Stoffwechselprodukt."
+    },
+    "homocysteine": {
+      "name": "Homocystein",
+      "simple": "Eine Aminosäure, die der Körper niedrig halten muss; zu viel davon schädigt die Gefäße.",
+      "school": "Homocystein steht zwischen zwei Aminosäuren. Die Vitamine B6, B12 und Folsäure werden gebraucht, um es weiterzuverarbeiten. Fehlen sie, staut es sich.",
+      "advanced": "Die Remethylierung braucht Methioninsynthase mit B12 und 5-Methyl-THF, die Transsulfurierung Cystathionin-beta-Synthase mit Pyridoxalphosphat. Eine Senkung durch Vitamine hat in Studien kardiovaskuläre Ereignisse nicht verringert."
+    },
+    "hydroquinone": {
+      "name": "Hydrochinon",
+      "simple": "Ein hautaufhellender Stoff, zugleich der Entwickler der Schwarz-Weiß-Fotografie.",
+      "school": "Hydrochinon gibt bereitwillig Elektronen ab, und genau das braucht man, um belichtete Silberkörner in schwarzes Metall zu verwandeln. In der Haut blockiert es die Pigmentbildung.",
+      "advanced": "Es ist der reduzierte Partner des Benzochinons in einem Zweielektronen-Zweiprotonen-Paar. In Melanozyten hemmt es Tyrosinase und wirkt zytotoxisch, weshalb lange Anwendung eine Ochronose auslösen kann."
+    },
+    "ibogaine": {
+      "name": "Ibogain",
+      "simple": "Ein starker Stoff aus einer afrikanischen Strauchwurzel, erforscht zum Durchbrechen von Sucht.",
+      "school": "Ibogain stammt aus der Iboga-Pflanze und erzeugt lange Wachträume. Einzelne Berichte sprechen davon, dass eine Dosis den Opioidentzug aufhebt, doch es stört auch den Herzschlag gefährlich.",
+      "advanced": "Es blockiert hERG-Kaliumkanäle mit QT-Verlängerung und Todesfällen und wirkt an NMDA-, kappa-Opioid- und nikotinischen Stellen. Der Metabolit Noribogain hat eine lange Halbwertszeit; 18-MC wird als weniger kardiotoxisches Analogon untersucht."
+    },
+    "ionone": {
+      "name": "Ionon",
+      "simple": "Der Geruch von Veilchen. Er betäubt die Nase, sodass der Duft zu kommen und zu gehen scheint.",
+      "school": "Ionon entsteht, wenn der orange Farbstoff der Karotte zerbricht. Die Geruchsrezeptoren hören nach Sekunden auf zu antworten, deshalb riechen Veilchen wie flackernd.",
+      "advanced": "beta-Ionon ist ein Carotinoidspaltprodukt und der bisher stärkste bekannte Ligand von OR5A1; eine häufige Variante dieses Rezeptors macht manche Menschen fast blind dafür. Die rasche Rezeptordesensibilisierung erzeugt das charakteristische Aussetzen."
+    },
+    "isoleucine": {
+      "name": "Isoleucin",
+      "simple": "Eine der drei verzweigten Aminosäuren im Muskel, die der Körper nicht selbst bilden kann.",
+      "school": "Isoleucin muss aus der Nahrung kommen. Der Muskel verbrennt es bei harter Arbeit direkt, anders als die meisten Aminosäuren, die erst über die Leber müssen.",
+      "advanced": "Es ist sowohl glucogen als auch ketogen. Verzweigtketten-Aminotransferase und der BCKDH-Komplex beginnen den Abbau; ein BCKDH-Defekt verursacht die Ahornsirupkrankheit."
+    },
+    "kaempferol": {
+      "name": "Kämpferol",
+      "simple": "Ein gelber Pflanzenfarbstoff in Grünkohl, Bohnen und Tee.",
+      "school": "Kämpferol schützt Blätter vor ultraviolettem Licht. Beim Menschen gehört es zu den Flavonolen, deren Aufnahme in großen Studien mit weniger Herzkrankheit einhergeht.",
+      "advanced": "Es ist ein 3-Hydroxyflavon; die 3-OH-Gruppe und der catecholfreie B-Ring ergeben eine andere Konjugation als bei Quercetin, mit bevorzugter Sulfatierung statt Glucuronidierung und kürzerer Plasmahalbwertszeit."
+    },
+    "kynurenine": {
+      "name": "Kynurenin",
+      "simple": "Was der Körper aus Tryptophan macht, wenn er gerade kein Serotonin bildet.",
+      "school": "Der größte Teil des Tryptophans aus der Nahrung wird nicht zu Serotonin, sondern geht den Kynureninweg und endet als Vitaminbaustein. Entzündung schickt noch mehr diesen Weg.",
+      "advanced": "IDO1 und TDO2 öffnen den Indolring. Der Ast zur Chinolinsäure liefert einen NMDA-Agonisten und NAD-Vorläufer, während Kynureninsäure NMDA antagonisiert – ein Gleichgewicht, das mit Depression und Schizophrenie in Verbindung gebracht wird."
+    },
+    "lauricAcid": {
+      "name": "Laurinsäure",
+      "simple": "Das Hauptfett in Kokos- und Palmkernöl. Es sorgt für den Schaum der Seife.",
+      "school": "Laurinsäure hat zwölf Kohlenstoffe, kürzer als die meisten Fette. Mit Lauge gekocht ergibt sie eine Seife, die gut schäumt – deshalb steckt Kokosöl in fast jedem Stück.",
+      "advanced": "Ihr Monoglycerid Monolaurin zerstört lipidumhüllte Viren und grampositive Membranen. Trotz der Bezeichnung mittelkettig wird C12 überwiegend über Chylomikronen statt über die Pfortader aufgenommen."
+    },
+    "leucine": {
+      "name": "Leucin",
+      "simple": "Die Aminosäure, die dem Muskel das Startsignal zum Aufbau gibt.",
+      "school": "Von den zwanzig Aminosäuren ist Leucin die, die als Signal wirkt: Kommt genug davon an, schaltet die Zelle den Eiweißaufbau ein. Sie muss aus der Nahrung kommen.",
+      "advanced": "Leucin wird von Sestrin2 erkannt, hebt die GATOR2-Hemmung auf und aktiviert mTORC1. Es ist rein ketogen und zerfällt zu Acetyl-CoA und Acetoacetat."
+    },
+    "lipoicAcid": {
+      "name": "Liponsäure",
+      "simple": "Ein kleines Molekül mit einem Schwefelring, das beim Verbrennen von Nahrung hilft.",
+      "school": "Liponsäure ist an bestimmte Enzyme angeschraubt und schwingt wie ein Arm, der Teile von einer Stelle zur nächsten trägt. Sie wirkt in Wasser und in Fett, ungewöhnlich für einen vitaminähnlichen Stoff.",
+      "advanced": "Der Lipoylarm überträgt Acylgruppen in den Pyruvat- und alpha-Ketoglutarat-Dehydrogenase-Komplexen. Nur das R-Enantiomer ist der natürliche Cofaktor; verkauft wird meist das Racemat."
+    },
+    "luteolin": {
+      "name": "Luteolin",
+      "simple": "Ein gelber Farbstoff aus Färberwau, seit der Antike für Wolle genutzt.",
+      "school": "Luteolin war einer der wichtigsten Gelbfarbstoffe der Antike und steckt bis heute in Sellerie und Thymian. In Zellstudien dämpft es auch Entzündungen.",
+      "advanced": "Es hemmt Phosphodiesterase 4 und die Freisetzung von Interleukin-6. Das Beizen mit Alaun bildet über das 3',4'-Catechol und die 5-OH/4-Keto-Stellen einen Aluminiumchelat, der die Farbe auf der Wolle fixiert."
+    },
+    "malondialdehyde": {
+      "name": "Malondialdehyd",
+      "simple": "Was übrig bleibt, wenn Fette im Körper ranzig werden. Dient als Maß für Schäden.",
+      "school": "Reagieren ungesättigte Fette mit Sauerstoff, zerfallen sie, und Malondialdehyd ist eines der Bruchstücke. Seine Messung sagt dem Labor, wie viel oxidativer Schaden entstanden ist.",
+      "advanced": "Es entsteht bei der Peroxidation von Fettsäuren mit drei oder mehr Doppelbindungen und bildet Addukte mit Lysin und Desoxyguanosin. Der TBARS-Test dafür ist notorisch unspezifisch."
+    },
+    "mandelicAcid": {
+      "name": "Mandelsäure",
+      "simple": "Eine Säure aus Bittermandeln, als sanftes Hautpeeling genutzt.",
+      "school": "Mandelsäure ist ein größeres Molekül als die üblichen Fruchtsäuren, dringt deshalb langsam in die Haut ein und reizt weniger. Sie wird auch gegen Harnwegsinfekte eingesetzt.",
+      "advanced": "Die größere Molekülmasse verlangsamt die Penetration des Stratum corneum gegenüber Glycolsäure. Mandelsäure im Urin ist der Standardbiomarker für Styrolexposition."
+    },
+    "mannitol": {
+      "name": "Mannit",
+      "simple": "Ein Süßungsmittel – und das Pulver, mit dem Ärzte Wasser aus einem geschwollenen Gehirn ziehen.",
+      "school": "Mannit wird aus dem Darm schlecht aufgenommen und süßt deshalb fast ohne Energie. In die Vene gespritzt bleibt es im Blut und zieht Wasser zu sich, was den Druck im Schädel senkt.",
+      "advanced": "Es ist ein osmotisches Diuretikum, das frei filtriert und nicht rückresorbiert wird. Die intakte Blut-Hirn-Schranke hält es zurück und erzeugt so den osmotischen Gradienten; wiederholte Gaben bergen ein Rebound-Ödem, sobald es in geschädigtes Gewebe übertritt."
+    },
+    "mannose": {
+      "name": "Mannose",
+      "simple": "Ein Zucker, an dem bestimmte Blasenbakterien hängen bleiben und ausgespült werden.",
+      "school": "Mannose sieht fast aus wie Traubenzucker, nur eine Gruppe ist umgeklappt. Coli-Bakterien greifen sie mit ihren Härchen, also halten sie beim Schlucken von Mannose den Zucker statt der Blasenwand fest.",
+      "advanced": "Sie ist das C2-Epimer der Glucose. Das FimH-Adhäsin der Typ-1-Fimbrien bindet Mannose – die Grundlage der Antiadhäsionsprophylaxe. Mannose ist zugleich der Kernzucker aller N-Glykane."
+    },
+    "mevalonicAcid": {
+      "name": "Mevalonsäure",
+      "simple": "Der erste echte Schritt zum Cholesterin. Statine verhindern, dass der Körper sie bildet.",
+      "school": "Jedes Cholesterinmolekül im Körper hat als Mevalonsäure angefangen. Statine blockieren das Enzym direkt davor, deshalb senken sie das Cholesterin.",
+      "advanced": "Die HMG-CoA-Reduktase bildet sie im festgelegten, geschwindigkeitsbestimmenden Schritt. Der Weg liefert auch Dolichol, Ubichinon und Prenylgruppen – die mechanistische Grundlage der Statinmyopathie-Hypothesen."
+    },
+    "myristicAcid": {
+      "name": "Myristinsäure",
+      "simple": "Ein Fett aus Muskatbutter und Kokos, das auch Proteine verankert.",
+      "school": "Myristinsäure hat vierzehn Kohlenstoffe. Der Körper hängt sie bestimmten Proteinen wie einen fettigen Schwanz an, damit sie an der Innenseite der Zellhülle haften bleiben.",
+      "advanced": "Die N-Myristoyltransferase knüpft sie cotranslational an N-terminales Glycin und dirigiert Proteine wie Src-Kinasen und ARF-GTPasen an Membranen. Ernährungsphysiologisch hebt sie LDL pro Gramm stärker an als Palmitinsäure."
+    },
+    "naringenin": {
+      "name": "Naringenin",
+      "simple": "Der Bitterstoff der Grapefruit.",
+      "school": "Naringenin und seine Verwandten sind der Grund, warum Grapefruitsaft Medikamente stört: Sie blockieren das Leberenzym, das den Wirkstoff abbauen würde, sodass zu viel davon im Blut bleibt.",
+      "advanced": "Die Hauptinaktivierer von CYP3A4 sind die Furanocumarine, nicht Naringenin selbst, doch Naringin hemmt OATP1A2-Aufnahmetransporter und senkt die Resorption von Fexofenadin und einigen Betablockern."
+    },
+    "nicotinicAcid": {
+      "name": "Nicotinsäure",
+      "simple": "Vitamin B3 in Säureform. Eine große Dosis lässt die Haut rot anlaufen.",
+      "school": "Ohne Vitamin B3 entsteht Pellagra: raue Haut, Durchfall und Verwirrtheit. In großen Dosen senkt Nicotinsäure die Blutfette, doch das Gesicht brennt dann eine halbe Stunde lang.",
+      "advanced": "Sie wird über den Preiss-Handler-Weg zu NAD umgesetzt. Der Flush beruht auf Prostaglandin-D2-Freisetzung über GPR109A auf Langerhans-Zellen; die Lipidsenkung gelingt, brachte in AIM-HIGH und HPS2-THRIVE zusätzlich zu Statinen aber keinen Nutzen."
+    },
+    "nitrobenzene": {
+      "name": "Nitrobenzol",
+      "simple": "Eine ölige Flüssigkeit, die nach Marzipan riecht und recht giftig ist.",
+      "school": "Nitrobenzol ist der erste Schritt zum Anilin und von dort zu den meisten künstlichen Farbstoffen. Der Mandelgeruch täuscht: Es wird über die Haut aufgenommen.",
+      "advanced": "Die Nitrogruppe desaktiviert den Ring stark und dirigiert meta. Im Körper entstehen durch Nitroreduktion Nitrosobenzol und Phenylhydroxylamin, die Hämoglobin zu Methämoglobin oxidieren."
+    },
+    "orotate": {
+      "name": "Orotat",
+      "simple": "Ein Ring, den der Körper auf dem Weg zu den DNA-Buchstaben baut.",
+      "school": "Bevor eine Zelle ihre DNA kopieren kann, muss sie die Buchstaben bauen. Orotat ist die gemeinsame Zwischenstufe für Cytosin, Thymin und Uracil.",
+      "advanced": "Es entsteht durch die Dihydroorotat-Dehydrogenase in der inneren Mitochondrienmembran, dem Ziel von Leflunomid und Teriflunomid. Orotsäure im Urin trennt den OTC- vom CPS1-Mangel bei Harnstoffzyklusdefekten."
+    },
+    "oxaloacetate": {
+      "name": "Oxalacetat",
+      "simple": "Das Molekül, das den Brennstoff am Anfang des Energiekreislaufs der Zelle auffängt.",
+      "school": "Der Citratzyklus ist eine Schleife. Oxalacetat ist der Punkt, an dem jede Runde beginnt: Es nimmt das Stück aus der Nahrung auf und reicht es im Kreis weiter.",
+      "advanced": "Seine cytosolische Konzentration ist sehr niedrig, was die Citratsynthase praktisch irreversibel macht. Es ist zugleich der gluconeogene Einstieg über die PEP-Carboxykinase und der Grund, warum Oxalacetatmangel beim Fasten die Ketogenese antreibt."
+    },
+    "phenylalanine": {
+      "name": "Phenylalanin",
+      "simple": "Eine Aminosäure mit Ring. Manche Babys können sie nicht abbauen und müssen sie meiden.",
+      "school": "Phenylalanin steckt in allen Eiweißnahrungsmitteln und im Süßstoff Aspartam, weshalb Getränkedosen einen Hinweis tragen. Bei Phenylketonurie fehlt das umwandelnde Enzym, und es staut sich auf schädliche Werte.",
+      "advanced": "Die Phenylalaninhydroxylase wandelt es mit Tetrahydrobiopterin zu Tyrosin um. PKU wird beim Neugeborenen gescreent; Sapropterin hilft ansprechenden Varianten, Pegvaliase baut es mit einer konstruierten Lyase ab."
+    },
+    "phloroglucinol": {
+      "name": "Phloroglucin",
+      "simple": "Ein Ring mit drei Alkoholgruppen, der krampfende Muskeln im Bauch entspannt.",
+      "school": "Phloroglucin beruhigt die glatte Muskulatur, die Koliken und Regelschmerzen macht. Chemiker weisen damit auch bestimmte Zucker nach.",
+      "advanced": "Es steht im Gleichgewicht mit seinem 1,3,5-Cyclohexantrion-Tautomer. Pharmakologisch ist es ein nichtatropinerges Spasmolytikum an glatter Muskulatur, ohne anticholinerge Nebenwirkungen."
+    },
+    "phytol": {
+      "name": "Phytol",
+      "simple": "Der lange fettige Schwanz des Chlorophylls, der es im Blatt verankert.",
+      "school": "Chlorophyll hat einen flachen grünen Kopf und einen langen Schwanz. Der Schwanz ist Phytol und hält den Farbstoff in der Membran fest, in der die Fotosynthese läuft.",
+      "advanced": "Es ist ein Diterpenalkohol und Vorläufer der Phytansäure, die eine alpha-Oxidation braucht; ein Defekt verursacht die Refsum-Krankheit. Es bildet zugleich die Seitenkette der Vitamine E und K1."
+    },
+    "pipecolicAcid": {
+      "name": "Pipecolinsäure",
+      "simple": "Ein sechsringiger Vetter des Prolins, der beim Abbau von Lysin entsteht.",
+      "school": "Pipecolinsäure staut sich im Blut, wenn bestimmte seltene Erbkrankheiten den Umgang mit Lysin stören – Ärzte messen sie deshalb als Hinweis.",
+      "advanced": "Erhöhtes Plasmapipecolat kennzeichnet peroxisomale Biogenesestörungen und die pyridoxinabhängige Epilepsie durch ALDH7A1-Mangel. Es bildet den Strukturkern der Immunsuppressiva Tacrolimus und Rapamycin."
+    },
+    "pyrene": {
+      "name": "Pyren",
+      "simple": "Vier verschmolzene Ringe als Platte. Es leuchtet blau und dient als Sonde in Membranen.",
+      "school": "Pyren entsteht in Ruß und Rauch. Chemiker mögen es, weil sein Leuchten sich ändert, sobald zwei Moleküle nah beieinander sind – damit wird es zum Maßstab für Abstände.",
+      "advanced": "Sein langlebiges angeregtes Singulett bildet ein Excimer mit rotverschobener, strukturloser Bande; das Verhältnis Excimer zu Monomer zeigt lokale Konzentration und Viskosität an, breit genutzt in Membran- und Polymerstudien."
+    },
+    "pyrocatechol": {
+      "name": "Brenzcatechin",
+      "simple": "Ein Ring mit zwei Alkoholgruppen nebeneinander. Das Muster im Herzen des Adrenalins.",
+      "school": "Brenzcatechin ist die Form, die Adrenalin, Dopamin und Noradrenalin ihren Familiennamen gibt: Catecholamine. Für sich allein ist es Baustein für Farbstoffe und Duftstoffe.",
+      "advanced": "Das 1,2-Dihydroxymuster chelatiert Metalle stark und ist Substrat der Catechol-O-Methyltransferase – des Enzyms, das Entacapon hemmt, um die Wirkung von Levodopa zu verlängern."
+    },
+    "pyrrole": {
+      "name": "Pyrrol",
+      "simple": "Ein Fünfring mit einem Stickstoff. Vier davon ergeben das Rot des Blutes und das Grün der Blätter.",
+      "school": "Pyrrol allein ist eine einfache Flüssigkeit, doch vier im Kreis verbundene bilden den Ring, der Eisen im Hämoglobin und Magnesium im Chlorophyll hält.",
+      "advanced": "Es ist aromatisch, weil das freie Elektronenpaar des Stickstoffs im Ring liegt; dadurch ist es elektronenreich und eine sehr schwache Base, die an C2 protoniert. Vier Pyrrole ergeben den Porphyrinmakrozyklus."
+    },
+    "quinoline": {
+      "name": "Chinolin",
+      "simple": "Ein Benzolring, verschmolzen mit einem Pyridinring. Das Gerüst vieler Malariamittel.",
+      "school": "Chinin, Chloroquin und Mefloquin haben alle das Chinolingerüst. Für sich allein kommt Chinolin aus Steinkohlenteer und riecht scharf.",
+      "advanced": "Der Pyridinstickstoff macht es zu einer schwachen Base und dirigiert die elektrophile Substitution in den carbocyclischen Ring. Die Skraup-Synthese aus Anilin und Glycerin ist der klassische Weg."
+    },
+    "raffinose": {
+      "name": "Raffinose",
+      "simple": "Der Zucker in Bohnen, den Menschen nicht verdauen können – die Darmbakterien bekommen ihn.",
+      "school": "Raffinose besteht aus drei verbundenen Zuckern. Für die erste Bindung fehlt uns das Enzym, also wandert sie in den Dickdarm, wo Bakterien sie vergären und Gas bilden.",
+      "advanced": "Im menschlichen Dünndarm fehlt die alpha-Galactosidase; zugeführte Pilz-alpha-Galactosidase mindert die Blähungen. Oligosaccharide der Raffinosefamilie schützen Samen außerdem beim Austrocknen."
+    },
+    "retinal": {
+      "name": "Retinal",
+      "simple": "Das Molekül im Auge, das seine Form ändert, wenn Licht darauf trifft.",
+      "school": "Hier beginnt das Sehen. Retinal sitzt gebogen in einem Protein; ein Lichtteilchen streckt es, das Protein bewegt sich, und ein Nervensignal geht ins Gehirn. Karotten liefern den Rohstoff.",
+      "advanced": "11-cis-Retinal ist als protonierte Schiffsche Base an Opsin gebunden; die Photoisomerisierung zu all-trans in Femtosekunden löst die Transducinkaskade aus. Der Sehzyklus regeneriert 11-cis im retinalen Pigmentepithel."
+    },
+    "rutin": {
+      "name": "Rutin",
+      "simple": "Ein gelber Stoff in Buchweizen und Kapern, verkauft für brüchige Gefäße.",
+      "school": "Rutin ist Quercetin mit zwei Zuckern daran. Die Zucker machen es löslicher, bedeuten aber auch, dass der Körper sie erst abschneiden muss, bevor er etwas aufnehmen kann.",
+      "advanced": "Die Darmflora hydrolysiert das Rutinosid zu Quercetin, daher ist die Resorption verzögert und schwankend. Es hemmt die Proteindisulfidisomerase, was als antithrombotischer Ansatz untersucht wird."
+    },
+    "sarcosine": {
+      "name": "Sarkosin",
+      "simple": "Eine kleine Aminosäure aus dem Muskel, zuerst aus Fleisch gewonnen.",
+      "school": "Sarkosin ist Glycin mit einer zusätzlichen Gruppe. Der Körper bildet es beim Umgang mit Cholin, und es ist ein Schritt darin, wie Zellen an ihre Methylgruppen kommen.",
+      "advanced": "Die Sarkosindehydrogenase führt es zu Glycin zurück. Als Hemmer des Glycintransporters GlyT1 erhöht es synaptisches Glycin am NMDA-Rezeptor und wurde als Zusatztherapie bei Schizophrenie geprüft."
+    },
+    "shikimicAcid": {
+      "name": "Shikimisäure",
+      "simple": "Eine Pflanzensäure aus Sternanis, einst Ausgangsstoff eines Grippemittels.",
+      "school": "Pflanzen und Bakterien bauen ihre aromatischen Ringe über den Shikimatweg. Tiere können das nicht, deshalb müssen wir bestimmte Aminosäuren essen und deshalb tötet Glyphosat Pflanzen, aber nicht uns.",
+      "advanced": "Die EPSP-Synthase dieses Weges ist das Ziel von Glyphosat. Shikimisäure aus Illicium verum war der ursprüngliche Rohstoff für Oseltamivir, bis Fermentationswege sie ersetzten."
+    },
+    "sinapicAcid": {
+      "name": "Sinapinsäure",
+      "simple": "Eine Säure in Senfkorn und Raps, Teil dessen, was sie bitter macht.",
+      "school": "Sinapinsäure hilft Pflanzen beim Bau ihrer Holzwände und schützt Samen vor Sonnenlicht. In Rapsschrot begrenzt sie, wie viel davon verfüttert werden kann.",
+      "advanced": "Sie ist eine 3,5-Dimethoxy-4-hydroxyzimtsäure auf dem Phenylpropanoidweg zum Syringyl-Lignin. Ihr Cholinester Sinapin ist der wichtigste antinutritive Stoff in Rapsproteinisolaten."
+    },
+    "sorbose": {
+      "name": "Sorbose",
+      "simple": "Ein seltener Zucker, technisch genutzt auf dem Weg zum Vitamin C.",
+      "school": "Vitamin C billig herzustellen beginnt mit Traubenzucker, macht daraus Sorbit und lässt Bakterien daraus Sorbose machen. Der Rest des Weges ist Chemie.",
+      "advanced": "Gluconobacter oxydans oxidiert D-Sorbit regioselektiv zu L-Sorbose – die entscheidende Biotransformation des Reichstein-Verfahrens für Ascorbinsäure."
+    },
+    "squalene": {
+      "name": "Squalen",
+      "simple": "Ein Öl aus Haileber und Oliven, und das Rückgrat, aus dem der Körper Cholesterin baut.",
+      "school": "Jedes Steroid im Körper, auch Cholesterin und die Sexualhormone, wird aus Squalen zusammengefaltet. Auch die Haut scheidet es aus, um geschmeidig zu bleiben.",
+      "advanced": "Die Squalenepoxidase, Ziel von Terbinafin, steht vor der bemerkenswerten Cyclisierung durch die Oxidosqualencyclase, die mehrere Stereozentren auf einmal festlegt. Squalen ist zugleich die Grundlage der Adjuvanzien MF59 und AS03."
+    },
+    "succinicAcid": {
+      "name": "Bernsteinsäure",
+      "simple": "Eine Säure aus Bernstein, und einer der acht Schritte des Energiekreislaufs der Zelle.",
+      "school": "Bernsteinsäure liegt im Citratzyklus, und das Enzym dafür sitzt in derselben Membran wie die Atmungskette, gibt Elektronen also direkt weiter.",
+      "advanced": "Die Succinatdehydrogenase ist zugleich Komplex II und Zyklusenzym. In der Ischämie angehäuftes Succinat treibt den umgekehrten Elektronentransport und den Sauerstoffradikalschub der Reperfusion an."
+    },
+    "tartaricAcid": {
+      "name": "Weinsäure",
+      "simple": "Die Säure der Traube, und die Kristalle am Boden der Weinflasche.",
+      "school": "Weinsäure lässt Wein frisch schmecken. Gekühlt fällt sie als Weinstein aus, den Bäcker dann für Backpulver verwenden.",
+      "advanced": "Pasteur trennte ihre enantiomorphen Kristalle 1848 von Hand und begründete damit die Stereochemie. Die natürliche Form ist L-(+); das meso-Diastereomer ist trotz zweier Stereozentren achiral."
+    },
+    "tetrahydrofolate": {
+      "name": "Tetrahydrofolsäure",
+      "simple": "Die aktive Form der Folsäure, des Vitamins, das einzelne Kohlenstoffatome transportiert.",
+      "school": "Der Körper kann einzelne Kohlenstoffatome nicht frei bewegen, also klemmt er sie an Tetrahydrofolsäure und trägt sie so herum: zum Bau der DNA-Buchstaben und zum Umgang mit Aminosäuren.",
+      "advanced": "Die Dihydrofolatreduktase regeneriert sie – das Ziel von Methotrexat und Trimethoprim. Die Methylfalle bei B12-Mangel hält Folat als 5-Methyl-THF fest, weshalb Folat die Anämie maskiert, nicht aber die Neuropathie."
+    },
+    "thiophene": {
+      "name": "Thiophen",
+      "simple": "Ein Fünfring mit einem Schwefelatom. Es steckt im Erdöl und muss heraus.",
+      "school": "Thiophen verhält sich dem Benzol so ähnlich, dass die Trennung beider einst schwierig war. Raffinerien holen es heraus, denn brennender Schwefel macht sauren Regen.",
+      "advanced": "Es ist aromatisch, weil der Schwefel ein freies Elektronenpaar beisteuert. Hydrodesulfurierung an CoMo-Katalysatoren entfernt es; substituierte Benzothiophene sind am schwersten zu entfernen und bestimmen die Grenze für schwefelarmen Diesel."
+    },
+    "tocotrienol": {
+      "name": "Tocotrienol",
+      "simple": "Die seltenere Hälfte der Vitamin-E-Familie, aus Reiskleie und Palmöl.",
+      "school": "Vitamin E sind acht Stoffe, nicht einer. Vier haben einen gesättigten Schwanz, vier – die Tocotrienole – Doppelbindungen darin, wodurch sie sich in einer Membran freier bewegen.",
+      "advanced": "Der ungesättigte Farnesylschwanz verteilt sich besser in Membranen und unterdrückt, anders als die Tocopherole, die HMG-CoA-Reduktase. Das alpha-Tocopherol-Transferprotein bevorzugt Tocopherol und hält Tocotrienol im Plasma niedrig."
+    },
+    "trehalose": {
+      "name": "Trehalose",
+      "simple": "Der Zucker, mit dem manche Tiere völlig austrocknen und wieder zum Leben kommen.",
+      "school": "Bärtierchen und Auferstehungspflanzen füllen sich vor dem Austrocknen mit Trehalose. Sie nimmt den Platz des Wassers um die Proteine ein, sodass nichts zerfällt.",
+      "advanced": "Die nichtreduzierende alpha,alpha-1,1-Bindung macht sie chemisch träge und zum Glasbildner, der das Cytoplasma verglast. Die menschliche Trehalase im Bürstensaum spaltet sie; ein Mangel verursacht Pilzunverträglichkeit."
+    },
+    "tyramine": {
+      "name": "Tyramin",
+      "simple": "Ein Stoff in gereiftem Käse und Pökelfleisch, der Kopfschmerzen auslösen kann.",
+      "school": "Bakterien bilden Tyramin, während Lebensmittel reifen. Normalerweise zerstört ein Enzym im Darm es, doch wer bestimmte alte Antidepressiva nimmt, kann das nicht – dann treibt es den Blutdruck gefährlich hoch.",
+      "advanced": "Es ist ein indirektes Sympathomimetikum und verdrängt Noradrenalin aus Vesikeln. Bei irreversibler MAO-A-Hemmung löst Tyramin aus der Nahrung eine hypertensive Krise aus, die Käsereaktion; selektive MAO-B-Hemmer schonen in niedriger Dosis die Darm-MAO-A."
+    },
+    "umbelliferone": {
+      "name": "Umbelliferon",
+      "simple": "Ein Stoff aus Doldenblütlern, der unter UV-Licht hell blau leuchtet.",
+      "school": "Umbelliferon nimmt ultraviolettes Licht auf und gibt es als sichtbares Blau zurück, weshalb es in Sonnenschutz und als optischer Aufheller dient.",
+      "advanced": "Es ist 7-Hydroxycumarin, der wichtigste menschliche Metabolit von Cumarin über CYP2A6 und eine Standardsonde für dieses Enzym. Die stark pH-abhängige Fluoreszenz macht es zu einem gängigen ratiometrischen Reporter."
+    },
+    "uridine": {
+      "name": "Uridin",
+      "simple": "Einer der vier Buchstaben der RNA, mit seinem Zucker daran.",
+      "school": "RNA verwendet Uridin dort, wo DNA Thymidin nutzt. Der Körper kann es bilden, recycelt es aber auch, und es ist Baustein für Zucker, mit denen Zelloberflächen aufgebaut werden.",
+      "advanced": "UTP aktiviert Zucker als UDP-Glucose und UDP-Galactose für Glykosylierung und Glykogensynthese. Der Uridin-Rettungsweg erklärt Uridintriacetat als Antidot bei Fluorouracil-Überdosierung."
+    },
+    "valine": {
+      "name": "Valin",
+      "simple": "Eine verzweigte Aminosäure aus der Nahrung. Ein einziger Austausch im Hämoglobin verursacht die Sichelzellkrankheit.",
+      "school": "Bei der Sichelzellkrankheit ist ein einziges Glutamat im Hämoglobin durch Valin ersetzt. Valin stößt Wasser ab, deshalb kleben die Moleküle zusammen und biegen die roten Zellen zu Sicheln.",
+      "advanced": "Der Austausch Glu6Val schafft eine hydrophobe Stelle, die an die EF-Tasche eines benachbarten Desoxyhämoglobin-Tetramers bindet und zu 14-strängigen Fasern polymerisiert. Valin selbst ist über Succinyl-CoA rein glucogen."
+    },
+    "xylitol": {
+      "name": "Xylit",
+      "simple": "Ein Süßstoff aus Birkenholz, den Mundbakterien nicht verwerten können. Für Hunde tödlich.",
+      "school": "Mundbakterien nehmen Xylit auf, können ihn aber nicht nutzen, bilden also keine Säure, und die Zähne bleiben verschont. Bei Hunden löst er eine gewaltige Insulinausschüttung aus und ist schon in kleinen Mengen lebensgefährlich.",
+      "advanced": "Streptococcus mutans importiert ihn über das Fructose-PTS und häuft Xylit-5-phosphat in einem Leerlaufzyklus an. Die Betazellen des Hundes, anders als die menschlichen, erkennen ihn als Sekretagogum – daher Hypoglykämie und Lebernekrose."
+    },
+    "xylose": {
+      "name": "Xylose",
+      "simple": "Ein Holzzucker mit fünf statt sechs Kohlenstoffen.",
+      "school": "Xylose ist der Hauptzucker der Hemicellulose in Stroh und Holz. Hefe kann sie kaum vergären, was mit ein Grund ist, warum Treibstoff aus Stroh schwierig ist.",
+      "advanced": "Die Pentosevergärung verlangt konstruierte Xyloseisomerase- oder Reduktase-Dehydrogenase-Wege in S. cerevisiae. Der D-Xylose-Resorptionstest prüfte früher die Schleimhautfunktion des Dünndarms."
     }
   }
 }
