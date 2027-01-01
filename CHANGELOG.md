@@ -5,6 +5,7 @@ All notable changes, newest first. Format: [Keep a Changelog](https://keepachang
 ## Unreleased
 
 - Optional sign-in with GitHub: your progress then follows you to another browser or device. Both copies are merged, never overwritten, so nothing done offline is lost. Only the solved questions and the exercise levels are stored, and one button deletes them again. Without the keys of the build the feature does not exist at all, and the library is not even fetched.
+- Looking inside things holds 231 substances now instead of 185: plant poisons from hemlock to monkshood, the colours of turmeric and green tea, the monomers of the everyday plastics, a few molecules of the cell, and the smells of the kitchen. Every one with a real 3D shape from PubChem.
 - Looking inside things holds 185 substances now instead of 133: smells of plants, the body's own amino acids and fats, more medicines, the solvents of the laboratory and a few small molecules with a history. Every one of them has a real 3D shape from PubChem.
 - Looking inside things holds 133 substances now instead of 90: tastes and sweeteners, vitamins, the brain's own messengers, ten medicines, solvents, fuels and two dyes, each with its shape from PubChem.
 - The README shows what the app looks like and links to the published site.
