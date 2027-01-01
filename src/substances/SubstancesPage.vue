@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n';
 import { SlAlphabet, SlButton, SlChoice, SlEmpty, SlInput } from '@/shared/ui';
 import TopicPage from '@/topics/TopicPage.vue';
 import { ALPHABET, browse, lettersIn, PER_PAGE, PLAIN_STATES, ROOM, type StateId } from './browsing';
+import ShapesReady from './ShapesReady.vue';
 import SubstanceGrid from './SubstanceGrid.vue';
 import { SUBSTANCES } from './substances';
 import { registerSubstanceTexts } from './substanceTexts';
@@ -51,7 +52,9 @@ watch([search, letter, state], () => (page.value = 1));
       <p class="text-sm opacity-80" aria-live="polite">
         {{ t('substances.howMany', { count: n(found.all.length), all: n(SUBSTANCES.length) }) }}
       </p>
-      <SubstanceGrid v-if="found.page.length" :substances="found.page" />
+      <ShapesReady v-if="found.page.length" :substances="found.page">
+        <SubstanceGrid :substances="found.page" />
+      </ShapesReady>
       <SlEmpty v-else icon="search" :title="t('substances.nothing', { search })" />
       <nav v-if="found.pages > 1" class="flex flex-wrap items-center gap-3" :aria-label="t('substances.pages')">
         <SlButton size="sm" variant="ghost" :disabled="page <= 1" @click="page = page - 1">{{ t('substances.previousPage') }}</SlButton>

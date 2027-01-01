@@ -3,6 +3,7 @@ import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import { SlButton, SlEmpty, SlIcon } from '@/shared/ui';
+import ShapesReady from './ShapesReady.vue';
 import StatesView from './StatesView.vue';
 import { findSubstance } from './substances';
 import { registerSubstanceTexts } from './substanceTexts';
@@ -22,11 +23,13 @@ const substance = computed(() => findSubstance(id));
         {{ t(`substance.${substance.id}.name`) }}
         <ChemicalFormula class="text-2xl font-normal" :formula="substance.formula" />
       </h1>
-      <ZoomViewer :key="substance.id" :substance="substance" />
-      <section class="flex flex-col gap-4">
-        <h2 class="text-2xl font-bold">{{ t('substances.statesTitle') }}</h2>
-        <StatesView :key="`states-${substance.id}`" :substance="substance" />
-      </section>
+      <ShapesReady :substances="[substance]" about>
+        <ZoomViewer :key="substance.id" :substance="substance" />
+        <section class="flex flex-col gap-4">
+          <h2 class="text-2xl font-bold">{{ t('substances.statesTitle') }}</h2>
+          <StatesView :key="`states-${substance.id}`" :substance="substance" />
+        </section>
+      </ShapesReady>
     </template>
     <SlEmpty v-else icon="search" :title="t('notFound.title')" />
   </article>

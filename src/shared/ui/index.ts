@@ -17,6 +17,7 @@ export { default as SlInput } from './SlInput.vue';
 export { default as SlRange } from './SlRange.vue';
 export { default as SlSelect } from './SlSelect.vue';
 export type { SelectOption } from './SlSelect.vue';
+export { default as SlSpinner } from './SlSpinner.vue';
 export { default as SlTextarea } from './SlTextarea.vue';
 export { default as SlToggle } from './SlToggle.vue';
 export { default as SlIcon } from './SlIcon.vue';
