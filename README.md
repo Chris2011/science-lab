@@ -8,11 +8,11 @@ Learn physics, chemistry and biology by looking inside things: zoom from everyda
 
 ## What is in it
 
-42 topics across the three subjects, three paths that cross them, 24 kinds of exercises and 231 substances to look inside.
+42 topics across the three subjects, three paths that cross them, 24 kinds of exercises and 282 substances to look inside.
 Every text comes in three levels – simple, school, advanced – in English and German. The figures have their sources in
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-### Look inside 231 substances
+### Look inside 282 substances
 
 Search them, filter by first letter or by what they are at room temperature, then open one and watch it freeze, melt and boil.
 
@@ -36,7 +36,7 @@ A flying clock really does tick more slowly, because the light in it has further
 
 ### Find anything from A to Z
 
-All 419 pages in one list: topics, paths, substances, elements and exercises.
+All 470 pages in one list: topics, paths, substances, elements and exercises.
 
 ![The register, grouped by letter, with a badge on each entry saying what it is](docs/screenshots/06-register.jpg)
 
