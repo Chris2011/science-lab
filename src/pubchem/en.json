@@ -1,0 +1,25 @@
+{
+  "pubchem": {
+    "title": "Every substance there is",
+    "lead": "Science Lab holds {count} substances you can zoom into. PubChem, the chemistry database of the US National Institutes of Health, holds over 120 million. Search it here.",
+    "search": "Search PubChem by name or formula",
+    "placeholder": "aspirin, caffeine, C9H8O4 …",
+    "hint": "Type at least {count} letters.",
+    "searching": "Asking PubChem",
+    "foundFor": "Found for “{term}”",
+    "alsoTried": "PubChem knew no substance called “{term}”, so these are the names it suggested instead.",
+    "nothing": "PubChem has nothing for “{term}”",
+    "nothingMore": "Try another spelling, a shorter word, or the English name.",
+    "weight": "{weight} g/mol",
+    "openRecord": "Full record at PubChem",
+    "inLab": "Zoom into it here",
+    "notInLab": "Not one of the {count} substances with a 3D view here.",
+    "about": "What you see here is a short entry from PubChem, shown as it comes from their servers. Searching sends what you type to the National Institutes of Health.",
+    "errors": {
+      "pubchemOffline": "PubChem could not be reached. Check the connection and try again.",
+      "pubchemBusy": "PubChem is busy right now. Try again in a moment.",
+      "pubchemFailed": "PubChem answered with an error.",
+      "pubchemNothing": "PubChem has nothing under that name."
+    }
+  }
+}

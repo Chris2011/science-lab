@@ -6,6 +6,7 @@ export const router = createRouter({
   routes: [
     { path: '/', name: 'home', component: () => import('@/home/HomePage.vue') },
     { path: '/index', name: 'register', component: () => import('@/index/RegisterPage.vue') },
+    { path: '/pubchem', name: 'pubchem', component: () => import('@/pubchem/PubChemPage.vue') },
     { path: '/exercises/:id?', name: 'exercises', component: () => import('@/exercises/ExercisesPage.vue'), props: true },
     { path: '/chemistry/inside', name: 'substances', component: () => import('@/substances/SubstancesPage.vue') },
     { path: '/chemistry/inside/:id', name: 'substance', component: () => import('@/substances/SubstancePage.vue'), props: true },

@@ -32,6 +32,7 @@ const LOCALES: { value: Locale; label: string }[] = [
           t('topics.exercises.title')
         }}</SlButton>
         <SlButton variant="bare" class="py-1 underline-offset-4 hover:underline" to="/index">{{ t('nav.register') }}</SlButton>
+        <SlButton variant="bare" class="py-1 underline-offset-4 hover:underline" to="/pubchem">{{ t('nav.pubchem') }}</SlButton>
       </nav>
       <div class="flex flex-wrap items-center gap-1 sm:ml-auto sm:gap-2">
         <SlChoice v-model="settings.level" :label="t('level.label')" :options="levels" />

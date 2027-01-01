@@ -12,7 +12,8 @@
     "label": "Fächer",
     "language": "Sprache",
     "skip": "Zum Inhalt springen",
-    "register": "A bis Z"
+    "register": "A bis Z",
+    "pubchem": "PubChem"
   },
   "level": {
     "label": "Wie tief sollen die Erklärungen gehen?",

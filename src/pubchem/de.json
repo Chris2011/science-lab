@@ -1,0 +1,25 @@
+{
+  "pubchem": {
+    "title": "Alle Stoffe, die es gibt",
+    "lead": "Science Lab hat {count} Stoffe, in die du hineinzoomen kannst. PubChem, die Chemiedatenbank der US-Gesundheitsbehörde NIH, hat über 120 Millionen. Hier kannst du darin suchen.",
+    "search": "PubChem nach Name oder Formel durchsuchen",
+    "placeholder": "Aspirin, Koffein, C9H8O4 …",
+    "hint": "Gib mindestens {count} Buchstaben ein.",
+    "searching": "PubChem wird gefragt",
+    "foundFor": "Gefunden für „{term}“",
+    "alsoTried": "PubChem kannte keinen Stoff namens „{term}“, deshalb sind das die Namen, die es stattdessen vorgeschlagen hat.",
+    "nothing": "PubChem hat nichts zu „{term}“",
+    "nothingMore": "Versuch eine andere Schreibweise, ein kürzeres Wort oder den englischen Namen.",
+    "weight": "{weight} g/mol",
+    "openRecord": "Vollständiger Eintrag bei PubChem",
+    "inLab": "Hier hineinzoomen",
+    "notInLab": "Keiner der {count} Stoffe mit 3D-Ansicht hier.",
+    "about": "Was hier steht, ist ein kurzer Eintrag aus PubChem, so wie er von deren Servern kommt. Beim Suchen geht das Getippte an die US-Gesundheitsbehörde NIH.",
+    "errors": {
+      "pubchemOffline": "PubChem war nicht erreichbar. Prüf die Verbindung und versuch es noch einmal.",
+      "pubchemBusy": "PubChem ist gerade ausgelastet. Versuch es gleich noch einmal.",
+      "pubchemFailed": "PubChem hat mit einem Fehler geantwortet.",
+      "pubchemNothing": "PubChem hat nichts unter diesem Namen."
+    }
+  }
+}
