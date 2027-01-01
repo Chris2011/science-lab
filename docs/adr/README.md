@@ -15,6 +15,7 @@ Short records of decisions that shape the code: why it is built this way, so nob
 | [008](008-publishing.md) | Published on GitHub Pages, progress stays in the browser for now | accepted |
 | [009](009-accounts.md) | Signing in with Supabase, and progress that follows you | accepted |
 | [010](010-data-per-page.md) | Substance data fetched per page, not with the app | accepted |
+| [011](011-pubchem-search.md) | Searching PubChem live, from the reader's browser | accepted |
 
 ## Template
 
