@@ -1,4 +1,4 @@
-import { type MoleculeId, MOLECULES, type PlacedAtom } from '@/molecules/molecules';
+import { coreMolecule, type MoleculeId, type PlacedAtom } from '@/molecules/molecules';
 
 export interface Species {
   formula: string;
@@ -12,7 +12,7 @@ export interface Reaction {
   solution: number[];
 }
 
-const of = (formula: string, molecule: MoleculeId): Species => ({ formula, atoms: MOLECULES[molecule].atoms });
+const of = (formula: string, molecule: MoleculeId): Species => ({ formula, atoms: coreMolecule(molecule).atoms });
 const HYDROGEN = of('H2', 'hydrogen');
 const OXYGEN = of('O2', 'oxygen');
 const WATER = of('H2O', 'water');

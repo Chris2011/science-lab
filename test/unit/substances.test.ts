@@ -1,10 +1,19 @@
 import { flushPromises, mount } from '@vue/test-utils';
 import { createPinia } from 'pinia';
 import { createMemoryHistory, createRouter } from 'vue-router';
-import { describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
 import { i18n } from '@/shared/i18n/i18n';
 import { matterOf } from '@/substances/particles';
-import { chargeOf, crystalOf, elementsOf, findSubstance, SUBSTANCES, temperatureRange, unitOf } from '@/substances/substances';
+import {
+  chargeOf,
+  crystalOf,
+  elementsOf,
+  findSubstance,
+  loadShapesOf,
+  SUBSTANCES,
+  temperatureRange,
+  unitOf,
+} from '@/substances/substances';
 import { registerSubstanceTexts } from '@/substances/substanceTexts';
 import ZoomViewer from '@/substances/ZoomViewer.vue';
 import { atomsIn } from '@/reactions/reactions';
@@ -25,6 +34,10 @@ const nearest = (id: string) => {
 };
 
 describe('substances', () => {
+  beforeAll(async () => {
+    await loadShapesOf(SUBSTANCES);
+  });
+
   it.each(SUBSTANCES.filter((s) => s.bond === 'molecule'))('the molecule of $id has the atoms of its formula $formula', (substance) => {
     expect(count(unitOf(substance))).toEqual(atomsIn(substance.formula));
   });

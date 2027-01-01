@@ -1,4 +1,4 @@
-import { type Molecule, type MoleculeId, MOLECULES, type PlacedAtom } from '@/molecules/molecules';
+import { loadMolecules, type Molecule, moleculeAt, type MoleculeId, type PlacedAtom } from '@/molecules/molecules';
 import { type Crystal, type CrystalId, CRYSTALS } from './crystals';
 
 /** How the thing looks at the first stage, before zooming in. */
@@ -3423,7 +3423,12 @@ export function findSubstance(id: string): Substance | undefined {
 }
 
 export function moleculeOf(substance: Substance): Molecule | undefined {
-  return substance.bond === 'molecule' ? MOLECULES[substance.molecule] : undefined;
+  return substance.bond === 'molecule' ? moleculeAt(substance.molecule) : undefined;
+}
+
+/** Fetches what `moleculeOf` needs for these substances. Call it before drawing them. */
+export async function loadShapesOf(substances: readonly Substance[]): Promise<void> {
+  await loadMolecules(substances.flatMap((s) => (s.bond === 'molecule' ? [s.molecule] : [])));
 }
 
 export function crystalOf(substance: Substance): Crystal | undefined {

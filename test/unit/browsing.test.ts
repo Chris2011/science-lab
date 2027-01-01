@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import { browse, lettersIn, PER_PAGE, PLAIN_STATES, ROOM, stateAt, STATES, sublimates } from '@/substances/browsing';
-import { MOLECULES } from '@/molecules/molecules';
-import { type Substance, SUBSTANCES, unitOf } from '@/substances/substances';
+import { moleculeAt } from '@/molecules/molecules';
+import { loadShapesOf, type Substance, SUBSTANCES, unitOf } from '@/substances/substances';
 
 const nameOf = ({ id }: Substance) => id;
 const query = (over: Partial<Parameters<typeof browse>[1]> = {}) => ({
@@ -13,13 +13,14 @@ const query = (over: Partial<Parameters<typeof browse>[1]> = {}) => ({
   ...over,
 });
 
-test('every substance has a shape and sensible temperatures', () => {
+test('every substance has a shape and sensible temperatures', async () => {
+  await loadShapesOf(SUBSTANCES);
   expect(SUBSTANCES.length).toBeGreaterThan(80);
   expect(new Set(SUBSTANCES.map((one) => one.id)).size).toBe(SUBSTANCES.length);
   for (const one of SUBSTANCES) {
     expect(unitOf(one).length, one.id).toBeGreaterThan(0);
     if (one.bond === 'molecule') {
-      expect(MOLECULES[one.molecule], one.id).toBeDefined();
+      expect(moleculeAt(one.molecule), one.id).toBeDefined();
     }
     if (one.melts !== null && one.boils !== null) {
       expect(one.boils, one.id).toBeGreaterThanOrEqual(one.melts);
