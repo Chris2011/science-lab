@@ -144,7 +144,58 @@
       "iron": "iron",
       "magnesiumSulfate": "Epsom salt",
       "magnesiumAcetate": "magnesium acetate",
-      "magnesiumCitrate": "magnesium citrate"
+      "magnesiumCitrate": "magnesium citrate",
+      "acetone": "acetone",
+      "sodiumEthanolate": "sodium ethanolate",
+      "sodiumMethanolate": "sodium methanolate",
+      "starchIodine": "the blue complex",
+      "glucose": "grape sugar",
+      "gluconicAcid": "gluconic acid",
+      "sodiumOxalate": "sodium oxalate",
+      "sodiumFormate": "sodium formate",
+      "carbonMonoxide": "carbon monoxide",
+      "sodiumTartrate": "sodium tartrate",
+      "dehydroascorbic": "spent vitamin C",
+      "hydrogenIodide": "hydrogen iodide",
+      "magnesiumCarbonate": "magnesium carbonate",
+      "potassiumSuperoxide": "potassium superoxide",
+      "quicklime": "quicklime",
+      "lithiumHydroxide": "lithium hydroxide",
+      "lithiumNitride": "lithium nitride",
+      "nickelChloride": "nickel chloride",
+      "nickelSulfate": "nickel sulfate",
+      "manganeseOxide": "manganese oxide",
+      "bariumHydroxide": "baryta water",
+      "silverNitrate": "lunar caustic",
+      "leadOxide": "litharge",
+      "slag": "slag",
+      "waterGlass": "water glass",
+      "silicon": "silicon",
+      "sulfurousAcid": "sulfurous acid",
+      "calciumSulfite": "calcium sulfite",
+      "sulfurTrioxide": "sulfur trioxide",
+      "copperSulfide": "copper sulfide",
+      "sulfuricAcid": "sulfuric acid",
+      "leadSulfide": "galena",
+      "nitricAcid": "nitric acid",
+      "nitrogen": "nitrogen",
+      "potassiumBisulfate": "potassium bisulfate",
+      "ironHydroxideThree": "iron(III) hydroxide",
+      "copperChloride": "copper chloride",
+      "sulfur": "sulfur",
+      "sodiumTetrathionate": "sodium tetrathionate",
+      "sodiumIodide": "sodium iodide",
+      "chromiumOxide": "chromium oxide",
+      "chloromethane": "chloromethane",
+      "ethane": "ethane",
+      "phosphorusTrichloride": "phosphorus trichloride",
+      "bariumCarbonate": "barium carbonate",
+      "calciumCyanamide": "lime nitrogen",
+      "iodoform": "iodoform",
+      "isopropanol": "rubbing alcohol",
+      "calciumTartrate": "calcium tartrate",
+      "ammoniumDichromate": "ammonium dichromate",
+      "phosgene": "phosgene"
     }
   },
   "reagent": {
@@ -202,7 +253,28 @@
     "methane": { "name": "Natural gas" },
     "acetylene": { "name": "Acetylene" },
     "iodine": { "name": "Iodine" },
-    "phosphorus": { "name": "Phosphorus" }
+    "phosphorus": { "name": "Phosphorus" },
+    "isopropanol": { "name": "Rubbing alcohol" },
+    "acetone": { "name": "Acetone" },
+    "starch": { "name": "Starch" },
+    "formicAcid": { "name": "Formic acid" },
+    "tartaricAcid": { "name": "Tartaric acid" },
+    "vitaminC": { "name": "Vitamin C" },
+    "sodaWater": { "name": "Fizzy water" },
+    "nickel": { "name": "Nickel" },
+    "manganese": { "name": "Manganese" },
+    "barium": { "name": "Barium" },
+    "lithium": { "name": "Lithium" },
+    "saltpetre": { "name": "Saltpetre" },
+    "ammoniumChloride": { "name": "Salmiac" },
+    "sodiumSulfite": { "name": "Sodium sulfite" },
+    "ironChlorideThree": { "name": "Iron(III) chloride" },
+    "ammoniumDichromate": { "name": "Ammonium dichromate" },
+    "sodiumThiosulfate": { "name": "Fixer salt" },
+    "carbonMonoxide": { "name": "Carbon monoxide" },
+    "sulfurDioxide": { "name": "Sulfur dioxide" },
+    "hydrogenSulfide": { "name": "Hydrogen sulfide" },
+    "silica": { "name": "Quartz sand" }
   },
   "mix": {
     "hydrochloricAcid-causticSoda": {
@@ -641,6 +713,372 @@
       "simple": "Lemon juice on magnesium bubbles gently. The salt that forms is sold as a food supplement.",
       "school": "Three acid groups on the citric acid means two of it are used up by three magnesium.",
       "advanced": "Magnesium citrate is absorbed better than the oxide, which is why supplements usually use it despite costing more."
+    },
+    "isopropanol-oxygen": {
+      "simple": "The alcohol from the first-aid box burns with a pale blue flame and leaves nothing behind.",
+      "school": "It burns completely, so only carbon dioxide and water go into the air.",
+      "advanced": "ΔH = −2,006 kJ/mol. It is used as a fuel in small burners because it leaves no residue on the glassware."
+    },
+    "isopropanol-potassiumPermanganate": {
+      "simple": "The purple colour vanishes and the smell turns into nail-polish remover. That is acetone being born.",
+      "school": "The alcohol loses two hydrogen atoms and becomes a ketone. This is how a laboratory makes acetone from the alcohol.",
+      "advanced": "Secondary alcohols oxidise to ketones and stop there, because there is no hydrogen left on that carbon to take."
+    },
+    "alcohol-sodium": {
+      "simple": "The metal sinks instead of racing about, and hydrogen streams off steadily.",
+      "school": "Alcohol reacts like water, only more slowly, because the OH group sits on a carbon chain.",
+      "advanced": "The product is a strong base used in synthesis. This is the safest way to destroy small amounts of leftover sodium.",
+      "danger": "The hydrogen coming off ignites from any spark, and leftover sodium under the liquid still reacts with water. Everything here stays away from a sink."
+    },
+    "methanol-sodium": {
+      "simple": "Like spirit and sodium, only faster. Everything here is dangerous: the metal, the liquid and the gas.",
+      "school": "Methanol's OH group gives its hydrogen up more readily than ethanol's, so the reaction is brisker.",
+      "advanced": "The product is the standard strong base for ester reactions, made and used in the same flask without isolating it.",
+      "danger": "Three dangers at once: methanol blinds if swallowed, sodium burns on water, and the hydrogen coming off ignites from a spark."
+    },
+    "glycerol-oxygen": {
+      "simple": "Glycerine burns slowly with a soft flame and almost no smoke.",
+      "school": "It burns to nothing but carbon dioxide and water, which is why it is safe in soaps and food.",
+      "advanced": "ΔH = −1,654 kJ/mol. Burned with a strong oxidant instead of air, the same reaction runs in a fraction of a second."
+    },
+    "acetone-oxygen": {
+      "simple": "Nail-polish remover burns readily with a yellow flame. The vapour catches far from the liquid.",
+      "school": "Acetone evaporates fast, so it is the vapour above the liquid that burns, not the liquid itself.",
+      "advanced": "Flash point −20 °C: there is enough vapour to ignite at any room temperature, which is why the bottle stays closed."
+    },
+    "starch-iodine": {
+      "simple": "A drop of iodine on a potato turns deep blue-black. This is the test for starch, and it works on bread too.",
+      "school": "The iodine slips inside the coiled starch chain. The colour is the pair together, not either on its own.",
+      "advanced": "The helix of amylose holds a chain of polyiodide, and that chain absorbs light the separate parts do not."
+    },
+    "starch-water": {
+      "simple": "Boil starch in water and it turns to a paste; keep it going and it becomes sweet.",
+      "school": "The long chain is cut into its sugar units. Your saliva does the same with an enzyme, which is why bread tastes sweet if you chew it.",
+      "advanced": "Acid or the enzyme amylase hydrolyses the glycosidic bonds. The equation is written per unit, as the chain length varies."
+    },
+    "glucose-hydrogenPeroxide": {
+      "simple": "The peroxide turns grape sugar into a mild acid. No fizzing, nothing to see.",
+      "school": "The sugar's aldehyde group is oxidised to an acid group. Honey does this slowly by itself.",
+      "advanced": "Bees add glucose oxidase, which makes both gluconic acid and peroxide. Those two together are why honey does not spoil."
+    },
+    "oxalicAcid-causticSoda": {
+      "simple": "The acid of rhubarb against caustic soda gives a salt and water.",
+      "school": "Oxalic acid has two acid groups, so one of it takes two units of lye.",
+      "advanced": "pKa 1.25 and 4.14, far enough apart that a titration shows two separate steps."
+    },
+    "formicAcid-causticSoda": {
+      "simple": "The acid of ant bites, neutralised. What is left is a salt used for de-icing roads.",
+      "school": "The simplest of all the carboxylic acids, and also the strongest of them.",
+      "advanced": "pKa 3.75, about ten times stronger than acetic acid, because there is no carbon chain pushing electrons towards the group."
+    },
+    "formicAcid-sulfuricAcid": {
+      "simple": "The strong acid pulls the water out of the weak one, and what is left is a gas you cannot smell or see.",
+      "school": "This is how carbon monoxide is made in a laboratory. The sulfuric acid is not used up; it only takes the water.",
+      "advanced": "A dehydration, not a redox reaction: HCOOH loses H₂O and leaves CO. The acid acts as a catalyst and a drying agent at once.",
+      "danger": "This is a way to make carbon monoxide, which cannot be smelled or seen. Done anywhere but a fume hood, it fills the room without any sign."
+    },
+    "tartaricAcid-bakingSoda": {
+      "simple": "This is baking powder doing its work. Dry they sit together; water starts the fizzing.",
+      "school": "The acid of grapes gives its protons to the hydrogen carbonate and the gas lifts the dough.",
+      "advanced": "Tartaric acid was the original acid of baking powder. Modern ones use phosphates, which react more slowly and survive the mixing bowl."
+    },
+    "vitaminC-iodine": {
+      "simple": "Drop iodine into vitamin C and the brown colour disappears. This is how the vitamin is counted in juice.",
+      "school": "The vitamin gives the iodine two electrons and is used up in doing so. When the brown stays, there is none left.",
+      "advanced": "Iodometric titration. With starch as the indicator the end point is sharp, because the blue complex appears the moment iodine is free."
+    },
+    "vitaminC-ironChlorideThree": {
+      "simple": "The yellow-brown solution goes pale. The vitamin has changed the iron.",
+      "school": "Vitamin C hands electrons to the iron, which is exactly what it does in the gut: it makes iron easier to absorb.",
+      "advanced": "Fe³⁺ becomes Fe²⁺, the form the body can take up. This is why citrus with a meal raises how much iron is absorbed from it."
+    },
+    "sodaWater-limewater": {
+      "simple": "Fizzy water poured into clear lime water turns it milky at once.",
+      "school": "The carbonic acid of the water makes limescale, which hardly dissolves and clouds the glass.",
+      "advanced": "The same equilibrium builds stalactites, only there it runs the other way as the water loses its dissolved gas."
+    },
+    "sodaWater-magnesium": {
+      "simple": "Magnesium in fizzy water gives a fine stream of bubbles, far gentler than in vinegar.",
+      "school": "Even this very weak acid attacks the metal, because magnesium gives its electrons up so readily.",
+      "advanced": "Carbonic acid is only about 0.2 per cent of the dissolved gas, so the rate is set by how fast that little re-forms."
+    },
+    "potassium-oxygen": {
+      "simple": "Potassium burning in air does not give the oxide you would expect, but a yellow-orange powder.",
+      "school": "The big soft metal makes the superoxide instead. It gives oxygen back when it meets moist breath.",
+      "advanced": "This is why KO₂ sits in submarine and mine rescue breathers: it takes CO₂ and water and releases O₂ in exchange.",
+      "danger": "Burning potassium cannot be put out with water or with a carbon dioxide extinguisher, because it reacts with both. The superoxide it leaves sets fire to anything damp."
+    },
+    "potassium-hydrochloricAcid": {
+      "simple": "Potassium in acid reacts even harder than in water: it bangs and throws burning metal.",
+      "school": "The acid supplies protons far faster than water does, so everything that happens on water happens quicker here.",
+      "advanced": "The salt is sold as a low-sodium table salt, but the way to it is one of the most violent in a school laboratory.",
+      "danger": "Potassium in acid is more violent than in water: it explodes and throws burning metal and acid together. A pea-sized piece is already too much."
+    },
+    "calcium-oxygen": {
+      "simple": "Calcium burns with a brick-red flame and leaves the white powder builders call quicklime.",
+      "school": "The metal takes oxygen straight from the air. Its flame colour is the same one that makes red fireworks.",
+      "advanced": "The red comes from CaOH and CaCl radicals in the flame, not from the calcium atom itself."
+    },
+    "calcium-hydrochloricAcid": {
+      "simple": "Calcium dissolves in acid briskly, with a lot of bubbles and a warm glass.",
+      "school": "Faster than calcium in water, because acid has far more protons to offer.",
+      "advanced": "Standard potential −2.87 V, close to sodium's, but calcium's oxide skin keeps the reaction from running away."
+    },
+    "lithium-water": {
+      "simple": "The lightest metal of all floats and fizzes, but it does not catch fire the way sodium does.",
+      "school": "Lithium reacts the most calmly of the alkali metals, although it gives its electron up most readily of all.",
+      "advanced": "Its melting point is high and its product is not very soluble, so a crust slows the reaction: potential is not rate."
+    },
+    "lithium-nitrogen": {
+      "simple": "Lithium is the only one of its family that reacts with the nitrogen of the air, turning a red-brown colour.",
+      "school": "Even at room temperature it slowly binds nitrogen, which is why lithium tarnishes in air faster than it should.",
+      "advanced": "Its small ion makes a stable nitride lattice, which the bigger alkali metals cannot manage. The nitride gives ammonia with water."
+    },
+    "nickel-hydrochloricAcid": {
+      "simple": "Nickel dissolves slowly in acid and the liquid turns apple-green.",
+      "school": "It sits just above hydrogen in the series, so it reacts, but it takes its time.",
+      "advanced": "Standard potential −0.26 V. Nickel is a common cause of contact allergy, which is why its salts are handled with gloves."
+    },
+    "nickel-copperSulfate": {
+      "simple": "A nickel coin in blue solution slowly takes on a copper colour.",
+      "school": "Nickel gives up electrons more readily than copper, so it pushes the copper out of the solution.",
+      "advanced": "The difference is only 0.60 V and nickel passivates easily, so this is far slower than the same reaction with zinc."
+    },
+    "manganese-hydrochloricAcid": {
+      "simple": "Manganese dissolves readily and gives a pale pink solution.",
+      "school": "It is one of the more reactive of the everyday metals, despite looking like ordinary steel.",
+      "advanced": "Standard potential −1.19 V, well above iron, which is why manganese is added to steel to catch oxygen and sulfur."
+    },
+    "manganese-oxygen": {
+      "simple": "Manganese burns with bright sparks and leaves a dark brown powder.",
+      "school": "The powder holds manganese in two different states at once, which is why it is so dark.",
+      "advanced": "Mn₃O₄ is a spinel holding both Mn²⁺ and Mn³⁺. Heated in air, the other oxides all end up as this one."
+    },
+    "barium-water": {
+      "simple": "Barium reacts with water like calcium, only faster, and everything about it is poisonous.",
+      "school": "The lye it makes is used to catch carbon dioxide, because the carbonate that forms is so insoluble.",
+      "advanced": "Soluble barium compounds block potassium channels and are poisonous in milligram amounts, unlike the insoluble sulfate.",
+      "danger": "Barium poisons in milligram amounts by blocking the body's potassium channels, and the lye it leaves is caustic. There is no safe home version of this."
+    },
+    "barium-sulfuricAcid": {
+      "simple": "The metal barely reacts: a white crust forms and seals it.",
+      "school": "The salt that forms does not dissolve, so it covers the metal and stops the acid reaching it. This is passivation.",
+      "advanced": "Contrast it with barium in hydrochloric acid, where the salt dissolves and the metal is eaten away completely.",
+      "danger": "Soluble barium is poisonous in milligram amounts, and hydrogen comes off at the same time. The white crust hides a metal that is still reacting underneath."
+    },
+    "silver-nitricAcid": {
+      "simple": "Silver dissolves in this one acid, giving brown fumes and a clear liquid that stains skin black.",
+      "school": "This is how silver is separated from gold, which this acid does not touch.",
+      "advanced": "The salt was called lunar caustic and was used to burn off warts. It blackens skin because light reduces it to silver metal.",
+      "danger": "The brown gas damages the lungs with a delay of hours, when it already feels too late. The acid itself destroys skin on contact."
+    },
+    "lead-oxygen": {
+      "simple": "Heated lead turns yellow-orange on the surface. That powder was once in every paint pot.",
+      "school": "Litharge was used in paints, glazes and glass for centuries, before lead poisoning was understood.",
+      "advanced": "It is still in lead-acid batteries, where it is the starting material for both plates.",
+      "danger": "Lead oxide dust is taken up through the lungs and never fully leaves the body. Children are harmed by amounts adults would not notice."
+    },
+    "quicklime-silica": {
+      "simple": "In a furnace, burnt lime and sand melt together into slag, which floats on the iron and carries the dirt away.",
+      "school": "This is why limestone goes into a blast furnace at all: it takes the sand out of the ore.",
+      "advanced": "The slag melts around 1,400 °C and is tapped off separately. Ground up, it goes into cement."
+    },
+    "quicklime-carbonDioxide": {
+      "simple": "Burnt lime left in the open slowly turns back into the stone it came from.",
+      "school": "This is the second half of the lime cycle, and it is how lime mortar hardens in a wall.",
+      "advanced": "Roman mortar set this way and is still setting: the reaction runs for decades as the gas works inwards."
+    },
+    "silica-washingSoda": {
+      "simple": "Melt sand with soda and what comes out dissolves in water. That is liquid glass.",
+      "school": "It is the first step of making glass, and on its own it is used to seal stone and fix paper.",
+      "advanced": "Ordinary glass needs lime as well; without it the glass would slowly dissolve in water."
+    },
+    "silica-carbon": {
+      "simple": "Sand and coke in an electric furnace give the silicon that every chip is made of.",
+      "school": "The carbon takes the oxygen away from the sand. It needs about 2,000 °C and a great deal of electricity.",
+      "advanced": "This gives metallurgical silicon at about 98 per cent. Chips need eleven more nines, which takes several further steps.",
+      "danger": "It needs about 2,000 °C in an electric furnace, and the carbon monoxide that comes off is odourless and lethal. Nothing about this scales down."
+    },
+    "carbonMonoxide-oxygen": {
+      "simple": "The gas you cannot smell burns with a pale blue flame. It is what makes a coke fire flicker blue.",
+      "school": "It burns to carbon dioxide and gives out a lot of heat, which is why it is part of the gas that heats a furnace.",
+      "advanced": "ΔH = −283 kJ/mol. The blue flame over a coal fire is this reaction, burning the CO the coal made lower down.",
+      "danger": "Carbon monoxide gives no warning at all: no smell, no colour, no taste. People fall asleep and do not wake up."
+    },
+    "sulfurDioxide-water": {
+      "simple": "The gas from a burning match dissolves in water and makes it sour. This is acid rain in a glass.",
+      "school": "The acid that forms is weak but enough to attack limestone buildings and kill trees.",
+      "advanced": "It exists mostly as dissolved SO₂; the free acid has never been isolated. Its salts, the sulfites, are real enough."
+    },
+    "sulfurDioxide-limestone": {
+      "simple": "Powdered limestone catches the gas before it leaves the chimney. This is how power stations were cleaned up.",
+      "school": "The stone binds the sulfur into a solid. Oxidised further, that solid becomes the gypsum in plasterboard.",
+      "advanced": "Flue-gas desulfurisation removes over 90 per cent, and the gypsum it yields is sold rather than dumped."
+    },
+    "sulfurDioxide-oxygen": {
+      "simple": "Two gases make a third, and that third one makes sulfuric acid, the most produced chemical there is.",
+      "school": "It only runs with a catalyst. This is the middle step of the contact process.",
+      "advanced": "Vanadium pentoxide at about 450 °C. Lower would give more yield but too slowly; this is the compromise.",
+      "danger": "What it makes reacts with any water, including the water in your lungs, and becomes sulfuric acid there. Even the fumes are corrosive."
+    },
+    "hydrogenSulfide-oxygen": {
+      "simple": "The gas that smells of rotten eggs burns with a blue flame and a sharp new smell.",
+      "school": "It burns to sulfur dioxide and water. With too little air, yellow sulfur settles out instead.",
+      "advanced": "The Claus process runs this deliberately, burning part of the gas and reacting the rest to recover elemental sulfur.",
+      "danger": "The gas explodes with air over a wide range, and what it burns to attacks the lungs as well. Sewers kill people with it every year."
+    },
+    "hydrogenSulfide-copperSulfate": {
+      "simple": "Blue solution and the rotten-egg gas give a black solid at once.",
+      "school": "This is how copper was detected before instruments: the black sulfide appears even in tiny amounts.",
+      "advanced": "Solubility product 10⁻³⁶. The classical separation of metals rests on these sulfides falling out at different acidities.",
+      "danger": "Hydrogen sulfide deadens the sense of smell within minutes, so the warning disappears while the danger grows. It kills as readily as cyanide."
+    },
+    "hydrogenSulfide-leadNitrate": {
+      "simple": "Clear liquid and the gas give a black solid. A strip of paper soaked in the liquid is a gas detector.",
+      "school": "Lead acetate paper goes black in the presence of the gas, which is how leaks used to be found.",
+      "advanced": "Both the gas and the lead salt are poisonous, so the test survives only as a demonstration, not as practice.",
+      "danger": "Two poisons at once: the gas stops the breathing reflex, and the lead salt damages nerves and does not leave the body again."
+    },
+    "saltpetre-carbon": {
+      "simple": "Saltpetre and charcoal: two thirds of gunpowder. It burns fiercely without any air from outside.",
+      "school": "The saltpetre carries its own oxygen, which is why the mixture burns in a closed tube.",
+      "advanced": "The third part is sulfur, which lowers the ignition temperature. The real reaction is far messier than one equation.",
+      "danger": "This is two thirds of gunpowder. It carries its own oxygen, so smothering it does nothing and a closed container becomes a bomb."
+    },
+    "saltpetre-sulfuricAcid": {
+      "simple": "Heat the two together and nitric acid distils over. This is how it was made for six hundred years.",
+      "school": "The stronger acid drives the weaker one out of its salt, and the weaker one leaves as a vapour.",
+      "advanced": "Today the acid comes from ammonia by the Ostwald process; the old way survives only in laboratories.",
+      "danger": "It distils nitric acid, whose vapour damages the lungs hours later. The hot concentrated acid destroys skin at a touch."
+    },
+    "ammoniumChloride-causticSoda": {
+      "simple": "Two harmless-looking solids, and the smell of a cleaning cupboard fills the room.",
+      "school": "The lye takes the proton back from the ammonium, which becomes ammonia gas again.",
+      "advanced": "This is the standard test for ammonium salts: warm with lye and hold damp red litmus in the vapour."
+    },
+    "ammoniumChloride-quicklime": {
+      "simple": "The classic way to make ammonia gas in a school laboratory, warmed in a dry tube.",
+      "school": "A dry method, so the gas comes off without water to dissolve it again.",
+      "advanced": "The gas is collected upside down, because ammonia is lighter than air and very soluble in water."
+    },
+    "sodiumSulfite-hydrochloricAcid": {
+      "simple": "Acid on this salt gives a sharp gas that smells like a struck match.",
+      "school": "This is how sulfur dioxide is made in a laboratory, and how a wine maker frees it from its preservative.",
+      "advanced": "The same equilibrium works in wine: the bound sulfite is released as the free gas as the pH falls."
+    },
+    "sodiumSulfite-bleach": {
+      "simple": "This is the safe way to destroy leftover bleach before it goes down a drain.",
+      "school": "The sulfite takes the oxygen from the bleach, and nothing dangerous is left.",
+      "advanced": "A standard quench in a laboratory. The reaction is quick and gives off heat, so it is done with plenty of water."
+    },
+    "ironChlorideThree-causticSoda": {
+      "simple": "Brown solution and lye give a rusty brown slime that settles slowly.",
+      "school": "This is essentially rust in the making, and it is how iron is cleared out of drinking water.",
+      "advanced": "Water works dose iron(III) salts to make this floc, which drags dirt and phosphate down with it as it settles."
+    },
+    "ironChlorideThree-copper": {
+      "simple": "This solution eats copper. It is what a hobbyist uses to etch a circuit board.",
+      "school": "Iron(III) is a strong enough oxidant to dissolve copper, which ordinary acids cannot do.",
+      "advanced": "Fe³⁺/Fe²⁺ sits at 0.77 V against 0.34 V for Cu²⁺/Cu, so the copper goes into solution and the iron is reduced."
+    },
+    "sodiumThiosulfate-hydrochloricAcid": {
+      "simple": "A clear liquid slowly goes cloudy yellow. The time it takes is a way to measure reaction speed.",
+      "school": "Fine sulfur forms and clouds the glass. A cross drawn under the beaker disappears, and that is the measurement.",
+      "advanced": "The classic disappearing-cross experiment: plot 1/time against concentration and the straight line gives the rate law."
+    },
+    "sodiumThiosulfate-iodine": {
+      "simple": "Add this salt to brown iodine and the colour disappears cleanly, with nothing left over.",
+      "school": "Photographers called it hypo: it washes the unexposed silver salts out of a film.",
+      "advanced": "The backbone of iodometry. Its end point is sharp, which is why it calibrates so many other measurements."
+    },
+    "ammoniumDichromate-oxygen": {
+      "simple": "Light the orange powder and it erupts like a small volcano, throwing out green ash and sparks.",
+      "school": "It carries its own oxygen, so it keeps going on its own once lit. The green ash is a different chromium compound.",
+      "advanced": "A favourite demonstration that is now largely banned: chromium(VI) is carcinogenic and the ash is thrown around the room.",
+      "danger": "Chromium(VI) causes cancer, and this reaction throws its dust around the whole room. The ash cannot be swept up safely afterwards."
+    },
+    "methane-chlorine": {
+      "simple": "Sunlight on the two gases is enough to start it, and it does not stop at one step.",
+      "school": "Each step swaps one hydrogen for one chlorine, so a mixture of four different products comes out.",
+      "advanced": "A radical chain reaction, and the textbook example of why free-radical halogenation is a poor synthesis: it cannot be stopped cleanly.",
+      "danger": "Sunlight alone sets this off, with no spark and no warning. It makes a mixture of chlorinated gases, and chlorine itself attacks the lungs."
+    },
+    "methane-water": {
+      "simple": "Natural gas and steam make hydrogen. Almost all the world's hydrogen starts here.",
+      "school": "It needs about 800 °C and a nickel catalyst. The carbon ends up as carbon dioxide, which is the problem with it.",
+      "advanced": "Steam reforming makes roughly 9 kg of CO₂ per kg of hydrogen, which is why this hydrogen is called grey.",
+      "danger": "It needs about 800 °C and makes carbon monoxide, which cannot be smelled. Both the heat and the gas belong behind industrial safeguards."
+    },
+    "acetylene-hydrogen": {
+      "simple": "Add hydrogen to the cutting gas and it becomes the dull gas in a camping cylinder.",
+      "school": "The triple bond is filled up step by step. A catalyst decides whether it stops halfway or goes all the way.",
+      "advanced": "A poisoned palladium catalyst stops at the double bond, which is how ethene is cleaned of acetylene before polymerisation."
+    },
+    "phosphorus-chlorine": {
+      "simple": "Phosphorus catches fire in chlorine gas without any flame being brought near.",
+      "school": "Both are so eager that they react on contact. What comes out fumes in damp air.",
+      "advanced": "With more chlorine it goes on to PCl₅. The trichloride is the usual starting point for making phosphate esters.",
+      "danger": "It needs no ignition: the two catch fire on contact. The product fumes in damp air and makes hydrochloric acid in the lungs."
+    },
+    "carbon-water": {
+      "simple": "Steam over glowing coke gives a gas that burns. Towns were lit with it before natural gas.",
+      "school": "The reaction takes heat rather than giving it, so the coke has to be reheated again and again.",
+      "advanced": "Water gas, CO + H₂. The endothermic step had to alternate with blowing air through to heat the bed back up.",
+      "danger": "It makes carbon monoxide, which has no smell and no colour, and which binds to blood 200 times harder than oxygen does. A closed room is lethal."
+    },
+    "carbon-sulfuricAcid": {
+      "simple": "Hot concentrated acid attacks even charcoal, giving two gases and a lot of steam.",
+      "school": "Here the acid is an oxidant rather than a proton donor, which is what concentrated hot sulfuric acid always is.",
+      "advanced": "It shows that the hot concentrated acid is a different reagent from the dilute one, which does nothing to carbon at all.",
+      "danger": "Hot concentrated sulfuric acid destroys skin on contact and spits when it boils. Both gases that come off attack the lungs."
+    },
+    "hydrogenPeroxide-ironChlorideThree": {
+      "simple": "A few drops of the brown solution and the peroxide foams over at once.",
+      "school": "The iron salt is not used up; it only helps the peroxide fall apart much faster.",
+      "advanced": "It runs through Fenton chemistry, making hydroxyl radicals on the way. Those radicals are used to destroy pollutants in water."
+    },
+    "bariumChloride-washingSoda": {
+      "simple": "Two clear liquids give a white cloud. It looks like the sulfate test but it is a different salt.",
+      "school": "Barium carbonate is insoluble too. It was once used as rat poison, because stomach acid dissolves it.",
+      "advanced": "This is the difference that matters with barium: the sulfate passes through the body, the carbonate does not.",
+      "danger": "Barium chloride is poisonous, and so is the carbonate it makes, because stomach acid dissolves it again. Only the sulfate is safe, and this is not it."
+    },
+    "calciumCarbide-nitrogen": {
+      "simple": "Carbide heated in nitrogen gives a fertiliser. The air itself is the raw material.",
+      "school": "Before the Haber-Bosch process, this is how nitrogen from the air was first put into the soil.",
+      "advanced": "The Frank-Caro process, from 1895. It needed about 1,000 °C and far more energy than the route that replaced it."
+    },
+    "acetone-iodine": {
+      "simple": "Iodine and lye dropped into acetone give pale yellow crystals that smell of a hospital.",
+      "school": "This is the iodoform test: it shows that a molecule carries a methyl group next to a double-bonded oxygen.",
+      "advanced": "The CH3CO group is halogenated three times and then cleaved. It was once used as an antiseptic dressing."
+    },
+    "acetone-hydrogen": {
+      "simple": "Add hydrogen to acetone and you get rubbing alcohol back again.",
+      "school": "This is the oxidation run backwards: a ketone takes up hydrogen and becomes an alcohol.",
+      "advanced": "Over a Raney nickel catalyst. The pair shows that oxidation and reduction are the same road in two directions."
+    },
+    "tartaricAcid-causticSoda": {
+      "simple": "The acid of grapes against caustic soda gives a salt and water.",
+      "school": "Two acid groups, so one of it takes two units of lye.",
+      "advanced": "The salt is the one that crystallises in old wine bottles, where it is called cream of tartar."
+    },
+    "tartaricAcid-limestone": {
+      "simple": "Wine acid on limestone fizzes, and a solid settles that is hard to dissolve again.",
+      "school": "This is the deposit that forms in wine barrels and on corks.",
+      "advanced": "Its low solubility is why cold stabilisation works: chill the wine and the tartrate drops out before bottling."
+    },
+    "ammoniumDichromate-water": {
+      "simple": "The orange crystals dissolve to a clear orange liquid. Nothing fizzes, and that is the danger.",
+      "school": "It looks like a harmless dye solution, but chromium(VI) is taken up through the skin.",
+      "advanced": "Chromium(VI) is carcinogenic and mutagenic. Even the dissolved form must not reach a drain.",
+      "danger": "Chromium(VI) is carcinogenic and passes through skin. The solution looks like a harmless orange dye, which is exactly why people handle it carelessly."
+    },
+    "carbonMonoxide-chlorine": {
+      "simple": "Two dangerous gases make a third that was used as a weapon of war.",
+      "school": "It smells faintly of hay, which is why soldiers kept breathing it until it was too late.",
+      "advanced": "The damage appears hours later as the lungs fill with fluid. It is still made industrially for plastics, under heavy containment.",
+      "danger": "This makes phosgene, which killed more people in the First World War than any other gas. Its faint hay smell gives no useful warning, and the lungs fail hours later."
     }
   }
 }

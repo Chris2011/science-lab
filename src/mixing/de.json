@@ -144,7 +144,58 @@
       "iron": "Eisen",
       "magnesiumSulfate": "Bittersalz",
       "magnesiumAcetate": "Magnesiumacetat",
-      "magnesiumCitrate": "Magnesiumcitrat"
+      "magnesiumCitrate": "Magnesiumcitrat",
+      "acetone": "Aceton",
+      "sodiumEthanolate": "Natriumethanolat",
+      "sodiumMethanolate": "Natriummethanolat",
+      "starchIodine": "der blaue Komplex",
+      "glucose": "Traubenzucker",
+      "gluconicAcid": "Gluconsäure",
+      "sodiumOxalate": "Natriumoxalat",
+      "sodiumFormate": "Natriumformiat",
+      "carbonMonoxide": "Kohlenmonoxid",
+      "sodiumTartrate": "Natriumtartrat",
+      "dehydroascorbic": "verbrauchtes Vitamin C",
+      "hydrogenIodide": "Iodwasserstoff",
+      "magnesiumCarbonate": "Magnesiumcarbonat",
+      "potassiumSuperoxide": "Kaliumhyperoxid",
+      "quicklime": "Branntkalk",
+      "lithiumHydroxide": "Lithiumhydroxid",
+      "lithiumNitride": "Lithiumnitrid",
+      "nickelChloride": "Nickelchlorid",
+      "nickelSulfate": "Nickelsulfat",
+      "manganeseOxide": "Manganoxid",
+      "bariumHydroxide": "Barytwasser",
+      "silverNitrate": "Höllenstein",
+      "leadOxide": "Bleiglätte",
+      "slag": "Schlacke",
+      "waterGlass": "Wasserglas",
+      "silicon": "Silicium",
+      "sulfurousAcid": "schweflige Säure",
+      "calciumSulfite": "Calciumsulfit",
+      "sulfurTrioxide": "Schwefeltrioxid",
+      "copperSulfide": "Kupfersulfid",
+      "sulfuricAcid": "Schwefelsäure",
+      "leadSulfide": "Bleiglanz",
+      "nitricAcid": "Salpetersäure",
+      "nitrogen": "Stickstoff",
+      "potassiumBisulfate": "Kaliumhydrogensulfat",
+      "ironHydroxideThree": "Eisen(III)-hydroxid",
+      "copperChloride": "Kupferchlorid",
+      "sulfur": "Schwefel",
+      "sodiumTetrathionate": "Natriumtetrathionat",
+      "sodiumIodide": "Natriumiodid",
+      "chromiumOxide": "Chromoxid",
+      "chloromethane": "Chlormethan",
+      "ethane": "Ethan",
+      "phosphorusTrichloride": "Phosphortrichlorid",
+      "bariumCarbonate": "Bariumcarbonat",
+      "calciumCyanamide": "Kalkstickstoff",
+      "iodoform": "Iodoform",
+      "isopropanol": "Isopropanol",
+      "calciumTartrate": "Calciumtartrat",
+      "ammoniumDichromate": "Ammoniumdichromat",
+      "phosgene": "Phosgen"
     }
   },
   "reagent": {
@@ -202,7 +253,28 @@
     "methane": { "name": "Erdgas" },
     "acetylene": { "name": "Acetylen" },
     "iodine": { "name": "Iod" },
-    "phosphorus": { "name": "Phosphor" }
+    "phosphorus": { "name": "Phosphor" },
+    "isopropanol": { "name": "Isopropanol" },
+    "acetone": { "name": "Aceton" },
+    "starch": { "name": "Stärke" },
+    "formicAcid": { "name": "Ameisensäure" },
+    "tartaricAcid": { "name": "Weinsäure" },
+    "vitaminC": { "name": "Vitamin C" },
+    "sodaWater": { "name": "Sprudelwasser" },
+    "nickel": { "name": "Nickel" },
+    "manganese": { "name": "Mangan" },
+    "barium": { "name": "Barium" },
+    "lithium": { "name": "Lithium" },
+    "saltpetre": { "name": "Salpeter" },
+    "ammoniumChloride": { "name": "Salmiak" },
+    "sodiumSulfite": { "name": "Natriumsulfit" },
+    "ironChlorideThree": { "name": "Eisen(III)-chlorid" },
+    "ammoniumDichromate": { "name": "Ammoniumdichromat" },
+    "sodiumThiosulfate": { "name": "Fixiersalz" },
+    "carbonMonoxide": { "name": "Kohlenmonoxid" },
+    "sulfurDioxide": { "name": "Schwefeldioxid" },
+    "hydrogenSulfide": { "name": "Schwefelwasserstoff" },
+    "silica": { "name": "Quarzsand" }
   },
   "mix": {
     "hydrochloricAcid-causticSoda": {
@@ -641,6 +713,372 @@
       "simple": "Zitronensaft auf Magnesium blubbert sanft. Das entstehende Salz wird als Nahrungsergänzung verkauft.",
       "school": "Drei Säuregruppen an der Zitronensäure heißt: Zwei davon werden von drei Magnesium verbraucht.",
       "advanced": "Magnesiumcitrat wird besser aufgenommen als das Oxid, darum nutzen Präparate es trotz höherer Kosten."
+    },
+    "isopropanol-oxygen": {
+      "simple": "Der Alkohol aus dem Verbandskasten brennt mit blasser blauer Flamme und lässt nichts zurück.",
+      "school": "Er verbrennt vollständig, es gehen also nur Kohlendioxid und Wasser in die Luft.",
+      "advanced": "ΔH = −2.006 kJ/mol. Er dient als Brennstoff in kleinen Brennern, weil er keine Rückstände am Glas hinterlässt."
+    },
+    "isopropanol-potassiumPermanganate": {
+      "simple": "Die violette Farbe verschwindet, und der Geruch wird zu Nagellackentferner. Das ist entstehendes Aceton.",
+      "school": "Der Alkohol verliert zwei Wasserstoffatome und wird zum Keton. So stellt ein Labor Aceton aus dem Alkohol her.",
+      "advanced": "Sekundäre Alkohole werden zu Ketonen oxidiert und bleiben dort stehen, weil an diesem Kohlenstoff kein Wasserstoff mehr sitzt."
+    },
+    "alcohol-sodium": {
+      "simple": "Das Metall sinkt, statt herumzuflitzen, und Wasserstoff strömt gleichmäßig ab.",
+      "school": "Alkohol reagiert wie Wasser, nur langsamer, weil die OH-Gruppe an einer Kohlenstoffkette sitzt.",
+      "advanced": "Das Produkt ist eine starke Base für Synthesen. Das ist zugleich der sicherste Weg, Natriumreste zu vernichten.",
+      "danger": "Der entweichende Wasserstoff entzündet sich an jedem Funken, und Natriumreste unter der Flüssigkeit reagieren weiter mit Wasser. Alles davon gehört nicht in die Nähe eines Ausgusses."
+    },
+    "methanol-sodium": {
+      "simple": "Wie Spiritus und Natrium, nur schneller. Hier ist alles gefährlich: das Metall, die Flüssigkeit und das Gas.",
+      "school": "Die OH-Gruppe des Methanols gibt ihren Wasserstoff bereitwilliger ab als die des Ethanols, darum läuft es zügiger.",
+      "advanced": "Das Produkt ist die Standardbase für Esterreaktionen und wird im selben Kolben gemacht und verbraucht.",
+      "danger": "Drei Gefahren auf einmal: Methanol macht getrunken blind, Natrium brennt auf Wasser, und der entweichende Wasserstoff entzündet sich an einem Funken."
+    },
+    "glycerol-oxygen": {
+      "simple": "Glycerin brennt langsam mit weicher Flamme und fast ohne Rauch.",
+      "school": "Es verbrennt zu nichts als Kohlendioxid und Wasser, darum ist es in Seifen und Lebensmitteln unbedenklich.",
+      "advanced": "ΔH = −1.654 kJ/mol. Mit einem starken Oxidationsmittel statt Luft läuft dieselbe Reaktion in Sekundenbruchteilen."
+    },
+    "acetone-oxygen": {
+      "simple": "Nagellackentferner brennt bereitwillig mit gelber Flamme. Der Dampf fängt weit weg von der Flüssigkeit Feuer.",
+      "school": "Aceton verdunstet schnell, es brennt also der Dampf über der Flüssigkeit, nicht die Flüssigkeit selbst.",
+      "advanced": "Flammpunkt −20 °C: Bei jeder Zimmertemperatur ist genug Dampf zum Zünden da, darum bleibt die Flasche zu."
+    },
+    "starch-iodine": {
+      "simple": "Ein Tropfen Iod auf eine Kartoffel wird tiefblauschwarz. Das ist der Stärkenachweis, und er geht auch auf Brot.",
+      "school": "Das Iod schlüpft in die aufgewickelte Stärkekette. Die Farbe gehört dem Paar, keinem von beiden allein.",
+      "advanced": "Die Helix der Amylose nimmt eine Polyiodidkette auf, und die absorbiert Licht, das die Einzelteile nicht absorbieren."
+    },
+    "starch-water": {
+      "simple": "Kocht man Stärke in Wasser, wird Kleister daraus; kocht man weiter, wird sie süß.",
+      "school": "Die lange Kette wird in ihre Zuckerbausteine zerschnitten. Dein Speichel tut dasselbe mit einem Enzym – darum schmeckt gekautes Brot süß.",
+      "advanced": "Säure oder das Enzym Amylase hydrolysiert die glycosidischen Bindungen. Die Gleichung steht je Baustein, weil die Kettenlänge schwankt."
+    },
+    "glucose-hydrogenPeroxide": {
+      "simple": "Das Peroxid macht aus Traubenzucker eine milde Säure. Kein Sprudeln, nichts zu sehen.",
+      "school": "Die Aldehydgruppe des Zuckers wird zur Säuregruppe oxidiert. Honig tut das langsam von selbst.",
+      "advanced": "Bienen fügen Glucoseoxidase zu, die Gluconsäure und Peroxid zugleich bildet. Beides zusammen macht Honig haltbar."
+    },
+    "oxalicAcid-causticSoda": {
+      "simple": "Die Säure des Rhabarbers gegen Natronlauge ergibt ein Salz und Wasser.",
+      "school": "Oxalsäure hat zwei Säuregruppen, eine davon braucht also zwei Einheiten Lauge.",
+      "advanced": "pKs 1,25 und 4,14, weit genug auseinander, dass eine Titration zwei getrennte Stufen zeigt."
+    },
+    "formicAcid-causticSoda": {
+      "simple": "Die Säure des Ameisenbisses, neutralisiert. Übrig bleibt ein Salz, mit dem Straßen enteist werden.",
+      "school": "Die einfachste aller Carbonsäuren und zugleich die stärkste von ihnen.",
+      "advanced": "pKs 3,75, etwa zehnmal stärker als Essigsäure, weil keine Kohlenstoffkette Elektronen zur Gruppe schiebt."
+    },
+    "formicAcid-sulfuricAcid": {
+      "simple": "Die starke Säure entzieht der schwachen das Wasser, und übrig bleibt ein Gas, das man weder riecht noch sieht.",
+      "school": "So wird Kohlenmonoxid im Labor gemacht. Die Schwefelsäure wird nicht verbraucht, sie nimmt nur das Wasser.",
+      "advanced": "Eine Dehydratisierung, keine Redoxreaktion: HCOOH verliert H₂O und lässt CO zurück. Die Säure wirkt zugleich als Katalysator und Trockenmittel.",
+      "danger": "Das ist ein Weg, Kohlenmonoxid herzustellen, das man weder riechen noch sehen kann. Außerhalb eines Abzugs füllt es den Raum ohne jedes Anzeichen."
+    },
+    "tartaricAcid-bakingSoda": {
+      "simple": "Das ist Backpulver bei der Arbeit. Trocken liegen beide beieinander, Wasser startet das Sprudeln.",
+      "school": "Die Säure der Trauben gibt ihre Protonen an das Hydrogencarbonat ab, und das Gas hebt den Teig.",
+      "advanced": "Weinsäure war die ursprüngliche Säure im Backpulver. Heutige nehmen Phosphate, die langsamer reagieren und die Rührschüssel überstehen."
+    },
+    "vitaminC-iodine": {
+      "simple": "Tropft man Iod in Vitamin C, verschwindet die braune Farbe. So wird das Vitamin im Saft gezählt.",
+      "school": "Das Vitamin gibt dem Iod zwei Elektronen und wird dabei verbraucht. Bleibt das Braun stehen, ist keines mehr da.",
+      "advanced": "Iodometrische Titration. Mit Stärke als Indikator ist der Endpunkt scharf, weil der blaue Komplex erscheint, sobald Iod frei bleibt."
+    },
+    "vitaminC-ironChlorideThree": {
+      "simple": "Die gelbbraune Lösung wird blass. Das Vitamin hat das Eisen verändert.",
+      "school": "Vitamin C gibt dem Eisen Elektronen, und genau das tut es auch im Darm: Es macht Eisen aufnehmbar.",
+      "advanced": "Fe³⁺ wird zu Fe²⁺, der Form, die der Körper aufnehmen kann. Darum hebt Zitrusfrucht zum Essen die Eisenaufnahme."
+    },
+    "sodaWater-limewater": {
+      "simple": "Sprudelwasser in klares Kalkwasser gegossen trübt es sofort.",
+      "school": "Die Kohlensäure des Wassers bildet Kalk, der sich kaum löst und das Glas trübt.",
+      "advanced": "Dasselbe Gleichgewicht baut Tropfsteine, nur läuft es dort andersherum, wenn das Wasser sein gelöstes Gas verliert."
+    },
+    "sodaWater-magnesium": {
+      "simple": "Magnesium in Sprudelwasser gibt feine Bläschen, viel sanfter als in Essig.",
+      "school": "Selbst diese sehr schwache Säure greift das Metall an, weil Magnesium seine Elektronen so bereitwillig abgibt.",
+      "advanced": "Kohlensäure macht nur etwa 0,2 Prozent des gelösten Gases aus, das Tempo hängt also davon ab, wie schnell sie nachgebildet wird."
+    },
+    "potassium-oxygen": {
+      "simple": "Kalium an der Luft verbrannt gibt nicht das erwartete Oxid, sondern ein gelb-oranges Pulver.",
+      "school": "Das große weiche Metall bildet stattdessen das Hyperoxid. Es gibt Sauerstoff zurück, sobald es feuchten Atem trifft.",
+      "advanced": "Darum steckt KO₂ in Atemgeräten für U-Boote und Gruben: Es nimmt CO₂ und Wasser auf und gibt dafür O₂ ab.",
+      "danger": "Brennendes Kalium lässt sich weder mit Wasser noch mit einem Kohlendioxidlöscher löschen, weil es mit beidem reagiert. Das zurückbleibende Hyperoxid entzündet alles Feuchte."
+    },
+    "potassium-hydrochloricAcid": {
+      "simple": "Kalium in Säure reagiert noch heftiger als in Wasser: Es knallt und schleudert brennendes Metall.",
+      "school": "Die Säure liefert Protonen weit schneller als Wasser, darum passiert alles, was auf Wasser geschieht, hier rascher.",
+      "advanced": "Das Salz wird als natriumarmes Speisesalz verkauft, aber der Weg dorthin ist einer der heftigsten im Schullabor.",
+      "danger": "Kalium in Säure ist heftiger als in Wasser: Es explodiert und schleudert brennendes Metall und Säure zugleich. Ein erbsengroßes Stück ist schon zu viel."
+    },
+    "calcium-oxygen": {
+      "simple": "Calcium brennt mit ziegelroter Flamme und lässt das weiße Pulver zurück, das Maurer Branntkalk nennen.",
+      "school": "Das Metall nimmt den Sauerstoff direkt aus der Luft. Seine Flammenfarbe ist dieselbe, die rotes Feuerwerk macht.",
+      "advanced": "Das Rot stammt von CaOH- und CaCl-Radikalen in der Flamme, nicht vom Calciumatom selbst."
+    },
+    "calcium-hydrochloricAcid": {
+      "simple": "Calcium löst sich zügig in Säure, mit vielen Blasen und warmem Glas.",
+      "school": "Schneller als Calcium in Wasser, weil Säure weit mehr Protonen anzubieten hat.",
+      "advanced": "Standardpotential −2,87 V, nahe dem des Natriums, aber die Oxidhaut des Calciums hält die Reaktion im Zaum."
+    },
+    "lithium-water": {
+      "simple": "Das leichteste Metall überhaupt schwimmt und zischt, fängt aber nicht so Feuer wie Natrium.",
+      "school": "Lithium reagiert am ruhigsten der Alkalimetalle, obwohl es sein Elektron von allen am bereitwilligsten abgibt.",
+      "advanced": "Sein Schmelzpunkt ist hoch und sein Produkt wenig löslich, eine Kruste bremst also: Potential ist nicht Geschwindigkeit."
+    },
+    "lithium-nitrogen": {
+      "simple": "Lithium ist das einzige seiner Familie, das mit dem Stickstoff der Luft reagiert, und wird dabei rotbraun.",
+      "school": "Schon bei Zimmertemperatur bindet es langsam Stickstoff, darum läuft Lithium an der Luft schneller an als erwartet.",
+      "advanced": "Sein kleines Ion bildet ein stabiles Nitridgitter, was den größeren Alkalimetallen nicht gelingt. Mit Wasser gibt das Nitrid Ammoniak."
+    },
+    "nickel-hydrochloricAcid": {
+      "simple": "Nickel löst sich langsam in Säure, und die Flüssigkeit wird apfelgrün.",
+      "school": "Es steht knapp über Wasserstoff in der Reihe, reagiert also, lässt sich aber Zeit.",
+      "advanced": "Standardpotential −0,26 V. Nickel ist eine häufige Ursache von Kontaktallergie, darum werden seine Salze mit Handschuhen angefasst."
+    },
+    "nickel-copperSulfate": {
+      "simple": "Eine Nickelmünze in blauer Lösung nimmt langsam Kupferfarbe an.",
+      "school": "Nickel gibt Elektronen bereitwilliger ab als Kupfer und verdrängt es darum aus der Lösung.",
+      "advanced": "Die Differenz beträgt nur 0,60 V und Nickel passiviert leicht, darum läuft es viel langsamer als dieselbe Reaktion mit Zink."
+    },
+    "manganese-hydrochloricAcid": {
+      "simple": "Mangan löst sich bereitwillig und gibt eine blassrosa Lösung.",
+      "school": "Es ist eines der reaktiveren Alltagsmetalle, obwohl es aussieht wie gewöhnlicher Stahl.",
+      "advanced": "Standardpotential −1,19 V, deutlich über Eisen, darum wird Mangan Stahl zugesetzt, um Sauerstoff und Schwefel abzufangen."
+    },
+    "manganese-oxygen": {
+      "simple": "Mangan verbrennt mit hellen Funken und lässt ein dunkelbraunes Pulver zurück.",
+      "school": "Das Pulver enthält Mangan in zwei verschiedenen Zuständen zugleich, darum ist es so dunkel.",
+      "advanced": "Mn₃O₄ ist ein Spinell mit Mn²⁺ und Mn³⁺. An Luft erhitzt enden alle anderen Manganoxide als dieses."
+    },
+    "barium-water": {
+      "simple": "Barium reagiert mit Wasser wie Calcium, nur schneller, und alles daran ist giftig.",
+      "school": "Die entstehende Lauge fängt Kohlendioxid ab, weil das gebildete Carbonat so unlöslich ist.",
+      "advanced": "Lösliche Bariumverbindungen blockieren Kaliumkanäle und sind schon in Milligramm giftig – anders als das unlösliche Sulfat.",
+      "danger": "Barium vergiftet in Milligramm, weil es die Kaliumkanäle des Körpers blockiert, und die zurückbleibende Lauge ist ätzend. Eine sichere Hausversion davon gibt es nicht."
+    },
+    "barium-sulfuricAcid": {
+      "simple": "Das Metall reagiert kaum: Es bildet sich eine weiße Kruste, und die versiegelt es.",
+      "school": "Das entstehende Salz löst sich nicht, bedeckt das Metall und hält die Säure fern. Das ist Passivierung.",
+      "advanced": "Im Gegensatz dazu Barium in Salzsäure, wo das Salz löslich ist und das Metall vollständig aufgezehrt wird.",
+      "danger": "Lösliches Barium ist schon in Milligramm giftig, und gleichzeitig entweicht Wasserstoff. Unter der weißen Kruste reagiert das Metall weiter."
+    },
+    "silver-nitricAcid": {
+      "simple": "Silber löst sich in dieser einen Säure, es steigen braune Dämpfe auf, und die klare Flüssigkeit färbt Haut schwarz.",
+      "school": "So wird Silber von Gold getrennt, das diese Säure nicht angreift.",
+      "advanced": "Das Salz hieß Höllenstein und diente zum Wegätzen von Warzen. Es schwärzt Haut, weil Licht es zu Silbermetall reduziert.",
+      "danger": "Das braune Gas schädigt die Lunge mit Stunden Verzögerung, wenn es sich längst zu spät anfühlt. Die Säure selbst zerstört Haut bei Berührung."
+    },
+    "lead-oxygen": {
+      "simple": "Erhitztes Blei wird an der Oberfläche gelborange. Dieses Pulver war früher in jedem Farbtopf.",
+      "school": "Bleiglätte steckte jahrhundertelang in Farben, Glasuren und Glas, bevor die Bleivergiftung verstanden war.",
+      "advanced": "Sie steckt bis heute im Bleiakku, wo sie das Ausgangsmaterial für beide Platten ist.",
+      "danger": "Bleioxidstaub wird über die Lunge aufgenommen und verlässt den Körper nie ganz. Kinder schädigt schon, was Erwachsene nicht bemerken würden."
+    },
+    "quicklime-silica": {
+      "simple": "Im Ofen schmelzen Branntkalk und Sand zu Schlacke, die auf dem Eisen schwimmt und den Schmutz mitnimmt.",
+      "school": "Darum kommt überhaupt Kalkstein in einen Hochofen: Er holt den Sand aus dem Erz.",
+      "advanced": "Die Schlacke schmilzt um 1.400 °C und wird getrennt abgestochen. Gemahlen geht sie in Zement."
+    },
+    "quicklime-carbonDioxide": {
+      "simple": "Branntkalk, der offen liegen bleibt, wird langsam wieder zu dem Stein, aus dem er kam.",
+      "school": "Das ist die zweite Hälfte des Kalkkreislaufs, und so härtet Kalkmörtel in einer Wand.",
+      "advanced": "Römischer Mörtel band so ab und bindet noch immer ab: Die Reaktion läuft über Jahrzehnte nach innen."
+    },
+    "silica-washingSoda": {
+      "simple": "Schmilzt man Sand mit Soda, löst sich das Ergebnis in Wasser. Das ist flüssiges Glas.",
+      "school": "Es ist der erste Schritt der Glasherstellung, und für sich dient es zum Festigen von Stein und Papier.",
+      "advanced": "Gewöhnliches Glas braucht zusätzlich Kalk; ohne ihn würde das Glas sich langsam in Wasser auflösen."
+    },
+    "silica-carbon": {
+      "simple": "Sand und Koks im Elektroofen geben das Silicium, aus dem jeder Chip besteht.",
+      "school": "Der Kohlenstoff nimmt dem Sand den Sauerstoff. Es braucht etwa 2.000 °C und sehr viel Strom.",
+      "advanced": "Das gibt metallurgisches Silicium mit etwa 98 Prozent. Chips brauchen elf weitere Neunen, dafür sind mehrere Schritte nötig.",
+      "danger": "Es braucht etwa 2.000 °C im Elektroofen, und das entweichende Kohlenmonoxid ist geruchlos und tödlich. Nichts daran lässt sich verkleinern."
+    },
+    "carbonMonoxide-oxygen": {
+      "simple": "Das Gas, das man nicht riecht, brennt mit blassblauer Flamme. Sie macht das Flackern über einem Koksfeuer.",
+      "school": "Es verbrennt zu Kohlendioxid und gibt viel Wärme ab, darum gehört es zum Heizgas eines Ofens.",
+      "advanced": "ΔH = −283 kJ/mol. Die blaue Flamme über einem Kohlefeuer ist diese Reaktion: Sie verbrennt das CO, das weiter unten entstand.",
+      "danger": "Kohlenmonoxid warnt überhaupt nicht: kein Geruch, keine Farbe, kein Geschmack. Menschen schlafen ein und wachen nicht wieder auf."
+    },
+    "sulfurDioxide-water": {
+      "simple": "Das Gas eines brennenden Streichholzes löst sich in Wasser und macht es sauer. Das ist saurer Regen im Glas.",
+      "school": "Die entstehende Säure ist schwach, reicht aber, um Kalksteinbauten anzugreifen und Bäume zu töten.",
+      "advanced": "Sie liegt überwiegend als gelöstes SO₂ vor; die freie Säure wurde nie isoliert. Ihre Salze, die Sulfite, gibt es dagegen wirklich."
+    },
+    "sulfurDioxide-limestone": {
+      "simple": "Gemahlener Kalkstein fängt das Gas ab, bevor es den Schornstein verlässt. So wurden Kraftwerke sauber.",
+      "school": "Der Stein bindet den Schwefel zu einem Feststoff. Weiter oxidiert wird daraus der Gips in Rigipsplatten.",
+      "advanced": "Die Rauchgasentschwefelung holt über 90 Prozent heraus, und der Gips wird verkauft statt deponiert."
+    },
+    "sulfurDioxide-oxygen": {
+      "simple": "Zwei Gase ergeben ein drittes, und aus dem wird Schwefelsäure, die meistproduzierte Chemikalie überhaupt.",
+      "school": "Es läuft nur mit Katalysator. Das ist der mittlere Schritt des Kontaktverfahrens.",
+      "advanced": "Vanadiumpentoxid bei etwa 450 °C. Kälter gäbe mehr Ausbeute, aber zu langsam; das ist der Kompromiss.",
+      "danger": "Was dabei entsteht, reagiert mit jedem Wasser, auch dem in deiner Lunge, und wird dort zu Schwefelsäure. Schon die Dämpfe sind ätzend."
+    },
+    "hydrogenSulfide-oxygen": {
+      "simple": "Das Gas, das nach faulen Eiern riecht, brennt mit blauer Flamme und einem neuen, scharfen Geruch.",
+      "school": "Es verbrennt zu Schwefeldioxid und Wasser. Mit zu wenig Luft setzt sich stattdessen gelber Schwefel ab.",
+      "advanced": "Das Claus-Verfahren nutzt das absichtlich: Ein Teil wird verbrannt, der Rest umgesetzt, um elementaren Schwefel zurückzugewinnen.",
+      "danger": "Das Gas explodiert mit Luft über einen weiten Bereich, und wozu es verbrennt, greift die Lunge ebenfalls an. In Kanälen sterben daran jedes Jahr Menschen."
+    },
+    "hydrogenSulfide-copperSulfate": {
+      "simple": "Blaue Lösung und das Faule-Eier-Gas geben sofort einen schwarzen Feststoff.",
+      "school": "So wies man Kupfer nach, bevor es Geräte gab: Das schwarze Sulfid erscheint noch in winzigen Mengen.",
+      "advanced": "Löslichkeitsprodukt 10⁻³⁶. Der klassische Trennungsgang beruht darauf, dass diese Sulfide bei verschiedenen pH-Werten ausfallen.",
+      "danger": "Schwefelwasserstoff betäubt binnen Minuten den Geruchssinn, die Warnung verschwindet also, während die Gefahr wächst. Er tötet so leicht wie Blausäure."
+    },
+    "hydrogenSulfide-leadNitrate": {
+      "simple": "Klare Flüssigkeit und das Gas geben einen schwarzen Feststoff. Ein damit getränkter Papierstreifen ist ein Gasmelder.",
+      "school": "Bleiacetatpapier wird in Gegenwart des Gases schwarz, so fand man früher Lecks.",
+      "advanced": "Sowohl das Gas als auch das Bleisalz sind giftig, darum lebt der Test nur noch als Demonstration fort.",
+      "danger": "Zwei Gifte auf einmal: Das Gas schaltet den Atemreflex aus, und das Bleisalz schädigt Nerven und verlässt den Körper nicht wieder."
+    },
+    "saltpetre-carbon": {
+      "simple": "Salpeter und Holzkohle: zwei Drittel des Schwarzpulvers. Es brennt heftig, ganz ohne Luft von außen.",
+      "school": "Der Salpeter bringt seinen eigenen Sauerstoff mit, darum brennt die Mischung auch im geschlossenen Rohr.",
+      "advanced": "Der dritte Teil ist Schwefel, der die Zündtemperatur senkt. Die wirkliche Reaktion ist weit unordentlicher als eine Gleichung.",
+      "danger": "Das sind zwei Drittel des Schwarzpulvers. Es bringt seinen Sauerstoff mit, Ersticken hilft also nicht, und ein geschlossener Behälter wird zur Bombe."
+    },
+    "saltpetre-sulfuricAcid": {
+      "simple": "Erhitzt man beide zusammen, destilliert Salpetersäure über. So wurde sie sechshundert Jahre lang gemacht.",
+      "school": "Die stärkere Säure treibt die schwächere aus ihrem Salz, und die schwächere entweicht als Dampf.",
+      "advanced": "Heute kommt die Säure über das Ostwald-Verfahren aus Ammoniak; der alte Weg lebt nur noch im Labor.",
+      "danger": "Dabei destilliert Salpetersäure über, deren Dampf die Lunge erst Stunden später schädigt. Die heiße konzentrierte Säure zerstört Haut bei Berührung."
+    },
+    "ammoniumChloride-causticSoda": {
+      "simple": "Zwei harmlos aussehende Feststoffe, und der Geruch des Putzschranks füllt den Raum.",
+      "school": "Die Lauge nimmt dem Ammonium das Proton wieder ab, und es wird zurück zu Ammoniakgas.",
+      "advanced": "Das ist der Standardnachweis für Ammoniumsalze: mit Lauge erwärmen und feuchtes rotes Lackmuspapier in den Dampf halten."
+    },
+    "ammoniumChloride-quicklime": {
+      "simple": "Der klassische Weg, im Schullabor Ammoniakgas zu machen, im trockenen Rohr erwärmt.",
+      "school": "Ein trockenes Verfahren, das Gas entweicht also, ohne sich gleich wieder in Wasser zu lösen.",
+      "advanced": "Aufgefangen wird kopfüber, weil Ammoniak leichter als Luft und sehr gut wasserlöslich ist."
+    },
+    "sodiumSulfite-hydrochloricAcid": {
+      "simple": "Säure auf dieses Salz gibt ein scharfes Gas, das nach angerissenem Streichholz riecht.",
+      "school": "So wird Schwefeldioxid im Labor gemacht, und so setzt ein Winzer es aus seinem Konservierungsmittel frei.",
+      "advanced": "Im Wein gilt dasselbe Gleichgewicht: Das gebundene Sulfit wird als freies Gas frei, wenn der pH sinkt."
+    },
+    "sodiumSulfite-bleach": {
+      "simple": "So vernichtet man Chlorreinigerreste sicher, bevor sie in den Ausguss gehen.",
+      "school": "Das Sulfit nimmt dem Reiniger den Sauerstoff, und es bleibt nichts Gefährliches übrig.",
+      "advanced": "Ein Standardabbruch im Labor. Die Reaktion ist schnell und gibt Wärme ab, darum mit reichlich Wasser."
+    },
+    "ironChlorideThree-causticSoda": {
+      "simple": "Braune Lösung und Lauge geben einen rostbraunen Schleim, der sich langsam absetzt.",
+      "school": "Das ist im Grunde entstehender Rost, und so wird Eisen aus Trinkwasser geholt.",
+      "advanced": "Wasserwerke dosieren Eisen(III)-salze, um diese Flocke zu erzeugen, die Schmutz und Phosphat beim Absinken mitnimmt."
+    },
+    "ironChlorideThree-copper": {
+      "simple": "Diese Lösung frisst Kupfer. Damit ätzt ein Bastler eine Leiterplatte.",
+      "school": "Eisen(III) ist ein starkes genug Oxidationsmittel, um Kupfer zu lösen, was gewöhnliche Säuren nicht schaffen.",
+      "advanced": "Fe³⁺/Fe²⁺ liegt bei 0,77 V gegen 0,34 V für Cu²⁺/Cu, das Kupfer geht also in Lösung und das Eisen wird reduziert."
+    },
+    "sodiumThiosulfate-hydrochloricAcid": {
+      "simple": "Eine klare Flüssigkeit wird langsam gelblich trüb. Die Zeit bis dahin misst die Reaktionsgeschwindigkeit.",
+      "school": "Feiner Schwefel entsteht und trübt das Glas. Ein Kreuz unter dem Becher verschwindet, und das ist die Messung.",
+      "advanced": "Der klassische Kreuzversuch: 1/Zeit gegen Konzentration aufgetragen ergibt eine Gerade und damit das Geschwindigkeitsgesetz."
+    },
+    "sodiumThiosulfate-iodine": {
+      "simple": "Gibt man dieses Salz zu braunem Iod, verschwindet die Farbe sauber, ohne Rest.",
+      "school": "Fotografen nannten es Fixiersalz: Es wäscht die unbelichteten Silbersalze aus dem Film.",
+      "advanced": "Das Rückgrat der Iodometrie. Sein Endpunkt ist scharf, darum eicht es so viele andere Messungen."
+    },
+    "ammoniumDichromate-oxygen": {
+      "simple": "Zündet man das orange Pulver an, bricht es wie ein kleiner Vulkan aus und wirft grüne Asche und Funken.",
+      "school": "Es bringt seinen Sauerstoff selbst mit und läuft darum allein weiter. Die grüne Asche ist eine andere Chromverbindung.",
+      "advanced": "Ein beliebter Versuch, der heute weitgehend verboten ist: Chrom(VI) ist krebserregend, und die Asche fliegt durch den Raum.",
+      "danger": "Chrom(VI) erzeugt Krebs, und diese Reaktion verteilt seinen Staub im ganzen Raum. Die Asche lässt sich danach nicht mehr sicher aufkehren."
+    },
+    "methane-chlorine": {
+      "simple": "Sonnenlicht auf die beiden Gase genügt zum Start, und es bleibt nicht bei einem Schritt.",
+      "school": "Jeder Schritt tauscht einen Wasserstoff gegen ein Chlor, am Ende steht ein Gemisch aus vier Produkten.",
+      "advanced": "Eine radikalische Kettenreaktion und das Lehrbuchbeispiel, warum radikalische Halogenierung eine schlechte Synthese ist: Sie lässt sich nicht sauber anhalten.",
+      "danger": "Sonnenlicht allein löst es aus, ohne Funken und ohne Vorwarnung. Es entsteht ein Gemisch chlorierter Gase, und Chlor selbst greift die Lunge an."
+    },
+    "methane-water": {
+      "simple": "Erdgas und Wasserdampf ergeben Wasserstoff. Fast aller Wasserstoff der Welt beginnt hier.",
+      "school": "Es braucht etwa 800 °C und einen Nickelkatalysator. Der Kohlenstoff endet als Kohlendioxid, und das ist das Problem daran.",
+      "advanced": "Die Dampfreformierung erzeugt rund 9 kg CO₂ je kg Wasserstoff, darum heißt dieser Wasserstoff grau.",
+      "danger": "Es braucht etwa 800 °C und erzeugt Kohlenmonoxid, das man nicht riechen kann. Hitze und Gas gehören hinter industrielle Schutzeinrichtungen."
+    },
+    "acetylene-hydrogen": {
+      "simple": "Gibt man dem Schneidgas Wasserstoff zu, wird daraus das harmlose Gas einer Campingflasche.",
+      "school": "Die Dreifachbindung wird Schritt für Schritt aufgefüllt. Ein Katalysator entscheidet, ob auf halbem Weg Schluss ist.",
+      "advanced": "Ein vergifteter Palladiumkatalysator stoppt bei der Doppelbindung, so wird Ethen vor der Polymerisation von Acetylen befreit."
+    },
+    "phosphorus-chlorine": {
+      "simple": "Phosphor entzündet sich in Chlorgas, ohne dass eine Flamme in die Nähe kommt.",
+      "school": "Beide sind so begierig, dass sie bei Berührung reagieren. Was herauskommt, raucht an feuchter Luft.",
+      "advanced": "Mit mehr Chlor geht es weiter zu PCl₅. Das Trichlorid ist der übliche Ausgangsstoff für Phosphatester.",
+      "danger": "Es braucht keine Zündung: Die beiden entzünden sich bei Berührung. Das Produkt raucht an feuchter Luft und bildet in der Lunge Salzsäure."
+    },
+    "carbon-water": {
+      "simple": "Wasserdampf über glühendem Koks gibt ein brennbares Gas. Damit wurden Städte beleuchtet, vor dem Erdgas.",
+      "school": "Die Reaktion verbraucht Wärme, statt sie abzugeben, der Koks muss also immer wieder nachgeheizt werden.",
+      "advanced": "Wassergas, CO + H₂. Der endotherme Schritt musste sich damit abwechseln, Luft durchzublasen, um das Bett wieder aufzuheizen.",
+      "danger": "Es entsteht Kohlenmonoxid, geruchlos und farblos, das 200-mal stärker an Blut bindet als Sauerstoff. In einem geschlossenen Raum ist das tödlich."
+    },
+    "carbon-sulfuricAcid": {
+      "simple": "Heiße konzentrierte Säure greift sogar Holzkohle an und gibt zwei Gase und viel Dampf.",
+      "school": "Hier wirkt die Säure als Oxidationsmittel statt als Protonenspender, und das ist sie heiß und konzentriert immer.",
+      "advanced": "Das zeigt, dass die heiße konzentrierte Säure ein anderes Reagenz ist als die verdünnte, die Kohlenstoff gar nichts tut.",
+      "danger": "Heiße konzentrierte Schwefelsäure zerstört Haut bei Berührung und spritzt beim Sieden. Beide entweichenden Gase greifen die Lunge an."
+    },
+    "hydrogenPeroxide-ironChlorideThree": {
+      "simple": "Ein paar Tropfen der braunen Lösung, und das Peroxid schäumt sofort über.",
+      "school": "Das Eisensalz wird nicht verbraucht, es hilft dem Peroxid nur, viel schneller zu zerfallen.",
+      "advanced": "Es läuft über die Fenton-Chemie und bildet dabei Hydroxylradikale. Mit denen werden Schadstoffe in Wasser zerstört."
+    },
+    "bariumChloride-washingSoda": {
+      "simple": "Zwei klare Flüssigkeiten geben eine weiße Wolke. Sieht aus wie der Sulfatnachweis, ist aber ein anderes Salz.",
+      "school": "Bariumcarbonat ist ebenfalls unlöslich. Es diente einst als Rattengift, weil Magensäure es auflöst.",
+      "advanced": "Das ist der Unterschied, auf den es bei Barium ankommt: Das Sulfat geht durch den Körper hindurch, das Carbonat nicht.",
+      "danger": "Bariumchlorid ist giftig, und das entstehende Carbonat ebenso, weil Magensäure es wieder auflöst. Nur das Sulfat ist unbedenklich, und darum geht es hier nicht."
+    },
+    "calciumCarbide-nitrogen": {
+      "simple": "Karbid in Stickstoff erhitzt gibt Dünger. Der Rohstoff ist die Luft selbst.",
+      "school": "Vor dem Haber-Bosch-Verfahren kam so zum ersten Mal Stickstoff aus der Luft in den Boden.",
+      "advanced": "Das Frank-Caro-Verfahren von 1895. Es brauchte etwa 1.000 °C und weit mehr Energie als der Weg, der es ablöste."
+    },
+    "acetone-iodine": {
+      "simple": "Iod und Lauge in Aceton getropft geben blassgelbe Kristalle, die nach Krankenhaus riechen.",
+      "school": "Das ist die Iodoformprobe: Sie zeigt, dass ein Molekül eine Methylgruppe neben einem doppelt gebundenen Sauerstoff trägt.",
+      "advanced": "Die CH3CO-Gruppe wird dreifach halogeniert und dann abgespalten. Früher diente Iodoform als antiseptischer Wundverband."
+    },
+    "acetone-hydrogen": {
+      "simple": "Gibt man Aceton Wasserstoff zu, wird wieder Isopropanol daraus.",
+      "school": "Das ist die Oxidation rückwärts: Ein Keton nimmt Wasserstoff auf und wird zum Alkohol.",
+      "advanced": "An einem Raney-Nickel-Katalysator. Das Paar zeigt, dass Oxidation und Reduktion derselbe Weg in zwei Richtungen sind."
+    },
+    "tartaricAcid-causticSoda": {
+      "simple": "Die Säure der Trauben gegen Natronlauge ergibt ein Salz und Wasser.",
+      "school": "Zwei Säuregruppen, eine davon braucht also zwei Einheiten Lauge.",
+      "advanced": "Das Salz ist das, was in alten Weinflaschen auskristallisiert; dort heißt es Weinstein."
+    },
+    "tartaricAcid-limestone": {
+      "simple": "Weinsäure auf Kalkstein sprudelt, und es setzt sich ein Feststoff ab, der sich kaum wieder löst.",
+      "school": "Das ist der Belag, der sich in Weinfässern und an Korken bildet.",
+      "advanced": "Seine geringe Löslichkeit macht die Kältestabilisierung möglich: Wein kühlen, und das Tartrat fällt vor dem Abfüllen aus."
+    },
+    "ammoniumDichromate-water": {
+      "simple": "Die orangen Kristalle lösen sich zu einer klaren orangen Flüssigkeit. Nichts sprudelt, und das ist die Gefahr.",
+      "school": "Es sieht aus wie harmlose Farblösung, aber Chrom(VI) wird über die Haut aufgenommen.",
+      "advanced": "Chrom(VI) ist krebserzeugend und erbgutverändernd. Auch die gelöste Form darf nicht in den Ausguss.",
+      "danger": "Chrom(VI) ist krebserzeugend und geht durch die Haut. Die Lösung sieht aus wie harmlose orange Farbe, und genau darum wird sie unvorsichtig angefasst."
+    },
+    "carbonMonoxide-chlorine": {
+      "simple": "Zwei gefährliche Gase ergeben ein drittes, das als Kriegswaffe eingesetzt wurde.",
+      "school": "Es riecht schwach nach Heu, darum atmeten Soldaten es weiter ein, bis es zu spät war.",
+      "advanced": "Der Schaden zeigt sich Stunden später, wenn sich die Lunge mit Flüssigkeit füllt. Es wird bis heute für Kunststoffe hergestellt, streng eingehaust.",
+      "danger": "Dabei entsteht Phosgen, das im Ersten Weltkrieg mehr Menschen tötete als jedes andere Gas. Sein schwacher Heugeruch warnt nicht brauchbar, und die Lunge versagt Stunden später."
     }
   }
 }
