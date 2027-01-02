@@ -1,0 +1,79 @@
+import { findSubstance, type Substance } from '@/substances/substances';
+
+/**
+ * What stands on the shelf of the mixing bench. These are the bottles of a school laboratory, not the
+ * whole substance catalogue: every one of them takes part in at least one reaction below, so dragging
+ * two of them together is never a blind guess.
+ *
+ * A reagent is what you pour, which is not always a pure substance. Hydrochloric acid in a bottle is
+ * HCl dissolved in water, and caustic soda is NaOH in water; the formula names what actually reacts.
+ * `substance` points at the catalogue entry where there is one, so a reader can look the pure stuff up.
+ */
+export interface Reagent {
+  /** The name and a line about it are in the texts below `reagent.<id>`. */
+  id: string;
+  /** What reacts, with plain digits, e.g. "H2O". */
+  formula: string;
+  /** Solid, liquid or gas in the bottle, at room temperature. */
+  state: 'solid' | 'liquid' | 'gas';
+  /** Colour of the stuff as it stands on the shelf, for the tile. */
+  tint: string;
+  /** The catalogue entry for the pure substance, where the catalogue has one. */
+  substance?: string;
+  /** True when the bottle holds it dissolved in water rather than pure. */
+  inWater?: boolean;
+}
+
+/** Sorted the way a shelf is: water and the everyday things first, then acids, bases, metals, salts, gases. */
+export const REAGENTS: Reagent[] = [
+  { id: 'water', formula: 'H2O', state: 'liquid', tint: '#3ea6ff', substance: 'water' },
+  { id: 'vinegar', formula: 'C2H4O2', state: 'liquid', tint: '#f4e3a1', substance: 'vinegar', inWater: true },
+  { id: 'alcohol', formula: 'C2H6O', state: 'liquid', tint: '#e8f4ff', substance: 'alcohol' },
+  { id: 'sugar', formula: 'C12H22O11', state: 'solid', tint: '#fff6e6', substance: 'sugar' },
+  { id: 'salt', formula: 'NaCl', state: 'solid', tint: '#ffffff', substance: 'salt' },
+
+  { id: 'hydrochloricAcid', formula: 'HCl', state: 'liquid', tint: '#eaf6ff', substance: 'hydrochloricAcid', inWater: true },
+  { id: 'sulfuricAcid', formula: 'H2SO4', state: 'liquid', tint: '#f7f3e0', substance: 'sulfuricAcid' },
+  { id: 'nitricAcid', formula: 'HNO3', state: 'liquid', tint: '#fff2d6', substance: 'nitricAcid', inWater: true },
+  { id: 'causticSoda', formula: 'NaOH', state: 'solid', tint: '#f2f2f2', inWater: true },
+  { id: 'limewater', formula: 'Ca(OH)2', state: 'liquid', tint: '#f4fbf4', inWater: true },
+  { id: 'ammoniaWater', formula: 'NH3', state: 'liquid', tint: '#eefaf6', substance: 'ammonia', inWater: true },
+
+  { id: 'sodium', formula: 'Na', state: 'solid', tint: '#d9d9de', inWater: false },
+  { id: 'potassium', formula: 'K', state: 'solid', tint: '#d2d2d8' },
+  { id: 'calcium', formula: 'Ca', state: 'solid', tint: '#ddddd6' },
+  { id: 'magnesium', formula: 'Mg', state: 'solid', tint: '#d5d5d0' },
+  { id: 'aluminium', formula: 'Al', state: 'solid', tint: '#cfd4d8', substance: 'aluminium' },
+  { id: 'zinc', formula: 'Zn', state: 'solid', tint: '#bfc6cc' },
+  { id: 'iron', formula: 'Fe', state: 'solid', tint: '#a8a9ad', substance: 'iron' },
+  { id: 'copper', formula: 'Cu', state: 'solid', tint: '#b87333', substance: 'copper' },
+  { id: 'silver', formula: 'Ag', state: 'solid', tint: '#d5d5d5' },
+
+  { id: 'bakingSoda', formula: 'NaHCO3', state: 'solid', tint: '#ffffff' },
+  { id: 'limestone', formula: 'CaCO3', state: 'solid', tint: '#f0ece2' },
+  { id: 'quicklime', formula: 'CaO', state: 'solid', tint: '#f6f3ea' },
+  { id: 'copperSulfate', formula: 'CuSO4', state: 'solid', tint: '#2a7fd4' },
+  { id: 'silverNitrate', formula: 'AgNO3', state: 'solid', tint: '#fafafa', inWater: true },
+  { id: 'potassiumIodide', formula: 'KI', state: 'solid', tint: '#fcfcf8', inWater: true },
+  { id: 'bleach', formula: 'NaClO', state: 'liquid', tint: '#f1f7d8', inWater: true },
+  { id: 'hydrogenPeroxide', formula: 'H2O2', state: 'liquid', tint: '#f3fbff', substance: 'hydrogenPeroxide', inWater: true },
+
+  { id: 'oxygen', formula: 'O2', state: 'gas', tint: '#bfe3ff', substance: 'oxygen' },
+  { id: 'hydrogen', formula: 'H2', state: 'gas', tint: '#e6f2ff' },
+  { id: 'carbonDioxide', formula: 'CO2', state: 'gas', tint: '#dfe6ea', substance: 'carbonDioxide' },
+  { id: 'chlorine', formula: 'Cl2', state: 'gas', tint: '#dff0a8' },
+  { id: 'sulfur', formula: 'S', state: 'solid', tint: '#ebd94f' },
+  { id: 'carbon', formula: 'C', state: 'solid', tint: '#2f2f2f', substance: 'graphite' },
+];
+
+const BY_ID = new Map(REAGENTS.map((one) => [one.id, one]));
+
+/** One reagent by its id, or undefined when nothing on the shelf has that id. */
+export function reagentOf(id: string): Reagent | undefined {
+  return BY_ID.get(id);
+}
+
+/** The catalogue entry behind a reagent, so the reader can read on about the pure substance. */
+export function substanceBehind(reagent: Reagent): Substance | undefined {
+  return reagent.substance === undefined ? undefined : findSubstance(reagent.substance);
+}
