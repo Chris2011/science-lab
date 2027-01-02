@@ -1,11 +1,11 @@
 import { BoxGeometry, CylinderGeometry, DoubleSide, Group, IcosahedronGeometry, LatheGeometry, Mesh, SphereGeometry, Vector2 } from 'three';
-import { glass as glassMaterial, metal, plastic, water } from '@/shared/scene/parts';
+import { glass as glassMaterial, metal, plastic, thinGlass, water } from '@/shared/scene/parts';
 import { seededRandom } from '@/shared/random';
 import type { Look, Substance } from './substances';
 
 function glass(tint: string) {
   const group = new Group();
-  const wall = glassMaterial('#ffffff', 0.25);
+  const wall = thinGlass('#ffffff', 0.16);
   wall.side = DoubleSide;
   const profile = [
     new Vector2(0, -1.9),

@@ -34,6 +34,11 @@ export function plastic(color: ColorRepresentation, opacity = 1) {
  * Glass that is actually seen through rather than faded out: light is refracted by `ior` and bent
  * further the thicker the wall is. Unlike an opacity of 0.2 this keeps what is behind it sharp and
  * bends it, which is what tells an eye that something is glass.
+ *
+ * One caveat that decides how it may be used: a transmitting surface samples what has already been
+ * drawn, so it cannot refract another transmitting surface. Two of them nested — a glass wall around
+ * a body of water — hide each other. Where something transmitting sits inside, give the outer shell
+ * `thin` glass instead, which reflects and tints but lets the inside through.
  */
 export function glass(color: ColorRepresentation = '#ffffff', thickness = 0.35) {
   return new MeshPhysicalMaterial({
@@ -52,6 +57,26 @@ export function glass(color: ColorRepresentation = '#ffffff', thickness = 0.35) 
   });
 }
 
+/**
+ * A thin pane that is clear rather than refracting: the wall of a vessel with something inside it.
+ * It still catches the light along its rim and its curve, which is what shows the shape, but it does
+ * not sample the scene, so whatever sits inside stays visible through it.
+ */
+export function thinGlass(color: ColorRepresentation = '#ffffff', opacity = 0.18) {
+  return new MeshPhysicalMaterial({
+    color,
+    metalness: 0,
+    roughness: 0.04,
+    opacity,
+    transparent: true,
+    depthWrite: false,
+    // the bright edge where a curved wall turns away from the eye, which is most of what reads as glass
+    clearcoat: 1,
+    clearcoatRoughness: 0.04,
+    reflectivity: 0.6,
+  });
+}
+
 /** Water: the same kind of material as glass, but bending light less, as water really does. */
 export function water(color: ColorRepresentation = '#9fd4ff', thickness = 1.2) {
   return new MeshPhysicalMaterial({
@@ -63,9 +88,11 @@ export function water(color: ColorRepresentation = '#9fd4ff', thickness = 1.2) {
     thickness,
     // 1.333, the measured value for water at 20 °C
     ior: 1.333,
-    // the deeper the light travels, the more of the colour it picks up, as in a real glass
+    // The deeper light travels, the more colour it picks up. The colour here is the substance's own
+    // marker, not the faint blue-green of real water, so it has to stay readable as a tint rather than
+    // swallowing the light: over the 2.6 units across a glass this lets about two thirds through.
     attenuationColor: color,
-    attenuationDistance: 2.5,
+    attenuationDistance: 6,
     clearcoat: 0.8,
     clearcoatRoughness: 0.05,
   });
