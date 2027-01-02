@@ -2318,5 +2318,500 @@
     "simple": "The sweet, mild heat of cooked ginger.",
     "school": "Raw ginger is sharp. Cooking turns its hot substance into zingerone, which is much milder and slightly sweet. That is why gingerbread does not burn the mouth.",
     "advanced": "It forms by retro-aldol cleavage of gingerol on heating, losing the long alkyl chain that gives TRPV1 its high affinity. It shares the vanillyl pharmacophore but is roughly a thousandfold weaker than capsaicin."
+  },
+  "acetoacetate": {
+    "simple": "One of the ketones the body burns when it runs out of sugar.",
+    "school": "After a day without eating, the liver turns fat into ketones and sends them round the body. The brain cannot burn fat, but it can burn these, which is how you stay able to think while fasting.",
+    "advanced": "It is made from HMG-CoA in liver mitochondria and either reduced to beta-hydroxybutyrate or decarboxylated to acetone. Extrahepatic tissues need SCOT to use it, which the liver lacks, so it cannot consume its own ketones."
+  },
+  "aconiticAcid": {
+    "simple": "The step between citric acid and the next stop in the cell's energy cycle.",
+    "school": "One enzyme does this in two moves: it takes water out of citric acid, making aconitic acid, then puts it back on the other side. The result is a molecule the cell can actually burn further.",
+    "advanced": "Cis-aconitate is the enzyme-bound intermediate of aconitase, which isomerises citrate to isocitrate. The iron-sulfur cluster at its active site doubles as the cytosolic iron sensor IRP1."
+  },
+  "adenine": {
+    "simple": "The letter A of DNA, and part of the molecule that carries energy in every cell.",
+    "school": "Adenine pairs with thymine in DNA. The same ring also sits in ATP, the cell's energy currency, and in several vitamins. Few molecules do so many different jobs.",
+    "advanced": "It is a purine that pairs with thymine through two hydrogen bonds and with uracil in RNA. Its presence in ATP, NAD, FAD and coenzyme A is read as a relic of an early RNA world."
+  },
+  "adenosine": {
+    "simple": "What builds up in the brain while you are awake and makes you sleepy. Caffeine blocks it.",
+    "school": "The longer you stay awake, the more adenosine collects in the brain, and the more tired you feel. Caffeine fits the same receptors without switching them on, so the tiredness is not felt — it is still there.",
+    "advanced": "It accumulates with waking and drives sleep pressure through A1 and A2A receptors. Caffeine is a non-selective antagonist at those receptors; it blocks the signal without clearing the adenosine, which is why tiredness returns at once when it wears off."
+  },
+  "agmatine": {
+    "simple": "What is left when the body takes the acid group off arginine.",
+    "school": "Agmatine is made from the amino acid arginine and acts on several different receptors in the brain at once, which is why it is hard to say what it really does.",
+    "advanced": "Arginine decarboxylase produces it. It is an imidazoline receptor ligand, a weak NMDA antagonist and a nitric oxide synthase inhibitor; whether mammals make it in meaningful amounts is still argued."
+  },
+  "alphaKetoglutarate": {
+    "simple": "A junction in the cell where energy production and amino acids meet.",
+    "school": "This molecule sits in the citric acid cycle, but it is also where nitrogen enters and leaves amino acids. Burn it for energy, or build protein from it: the cell decides.",
+    "advanced": "It is the substrate of the alpha-ketoglutarate dehydrogenase complex and the amino group acceptor of transaminases. It is also the co-substrate of the 2-OG dioxygenases, including the prolyl hydroxylases that mark HIF-1-alpha for destruction when oxygen is plentiful."
+  },
+  "aminolevulinicAcid": {
+    "simple": "The first step towards the red of blood. In tumours it glows red under blue light.",
+    "school": "Every haem molecule in your blood starts here. Given as a drug it collects in tumour cells, which then glow red under blue light, so a surgeon can see exactly where the tumour ends.",
+    "advanced": "ALA synthase makes it from glycine and succinyl-CoA, the rate-limiting step of haem synthesis. Exogenous ALA bypasses feedback and accumulates as protoporphyrin IX in malignant tissue, the basis of fluorescence-guided glioma resection."
+  },
+  "androstenedione": {
+    "simple": "The molecule that stands between the adrenal glands and both sex hormones.",
+    "school": "Androstenedione can become testosterone or, with one more step, oestrogen. That is why it is made in both men and women, and why blocking the enzyme after it is a breast cancer treatment.",
+    "advanced": "It is the common precursor: 17-beta-HSD reduces it to testosterone, aromatase converts it to oestrone. Adrenal production rises at adrenarche; aromatase inhibitors act at exactly this branch."
+  },
+  "anthranilicAcid": {
+    "simple": "A building block for indigo, for perfumes and for the body's own tryptophan.",
+    "school": "Anthranilic acid smells faintly sweet and is the starting point for grape flavour in sweets. Plants and bacteria also use it to build the amino acid tryptophan.",
+    "advanced": "It is 2-aminobenzoic acid and the committed intermediate of tryptophan biosynthesis, made by anthranilate synthase from chorismate. The pathway is absent in animals, which makes tryptophan essential and the enzyme a herbicide target."
+  },
+  "arabinose": {
+    "simple": "A five-carbon sugar from plant gums, which humans barely digest.",
+    "school": "Arabinose sits in the walls of plants and in gum arabic. It blocks the enzyme that splits table sugar, so it slightly lowers the blood sugar rise from a sweet meal.",
+    "advanced": "L-arabinose is the biologically common form, unusual among sugars. It inhibits intestinal sucrase non-competitively and is the inducer of the E. coli araBAD operon, the standard switch in laboratory expression systems."
+  },
+  "atrazine": {
+    "simple": "A weedkiller banned in Europe, still used in America. It turns up in groundwater.",
+    "school": "Atrazine stops plants using light. It kills weeds but not maize, which can break it down. It dissolves easily in water and is still found in wells decades after spraying.",
+    "advanced": "It blocks the QB plastoquinone site of photosystem II. Maize tolerance comes from glutathione S-transferase detoxification. The EU withdrew it in 2004 over groundwater levels; the debate over amphibian endocrine effects remains unsettled."
+  },
+  "azelaicAcid": {
+    "simple": "A grain substance used on acne and rosacea.",
+    "school": "Azelaic acid comes from wheat, rye and barley and is made by the yeast that lives on skin. It kills the bacteria in spots and calms redness, without bleaching the skin.",
+    "advanced": "It inhibits bacterial protein synthesis in Cutibacterium acnes and is a competitive tyrosinase inhibitor. Unlike hydroquinone it acts only on hyperactive melanocytes, so it does not lighten normal skin."
+  },
+  "barbituricAcid": {
+    "simple": "Harmless itself, but the frame of the sleeping drugs that once ruled medicine.",
+    "school": "Barbituric acid does nothing on its own. Hang the right groups on it and you get the barbiturates, which put people to sleep for half a century until safer drugs replaced them.",
+    "advanced": "Von Baeyer made it in 1864 from urea and malonic acid. Only 5,5-disubstituted derivatives are active at GABA-A; at high dose they open the channel without GABA, which is why overdose stops breathing and why benzodiazepines displaced them."
+  },
+  "betaAlanine": {
+    "simple": "An amino acid the body cannot build protein from. It makes your skin tingle.",
+    "school": "Beta-alanine is the odd one out: the amino group sits on the wrong carbon, so no protein can use it. The body uses it to make carnosine in muscle. A large dose makes the skin prickle for half an hour.",
+    "advanced": "It is the rate-limiting precursor of carnosine. The tingling is paraesthesia from MrgprD activation on sensory neurons, avoided with sustained-release forms. It is also a component of pantothenic acid."
+  },
+  "bromothymolBlue": {
+    "simple": "The dye that is yellow in acid and blue in alkali. Breathe into it and it turns yellow.",
+    "school": "Breathe through a straw into bromothymol blue and it goes from blue to yellow: your breath carries carbon dioxide, which makes the water acidic. It is the classic school demonstration of what you exhale.",
+    "advanced": "Its transition range is pH 6.0 to 7.6, which brackets physiological pH and makes it useful for respiration experiments. The colour change is the sulfonephthalein ring opening as the phenol deprotonates."
+  },
+  "butylatedHydroxytoluene": {
+    "simple": "The preservative that keeps fats in food from going rancid.",
+    "school": "BHT stops the chain reaction by which fat reacts with oxygen. A tiny amount keeps crisps, cereal and chewing gum fresh for months. It has been argued about for decades and is still permitted.",
+    "advanced": "It is a hindered phenol that donates a hydrogen atom to lipid peroxyl radicals, producing a stabilised radical that cannot continue the chain. JECFA set an ADI of 0.3 mg/kg; rodent liver tumour findings did not translate to humans."
+  },
+  "cholicAcid": {
+    "simple": "The main bile acid, which lets you digest fat.",
+    "school": "Fat and water do not mix, so fat would pass through undigested. Bile acids have a water-liking and a fat-liking side and break the fat into droplets small enough for enzymes to work on.",
+    "advanced": "It is synthesised from cholesterol via CYP7A1 and conjugated with glycine or taurine. About 95 % is reabsorbed in the terminal ileum and recycled; it is also an FXR ligand, making bile acids hormones as well as detergents."
+  },
+  "cinnamicAcid": {
+    "simple": "The gateway from an amino acid into everything a plant builds from rings.",
+    "school": "Almost every ring-shaped substance in a plant — lignin, flower colours, tannins, vanilla — starts here. One enzyme turns phenylalanine into cinnamic acid, and the whole plant chemistry follows.",
+    "advanced": "Phenylalanine ammonia-lyase makes it, the entry and control point of the phenylpropanoid pathway. Animals lack PAL, which is why none of this chemistry exists in us."
+  },
+  "citrulline": {
+    "simple": "Named after the watermelon, and a step in getting rid of waste nitrogen.",
+    "school": "Citrulline was first found in watermelon. In the body it carries nitrogen through the urea cycle, on its way to becoming urea. It also turns into arginine, which widens blood vessels.",
+    "advanced": "It is made by OTC in the urea cycle and also released when nitric oxide synthase turns arginine into NO. Oral citrulline raises plasma arginine more reliably than arginine itself, which is largely cleared by intestinal arginase."
+  },
+  "clavulanicAcid": {
+    "simple": "A weak antibiotic that makes a strong one work again.",
+    "school": "Bacteria defend themselves with an enzyme that destroys penicillin. Clavulanic acid sacrifices itself to that enzyme, so the real antibiotic survives. That is why amoxicillin is sold together with it.",
+    "advanced": "It is a suicide inhibitor of class A beta-lactamases, acylating the active-site serine irreversibly. It has negligible antibacterial activity alone, which is the point: it restores amoxicillin against beta-lactamase-producing strains."
+  },
+  "corticosterone": {
+    "simple": "The stress hormone of rats and mice, where humans use cortisol.",
+    "school": "Almost everything known about stress hormones comes from rodents, and rodents use corticosterone, not cortisol. The two are close but not the same, which matters when reading animal studies.",
+    "advanced": "Rodents lack CYP17A1 in the adrenal cortex, so they cannot make cortisol and stop at corticosterone. In humans it is a minor glucocorticoid and the precursor of aldosterone via CYP11B2."
+  },
+  "coumestrol": {
+    "simple": "A clover substance that made sheep infertile in Australia.",
+    "school": "In the 1940s Australian sheep grazing on subterranean clover stopped breeding. The clover contained substances shaped like oestrogen. Coumestrol is the strongest of them, and the episode gave the word phytoestrogen.",
+    "advanced": "It binds ER-beta with roughly 20 times the affinity of genistein. Clover disease led to the recognition of dietary endocrine disruption decades before the term existed; alfalfa and sprouts are the main dietary sources."
+  },
+  "creatinine": {
+    "simple": "Muscle waste. Doctors measure it to see how the kidneys are working.",
+    "school": "Muscles break down creatine at a steady rate, so creatinine appears in the blood at a steady rate too. Healthy kidneys clear it just as steadily. If it rises, the kidneys are not keeping up.",
+    "advanced": "It forms non-enzymatically from creatine and phosphocreatine at about 1.7 % a day. Because production tracks muscle mass, eGFR equations correct for age and sex, and it overestimates function in people with little muscle."
+  },
+  "crotonicAcid": {
+    "simple": "A small acid with a double bond, and a mark the cell puts on its own DNA packaging.",
+    "school": "Crotonic acid was long just a laboratory chemical. Then it turned out the body hangs it onto the proteins that DNA is wound around, which changes which genes are read.",
+    "advanced": "Lysine crotonylation is a histone mark enriched at active promoters and male germ cell genes. It is written by p300 and read by YEATS domains, and the crotonyl-CoA supply links it to fatty acid metabolism."
+  },
+  "cyclopentadiene": {
+    "simple": "A ring so eager to react that it pairs up with itself overnight.",
+    "school": "Leave cyclopentadiene standing and by morning it has joined to itself in pairs. To use it you have to boil the pairs apart again. Chemistry students meet it as the classic example of a ring reaction.",
+    "advanced": "It dimerises by Diels-Alder cycloaddition at room temperature and is cracked back by distillation. Deprotonation gives the aromatic cyclopentadienyl anion, the ligand of ferrocene and of most metallocene catalysts."
+  },
+  "cysteicAcid": {
+    "simple": "What becomes of the sulfur amino acid when it is fully oxidised.",
+    "school": "Cysteine carries sulfur that reacts easily with oxygen. Burn it all the way and you get cysteic acid, a dead end the body cannot use to build protein any more.",
+    "advanced": "It is the terminal oxidation product of cysteine and an intermediate on the route to taurine via decarboxylation. In protein chemistry, performic acid oxidation to cysteic acid is the classic way to break disulfide bonds before sequencing."
+  },
+  "cytidine": {
+    "simple": "The letter C of RNA, with its sugar attached.",
+    "school": "Cytidine is one of the four building blocks of RNA. The body also uses it to build the fatty envelopes of its cells, which is a second job entirely.",
+    "advanced": "CTP activates choline and diacylglycerol as CDP intermediates for phospholipid synthesis. Cytidine deaminases acting on DNA, such as AID and APOBEC, drive antibody diversification and are a major source of mutation in cancer."
+  },
+  "dehydroascorbic": {
+    "simple": "Vitamin C after it has done its job. The body can turn it back.",
+    "school": "When vitamin C protects something from oxygen, it is itself used up and becomes dehydroascorbic acid. The body can reduce it back to vitamin C, which is why one molecule works more than once.",
+    "advanced": "It enters cells through GLUT1 and GLUT3, unlike ascorbate which needs SVCT transporters, and is reduced back by glutathione and thioredoxin reductase. Once the lactone ring hydrolyses, the vitamin is lost for good."
+  },
+  "deoxyribose": {
+    "simple": "The sugar in DNA. One missing oxygen is what makes DNA stable enough to store life.",
+    "school": "RNA's sugar has an oxygen that deoxyribose lacks. That single missing atom makes DNA far less likely to fall apart, which is why the long-term copy of the genetic code is written in DNA and not RNA.",
+    "advanced": "The 2'-OH of ribose attacks the phosphodiester backbone, making RNA orders of magnitude more labile. Ribonucleotide reductase removes it with a radical mechanism, the committed step of DNA synthesis and a cancer drug target."
+  },
+  "dichloromethane": {
+    "simple": "A strong solvent that strips paint and once decaffeinated coffee.",
+    "school": "Dichloromethane dissolves almost anything organic and boils at 40 °C, so it evaporates fast. It was used to take caffeine out of coffee, and it is still the main ingredient of paint stripper.",
+    "advanced": "CYP2E1 oxidises it to carbon monoxide, so poisoning presents as delayed carboxyhaemoglobinaemia. It is an IARC Group 2A carcinogen; the EPA finalised a ban on most US consumer and commercial uses in 2024."
+  },
+  "diethanolamine": {
+    "simple": "A thickener in shampoo and a scrubber for sour gas.",
+    "school": "Diethanolamine makes shampoo foam and feel thick. In industry it washes hydrogen sulfide and carbon dioxide out of natural gas, which is a much bigger use than cosmetics.",
+    "advanced": "It absorbs acid gases reversibly as carbamate and bicarbonate, released by heating. In cosmetics the concern is not DEA itself but nitrosamine formation with nitrosating agents, which is why the EU restricts it in leave-on products."
+  },
+  "dihydroxyacetone": {
+    "simple": "The substance in fake tan. It browns skin the way toast browns.",
+    "school": "Self-tanner does not add colour: dihydroxyacetone reacts with the proteins in the outermost dead skin and makes brown pigments. It is the same reaction that browns bread crust, just cooler and slower.",
+    "advanced": "It undergoes the Maillard reaction with amino groups in stratum corneum keratin to form melanoidins. The colour sheds with the corneocytes in five to ten days and gives no UV protection, a common and dangerous misunderstanding."
+  },
+  "dipicolinicAcid": {
+    "simple": "What lets a bacterial spore survive boiling water for hours.",
+    "school": "Some bacteria turn into spores that survive heat, drying and disinfectant for years. Up to a sixth of the spore's dry weight is this one substance, bound to calcium, which locks the water out.",
+    "advanced": "The calcium-DPA chelate dehydrates the spore core and stabilises DNA, giving wet-heat resistance. It is released on germination within minutes, and its intense terbium-sensitised luminescence is the standard assay for spore counts."
+  },
+  "dopac": {
+    "simple": "What is left after the brain has used up its dopamine.",
+    "school": "When a nerve cell has finished with dopamine, an enzyme breaks it down and DOPAC is the first product. Measuring it alongside dopamine tells researchers how fast the system is turning over.",
+    "advanced": "Monoamine oxidase and aldehyde dehydrogenase produce it intraneuronally; COMT then gives homovanillic acid. The DOPAC-to-dopamine ratio is the standard index of dopaminergic turnover in microdialysis studies."
+  },
+  "ethanolamine": {
+    "simple": "One of the heads that stick out of every cell membrane.",
+    "school": "A cell membrane is two layers of fat with small water-liking heads facing out. Ethanolamine is one of those heads, and it is the second most common one in animals.",
+    "advanced": "Phosphatidylethanolamine is cone-shaped rather than cylindrical, so it favours negative membrane curvature and is needed for fusion and fission. It is also the lipid anchor conjugated to LC3 during autophagosome formation."
+  },
+  "ferulicAcid": {
+    "simple": "The glue that holds plant cell walls together, and a stabiliser in sunscreen.",
+    "school": "Ferulic acid links the long chains in plant walls to each other, which is part of why straw is tough. In skin care it is added to keep vitamin C from breaking down.",
+    "advanced": "It cross-links arabinoxylans through diferulate bridges, a major barrier to enzymatic saccharification in biorefining. It is also the feedstock for most biotechnological vanillin."
+  },
+  "fluorouracil": {
+    "simple": "A cancer drug that looks like a DNA letter but jams the machine.",
+    "school": "Fluorouracil is uracil with one fluorine swapped in. The cell treats it as a building block, but the enzyme that grabs it can never let go, so the cell cannot make DNA and dies.",
+    "advanced": "Its metabolite FdUMP forms a stable ternary complex with thymidylate synthase and the folate cofactor. DPD deficiency causes severe toxicity, which is why DPYD genotyping before treatment is now recommended; uridine triacetate is the antidote."
+  },
+  "formamide": {
+    "simple": "The simplest molecule with the bond that holds proteins together.",
+    "school": "Every protein is a chain held by one kind of bond, repeated thousands of times. Formamide is the smallest molecule that contains that bond, which makes it the model chemists study it with.",
+    "advanced": "It is the minimal amide and the reference for resonance-restricted rotation about the C-N bond, about 88 kJ/mol. In origin-of-life chemistry, heated formamide yields purines and pyrimidines directly, an alternative to HCN-based routes."
+  },
+  "fructose6p": {
+    "simple": "A junction in sugar breakdown where several paths meet.",
+    "school": "Glucose entering a cell is quickly rearranged into this molecule. From here it can be burned for energy, stored, or sent off to build the sugars that coat the outside of the cell.",
+    "advanced": "It is the branch point to the hexosamine pathway via GFAT, which supplies UDP-GlcNAc for O-GlcNAc signalling, and the substrate of PFK-1, the committed and most regulated step of glycolysis."
+  },
+  "fumagillin": {
+    "simple": "A mould substance used against a bee parasite, and studied for starving tumours.",
+    "school": "Beekeepers use fumagillin against a gut parasite of honeybees. It also blocks the growth of new blood vessels, which is why it was investigated as a way to cut tumours off from their blood supply.",
+    "advanced": "It covalently inhibits methionine aminopeptidase 2, blocking endothelial proliferation. The analogue TNP-470 was among the first angiogenesis inhibitors in trials; neurotoxicity limited it, and EU approval for bee use was withdrawn."
+  },
+  "glutaricAcid": {
+    "simple": "A small acid that becomes dangerous only when the body cannot break it down.",
+    "school": "Normally glutaric acid is just a step on the way to burning certain amino acids. In children born without the enzyme for that step, it builds up and can suddenly damage the brain during a fever.",
+    "advanced": "Glutaryl-CoA dehydrogenase deficiency causes glutaric aciduria type 1, with macrocephaly and striatal injury during catabolic crises. Newborn screening and emergency protein restriction prevent most of the damage."
+  },
+  "glyceraldehyde": {
+    "simple": "The smallest sugar, and the molecule that defines left and right in all the others.",
+    "school": "Every sugar is called D or L. That label comes from comparing it with glyceraldehyde, the smallest sugar there is. One molecule decides the naming of the whole family.",
+    "advanced": "It is the simplest aldose with one stereocentre, and the reference for the D/L convention Fischer introduced. Its phosphate is the glycolytic intermediate; the free aldehyde is a potent glycating agent."
+  },
+  "guanosine": {
+    "simple": "The letter G of RNA, with its sugar attached.",
+    "school": "Besides building RNA, guanosine carries the signal that switches hundreds of processes on and off: the G in G-protein stands for the phosphate form of this molecule.",
+    "advanced": "GTP binding and hydrolysis is the universal molecular switch of G-proteins, ribosomal translocation and tubulin assembly. Cyclic GMP is the second messenger of nitric oxide signalling and the target of PDE5 inhibitors."
+  },
+  "homoserine": {
+    "simple": "An amino acid plants use that animals cannot make, and a bacterial language.",
+    "school": "Plants build three essential amino acids from homoserine. Bacteria use a ring-shaped version of it to count each other: when enough of them are present, the signal builds up and they act together.",
+    "advanced": "It is the branch point to methionine, threonine and isoleucine in plants and bacteria, absent in animals, which makes the pathway a herbicide target. Acyl-homoserine lactones are the canonical quorum-sensing signals of Gram-negative bacteria."
+  },
+  "hydroxyproline": {
+    "simple": "The amino acid that makes collagen strong. Without vitamin C it cannot be made.",
+    "school": "Collagen holds the body together, and it only holds if this amino acid is present. Making it needs vitamin C. Without the vitamin, collagen falls apart, wounds reopen and teeth loosen: that is scurvy.",
+    "advanced": "Prolyl 4-hydroxylase requires ascorbate to keep its iron reduced. The hydroxyl stabilises the collagen triple helix through stereoelectronic effects on the proline ring pucker, not mainly through hydrogen bonding as long assumed."
+  },
+  "indican": {
+    "simple": "The colourless substance in the indigo plant. The blue appears only in air.",
+    "school": "Indigo leaves contain no blue. Soaking them frees a colourless substance, and only when it meets air does it turn into indigo. Dyers still use this: cloth comes out of the vat yellow-green and turns blue as you watch.",
+    "advanced": "Hydrolysis frees indoxyl, which dimerises by oxidation to indigotin. The same chemistry runs in reverse in the dye vat, where reduction to leuco-indigo makes it soluble; air oxidation then fixes it in the fibre."
+  },
+  "inosine": {
+    "simple": "A letter that is not in the genetic code but appears after the fact.",
+    "school": "Cells sometimes change an A into inosine after the RNA is already written. The ribosome then reads it as a G, so the protein comes out different from what the gene said.",
+    "advanced": "ADAR deaminates adenosine to inosine in double-stranded RNA; it is read as guanosine, recoding transcripts and marking self-RNA so the interferon response is not triggered. In the wobble position of tRNA it lets one anticodon read three codons."
+  },
+  "isocitrate": {
+    "simple": "The first place in the cell's energy cycle where carbon dioxide is released.",
+    "school": "The citric acid cycle burns food by taking carbon away as carbon dioxide. Isocitrate is where that first happens, and it is the step the cell controls most tightly.",
+    "advanced": "Isocitrate dehydrogenase is the rate-limiting step of the cycle. IDH1 and IDH2 mutations in glioma and AML confer a neomorphic activity producing 2-hydroxyglutarate, which blocks the same 2-OG dioxygenases that alpha-ketoglutarate feeds."
+  },
+  "itaconicAcid": {
+    "simple": "A substance immune cells make in huge amounts to poison bacteria.",
+    "school": "When a macrophage swallows a bacterium, it floods it with itaconic acid. The bacterium cannot use a key enzyme any more and starves. It was known as an industrial chemical for decades before anyone noticed the body makes it.",
+    "advanced": "IRG1 produces it from cis-aconitate in activated macrophages. It inhibits bacterial isocitrate lyase, blocking the glyoxylate shunt, and alkylates KEAP1 cysteines to activate Nrf2, making it both antimicrobial and anti-inflammatory."
+  },
+  "kojicAcid": {
+    "simple": "A substance from the mould that makes sake and miso. It lightens skin.",
+    "school": "The mould used to ferment rice for sake produces kojic acid. It blocks the enzyme that makes skin pigment, so it is sold for dark spots, and it also stops cut fruit going brown.",
+    "advanced": "It chelates the copper at the active site of tyrosinase. The EU caps it at 1 % after the SCCS review; it is also why koji-fermented foods resist enzymatic browning."
+  },
+  "lanosterol": {
+    "simple": "The first ring-shaped molecule on the long road from squalene to cholesterol.",
+    "school": "Making cholesterol takes about thirty steps. Lanosterol is the point where the chain has just folded into rings. Everything after it is trimming: nineteen more steps to remove three carbons.",
+    "advanced": "Oxidosqualene cyclase forms its four rings and several stereocentres in one concerted step. Fungi convert it to ergosterol via CYP51, the azole target; in the eye it has been reported to dissolve crystallin aggregates in cataract."
+  },
+  "lumichrome": {
+    "simple": "What vitamin B2 becomes when milk stands in the light.",
+    "school": "Milk in a clear bottle on a doorstep loses its vitamin B2 within hours. The light destroys it and leaves lumichrome behind, which also gives the milk an off taste. That is why milk is sold in opaque cartons.",
+    "advanced": "Photolysis of riboflavin gives lumichrome in neutral and acidic conditions and lumiflavin in alkaline. The resulting sunlight flavour comes from methional formed by riboflavin-sensitised oxidation of methionine."
+  },
+  "maleicAcid": {
+    "simple": "The same atoms as fumaric acid, folded the other way — and it does not work in the body.",
+    "school": "Maleic and fumaric acid have identical formulas. In maleic acid both acid groups sit on the same side of the double bond. That one difference means the enzymes of the energy cycle accept fumaric acid and reject this one.",
+    "advanced": "It is the cis isomer and far stronger in its first dissociation because the internal hydrogen bond stabilises the monoanion. It inhibits fumarase rather than being a substrate, and in the kidney causes experimental Fanconi syndrome."
+  },
+  "melezitose": {
+    "simple": "The sugar in honeydew honey that sets hard in the comb.",
+    "school": "Aphids excrete melezitose and bees collect it. But it crystallises in the comb so firmly that the bees cannot get it out again, and beekeepers call it cement honey.",
+    "advanced": "It is a non-reducing trisaccharide aphids synthesise from plant sucrose, partly to osmotically manage their diet. Its low solubility causes in-comb granulation, and as winter stores it is indigestible to bees and causes dysentery."
+  },
+  "methylglyoxal": {
+    "simple": "A damaging by-product of burning sugar, and what makes manuka honey special.",
+    "school": "Every cell makes a little methylglyoxal by accident while processing sugar, and has to destroy it fast because it attacks proteins. In manuka honey it is present in huge amounts and is why it kills bacteria.",
+    "advanced": "It arises from triose phosphates and is detoxified by the glutathione-dependent glyoxalase system. It is the major precursor of advanced glycation end products in diabetes. In manuka honey it forms from dihydroxyacetone in the nectar during ripening."
+  },
+  "mevastatin": {
+    "simple": "The first statin ever found. It was never sold.",
+    "school": "Akira Endo searched thousands of moulds for something that would lower cholesterol and found mevastatin in 1976. It worked, but safety worries stopped it. Every statin since is built on what it showed.",
+    "advanced": "Isolated from Penicillium citrinum, it is a competitive HMG-CoA reductase inhibitor. Development was halted over unpublished canine toxicity findings; lovastatin from Aspergillus terreus followed and became the first approved statin in 1987."
+  },
+  "mucicAcid": {
+    "simple": "What galactose becomes when both ends are oxidised. It barely dissolves.",
+    "school": "Oxidise the sugar galactose at both ends and you get mucic acid, which promptly falls out of solution as crystals. Chemists used exactly that to prove a sample contained galactose.",
+    "advanced": "It is galactaric acid, achiral despite four stereocentres because the molecule has an internal mirror plane. Its insolubility made it the classic qualitative test for galactose, and it is now of interest as a bio-based polymer feedstock."
+  },
+  "muconicAcid": {
+    "simple": "What benzene becomes in the body. It is measured to check exposure.",
+    "school": "Benzene is a known cause of leukaemia. The body turns part of it into muconic acid and passes it in urine, so testing a worker's urine shows how much benzene they have breathed in.",
+    "advanced": "Trans,trans-muconic acid is the standard urinary biomarker for benzene exposure above about 0.5 ppm. Bacterial ortho-cleavage of catechol yields cis,cis-muconate, an engineered route to bio-based adipic acid."
+  },
+  "nalidixicAcid": {
+    "simple": "The accidental discovery behind every modern quinolone antibiotic.",
+    "school": "Nalidixic acid turned up in 1962 as a by-product while making an antimalarial. It killed bacteria in the bladder. Every quinolone antibiotic since, including ciprofloxacin, descends from it.",
+    "advanced": "It was isolated during chloroquine synthesis and inhibits DNA gyrase. Adding fluorine and a piperazine gave the fluoroquinolones, with far broader spectrum and tissue penetration; resistance arises through gyrA point mutations."
+  },
+  "neuraminicAcid": {
+    "simple": "The sugar at the very outside of your cells. Flu viruses grab it and cut it.",
+    "school": "Your cells are coated in sugars, and this nine-carbon one sits at the tip. Flu viruses latch onto it to get in, and carry an enzyme to cut it when leaving. Flu drugs block that enzyme.",
+    "advanced": "Sialic acids cap N-glycans and carry negative charge. Influenza haemagglutinin binds them and neuraminidase cleaves them for release; oseltamivir and zanamivir are transition-state analogues of that cleavage. Humans cannot make Neu5Gc, so dietary Neu5Gc provokes antibodies."
+  },
+  "nikethamide": {
+    "simple": "A drug once injected to force someone to keep breathing. Abandoned as too dangerous.",
+    "school": "Before modern intensive care, doctors injected nikethamide to stimulate breathing in overdoses. It worked, but in a slightly higher dose it caused convulsions, and ventilators made it unnecessary.",
+    "advanced": "It stimulates the medullary respiratory centre non-specifically, with a very narrow margin before seizures. Mechanical ventilation and specific antidotes replaced analeptics entirely; it persists on doping lists as a stimulant."
+  },
+  "nitrofurantoin": {
+    "simple": "A bladder antibiotic that works almost nowhere else in the body.",
+    "school": "Nitrofurantoin is cleared so fast by the kidneys that it only ever reaches a useful concentration in urine. That is a drawback everywhere else and exactly right for a bladder infection, and resistance stays rare after sixty years.",
+    "advanced": "Bacterial nitroreductases activate it to reactive intermediates attacking ribosomes, DNA and multiple enzymes at once, which is why resistance has not spread. It is ineffective in pyelonephritis and contraindicated below eGFR 30."
+  },
+  "phenacetin": {
+    "simple": "A painkiller withdrawn worldwide after it destroyed people's kidneys.",
+    "school": "Phenacetin was in headache powders for eighty years. Taken daily for years it ruined the kidneys and caused cancer of the urinary tract. It was banned in the 1980s. The body turns it into paracetamol, which is what is used now.",
+    "advanced": "O-deethylation by CYP1A2 gives paracetamol; a minor route produces the nephrotoxic and carcinogenic metabolites. Analgesic nephropathy from combination powders gave it IARC Group 1 status, while its main metabolite remains in use."
+  },
+  "phenolphthalein": {
+    "simple": "Colourless in acid, bright pink in alkali. The classic titration dye.",
+    "school": "Add phenolphthalein to a flask and drip in alkali: the moment the acid is used up, the liquid turns pink. It was also sold as a laxative for decades, until that use was withdrawn.",
+    "advanced": "The colour change from pH 8.3 to 10.0 comes from the lactone ring opening to the quinoid dianion. Removal from laxatives followed rodent carcinogenicity findings; it remains the standard indicator for strong acid-strong base titrations."
+  },
+  "phenylpyruvate": {
+    "simple": "What builds up in the blood when phenylalanine cannot be broken down.",
+    "school": "In phenylketonuria the body cannot process one amino acid, and this is one of the substances that accumulates. It appears in the urine, which is how the disease was first found in 1934, by a smell.",
+    "advanced": "Transamination of phenylalanine produces it when hydroxylase activity is absent. Følling identified it by the green colour with ferric chloride in two affected siblings' urine; the Guthrie test later made newborn screening possible."
+  },
+  "phosphoenolpyruvate": {
+    "simple": "The molecule with the strongest phosphate grip in the whole body.",
+    "school": "Cells store energy by hanging phosphate groups onto molecules. No molecule in the body gives its phosphate up more forcefully than this one: enough to make ATP directly, with energy to spare.",
+    "advanced": "Its hydrolysis yields about -61.9 kJ/mol, well above ATP's -30.5, because the enol tautomerises irreversibly to the keto form. Pyruvate kinase uses that drop for substrate-level phosphorylation; it is also the PTS phosphate donor in bacteria."
+  },
+  "phthalimide": {
+    "simple": "A ring chemists use to protect an amine until they need it.",
+    "school": "When building a complicated molecule, a reactive part has to be kept out of the way. Phthalimide caps it safely, survives the rough steps, and comes off at the end. It is also the core of thalidomide.",
+    "advanced": "The Gabriel synthesis makes primary amines cleanly by alkylating its potassium salt and removing the group with hydrazine. The phthalimide ring of thalidomide and its analogues is what binds cereblon, redirecting the E3 ligase, which is the basis of molecular glue degraders."
+  },
+  "picolinicAcid": {
+    "simple": "What the body uses to grab zinc out of food.",
+    "school": "Zinc does not cross the gut wall on its own. Picolinic acid, made in the body from tryptophan, grips the metal and carries it through. That is why zinc supplements are often sold as zinc picolinate.",
+    "advanced": "It is a kynurenine pathway branch product and a bidentate chelator of divalent metals. It is also released by macrophages, where with interferon-gamma it contributes to nutritional immunity by withholding metals from pathogens."
+  },
+  "pimelicAcid": {
+    "simple": "A seven-carbon acid the body uses to build one vitamin.",
+    "school": "Pimelic acid is the starting piece for biotin, the vitamin needed for building fats. Bacteria in the gut make biotin this way, which is part of why deficiency is so rare.",
+    "advanced": "Its CoA ester is the first committed intermediate of biotin biosynthesis, condensing with alanine via BioF. E. coli makes it by a modified fatty acid route with BioC and BioH; the pathway is absent in humans and is an antibacterial target."
+  },
+  "propionicAcid": {
+    "simple": "The acid that keeps bread from going mouldy, and the holes in Swiss cheese.",
+    "school": "The bacteria that ripen Emmental make propionic acid and carbon dioxide: the acid gives the nutty taste, the gas makes the holes. In bread it is added to stop mould, because yeast tolerates it and mould does not.",
+    "advanced": "Propionibacterium ferments lactate to propionate, acetate and CO2. As E280 it is a mould inhibitor effective at low pH. In humans it is glucogenic via propionyl-CoA carboxylase, which needs biotin and B12; its deficiency causes propionic acidaemia."
+  },
+  "prostaglandinE2": {
+    "simple": "The molecule behind fever, pain and swelling. Aspirin stops it being made.",
+    "school": "When tissue is damaged it makes prostaglandin E2, which causes swelling, makes nerves more sensitive and tells the brain to raise body temperature. Aspirin and ibuprofen work by blocking the enzyme that makes it.",
+    "advanced": "COX-1 and COX-2 produce it from arachidonic acid. It raises the hypothalamic set point via EP3, sensitises nociceptors via EP1 and EP4, and maintains gastric mucus via EP4 — which is why non-selective COX inhibition damages the stomach."
+  },
+  "protocatechuicAcid": {
+    "simple": "Where many plant substances end up when bacteria break them down.",
+    "school": "Gut bacteria take apart the colourful substances in berries and tea, and a lot of what is left is protocatechuic acid. Much of what is credited to those berry pigments may really be this.",
+    "advanced": "It is the major colonic catabolite of anthocyanins, reaching far higher plasma concentrations than the parent pigments. In bacteria the beta-ketoadipate pathway ring-cleaves it, the central funnel for aromatic degradation."
+  },
+  "pyridoxal": {
+    "simple": "The working form of vitamin B6, which holds amino acids while enzymes rearrange them.",
+    "school": "Over a hundred enzymes need vitamin B6. They all use it the same way: it grabs the amino acid, holds the electrons steady while a bond is broken, and lets go. Without it, protein metabolism stops.",
+    "advanced": "Pyridoxal 5-phosphate forms a Schiff base with the substrate amino group and acts as an electron sink stabilising the carbanion intermediate. Which bond breaks is set by the enzyme's orientation of the scissile bond perpendicular to the ring plane."
+  },
+  "resorcinol": {
+    "simple": "A ring with two alcohols facing each other, used on skin and in rubber.",
+    "school": "Resorcinol is in acne and wart treatments, in hair dye, and in the glue that bonds rubber to the steel cords inside car tyres. Three quite different uses for one small molecule.",
+    "advanced": "The meta arrangement makes it far more reactive to electrophiles than phenol. Resorcinol-formaldehyde resins bond rubber to brass-plated steel in tyre manufacture; in high topical doses it inhibits thyroid peroxidase."
+  },
+  "rhamnose": {
+    "simple": "A plant sugar with one oxygen missing, which is why it tastes sweet but feeds nothing.",
+    "school": "Rhamnose is attached to many plant pigments and bitter substances. Humans cannot use it for energy, so it passes through, which is why it is sometimes used to test how leaky the gut is.",
+    "advanced": "It is a 6-deoxy sugar and, unusually, L-configured. The lactulose-rhamnose ratio is the classic intestinal permeability test. In plants it is a backbone sugar of rhamnogalacturonan pectin, and bacteria use it for O-antigens."
+  },
+  "ribulose": {
+    "simple": "The molecule in every leaf that catches carbon dioxide out of the air.",
+    "school": "Photosynthesis begins when carbon dioxide from the air is attached to ribulose bisphosphate. The enzyme that does it is the most abundant protein on Earth, because it is slow and plants need a lot of it.",
+    "advanced": "RuBisCO carboxylates ribulose-1,5-bisphosphate, the entry of the Calvin cycle. Its oxygenase side reaction causes photorespiration, costing 20-30 % of potential yield in C3 plants and driving the C4 and CAM adaptations."
+  },
+  "saccharopine": {
+    "simple": "A short-lived step in breaking down lysine, harmless unless it gets stuck.",
+    "school": "The body takes lysine apart in stages, and saccharopine is one stage. Some people lack the enzyme for the next step, so it collects — usually without making them ill, which is unusual for such a defect.",
+    "advanced": "It is the intermediate of the bifunctional alpha-aminoadipate semialdehyde synthase. Saccharopinuria is generally benign, unlike the related antiquitin deficiency that causes pyridoxine-dependent epilepsy."
+  },
+  "salicin": {
+    "simple": "The substance in willow bark that the body turns into aspirin's active part.",
+    "school": "People chewed willow bark for pain for thousands of years. Salicin is why: the body converts it into salicylic acid. Aspirin was made to get that effect without the stomach damage — only partly successfully.",
+    "advanced": "Gut glucosidases and hepatic oxidation convert it to salicylic acid. Because the carboxyl is released only after absorption, it irritates the stomach less than salicylic acid, which is what acetylation was meant to achieve."
+  },
+  "sedoheptulose": {
+    "simple": "A seven-carbon sugar, one more than usual, used to rearrange carbon skeletons.",
+    "school": "Most sugars have five or six carbons. This one has seven. The cell uses it as a temporary parking place while shuffling carbon atoms between different-sized sugars.",
+    "advanced": "Sedoheptulose-7-phosphate is the transketolase and transaldolase intermediate of the non-oxidative pentose phosphate pathway, and sedoheptulose-1,7-bisphosphatase is a key regulatory step of the Calvin cycle."
+  },
+  "sinapylAlcohol": {
+    "simple": "The third building block of wood, the one hardwoods have and conifers lack.",
+    "school": "Wood is built from three alcohols. Conifers use two of them; flowering trees also use sinapyl alcohol. That is why hardwood lignin breaks down more easily, which matters for making paper.",
+    "advanced": "It is the syringyl monolignol. S-rich lignin has fewer resistant biphenyl linkages and more cleavable beta-O-4 bonds, so hardwoods pulp at lower alkali charge, and the S/G ratio is a principal target of lignin engineering."
+  },
+  "spermine": {
+    "simple": "First crystallised from semen in 1678, and present in every living cell.",
+    "school": "Leeuwenhoek saw these crystals under his microscope in 1678, long before anyone knew what they were. Spermine is positively charged and wraps around DNA, which is negatively charged, helping it fold up.",
+    "advanced": "It is a tetravalent polyamine that neutralises and condenses DNA and modulates inward-rectifier potassium channels. Polyamine synthesis is essential for proliferation, making ODC a chemoprevention target; eflornithine inhibits it."
+  },
+  "stachyose": {
+    "simple": "Four sugars joined. Humans cannot split the first bond, so beans cause wind.",
+    "school": "Stachyose is raffinose with one more sugar. Like raffinose we cannot digest it, so it travels to the large intestine where bacteria ferment it and make gas. Soaking beans and throwing the water away removes much of it.",
+    "advanced": "Human intestine lacks alpha-galactosidase. It is the major flatulence factor of soy and pulses, and in plants the raffinose family oligosaccharides serve in phloem transport and desiccation tolerance."
+  },
+  "streptomycin": {
+    "simple": "The first drug that could cure tuberculosis.",
+    "school": "Penicillin did nothing against tuberculosis. Streptomycin, found in soil bacteria in 1943, was the first that worked. Its trial in 1948 was also the first properly randomised clinical trial ever run.",
+    "advanced": "It binds the 30S ribosomal subunit and causes misreading. The MRC trial established randomisation as the standard of clinical evidence. Resistance through rpsL mutation appeared within months, which established combination therapy for tuberculosis."
+  },
+  "subericAcid": {
+    "simple": "Named after cork, and a sign that the body is burning fat the wrong way.",
+    "school": "Suberic acid first came from treating cork with nitric acid. In medicine it matters differently: finding it in urine means fat is being broken down from the wrong end, which points to a specific inherited disease.",
+    "advanced": "Raised urinary suberate and adipate with low ketones is the classic dicarboxylic aciduria of MCAD deficiency, where blocked beta-oxidation diverts fatty acids to omega-oxidation. It is a target of newborn screening."
+  },
+  "sulfanilamide": {
+    "simple": "The first antibiotic, and the drug whose poisoning created modern drug safety law.",
+    "school": "Sulfanilamide cured infections years before penicillin. In 1937 a company dissolved it in antifreeze without testing it and 105 people died, most of them children. The next year the United States passed the law that still requires safety testing.",
+    "advanced": "It is a competitive inhibitor of dihydropteroate synthase, starving bacteria of folate, which humans obtain from food. The diethylene glycol elixir disaster led directly to the 1938 Food, Drug, and Cosmetic Act."
+  },
+  "theanine": {
+    "simple": "The amino acid in green tea that makes it taste savoury and calm you a little.",
+    "school": "Theanine is almost unique to tea. It gives the brothy taste of good green tea, and shading the plants before harvest raises it, which is why matcha tastes less bitter and more savoury.",
+    "advanced": "It is a glutamate analogue crossing the blood-brain barrier via LAT1, raising alpha-wave activity. Light deprivation before harvest prevents its conversion to catechins, which is the chemical basis of gyokuro and matcha cultivation."
+  },
+  "thiourea": {
+    "simple": "Urea with sulfur instead of oxygen. Some people taste it as bitter, others taste nothing.",
+    "school": "Hand thiourea to a room of people and about seven in ten find it unbearably bitter while the rest taste nothing. The difference is one gene. It was discovered by accident when a chemist spilled some powder.",
+    "advanced": "Tasting depends on TAS2R38 variants; the PAV haplotype tastes it, AVI does not. Fox noticed the effect with PTC in 1931. Thioureas also inhibit thyroid peroxidase, the basis of carbimazole and propylthiouracil."
+  },
+  "threonicAcid": {
+    "simple": "What vitamin C leaves behind when it finally falls apart.",
+    "school": "Vitamin C breaks down in stages, and threonic acid is one of the last things left. It is also sold bound to magnesium, on the claim that it carries the mineral into the brain.",
+    "advanced": "It is a terminal degradation product of dehydroascorbate hydrolysis. Magnesium L-threonate was reported to raise brain magnesium in rodents; the human evidence remains thin and largely from small industry-linked trials."
+  },
+  "thymidine": {
+    "simple": "The letter T, and the only one that belongs to DNA alone.",
+    "school": "Three of DNA's four letters also appear in RNA. Thymidine does not: it is DNA's own. Because of that, feeding cells labelled thymidine shows exactly which ones are copying their DNA.",
+    "advanced": "Tritiated thymidine autoradiography and BrdU incorporation exploit its DNA specificity to mark S-phase cells. Thymidylate synthase makes it de novo from dUMP, the step fluorouracil and methotrexate block."
+  },
+  "trimethoprim": {
+    "simple": "An antibiotic that blocks the same step twice when paired with another.",
+    "school": "Bacteria build folate in two steps. Trimethoprim blocks the second, and sulfonamides block the first. Given together they close the path twice over, which is far harder for bacteria to get around.",
+    "advanced": "It inhibits bacterial dihydrofolate reductase with roughly 50,000-fold selectivity over the human enzyme. With sulfamethoxazole it gives sequential blockade, though the claimed synergy in vivo is now questioned and trimethoprim alone is often preferred."
+  },
+  "tryptamine": {
+    "simple": "The shape behind serotonin, melatonin and a great many plant substances.",
+    "school": "Take tryptophan from food, remove one group, and you have tryptamine. Add a hydroxyl and it becomes serotonin; change it again and it becomes melatonin. One skeleton, many messengers.",
+    "advanced": "It is the core of the indoleamines and of the ergolines. As a trace amine it is a TAAR1 agonist rapidly cleared by MAO-A, which is why orally active tryptamines require either ring substitution or an MAO inhibitor."
+  },
+  "urocanicAcid": {
+    "simple": "The skin's own sunscreen, which turns into something that damps the immune system.",
+    "school": "The outer layer of skin is full of urocanic acid, which absorbs ultraviolet light. But absorbing it changes the molecule's shape, and the new shape tells the immune system to stand down. That is part of why sunburn brings out cold sores.",
+    "advanced": "Histidase produces the trans form in the stratum corneum; UV-B isomerises it to cis-urocanic acid, which suppresses cutaneous immunity partly through 5-HT2A receptors. This explains UV-induced reactivation of herpes simplex."
+  },
+  "valeric": {
+    "simple": "The smell of valerian root and of old cheese and feet.",
+    "school": "Valerian is sold for sleep, and the root smells unmistakably of sweaty socks. Valeric acid is why. The same acid is what makes strong cheese and unwashed feet smell as they do.",
+    "advanced": "It is pentanoic acid, named from Valeriana officinalis. The sedative activity of valerian is attributed to valerenic acid and the valepotriates rather than to valeric acid itself, which is mainly responsible for the odour."
+  },
+  "vanillicAcid": {
+    "simple": "What vanilla flavour becomes when it oxidises. It is the step before vanillin.",
+    "school": "In the plant, vanillic acid sits just before vanillin on the path. In the air it is the other way round: vanillin slowly oxidises to vanillic acid, which is why old vanilla extract loses its smell.",
+    "advanced": "It is 4-hydroxy-3-methoxybenzoic acid, both a lignin degradation product and a vanillin biosynthesis intermediate. Over-oxidation to it is the main yield loss in biotechnological vanillin production from ferulic acid."
+  },
+  "verapamil": {
+    "simple": "A heart drug that blocks the calcium gates, slowing the beat.",
+    "school": "Muscle cells need calcium flowing in to contract. Verapamil narrows those gates in the heart and in blood vessels, so the heart beats more slowly and the vessels relax. It is also used for cluster headache.",
+    "advanced": "It is a phenylalkylamine L-type calcium channel blocker with greater cardiac than vascular selectivity, unlike the dihydropyridines. It inhibits P-glycoprotein, a frequent source of interactions, and raises digoxin levels substantially."
+  },
+  "xanthine": {
+    "simple": "The last stop before uric acid. Gout drugs block exactly this step.",
+    "school": "Worn-out DNA letters are broken down to xanthine and then to uric acid. In gout, too much uric acid crystallises in the joints. Allopurinol blocks the enzyme at this very point, so less is made.",
+    "advanced": "Xanthine oxidoreductase oxidises hypoxanthine to xanthine and on to urate, generating superoxide. Allopurinol and its metabolite oxypurinol inhibit it; febuxostat is the non-purine alternative. Xanthinuria causes xanthine stones instead."
+  },
+  "xanthosine": {
+    "simple": "The molecule the coffee plant starts from when it makes caffeine.",
+    "school": "Caffeine is built in three steps, each adding one small group, and xanthosine is where it begins. Coffee, tea and cacao all invented this route separately, arriving at the same molecule by different enzymes.",
+    "advanced": "It is the precursor of the caffeine pathway via 7-methylxanthosine and theobromine. The N-methyltransferases of Coffea, Camellia and Theobroma evolved independently from SABATH family enzymes, a textbook case of convergent evolution."
+  },
+  "zeaxanthin": {
+    "simple": "The yellow pigment that sits in the middle of your retina and filters blue light.",
+    "school": "At the centre of the retina, where sight is sharpest, there is a yellow spot. The colour is zeaxanthin and lutein, taken from food. They absorb blue light before it can damage the cells behind them.",
+    "advanced": "With lutein and meso-zeaxanthin it forms the macular pigment, absorbing maximally near 450 nm and quenching singlet oxygen. The AREDS2 trial substituted it for beta-carotene, which had raised lung cancer risk in smokers."
+  },
+  "carbonylDiimidazole": {
+    "simple": "A reagent that joins two molecules together and leaves nothing behind but gas.",
+    "school": "To link two molecules, chemists usually need a helper that ends up as waste. This one breaks apart into carbon dioxide and a harmless ring, so cleaning up afterwards is easy.",
+    "advanced": "CDI activates carboxylic acids as acyl imidazolides, releasing CO2 and imidazole. The by-products are water-soluble and non-acidic, so unlike carbodiimides it needs no urea filtration, but it hydrolyses readily and demands dry conditions."
   }
 }

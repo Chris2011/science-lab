@@ -1553,6 +1553,303 @@
     },
     "zingerone": {
       "name": "Zingeron"
+    },
+    "acetoacetate": {
+      "name": "Acetoacetat"
+    },
+    "aconiticAcid": {
+      "name": "Aconitsäure"
+    },
+    "adenine": {
+      "name": "Adenin"
+    },
+    "adenosine": {
+      "name": "Adenosin"
+    },
+    "agmatine": {
+      "name": "Agmatin"
+    },
+    "alphaKetoglutarate": {
+      "name": "Alpha-Ketoglutarat"
+    },
+    "aminolevulinicAcid": {
+      "name": "Aminolävulinsäure"
+    },
+    "androstenedione": {
+      "name": "Androstendion"
+    },
+    "anthranilicAcid": {
+      "name": "Anthranilsäure"
+    },
+    "arabinose": {
+      "name": "Arabinose"
+    },
+    "atrazine": {
+      "name": "Atrazin"
+    },
+    "azelaicAcid": {
+      "name": "Azelainsäure"
+    },
+    "barbituricAcid": {
+      "name": "Barbitursäure"
+    },
+    "betaAlanine": {
+      "name": "Beta-Alanin"
+    },
+    "bromothymolBlue": {
+      "name": "Bromthymolblau"
+    },
+    "butylatedHydroxytoluene": {
+      "name": "BHT"
+    },
+    "cholicAcid": {
+      "name": "Cholsäure"
+    },
+    "cinnamicAcid": {
+      "name": "Zimtsäure"
+    },
+    "citrulline": {
+      "name": "Citrullin"
+    },
+    "clavulanicAcid": {
+      "name": "Clavulansäure"
+    },
+    "corticosterone": {
+      "name": "Corticosteron"
+    },
+    "coumestrol": {
+      "name": "Cumestrol"
+    },
+    "creatinine": {
+      "name": "Kreatinin"
+    },
+    "crotonicAcid": {
+      "name": "Crotonsäure"
+    },
+    "cyclopentadiene": {
+      "name": "Cyclopentadien"
+    },
+    "cysteicAcid": {
+      "name": "Cysteinsäure"
+    },
+    "cytidine": {
+      "name": "Cytidin"
+    },
+    "dehydroascorbic": {
+      "name": "Dehydroascorbinsäure"
+    },
+    "deoxyribose": {
+      "name": "Desoxyribose"
+    },
+    "dichloromethane": {
+      "name": "Dichlormethan"
+    },
+    "diethanolamine": {
+      "name": "Diethanolamin"
+    },
+    "dihydroxyacetone": {
+      "name": "Dihydroxyaceton"
+    },
+    "dipicolinicAcid": {
+      "name": "Dipicolinsäure"
+    },
+    "dopac": {
+      "name": "DOPAC"
+    },
+    "ethanolamine": {
+      "name": "Ethanolamin"
+    },
+    "ferulicAcid": {
+      "name": "Ferulasäure"
+    },
+    "fluorouracil": {
+      "name": "Fluorouracil"
+    },
+    "formamide": {
+      "name": "Formamid"
+    },
+    "fructose6p": {
+      "name": "Fructose-6-phosphat"
+    },
+    "fumagillin": {
+      "name": "Fumagillin"
+    },
+    "glutaricAcid": {
+      "name": "Glutarsäure"
+    },
+    "glyceraldehyde": {
+      "name": "Glycerinaldehyd"
+    },
+    "guanosine": {
+      "name": "Guanosin"
+    },
+    "homoserine": {
+      "name": "Homoserin"
+    },
+    "hydroxyproline": {
+      "name": "Hydroxyprolin"
+    },
+    "indican": {
+      "name": "Indican"
+    },
+    "inosine": {
+      "name": "Inosin"
+    },
+    "isocitrate": {
+      "name": "Isocitrat"
+    },
+    "itaconicAcid": {
+      "name": "Itaconsäure"
+    },
+    "kojicAcid": {
+      "name": "Kojisäure"
+    },
+    "lanosterol": {
+      "name": "Lanosterin"
+    },
+    "lumichrome": {
+      "name": "Lumichrom"
+    },
+    "maleicAcid": {
+      "name": "Maleinsäure"
+    },
+    "melezitose": {
+      "name": "Melezitose"
+    },
+    "methylglyoxal": {
+      "name": "Methylglyoxal"
+    },
+    "mevastatin": {
+      "name": "Mevastatin"
+    },
+    "mucicAcid": {
+      "name": "Schleimsäure"
+    },
+    "muconicAcid": {
+      "name": "Muconsäure"
+    },
+    "nalidixicAcid": {
+      "name": "Nalidixinsäure"
+    },
+    "neuraminicAcid": {
+      "name": "Neuraminsäure"
+    },
+    "nikethamide": {
+      "name": "Nikethamid"
+    },
+    "nitrofurantoin": {
+      "name": "Nitrofurantoin"
+    },
+    "phenacetin": {
+      "name": "Phenacetin"
+    },
+    "phenolphthalein": {
+      "name": "Phenolphthalein"
+    },
+    "phenylpyruvate": {
+      "name": "Phenylpyruvat"
+    },
+    "phosphoenolpyruvate": {
+      "name": "Phosphoenolpyruvat"
+    },
+    "phthalimide": {
+      "name": "Phthalimid"
+    },
+    "picolinicAcid": {
+      "name": "Picolinsäure"
+    },
+    "pimelicAcid": {
+      "name": "Pimelinsäure"
+    },
+    "propionicAcid": {
+      "name": "Propionsäure"
+    },
+    "prostaglandinE2": {
+      "name": "Prostaglandin E2"
+    },
+    "protocatechuicAcid": {
+      "name": "Protocatechusäure"
+    },
+    "pyridoxal": {
+      "name": "Pyridoxal"
+    },
+    "resorcinol": {
+      "name": "Resorcin"
+    },
+    "rhamnose": {
+      "name": "Rhamnose"
+    },
+    "ribulose": {
+      "name": "Ribulose"
+    },
+    "saccharopine": {
+      "name": "Saccharopin"
+    },
+    "salicin": {
+      "name": "Salicin"
+    },
+    "sedoheptulose": {
+      "name": "Sedoheptulose"
+    },
+    "sinapylAlcohol": {
+      "name": "Sinapylalkohol"
+    },
+    "spermine": {
+      "name": "Spermin"
+    },
+    "stachyose": {
+      "name": "Stachyose"
+    },
+    "streptomycin": {
+      "name": "Streptomycin"
+    },
+    "subericAcid": {
+      "name": "Korksäure"
+    },
+    "sulfanilamide": {
+      "name": "Sulfanilamid"
+    },
+    "theanine": {
+      "name": "Theanin"
+    },
+    "thiourea": {
+      "name": "Thioharnstoff"
+    },
+    "threonicAcid": {
+      "name": "Threonsäure"
+    },
+    "thymidine": {
+      "name": "Thymidin"
+    },
+    "trimethoprim": {
+      "name": "Trimethoprim"
+    },
+    "tryptamine": {
+      "name": "Tryptamin"
+    },
+    "urocanicAcid": {
+      "name": "Urocaninsäure"
+    },
+    "valeric": {
+      "name": "Valeriansäure"
+    },
+    "vanillicAcid": {
+      "name": "Vanillinsäure"
+    },
+    "verapamil": {
+      "name": "Verapamil"
+    },
+    "xanthine": {
+      "name": "Xanthin"
+    },
+    "xanthosine": {
+      "name": "Xanthosin"
+    },
+    "zeaxanthin": {
+      "name": "Zeaxanthin"
+    },
+    "carbonylDiimidazole": {
+      "name": "Carbonyldiimidazol"
     }
   }
 }
