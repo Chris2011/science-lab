@@ -1,5 +1,7 @@
 import { expect, test } from 'vitest';
 import { PICTOGRAMS } from '@/hazards/pictograms';
+import de from '@/mixing/de.json';
+import en from '@/mixing/en.json';
 import { balances, equationOf, MIXES, mixOf, partnersOf, SIGNS } from '@/mixing/mixing';
 import { REAGENTS, reagentOf } from '@/mixing/reagents';
 import { findSubstance } from '@/substances/substances';
@@ -44,6 +46,20 @@ test('every mix has as many numbers as it has substances', () => {
   }
 });
 
+test('a mix that needs a third reactant puts it in the equation', () => {
+  const withExtra = MIXES.filter((mix) => mix.alsoNeeds);
+  // the aluminate and the titration both need one; if that ever drops to zero the field is dead code
+  expect(withExtra.length).toBeGreaterThan(0);
+  for (const mix of withExtra) {
+    const { left } = equationOf(mix);
+    expect(
+      left.map((term) => term.formula),
+      mix.between.join('+'),
+    ).toContain(mix.alsoNeeds!.formula);
+    expect(mix.alsoNeeds!.amount, mix.between.join('+')).toBeGreaterThan(0);
+  }
+});
+
 test('every sign and pictogram a mix names is one we know', () => {
   for (const mix of MIXES) {
     for (const sign of mix.signs) {
@@ -55,10 +71,40 @@ test('every sign and pictogram a mix names is one we know', () => {
   }
 });
 
-test('a dangerous mix says what is dangerous about it', () => {
+test('a dangerous mix says what is dangerous about it, in both languages', () => {
   for (const mix of MIXES) {
+    const id = mix.between.join('-');
     if (mix.risk === 'danger') {
-      expect(mix.pictograms?.length ?? 0, mix.between.join('+')).toBeGreaterThan(0);
+      expect(mix.pictograms?.length ?? 0, id).toBeGreaterThan(0);
+      // the warning is the point of showing the reaction at all, so it may not be missing
+      expect(en.mix[id as keyof typeof en.mix], id).toHaveProperty('danger');
+      expect(de.mix[id as keyof typeof de.mix], id).toHaveProperty('danger');
+    }
+  }
+});
+
+test('every mix has its name and all three levels in both languages', () => {
+  for (const mix of MIXES) {
+    const id = mix.between.join('-');
+    for (const texts of [en, de]) {
+      const entry = texts.mix[id as keyof typeof texts.mix] as Record<string, string> | undefined;
+      expect(entry, id).toBeDefined();
+      for (const level of ['simple', 'school', 'advanced']) {
+        expect(entry, `${id} ${level}`).toHaveProperty(level);
+      }
+    }
+  }
+});
+
+test('every reagent and every product is named in both languages', () => {
+  for (const { id } of REAGENTS) {
+    expect(en.reagent, id).toHaveProperty(id);
+    expect(de.reagent, id).toHaveProperty(id);
+  }
+  for (const mix of MIXES) {
+    for (const { id } of mix.products) {
+      expect(en.mixing.product, id).toHaveProperty(id);
+      expect(de.mixing.product, id).toHaveProperty(id);
     }
   }
 });

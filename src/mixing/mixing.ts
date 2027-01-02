@@ -43,6 +43,12 @@ export interface Mix {
   pictograms?: PictogramId[];
   /** True when heat has to be put in before anything happens. */
   needsHeat?: boolean;
+  /**
+   * A third reactant that is not on the shelf because it comes with one of the two: the water a lye
+   * or an acid is dissolved in, where that water is consumed rather than standing by as the solvent.
+   * It stands in the equation like any other reactant, so the atoms still add up on both sides.
+   */
+  alsoNeeds?: { formula: string; amount: number };
 }
 
 const w: Product = { formula: 'H2O', id: 'water', state: 'liquid' };
@@ -437,6 +443,373 @@ export const MIXES: Mix[] = [
     signs: ['gas', 'heat'],
     risk: 'care',
   },
+
+  // --- the kitchen acids: weaker than the laboratory ones, and they do the same things ---
+  {
+    between: ['citricAcid', 'bakingSoda'],
+    products: [{ formula: 'C6H5Na3O7', id: 'sodiumCitrate', state: 'solid', dissolved: true }, w, co2],
+    amounts: [1, 3, 1, 3, 3],
+    signs: ['gas', 'cold'],
+    risk: 'safe',
+  },
+  {
+    between: ['citricAcid', 'limestone'],
+    products: [{ formula: 'C12H10Ca3O14', id: 'calciumCitrate', state: 'solid', dissolved: true }, w, co2],
+    amounts: [2, 3, 1, 3, 3],
+    signs: ['gas'],
+    risk: 'safe',
+  },
+  {
+    between: ['oxalicAcid', 'limewater'],
+    products: [{ formula: 'CaC2O4', id: 'calciumOxalate', state: 'solid' }, w],
+    amounts: [1, 1, 1, 2],
+    signs: ['precipitate'],
+    risk: 'care',
+    pictograms: ['GHS05', 'GHS06'],
+  },
+  {
+    between: ['phosphoricAcid', 'causticSoda'],
+    products: [{ formula: 'Na3PO4', id: 'sodiumPhosphate', state: 'solid', dissolved: true }, w],
+    amounts: [1, 3, 1, 3],
+    signs: ['heat'],
+    risk: 'care',
+  },
+  {
+    between: ['phosphoricAcid', 'limestone'],
+    products: [{ formula: 'Ca3P2O8', id: 'calciumPhosphate', state: 'solid' }, w, co2],
+    amounts: [2, 3, 1, 3, 3],
+    signs: ['gas', 'precipitate'],
+    risk: 'care',
+  },
+
+  // --- the other strong lye behaves like the first one ---
+  {
+    between: ['potashLye', 'hydrochloricAcid'],
+    products: [{ formula: 'KCl', id: 'potassiumChloride', state: 'solid', dissolved: true }, w],
+    amounts: [1, 1, 1, 1],
+    signs: ['heat'],
+    risk: 'care',
+    pictograms: ['GHS05'],
+  },
+  {
+    between: ['potashLye', 'vinegar'],
+    products: [{ formula: 'C2H3KO2', id: 'potassiumAcetate', state: 'solid', dissolved: true }, w],
+    amounts: [1, 1, 1, 1],
+    signs: ['heat'],
+    risk: 'care',
+  },
+  {
+    between: ['potashLye', 'aluminium'],
+    products: [{ formula: 'KAl(OH)4', id: 'potassiumAluminate', state: 'solid', dissolved: true }, h2],
+    amounts: [2, 2, 2, 3],
+    signs: ['gas', 'heat'],
+    risk: 'danger',
+    pictograms: ['GHS02', 'GHS05'],
+    /** The water of the lye reacts here, it does not merely dissolve: 2 Al + 2 KOH + 6 H2O. */
+    alsoNeeds: { formula: 'H2O', amount: 6 },
+  },
+
+  // --- washing soda: the mild cousin of caustic soda ---
+  {
+    between: ['washingSoda', 'hydrochloricAcid'],
+    products: [nacl, w, co2],
+    amounts: [1, 2, 2, 1, 1],
+    signs: ['gas'],
+    risk: 'care',
+  },
+  {
+    between: ['washingSoda', 'limewater'],
+    products: [
+      { formula: 'CaCO3', id: 'limestone', state: 'solid' },
+      { formula: 'NaOH', id: 'causticSoda', state: 'solid', dissolved: true },
+    ],
+    amounts: [1, 1, 1, 2],
+    signs: ['precipitate'],
+    risk: 'safe',
+  },
+  {
+    between: ['washingSoda', 'copperSulfate'],
+    products: [
+      { formula: 'CuCO3', id: 'copperCarbonate', state: 'solid' },
+      { formula: 'Na2SO4', id: 'sodiumSulfate', state: 'solid', dissolved: true },
+    ],
+    amounts: [1, 1, 1, 1],
+    signs: ['precipitate', 'colour'],
+    risk: 'safe',
+  },
+
+  // --- the sulfate test, and the poisons that fall out of a clear liquid ---
+  {
+    between: ['bariumChloride', 'sulfuricAcid'],
+    products: [
+      { formula: 'BaSO4', id: 'bariumSulfate', state: 'solid' },
+      { formula: 'HCl', id: 'hydrogenChloride', state: 'gas', dissolved: true },
+    ],
+    amounts: [1, 1, 1, 2],
+    signs: ['precipitate'],
+    risk: 'care',
+    pictograms: ['GHS06'],
+  },
+  {
+    between: ['leadNitrate', 'potassiumIodide'],
+    products: [
+      { formula: 'PbI2', id: 'leadIodide', state: 'solid' },
+      { formula: 'KNO3', id: 'potassiumNitrate', state: 'solid', dissolved: true },
+    ],
+    amounts: [1, 2, 1, 2],
+    signs: ['precipitate', 'colour'],
+    risk: 'danger',
+    pictograms: ['GHS08', 'GHS09'],
+  },
+  {
+    between: ['leadNitrate', 'salt'],
+    products: [
+      { formula: 'PbCl2', id: 'leadChloride', state: 'solid' },
+      { formula: 'NaNO3', id: 'sodiumNitrate', state: 'solid', dissolved: true },
+    ],
+    amounts: [1, 2, 1, 2],
+    signs: ['precipitate'],
+    risk: 'danger',
+    pictograms: ['GHS08', 'GHS09'],
+  },
+
+  // --- the purple salt that takes electrons from almost anything ---
+  {
+    between: ['potassiumPermanganate', 'hydrochloricAcid'],
+    products: [
+      { formula: 'MnCl2', id: 'manganeseChloride', state: 'solid', dissolved: true },
+      { formula: 'KCl', id: 'potassiumChloride', state: 'solid', dissolved: true },
+      { formula: 'Cl2', id: 'chlorine', state: 'gas' },
+      w,
+    ],
+    amounts: [2, 16, 2, 2, 5, 8],
+    signs: ['gas', 'colour', 'smell'],
+    risk: 'danger',
+    pictograms: ['GHS03', 'GHS05', 'GHS06', 'GHS09'],
+  },
+  {
+    between: ['potassiumPermanganate', 'glycerol'],
+    products: [{ formula: 'K2CO3', id: 'potash', state: 'solid' }, { formula: 'MnO2', id: 'manganeseDioxide', state: 'solid' }, co2, w],
+    amounts: [14, 3, 7, 14, 2, 12],
+    signs: ['light', 'heat', 'smell'],
+    risk: 'danger',
+    pictograms: ['GHS02', 'GHS03'],
+  },
+  {
+    between: ['potassiumPermanganate', 'ironSulfate'],
+    products: [
+      { formula: 'Fe2(SO4)3', id: 'ironSulfateThree', state: 'solid', dissolved: true },
+      { formula: 'MnSO4', id: 'manganeseSulfate', state: 'solid', dissolved: true },
+      { formula: 'K2SO4', id: 'potassiumSulfate', state: 'solid', dissolved: true },
+      w,
+    ],
+    amounts: [2, 10, 5, 2, 1, 8],
+    signs: ['colour'],
+    risk: 'care',
+    /** The titration is run in acid: without it the manganese stops at brown MnO2 instead. */
+    alsoNeeds: { formula: 'H2SO4', amount: 8 },
+  },
+
+  // --- carbide and water: the lamp of the old miners ---
+  {
+    between: ['calciumCarbide', 'water'],
+    products: [
+      { formula: 'C2H2', id: 'acetylene', state: 'gas' },
+      { formula: 'Ca(OH)2', id: 'slakedLime', state: 'solid' },
+    ],
+    amounts: [1, 2, 1, 1],
+    signs: ['gas', 'smell', 'heat'],
+    risk: 'danger',
+    pictograms: ['GHS02'],
+  },
+  {
+    between: ['acetylene', 'oxygen'],
+    products: [co2, w],
+    amounts: [2, 5, 4, 2],
+    signs: ['light', 'heat'],
+    risk: 'danger',
+    needsHeat: true,
+    pictograms: ['GHS02', 'GHS04'],
+  },
+
+  // --- burning the other fuels ---
+  {
+    between: ['methane', 'oxygen'],
+    products: [co2, w],
+    amounts: [1, 2, 1, 2],
+    signs: ['heat', 'light'],
+    risk: 'care',
+    needsHeat: true,
+    pictograms: ['GHS02', 'GHS04'],
+  },
+  {
+    between: ['methanol', 'oxygen'],
+    products: [co2, w],
+    amounts: [2, 3, 2, 4],
+    signs: ['heat'],
+    risk: 'danger',
+    needsHeat: true,
+    pictograms: ['GHS02', 'GHS06'],
+  },
+  {
+    between: ['glucose', 'oxygen'],
+    products: [co2, w],
+    amounts: [1, 6, 6, 6],
+    signs: ['heat'],
+    risk: 'safe',
+  },
+  {
+    between: ['phosphorus', 'oxygen'],
+    products: [{ formula: 'P4O10', id: 'phosphorusPentoxide', state: 'solid' }],
+    amounts: [4, 5, 1],
+    signs: ['light', 'heat', 'smell'],
+    risk: 'danger',
+    pictograms: ['GHS02', 'GHS05'],
+  },
+
+  // --- nitrogen, which hardly reacts with anything ---
+  {
+    between: ['nitrogen', 'hydrogen'],
+    products: [{ formula: 'NH3', id: 'ammonia', state: 'gas' }],
+    amounts: [1, 3, 2],
+    signs: ['heat'],
+    risk: 'care',
+    needsHeat: true,
+  },
+  {
+    between: ['nitrogen', 'magnesium'],
+    products: [{ formula: 'Mg3N2', id: 'magnesiumNitride', state: 'solid' }],
+    amounts: [1, 3, 1],
+    signs: ['light', 'heat'],
+    risk: 'care',
+    needsHeat: true,
+  },
+
+  // --- iodine, which stains everything it touches ---
+  {
+    between: ['iodine', 'aluminium'],
+    products: [{ formula: 'AlI3', id: 'aluminiumIodide', state: 'solid' }],
+    amounts: [3, 2, 2],
+    signs: ['smell', 'heat', 'colour'],
+    risk: 'danger',
+    pictograms: ['GHS05', 'GHS07'],
+  },
+  {
+    between: ['iodine', 'zinc'],
+    products: [{ formula: 'ZnI2', id: 'zincIodide', state: 'solid' }],
+    amounts: [1, 1, 1],
+    signs: ['heat', 'colour'],
+    risk: 'care',
+  },
+  {
+    between: ['iodine', 'potashLye'],
+    products: [
+      { formula: 'KI', id: 'potassiumIodide', state: 'solid', dissolved: true },
+      { formula: 'KIO3', id: 'potassiumIodate', state: 'solid', dissolved: true },
+      w,
+    ],
+    amounts: [3, 6, 5, 1, 3],
+    signs: ['colour'],
+    risk: 'care',
+    pictograms: ['GHS05'],
+  },
+
+  // --- the metals further down: they take more to move ---
+  {
+    between: ['tin', 'hydrochloricAcid'],
+    products: [{ formula: 'SnCl2', id: 'tinChloride', state: 'solid', dissolved: true }, h2],
+    amounts: [1, 2, 1, 1],
+    signs: ['gas'],
+    risk: 'care',
+  },
+  {
+    between: ['tin', 'iodine'],
+    products: [{ formula: 'SnI4', id: 'tinIodide', state: 'solid' }],
+    amounts: [1, 2, 1],
+    signs: ['colour', 'heat'],
+    risk: 'care',
+    needsHeat: true,
+  },
+  {
+    between: ['lead', 'nitricAcid'],
+    products: [
+      { formula: 'Pb(NO3)2', id: 'leadNitrate', state: 'solid', dissolved: true },
+      { formula: 'NO2', id: 'nitrogenDioxide', state: 'gas' },
+      w,
+    ],
+    amounts: [1, 4, 1, 2, 2],
+    signs: ['gas', 'colour'],
+    risk: 'danger',
+    pictograms: ['GHS05', 'GHS06', 'GHS08'],
+  },
+  {
+    between: ['mercury', 'sulfur'],
+    products: [{ formula: 'HgS', id: 'mercurySulfide', state: 'solid' }],
+    amounts: [1, 1, 1],
+    signs: ['colour'],
+    risk: 'care',
+    pictograms: ['GHS06', 'GHS08'],
+  },
+  {
+    between: ['mercury', 'iodine'],
+    products: [{ formula: 'HgI2', id: 'mercuryIodide', state: 'solid' }],
+    amounts: [1, 1, 1],
+    signs: ['colour'],
+    risk: 'danger',
+    pictograms: ['GHS06', 'GHS08', 'GHS09'],
+  },
+
+  // --- iron's other salt, and what air does to it ---
+  {
+    between: ['ironSulfate', 'causticSoda'],
+    products: [
+      { formula: 'Fe(OH)2', id: 'ironHydroxide', state: 'solid' },
+      { formula: 'Na2SO4', id: 'sodiumSulfate', state: 'solid', dissolved: true },
+    ],
+    amounts: [1, 2, 1, 1],
+    signs: ['precipitate', 'colour'],
+    risk: 'safe',
+  },
+  {
+    between: ['ironSulfate', 'zinc'],
+    products: [
+      { formula: 'ZnSO4', id: 'zincSulfate', state: 'solid', dissolved: true },
+      { formula: 'Fe', id: 'iron', state: 'solid' },
+    ],
+    amounts: [1, 1, 1, 1],
+    signs: ['colour'],
+    risk: 'safe',
+  },
+
+  // --- more of the acid-and-metal pattern ---
+  {
+    between: ['sulfuricAcid', 'iron'],
+    products: [{ formula: 'FeSO4', id: 'ironSulfate', state: 'solid', dissolved: true }, h2],
+    amounts: [1, 1, 1, 1],
+    signs: ['gas'],
+    risk: 'care',
+  },
+  {
+    between: ['sulfuricAcid', 'magnesium'],
+    products: [{ formula: 'MgSO4', id: 'magnesiumSulfate', state: 'solid', dissolved: true }, h2],
+    amounts: [1, 1, 1, 1],
+    signs: ['gas', 'heat'],
+    risk: 'care',
+  },
+  {
+    between: ['vinegar', 'magnesium'],
+    products: [{ formula: 'C4H6MgO4', id: 'magnesiumAcetate', state: 'solid', dissolved: true }, h2],
+    amounts: [2, 1, 1, 1],
+    signs: ['gas'],
+    risk: 'safe',
+  },
+  {
+    between: ['citricAcid', 'magnesium'],
+    products: [{ formula: 'C12H10Mg3O14', id: 'magnesiumCitrate', state: 'solid', dissolved: true }, h2],
+    amounts: [2, 3, 1, 3],
+    signs: ['gas'],
+    risk: 'safe',
+  },
 ];
 
 /** A pair as a key, so the order they were dragged in does not matter. */
@@ -469,6 +842,9 @@ export function equationOf(mix: Mix): { left: Term[]; right: Term[] } {
     .map((reagent, i) => ({ amount: mix.amounts[i]!, formula: reagent.formula }))
     // a catalyst stands above the arrow rather than in the equation, so it has no number
     .filter(({ amount }) => amount > 0);
+  if (mix.alsoNeeds) {
+    left.push({ ...mix.alsoNeeds });
+  }
   const right = mix.products.map((product, i) => ({ amount: mix.amounts[2 + i]!, formula: product.formula }));
   return { left, right };
 }
