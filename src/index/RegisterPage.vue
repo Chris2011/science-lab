@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { registerElementNames } from '@/elements/elementTexts';
+import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import { SlAlphabet, SlBadge, SlButton, SlChoice, SlEmpty, SlInput } from '@/shared/ui';
 import { registerTexts } from '@/shared/i18n/i18n';
 import { registerSubstanceTexts } from '@/substances/substanceTexts';
@@ -61,7 +62,10 @@ const TONES: Record<KindId, 'neutral' | 'primary' | 'success'> = {
         <ul class="grid gap-x-6 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
           <li v-for="entry in group.entries" :key="entry.key" class="flex flex-wrap items-baseline gap-x-2">
             <SlButton :to="entry.path" variant="bare" class="font-medium underline">{{ nameOf(entry) }}</SlButton>
-            <span v-if="entry.note" class="text-sm opacity-70">{{ entry.note }}</span>
+            <span v-if="entry.note" class="text-sm opacity-70">
+              <ChemicalFormula v-if="entry.kind === 'substance'" :formula="entry.note" />
+              <template v-else>{{ entry.note }}</template>
+            </span>
             <SlBadge :tone="TONES[entry.kind]">{{ t(`register.kind.${entry.kind}`) }}</SlBadge>
           </li>
         </ul>

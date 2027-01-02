@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, reactive } from 'vue';
 import { useI18n } from 'vue-i18n';
+import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import SceneView from '@/shared/scene/SceneView.vue';
 import { SlRange } from '@/shared/ui';
 import LevelText from '@/topics/LevelText.vue';
@@ -12,8 +13,7 @@ const { t, n } = useI18n();
 const state = reactive({ count: 4, celsius: 20 });
 const atoms = computed(() => alkane(state.count));
 const setup = atomsScene(() => atoms.value);
-const low = (value: number) => [...String(value)].map((digit) => '₀₁₂₃₄₅₆₇₈₉'[Number(digit)]).join('');
-const formula = computed(() => `C${state.count > 1 ? low(state.count) : ''}H${low(state.count * 2 + 2)}`);
+const formula = computed(() => `C${state.count > 1 ? state.count : ''}H${state.count * 2 + 2}`);
 const use = computed(() => useOf(state.count));
 const celsius = (value: number) => `${n(value)} °C`;
 </script>
@@ -44,7 +44,7 @@ const celsius = (value: number) => `${n(value)} °C`;
         :step="5"
       />
       <div>
-        <p class="text-4xl font-extrabold">{{ formula }}</p>
+        <p class="text-4xl font-extrabold"><ChemicalFormula :formula="formula" /></p>
         <p class="text-lg">
           {{
             t('carbon.now', {

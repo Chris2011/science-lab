@@ -22,8 +22,8 @@ const UP_TO: Record<StageId, number> = { top: 0.08, magnetite: 0.42, wustite: 0.
 export const stageAt = (way: number): StageId => STAGES.find((stage) => way < UP_TO[stage])!;
 /** Substance and oxygen atoms for each 12 iron atoms: Fe₂O₃, Fe₃O₄, FeO, Fe. */
 export const ORES: Record<StageId, { formula: string; oxygen: number }> = {
-  top: { formula: 'Fe₂O₃', oxygen: 18 },
-  magnetite: { formula: 'Fe₃O₄', oxygen: 16 },
+  top: { formula: 'Fe2O3', oxygen: 18 },
+  magnetite: { formula: 'Fe3O4', oxygen: 16 },
   wustite: { formula: 'FeO', oxygen: 12 },
   iron: { formula: 'Fe', oxygen: 0 },
   nozzles: { formula: 'Fe', oxygen: 0 },

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
+import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import { SlButton } from '@/shared/ui';
 import type { Reagent } from './reagents';
 
@@ -24,7 +25,7 @@ const { t } = useI18n();
     <span class="size-6 shrink-0 rounded-full border border-base-content/20" :style="{ background: reagent.tint }" aria-hidden="true" />
     <span class="flex min-w-0 flex-col">
       <span class="truncate font-medium">{{ t(`reagent.${reagent.id}.name`) }}</span>
-      <span class="text-xs opacity-70">{{ reagent.formula }}</span>
+      <span class="text-xs opacity-70"><ChemicalFormula :formula="reagent.formula" /></span>
     </span>
     <span v-if="reacts" class="ml-auto text-xs font-bold text-success">{{ t('mixing.reacts') }}</span>
   </SlButton>

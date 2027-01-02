@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
+import ChemicalFormula from '@/molecules/ChemicalFormula.vue';
 import { SlButton, SlIcon, SlIconButton } from '@/shared/ui';
 import { reagentOf } from './reagents';
 
@@ -38,7 +39,7 @@ function dropped(event: DragEvent) {
       />
       <span class="flex flex-col">
         <span class="font-bold">{{ t(`reagent.${id}.name`) }}</span>
-        <span class="text-sm opacity-70">{{ reagentOf(id)?.formula }}</span>
+        <span class="text-sm opacity-70"><ChemicalFormula :formula="reagentOf(id)?.formula ?? ''" /></span>
       </span>
       <SlIconButton :label="t('mixing.takeOut', { name: t(`reagent.${id}.name`) })" size="sm" @click="emit('clear')">
         <SlIcon name="close" />
