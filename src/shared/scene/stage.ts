@@ -141,14 +141,17 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
   // fill the shadows, or everything facing away from the sun is black.
   const ambient = new AmbientLight(0xffffff, 1.3);
   scene.add(ambient, sun);
-  // after the scene is up and has drawn a few frames, so the stall is not part of opening the page
-  const roomLater = setTimeout(() => {
+  // Only once the browser has nothing else to do: generating the map stalls the GPU, and a stall in
+  // the middle of a tap is felt as the page ignoring it. On a machine that stays busy the scene simply
+  // keeps the plainer lighting, which is the right trade.
+  const buildRoom = () => {
     const room = environmentFor(renderer);
     if (room) {
       scene.environment = room;
       ambient.intensity = 0.35;
     }
-  }, 400);
+  };
+  const roomLater = requestIdleCallback(buildRoom, { timeout: 4000 });
 
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
@@ -197,7 +200,7 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
       renderer.render(scene, camera);
     },
     dispose() {
-      clearTimeout(roomLater);
+      cancelIdleCallback(roomLater);
       listeners.abort();
       controls.dispose();
       disposeObject(scene);
