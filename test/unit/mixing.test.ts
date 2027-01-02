@@ -109,9 +109,13 @@ test('every reagent and every product is named in both languages', () => {
   }
 });
 
-test('every reagent takes part in at least one reaction, so no tile is a dead end', () => {
+/**
+ * Two, not one: with a single partner a reagent is a near-dead end, because every other bottle the
+ * reader tries with it says "nothing happens". The shelf should reward picking things up.
+ */
+test('every reagent has at least two partners, so no tile is a near-dead end', () => {
   for (const { id } of REAGENTS) {
-    expect(partnersOf(id).length, id).toBeGreaterThan(0);
+    expect(partnersOf(id).length, id).toBeGreaterThanOrEqual(2);
   }
 });
 
