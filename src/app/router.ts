@@ -15,6 +15,7 @@ export const router = createRouter({
     { path: '/chemistry/orbitals', name: 'orbitals', component: () => import('@/orbitals/OrbitalsPage.vue') },
     { path: '/chemistry/build', name: 'bonding', component: () => import('@/bonding/BondingPage.vue') },
     { path: '/chemistry/reactions', name: 'reactions', component: () => import('@/reactions/ReactionsPage.vue') },
+    { path: '/chemistry/mixing', name: 'mixing', component: () => import('@/mixing/MixingPage.vue') },
     { path: '/chemistry/acids', name: 'acids', component: () => import('@/acids/AcidsPage.vue') },
     { path: '/chemistry/battery', name: 'battery', component: () => import('@/battery/BatteryPage.vue') },
     { path: '/chemistry/states', name: 'states', component: () => import('@/states/StatesPage.vue') },

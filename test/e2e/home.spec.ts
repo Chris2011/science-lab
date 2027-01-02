@@ -68,6 +68,7 @@ for (const path of [
   '/chemistry/orbitals',
   '/chemistry/build',
   '/chemistry/reactions',
+  '/chemistry/mixing',
   '/chemistry/acids',
   '/chemistry/battery',
   '/chemistry/states',

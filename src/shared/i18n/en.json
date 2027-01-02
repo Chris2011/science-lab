@@ -93,6 +93,10 @@
       "title": "Chemical reactions",
       "lead": "Atoms never vanish, they only change partners. Make both sides match."
     },
+    "mixing": {
+      "title": "Mixing things",
+      "lead": "Put two substances together and see what comes out, or that nothing does."
+    },
     "acids": {
       "title": "Acids and bases",
       "lead": "Test liquids from the kitchen and drip base into an acid until both are gone."
