@@ -1,17 +1,23 @@
 import {
+  ACESFilmicToneMapping,
   AmbientLight,
+  Color,
   DirectionalLight,
   type Intersection,
   Mesh,
   type Object3D,
+  PCFSoftShadowMap,
   PerspectiveCamera,
+  PMREMGenerator,
   Raycaster,
   Scene,
   Sprite,
+  type Texture,
   Vector2,
   WebGLRenderer,
 } from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 /** `delta`: seconds since the last frame. `motion`: the same, but 0 while the animation is paused – use it for the model's own movement. */
 export interface Frame {
@@ -57,16 +63,71 @@ export function disposeObject(root: Object3D) {
   });
 }
 
+/**
+ * One shared environment map for every scene on the page: a small room, rendered once and kept.
+ * Without it a physical material has nothing to reflect, so glass looks like grey plastic and metal
+ * like paint. It costs one render at start-up and a few hundred kilobytes of GPU memory, shared.
+ */
+let environment: Texture | undefined;
+
+function environmentFor(renderer: WebGLRenderer): Texture {
+  if (!environment) {
+    const pmrem = new PMREMGenerator(renderer);
+    environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    pmrem.dispose();
+  }
+  return environment;
+}
+
+/** The colour the page paints behind the canvas, so a see-through material has something to refract. */
+function backgroundOf(canvas: HTMLCanvasElement): Color | null {
+  for (let element: HTMLElement | null = canvas; element; element = element.parentElement) {
+    const painted = getComputedStyle(element).backgroundColor;
+    if (painted && !painted.startsWith('rgba(0, 0, 0, 0)') && painted !== 'transparent') {
+      return new Color(painted);
+    }
+  }
+  return null;
+}
+
 /** Creates renderer, camera, light and controls on a canvas and lets `setup` fill the scene. Throws when WebGL is missing. */
 export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): RunningStage {
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  // real light falls off and clips; the filmic curve keeps a bright highlight from turning into a white blob
+  renderer.toneMapping = ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = PCFSoftShadowMap;
   const scene = new Scene();
+  scene.environment = environmentFor(renderer);
+  // the room lights the scene; it must not also appear as a backdrop behind it
+  scene.environmentIntensity = 0.55;
+  // Glass and water refract what is behind them, so the renderer has to know what that is. The page
+  // paints the area behind the canvas with a CSS colour, which WebGL cannot see. Given to the scene as
+  // `backgroundColor` it is refracted but never drawn, so the canvas stays transparent for the layout
+  // while a see-through material has something real to bend.
+  const behind = backgroundOf(canvas);
+  if (behind) {
+    scene.background = behind;
+    // drawn only where a transmitting material samples it, not as a backdrop
+    scene.backgroundIntensity = 1;
+  }
   const camera = new PerspectiveCamera(42, 1, 0.05, 200);
   camera.position.set(0, 1.2, 8.5);
-  const sun = new DirectionalLight(0xffffff, 2.6);
+  const sun = new DirectionalLight(0xffffff, 2.2);
   sun.position.set(4, 7, 8);
-  scene.add(new AmbientLight(0xffffff, 1.3), sun);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024);
+  sun.shadow.bias = -0.0015;
+  sun.shadow.normalBias = 0.02;
+  const { shadow } = sun;
+  shadow.camera.near = 1;
+  shadow.camera.far = 40;
+  shadow.camera.left = shadow.camera.bottom = -12;
+  shadow.camera.right = shadow.camera.top = 12;
+  // the environment already fills the shadows, so the ambient light only lifts them a little
+  scene.add(new AmbientLight(0xffffff, 0.35), sun);
 
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;

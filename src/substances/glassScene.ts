@@ -1,7 +1,7 @@
-import { BoxGeometry, DoubleSide, Group, LatheGeometry, Mesh, MeshStandardMaterial, type Object3D, SphereGeometry, Vector2 } from 'three';
+import { BoxGeometry, DoubleSide, Group, LatheGeometry, Mesh, type Object3D, SphereGeometry, Vector2 } from 'three';
 import { seededRandom } from '@/shared/random';
 import { movingCopies } from '@/shared/scene/copies';
-import { plastic } from '@/shared/scene/parts';
+import { glass, plastic, water } from '@/shared/scene/parts';
 import type { SceneSetup } from '@/shared/scene/stage';
 import { type StateId, stateAt } from './browsing';
 import type { Substance } from './substances';
@@ -12,16 +12,10 @@ const SHARDS = 26;
 /** Inside of the glass: where the stuff sits. */
 const [FLOOR, LEVEL, WIDE] = [-1.7, 0.9, 1.2];
 
-/** The walls of a drinking glass, seen through. */
+/** The walls of a drinking glass, seen through: real refraction rather than a faded-out white. */
 function walls() {
-  const wall = new MeshStandardMaterial({
-    color: '#ffffff',
-    transparent: true,
-    opacity: 0.22,
-    roughness: 0.05,
-    side: DoubleSide,
-    depthWrite: false,
-  });
+  const wall = glass('#ffffff', 0.25);
+  wall.side = DoubleSide;
   const profile = [
     new Vector2(0, -1.9),
     new Vector2(1.15, -1.9),
@@ -45,7 +39,8 @@ export function glassScene(state: () => { substance: Substance; celsius: number 
     scene.add(model);
     model.add(walls());
     const first = state();
-    const paint = plastic(first.substance.tint, 0.55);
+    // the liquid body bends what is behind it, the way a glass of water does
+    const paint = water(first.substance.tint);
     const liquid = new Mesh(new BoxGeometry(1, 1, 1), paint);
     const body = new Mesh(
       new LatheGeometry([new Vector2(0, -1.75), new Vector2(1.1, -1.75), new Vector2(1.31, 1), new Vector2(0, 1)], 48),
@@ -56,7 +51,7 @@ export function glassScene(state: () => { substance: Substance; celsius: number 
     const random = seededRandom(53);
     const spots = Array.from({ length: VAPOUR }, () => [random(), random(), random(), random()] as const);
     const shards = movingCopies(new BoxGeometry(0.42, 0.42, 0.42), plastic(first.substance.tint, 0.85), SHARDS);
-    const bubbles = movingCopies(new SphereGeometry(0.1, 10, 8), plastic('#ffffff', 0.5), BUBBLES);
+    const bubbles = movingCopies(new SphereGeometry(0.1, 12, 10), plastic('#ffffff', 0.5), BUBBLES);
     const vapour = movingCopies(new SphereGeometry(0.13, 10, 8), plastic('#ffffff', 0.35), VAPOUR);
     for (const { mesh } of [shards, bubbles, vapour]) {
       mesh.frustumCulled = false;
@@ -67,6 +62,7 @@ export function glassScene(state: () => { substance: Substance; celsius: number 
       const now = state();
       time += motion;
       paint.color.set(now.substance.tint);
+      paint.attenuationColor.set(now.substance.tint);
       const kind: StateId = stateAt(now.substance, now.celsius);
       const hasLiquid = kind === 'liquid' || kind === 'boiling' || kind === 'melting';
       const hasIce = kind === 'solid' || kind === 'melting' || kind === 'sublimating' || kind === 'decomposed';

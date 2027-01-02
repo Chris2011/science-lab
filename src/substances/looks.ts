@@ -1,29 +1,12 @@
-import {
-  BoxGeometry,
-  CylinderGeometry,
-  DoubleSide,
-  Group,
-  IcosahedronGeometry,
-  LatheGeometry,
-  Mesh,
-  MeshStandardMaterial,
-  SphereGeometry,
-  Vector2,
-} from 'three';
-import { plastic } from '@/shared/scene/parts';
+import { BoxGeometry, CylinderGeometry, DoubleSide, Group, IcosahedronGeometry, LatheGeometry, Mesh, SphereGeometry, Vector2 } from 'three';
+import { glass as glassMaterial, metal, plastic, water } from '@/shared/scene/parts';
 import { seededRandom } from '@/shared/random';
 import type { Look, Substance } from './substances';
 
 function glass(tint: string) {
   const group = new Group();
-  const wall = new MeshStandardMaterial({
-    color: '#ffffff',
-    transparent: true,
-    opacity: 0.22,
-    roughness: 0.05,
-    side: DoubleSide,
-    depthWrite: false,
-  });
+  const wall = glassMaterial('#ffffff', 0.25);
+  wall.side = DoubleSide;
   const profile = [
     new Vector2(0, -1.9),
     new Vector2(1.15, -1.9),
@@ -33,7 +16,7 @@ function glass(tint: string) {
     new Vector2(0, -1.75),
   ];
   group.add(new Mesh(new LatheGeometry(profile, 64), wall));
-  const liquid = new Mesh(new CylinderGeometry(1.31, 1.09, 2.7, 64), plastic(tint, 0.55));
+  const liquid = new Mesh(new CylinderGeometry(1.31, 1.09, 2.7, 64), water(tint));
   liquid.position.y = -0.38;
   group.add(liquid);
   return group;
@@ -69,8 +52,8 @@ function balloon(tint: string) {
 }
 
 function bar(tint: string) {
-  const metal = new MeshStandardMaterial({ color: tint, roughness: 0.28, metalness: 0.35 });
-  const ingot = new Mesh(new CylinderGeometry(1.25, 1.65, 1.1, 4, 1), metal);
+  // a cast ingot, not a mirror: rolled and handled metal scatters more than polished metal
+  const ingot = new Mesh(new CylinderGeometry(1.25, 1.65, 1.1, 4, 1), metal(tint, 0.45));
   ingot.rotation.y = Math.PI / 4;
   const group = new Group();
   group.add(ingot);
@@ -79,14 +62,11 @@ function bar(tint: string) {
 }
 
 function gem(tint: string) {
-  const material = new MeshStandardMaterial({
-    color: tint,
-    roughness: 0.05,
-    metalness: 0.1,
-    flatShading: true,
-    transparent: true,
-    opacity: 0.85,
-  });
+  // a cut stone: light goes in, picks up the colour on its way through and comes back out of a facet
+  const material = glassMaterial(tint, 1.1);
+  material.flatShading = true;
+  material.ior = 2.4;
+  material.transmission = 0.75;
   const crown = new Mesh(new CylinderGeometry(1.05, 1.8, 0.65, 8), material);
   crown.position.y = 0.75;
   const tip = new Mesh(new CylinderGeometry(1.8, 0, 1.9, 8), material);
