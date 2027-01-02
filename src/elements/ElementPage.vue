@@ -9,6 +9,7 @@ import HazardPanel from '@/hazards/HazardPanel.vue';
 import { createAtom } from './atomModel';
 import ElementFacts from './ElementFacts.vue';
 import { type Element, ELEMENTS, findElement, neutronsOf, shellsOf } from './elements';
+import ElementPhoto from './ElementPhoto.vue';
 import ElementTile from './ElementTile.vue';
 import { registerElementTexts } from './elementTexts';
 import { colorOf } from './tableView';
@@ -49,6 +50,7 @@ const sceneLabel = (one: Element) =>
       <div class="flex flex-col gap-5">
         <div class="flex flex-wrap items-start gap-4">
           <ElementTile :element="element" :tint="colorOf(element, 'category', 293.15)" size="lg" class="shrink-0" />
+          <ElementPhoto :key="element.symbol" :symbol="element.symbol" :name="name(element)" class="w-28 shrink-0" />
           <div class="flex flex-col gap-2">
             <h1 class="text-5xl font-extrabold tracking-tight">{{ name(element) }}</h1>
             <SlBadge class="self-start">{{ t(`elements.category.${element.category}`) }}</SlBadge>

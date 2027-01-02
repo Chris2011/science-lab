@@ -28,7 +28,11 @@
         "why": "Stell die Farbe auf Zustand und den Regler auf 20 °C: Genau zwei Felder werden blau."
       }
     },
-    "mode": { "label": "Darstellung", "flat": "Tabelle", "blocks": "3D-Blöcke" },
+    "mode": {
+      "label": "Darstellung",
+      "flat": "Tabelle",
+      "blocks": "3D-Blöcke"
+    },
     "view": {
       "label": "Farbe zeigt",
       "category": "Elementfamilie",
@@ -51,7 +55,12 @@
       "lanthanide": "Lanthanoid",
       "actinide": "Actinoid"
     },
-    "matter": { "solid": "Fest", "liquid": "Flüssig", "gas": "Gasförmig", "unknown": "Nicht bekannt" },
+    "matter": {
+      "solid": "Fest",
+      "liquid": "Flüssig",
+      "gas": "Gasförmig",
+      "unknown": "Nicht bekannt"
+    },
     "temperature": "Temperatur",
     "low": "Niedrig",
     "high": "Hoch",
@@ -80,6 +89,9 @@
       "simple": "In der Mitte sitzt der Kern. Um ihn herum bewegen sich {electrons} Elektronen. Ein Atom ist fast völlig leer: Wäre der Kern eine Erbse in der Mitte eines Stadions, wären die Elektronen oben auf den Rängen.",
       "school": "Der Kern enthält {electrons} Protonen, deshalb hat das neutrale Atom {electrons} Elektronen, verteilt auf Schalen. Das Modell zeichnet den Kern tausendfach zu groß; im echten Maßstab wäre er nicht zu sehen.",
       "advanced": "Schalen sind eine Vereinfachung: Elektronen haben keine Bahnen, nur Orbitale, also Bereiche mit einer Aufenthaltswahrscheinlichkeit. Die Konfiguration sagt, welche Orbitale besetzt sind. Die Ringe zeigen, wie viele Elektronen dieselbe Hauptquantenzahl haben."
-    }
+    },
+    "photoOf": "Eine Probe {name}",
+    "photoBy": "Foto von Jurii,",
+    "photoLicence": "CC BY 3.0"
   }
 }

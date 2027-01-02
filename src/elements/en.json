@@ -28,7 +28,11 @@
         "why": "Set the colouring to state and the slider to 20 °C: exactly two tiles turn blue."
       }
     },
-    "mode": { "label": "Display", "flat": "Table", "blocks": "3D blocks" },
+    "mode": {
+      "label": "Display",
+      "flat": "Table",
+      "blocks": "3D blocks"
+    },
     "view": {
       "label": "Colour shows",
       "category": "Element family",
@@ -51,7 +55,12 @@
       "lanthanide": "Lanthanide",
       "actinide": "Actinide"
     },
-    "matter": { "solid": "Solid", "liquid": "Liquid", "gas": "Gas", "unknown": "Not known" },
+    "matter": {
+      "solid": "Solid",
+      "liquid": "Liquid",
+      "gas": "Gas",
+      "unknown": "Not known"
+    },
     "temperature": "Temperature",
     "low": "Low",
     "high": "High",
@@ -80,6 +89,9 @@
       "simple": "In the middle sits the nucleus. Around it move {electrons} electrons. An atom is almost completely empty: if the nucleus were a pea in the middle of a stadium, the electrons would be up in the stands.",
       "school": "The nucleus holds {electrons} protons, so the neutral atom has {electrons} electrons, sorted into shells. The model draws the nucleus thousands of times too big; at true scale you would not see it.",
       "advanced": "Shells are a simplification: electrons have no orbits, only orbitals, regions with a probability of finding them. The configuration tells which orbitals are occupied. The rings show how many electrons share a principal quantum number."
-    }
+    },
+    "photoOf": "A sample of {name}",
+    "photoBy": "Photograph by Jurii,",
+    "photoLicence": "CC BY 3.0"
   }
 }
