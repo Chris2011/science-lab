@@ -74,7 +74,7 @@ const id = computed(() => mix.between.join('-'));
 
     <div class="flex flex-col gap-2">
       <h3 class="font-bold">{{ t('mixing.comesOut') }}</h3>
-      <ul class="flex flex-col gap-2">
+      <ul class="flex flex-col gap-2" :aria-label="t('mixing.comesOut')">
         <li v-for="product in mix.products" :key="product.formula" class="flex flex-wrap items-center gap-2">
           <span class="font-bold">{{ t(`mixing.product.${product.id}`) }}</span>
           <span class="opacity-70">{{ product.formula }}</span>

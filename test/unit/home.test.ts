@@ -5,6 +5,7 @@ import App from '@/app/App.vue';
 import { router } from '@/app/router';
 import { useSettings } from '@/settings/settings';
 import { i18n } from '@/shared/i18n/i18n';
+import { QUESTIONS } from '@/topics/quiz';
 import { PATHS, TOPICS } from '@/topics/topics';
 
 /** The whole app through what the user sees. happy-dom has no WebGL, so this also covers devices without 3D. */
@@ -81,7 +82,9 @@ describe('app', () => {
     // a new visit: only the browser storage is left
     const start = await open('/');
     expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 3 solved');
-    expect(start.app.get('#chemistry').text()).toContain('Quiz: 1 of 42 solved');
+    // counted, not written down, so a new chemistry page does not break this test
+    const chemistry = TOPICS.filter(({ subject }) => subject === 'chemistry').length * QUESTIONS;
+    expect(start.app.get('#chemistry').text()).toContain(`Quiz: 1 of ${chemistry} solved`);
     expect(start.app.get('#physics').text()).not.toContain('Quiz:');
     start.app.unmount();
     expect((await open('/chemistry/inside')).app.text()).toContain('Question 2 of 3');

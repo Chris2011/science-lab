@@ -99,7 +99,7 @@ function clearAll() {
           <p v-if="held" class="text-sm font-medium text-primary">
             {{ t('mixing.inHand', { name: t(`reagent.${held}.name`) }) }}
           </p>
-          <ul v-if="shelf.length" class="flex max-h-72 flex-col gap-1.5 overflow-y-auto pr-1 lg:max-h-120">
+          <ul v-if="shelf.length" class="flex max-h-72 flex-col gap-1.5 overflow-y-auto pr-1 lg:max-h-120" :aria-label="t('mixing.shelf')">
             <li v-for="reagent in shelf" :key="reagent.id">
               <ReagentTile :reagent="reagent" :held="held === reagent.id" :reacts="partners.has(reagent.id)" @click="take(reagent.id)" />
             </li>
