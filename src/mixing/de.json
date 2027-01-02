@@ -1,0 +1,381 @@
+{
+  "mixing": {
+    "explain": {
+      "simple": "Bringt man zwei Dinge zusammen, passiert manchmal gar nichts und manchmal etwas völlig Neues. Salz und Wasser bleiben Salz und Wasser. Essig und Natron schäumen auf, weil ein Gas entsteht, das in keinem von beiden war. Es sind dieselben Atome; sie haben nur die Partner getauscht.",
+      "school": "Eine Reaktion läuft, wenn die neue Anordnung der Atome beständiger ist als die alte. Wie die Partner tauschen, folgt Mustern: Säure und Lauge ergeben Salz und Wasser, ein unedles Metall verdrängt ein edleres aus seinem Salz, und alles Brennbare verbindet sich mit Sauerstoff. Sichtbar wird es am Zustand der Produkte: Ein Gas perlt weg, ein Feststoff fällt aus einer klaren Lösung aus.",
+      "advanced": "Ob eine Reaktion überhaupt läuft, entscheidet die Gibbs-Energie ΔG = ΔH − TΔS; wie schnell, die Aktivierungsenergie. Eine Fällung läuft, weil das Löslichkeitsprodukt überschritten wird, eine Neutralisation, weil Wasser ein sehr schwacher Elektrolyt ist, eine Metallverdrängung wegen der Differenz der Standardpotentiale. Eine thermodynamisch mögliche Reaktion kann trotzdem viel zu langsam sein, um sichtbar zu werden – darum brauchen manche Mischungen erst Hitze."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Essig und Natron schäumen auf. Woher kommt das Gas?",
+        "a": "Es entsteht in der Reaktion aus Atomen, die in beiden steckten",
+        "b": "Es war im Essig gelöst und entweicht nur",
+        "c": "Es kommt aus der Luft über dem Glas",
+        "why": "Der Kohlenstoff stammt aus dem Natron, der Sauerstoff aus beiden, und zusammen ergeben sie Kohlendioxid, das vorher in keinem von beiden war."
+      },
+      "q2": {
+        "ask": "Du legst ein Stück Eisen in blaue Kupfersulfatlösung. Was passiert?",
+        "a": "Kupfer setzt sich auf dem Eisen ab und die Lösung verliert ihr Blau",
+        "b": "Nichts, beides sind Metalle",
+        "c": "Das Eisen löst sich spurlos auf",
+        "why": "Eisen gibt seine Elektronen bereitwilliger ab als Kupfer, nimmt dessen Platz in der Lösung ein, und das Kupfer fällt als Metall aus."
+      },
+      "q3": {
+        "ask": "Warum darf man Chlorreiniger nie mit einer Säure mischen?",
+        "a": "Es entsteht Chlorgas, das die Lunge schädigt",
+        "b": "Die Mischung wird so kalt, dass das Glas springt",
+        "c": "Nichts passiert, es ist nur Verschwendung",
+        "why": "Solche Unfälle passieren jedes Jahr im Haushalt, meist wenn zwei Reiniger nacheinander in derselben Schüssel benutzt werden."
+      }
+    },
+    "shelf": "Das Regal",
+    "bench": "Die Bank",
+    "search": "Stoff suchen",
+    "noneFound": "So heißt nichts im Regal.",
+    "slot": "Platz {position}",
+    "takeOut": "{name} wieder herausnehmen",
+    "clear": "Bank leeren",
+    "reacts": "reagiert",
+    "inHand": "{name} liegt in deiner Hand. Wähle jetzt einen Platz.",
+    "how": "Zieh zwei Dinge auf die Bank, oder klick erst einen Stoff und dann einen Platz.",
+    "nothing": "Diese beiden machen nichts miteinander. Viele Stoffe liegen einfach nebeneinander.",
+    "same": "Dasselbe zweimal ist keine Mischung. Wasser in Wasser bleibt Wasser.",
+    "equation": "Die Gleichung",
+    "becomes": "wird zu",
+    "comesOut": "Was herauskommt",
+    "dissolved": "bleibt gelöst",
+    "catalyst": "{name} hilft, ohne verbraucht zu werden, und steht darum nicht in der Gleichung.",
+    "needsHeat": "braucht Hitze",
+    "dangerTitle": "Das wäre in einem echten Raum gefährlich",
+    "risk": {
+      "safe": "gefahrlos zu sehen",
+      "care": "Brille und Luft",
+      "danger": "gefährlich"
+    },
+    "state": {
+      "solid": "fest",
+      "liquid": "flüssig",
+      "gas": "Gas"
+    },
+    "sign": {
+      "gas": "es sprudelt",
+      "heat": "es wird warm",
+      "cold": "es wird kalt",
+      "light": "es leuchtet",
+      "colour": "die Farbe ändert sich",
+      "precipitate": "etwas fällt aus",
+      "smell": "es riecht",
+      "bang": "es knallt"
+    },
+    "product": {
+      "water": "Wasser",
+      "hydrogen": "Wasserstoff",
+      "oxygen": "Sauerstoff",
+      "carbonDioxide": "Kohlendioxid",
+      "carbon": "Kohlenstoff",
+      "salt": "Kochsalz",
+      "silver": "Silber",
+      "copper": "Kupfer",
+      "chlorine": "Chlor",
+      "rust": "Rost",
+      "limestone": "Kalk",
+      "slakedLime": "Löschkalk",
+      "causticSoda": "Natronlauge",
+      "potassiumHydroxide": "Kalilauge",
+      "carbonicAcid": "Kohlensäure",
+      "hypochlorousAcid": "hypochlorige Säure",
+      "hydrogenChloride": "Chlorwasserstoff",
+      "chloramine": "Chloramin",
+      "nitrogenDioxide": "Stickstoffdioxid",
+      "sulfurDioxide": "Schwefeldioxid",
+      "magnesiumOxide": "Magnesia",
+      "copperOxide": "Kupferoxid",
+      "copperHydroxide": "Kupferhydroxid",
+      "ammoniumChloride": "Salmiak",
+      "sodiumAcetate": "Natriumacetat",
+      "calciumAcetate": "Calciumacetat",
+      "sodiumSulfate": "Glaubersalz",
+      "sodiumNitrate": "Natriumnitrat",
+      "potassiumNitrate": "Salpeter",
+      "calciumChloride": "Calciumchlorid",
+      "magnesiumChloride": "Magnesiumchlorid",
+      "aluminiumChloride": "Aluminiumchlorid",
+      "zincChloride": "Zinkchlorid",
+      "ironChloride": "Eisenchlorid",
+      "zincSulfate": "Zinksulfat",
+      "ironSulfate": "Eisenvitriol",
+      "copperNitrate": "Kupfernitrat",
+      "silverChloride": "Silberchlorid",
+      "silverIodide": "Silberiodid",
+      "silverSulfide": "Silbersulfid",
+      "ironSulfide": "Eisensulfid"
+    }
+  },
+  "reagent": {
+    "water": { "name": "Wasser" },
+    "vinegar": { "name": "Essig" },
+    "alcohol": { "name": "Spiritus" },
+    "sugar": { "name": "Zucker" },
+    "salt": { "name": "Kochsalz" },
+    "hydrochloricAcid": { "name": "Salzsäure" },
+    "sulfuricAcid": { "name": "Schwefelsäure" },
+    "nitricAcid": { "name": "Salpetersäure" },
+    "causticSoda": { "name": "Natronlauge" },
+    "limewater": { "name": "Kalkwasser" },
+    "ammoniaWater": { "name": "Salmiakgeist" },
+    "sodium": { "name": "Natrium" },
+    "potassium": { "name": "Kalium" },
+    "calcium": { "name": "Calcium" },
+    "magnesium": { "name": "Magnesium" },
+    "aluminium": { "name": "Aluminium" },
+    "zinc": { "name": "Zink" },
+    "iron": { "name": "Eisen" },
+    "copper": { "name": "Kupfer" },
+    "silver": { "name": "Silber" },
+    "bakingSoda": { "name": "Natron" },
+    "limestone": { "name": "Kalkstein" },
+    "quicklime": { "name": "Branntkalk" },
+    "copperSulfate": { "name": "Kupfersulfat" },
+    "silverNitrate": { "name": "Silbernitrat" },
+    "potassiumIodide": { "name": "Kaliumiodid" },
+    "bleach": { "name": "Chlorreiniger" },
+    "hydrogenPeroxide": { "name": "Wasserstoffperoxid" },
+    "oxygen": { "name": "Sauerstoff" },
+    "hydrogen": { "name": "Wasserstoff" },
+    "carbonDioxide": { "name": "Kohlendioxid" },
+    "chlorine": { "name": "Chlor" },
+    "sulfur": { "name": "Schwefel" },
+    "carbon": { "name": "Kohlenstoff" }
+  },
+  "mix": {
+    "hydrochloricAcid-causticSoda": {
+      "simple": "Eine starke Säure und eine starke Lauge heben sich gegenseitig auf. Übrig bleibt Salzwasser, und das Glas wird warm.",
+      "school": "Neutralisation: Das H⁺ der Säure und das OH⁻ der Lauge werden zu Wasser. Natrium und Chlorid bleiben als Ionen gelöst.",
+      "advanced": "ΔH = −57,3 kJ/mol, derselbe Wert für jede starke Säure mit jeder starken Lauge, weil die einzige Reaktion H⁺ + OH⁻ → H₂O ist."
+    },
+    "hydrochloricAcid-ammoniaWater": {
+      "simple": "Beide riechen scharf, und zusammen ergeben sie ein Salz, das früher in Lakritz kam. Wo die Dämpfe sich treffen, steigt weißer Rauch auf.",
+      "school": "Ammoniak nimmt der Säure ein Proton ab, dabei entsteht das Ammoniumion. Der weiße Rauch ist festes Salmiak, das sich in der Luft bildet.",
+      "advanced": "NH₃ + H⁺ → NH₄⁺ mit pKs 9,25, darum reagiert das Salz in Wasser schwach sauer. Der Rauch ist der klassische Nachweis für beide Gase zugleich."
+    },
+    "sulfuricAcid-causticSoda": {
+      "simple": "Zwei der schärfsten Dinge im Schrank ergeben ein harmloses Salz und Wasser, und dabei sehr viel Wärme.",
+      "school": "Schwefelsäure gibt zwei Protonen ab, braucht also zwei Einheiten Lauge. Das Salz ist Glaubersalz, früher ein Arzneimittel.",
+      "advanced": "Zwei Stufen: Das erste Proton geht vollständig ab, das zweite mit pKs 1,99. Beide liegen weit auf der sauren Seite, die Reaktion läuft bis zum Ende."
+    },
+    "vinegar-causticSoda": {
+      "simple": "Küchenessig und Natronlauge ergeben ein Salz, das in Wärmekissen steckt: Es lässt sich aufwärmen und gibt die Wärme später wieder ab.",
+      "school": "Eine schwache Säure mit einer starken Lauge. Das Salz reagiert in Wasser leicht basisch, weil das Acetat dem Wasser Protonen wieder abnimmt.",
+      "advanced": "Das Acetat puffert um pH 4,76. Darum wird eine Essiglösung erst basisch, wenn die Säure aufgebraucht ist, nicht allmählich."
+    },
+    "hydrochloricAcid-limewater": {
+      "simple": "Klares Kalkwasser und Säure ergeben ein Salz, das im Winter auf Straßen gestreut wird, weil es bis −50 °C Eis fernhält.",
+      "school": "Ein Calciumhydroxid braucht zwei Einheiten Säure, weil es zwei OH⁻-Gruppen trägt.",
+      "advanced": "Das Salz gibt beim Wiederauflösen Wärme ab, darum steckt es sowohl in selbstwärmenden Dosen als auch im Streugut."
+    },
+    "vinegar-bakingSoda": {
+      "simple": "Das ist der Vulkan vom Schulfest. Es schäumt, weil Kohlendioxid entsteht, und danach fühlt sich das Glas kalt an.",
+      "school": "Die Säure macht aus dem Hydrogencarbonat Kohlensäure, und die zerfällt sofort zu Wasser und Kohlendioxid.",
+      "advanced": "Kohlensäure hat in Lösung eine Halbwertszeit von etwa 25 Sekunden, ihr Zerfall ist also das, was man sieht. Die Mischung kühlt ab, weil das gesamte ΔH positiv ist."
+    },
+    "hydrochloricAcid-bakingSoda": {
+      "simple": "Natron gegen eine starke Säure sprudelt heftig. Genau das passiert im Magen, wenn man es gegen Sodbrennen nimmt.",
+      "school": "Derselbe Kohlensäurezerfall wie mit Essig, nur schneller, weil Salzsäure ihr Proton vollständig abgibt.",
+      "advanced": "Der Magen liegt bei etwa pH 1 bis 2, ein Löffel Natron neutralisiert ihn also wirklich – aber das entstehende Gas ist der Grund, warum Ärzte andere Mittel vorziehen."
+    },
+    "hydrochloricAcid-limestone": {
+      "simple": "So wird Kalk aus einem Wasserkocher entfernt. Der Stein löst sich auf und sprudelt dabei.",
+      "school": "Das Carbonat des Steins wird zu Kohlensäure und zerfällt. Geologen tropfen Säure auf einen Stein, um zu sehen, ob er Carbonat enthält.",
+      "advanced": "Dieselbe Reaktion höhlt Tropfsteinhöhlen aus, nur mit der viel schwächeren Kohlensäure des Regenwassers, über Jahrtausende."
+    },
+    "vinegar-limestone": {
+      "simple": "Auch gewöhnlicher Essig löst Kalk, nur langsamer als die Säure aus dem Chemieschrank.",
+      "school": "Eine schwache Säure reicht, weil die entstehende Kohlensäure als Gas entweicht und die Reaktion dadurch mitzieht.",
+      "advanced": "Le Chatelier in Aktion: Ein Produkt, das entweicht, hält das Gleichgewicht ständig in Bewegung, darum schafft es auch eine schwache Säure."
+    },
+    "hydrochloricAcid-zinc": {
+      "simple": "Das Metall verschwindet und es steigen Blasen auf. So wurde früher Wasserstoff für Ballons gemacht.",
+      "school": "Das Zink gibt seine Elektronen an die Protonen der Säure ab, die dadurch zu Wasserstoffgas werden. Das Zink geht als Ion in Lösung.",
+      "advanced": "Das Standardpotential von Zink ist −0,76 V, es steht also über Wasserstoff in der Reihe und wird von Säuren gelöst. Das Gas ist sein Nachweis."
+    },
+    "hydrochloricAcid-magnesium": {
+      "simple": "Magnesium verschwindet schnell und das Glas wird heiß. Die Blasen sind Wasserstoff.",
+      "school": "Dasselbe wie bei Zink, nur rascher: Magnesium gibt seine Elektronen bereitwilliger ab.",
+      "advanced": "Standardpotential −2,37 V, weit über Wasserstoff. Die Reaktion läuft so zügig, dass sie der übliche Schulversuch für Metall in Säure ist."
+    },
+    "hydrochloricAcid-iron": {
+      "simple": "Eisen löst sich langsam in Säure und gibt Blasen ab. Die Flüssigkeit wird blassgrün.",
+      "school": "Das Eisen geht als zweifaches Ion in Lösung, nicht als dreifaches, solange keine Luft herankommt.",
+      "advanced": "Fe²⁺ wird von Luft zu Fe³⁺ oxidiert, darum wird die grüne Lösung gelbbraun, wenn sie offen steht."
+    },
+    "hydrochloricAcid-aluminium": {
+      "simple": "Aluminium scheint zuerst nicht zu reagieren, dann geht es plötzlich schnell und wird heiß.",
+      "school": "Eine dünne Oxidhaut schützt das Metall. Die Säure frisst sich erst durch sie hindurch, und erst dann kann das Metall selbst reagieren.",
+      "advanced": "Diese Haut ist der Grund, warum Aluminiumpfannen eine Küche überhaupt überstehen. Ist sie weg, übernimmt das Potential von −1,66 V."
+    },
+    "sulfuricAcid-zinc": {
+      "simple": "Zink und Schwefelsäure ergeben ebenfalls Wasserstoff, dazu ein Salz, das als Pflanzendünger dient.",
+      "school": "Derselbe Elektronentausch wie mit Salzsäure; nur der Partner des Zinks ist diesmal ein Sulfat.",
+      "advanced": "Mit verdünnter Säure entsteht Wasserstoff. Konzentrierte heiße Schwefelsäure verhält sich anders: Sie oxidiert das Metall und gibt Schwefeldioxid."
+    },
+    "nitricAcid-copper": {
+      "simple": "Kupfer reagiert mit den meisten Säuren nicht, diese greift es trotzdem an. Es steigen braune Dämpfe auf, und die sind giftig.",
+      "school": "Hier wirkt die Säure als Oxidationsmittel, nicht über ihr Proton. Darum reagiert Kupfer, obwohl es in der Reihe unter Wasserstoff steht.",
+      "advanced": "Verdünnte Säure gibt NO, konzentrierte das braune NO₂. Mit dieser Reaktion unterschieden Chemiker früher Silber von Kupfer in Münzen."
+    },
+    "water-sodium": {
+      "simple": "Ein weiches Metall, das sich mit dem Messer schneiden lässt, flitzt über das Wasser, zischt und fängt oft Feuer.",
+      "school": "Das Metall verdrängt den Wasserstoff aus dem Wasser und lässt eine starke Lauge zurück. Die Reaktionswärme entzündet das Gas.",
+      "advanced": "Darum wird Natrium unter Öl aufbewahrt. Die entstehende Lauge ist so gefährlich wie das Feuer: Es ist gelöste Natronlauge.",
+      "danger": "Natrium auf Wasser entzündet sich binnen Sekunden und schleudert brennende, ätzende Tropfen umher. Das gehört in den Abzug hinter Glas, niemals in ein Waschbecken."
+    },
+    "water-potassium": {
+      "simple": "Wie Natrium, nur viel heftiger: eine lilafarbene Flamme und meist eine kleine Explosion.",
+      "school": "Kalium gibt sein Elektron noch bereitwilliger ab als Natrium, darum läuft die Reaktion schneller und der Wasserstoff entzündet sich sofort.",
+      "advanced": "Die lilafarbene Flamme ist die Linie des Kaliums in der Flammenprobe. Der Knall kommt davon, dass sich der Wasserstoff erst mit Luft mischt und dann zündet.",
+      "danger": "Kalium auf Wasser explodiert und verteilt brennende Lauge. Schon ein erbsengroßes Stück ist außerhalb eines Abzugs zu viel."
+    },
+    "water-calcium": {
+      "simple": "Auch Calcium reagiert mit Wasser, aber ruhig. Es sprudelt, das Wasser wird milchig, und es wird warm.",
+      "school": "Die entstehende Lauge löst sich kaum, darum trübt sich das Wasser, statt klar zu bleiben.",
+      "advanced": "Calcium steht über Wasserstoff, aber weit unter den Alkalimetallen, darum verläuft die Reaktion stetig statt heftig."
+    },
+    "water-quicklime": {
+      "simple": "Gießt man Wasser auf Branntkalk, zischt und dampft es und wird so heiß, dass das Wasser kocht. Maurer nennen das Löschen.",
+      "school": "Das Oxid nimmt das Wasser in seine Struktur auf. Die Wärme reicht aus, um trockenes Holz zu entzünden.",
+      "advanced": "ΔH = −63 kJ/mol, und das Volumen wächst etwa um das Doppelte. Feuchter Branntkalk in einem geschlossenen Sack hat schon Laderäume in Brand gesetzt."
+    },
+    "oxygen-hydrogen": {
+      "simple": "Das leichteste Gas und das Gas, das wir atmen, ergeben Wasser – und zwar mit einem Knall. Raketen fliegen damit.",
+      "school": "Zwei Teile Wasserstoff auf einen Teil Sauerstoff ist die Mischung, die detoniert. Das Produkt ist nichts als Wasser.",
+      "advanced": "ΔH = −286 kJ pro Mol flüssigem Wasser. Eine Brennstoffzelle lässt dieselbe Reaktion langsam laufen und entnimmt die Energie als Strom.",
+      "danger": "Die Mischung explodiert durch einen Funken überall zwischen 4 und 75 Prozent Wasserstoff. Sie wird in einer Seifenblase gezeigt, nie in einem Gefäß."
+    },
+    "oxygen-carbon": {
+      "simple": "Holzkohle verbrennt zu einem Gas, das man nicht sehen kann. Darum verliert der Grill fast sein ganzes Gewicht.",
+      "school": "Mit viel Luft entsteht Kohlendioxid. Mit zu wenig bildet sich stattdessen giftiges Kohlenmonoxid.",
+      "advanced": "ΔH = −394 kJ/mol. Die unvollständige Verbrennung ist der Grund, warum ein Grill nie in einen Raum darf: CO bindet 200-mal stärker an Hämoglobin als Sauerstoff."
+    },
+    "oxygen-magnesium": {
+      "simple": "Magnesium brennt mit einem so grellen weißen Licht, dass das Hinsehen wehtut. Zurück bleibt ein weißes Pulver.",
+      "school": "Das Metall nimmt Sauerstoff auf und wird zu Magnesia. Die alten Blitzlichtpulver der Fotografie bestanden daraus.",
+      "advanced": "Die Flamme erreicht etwa 3.100 °C und brennt auch in Kohlendioxid weiter, sogar unter Wasser – darum darf sie mit beidem nicht gelöscht werden."
+    },
+    "oxygen-sulfur": {
+      "simple": "Schwefel brennt mit blauer Flamme und einem scharfen Geruch, bei dem man sofort husten muss.",
+      "school": "Das entstehende Gas löst sich in Wasser zu einer sauren Lösung, und das ist eine der Wurzeln des sauren Regens.",
+      "advanced": "SO₂ wird in der Atmosphäre weiter zu SO₃ und dann zu Schwefelsäure oxidiert. Rauchgasentschwefelung fängt es mit Kalk ab."
+    },
+    "oxygen-alcohol": {
+      "simple": "Spiritus brennt mit einer fast unsichtbaren blauen Flamme – darum ist ein Spiritusfeuer bei Tageslicht gefährlich.",
+      "school": "Bei vollständiger Verbrennung entstehen nur Kohlendioxid und Wasser, darum rußen Spirituskocher nicht.",
+      "advanced": "ΔH = −1.367 kJ/mol. Ob eine Flamme überhaupt sichtbar ist, hängt an Rußteilchen, und eine saubere Alkoholflamme bildet fast keine."
+    },
+    "oxygen-sugar": {
+      "simple": "Zucker verbrennt, und dein Körper macht dasselbe langsam, wenn du ihn isst. Die Energie ist in beiden Fällen dieselbe.",
+      "school": "Das ist die Atmung als eine einzige Zeile. Im Körper läuft sie in vielen kleinen Schritten, damit die Energie nutzbar herauskommt und nicht als Flamme.",
+      "advanced": "ΔH = −5.644 kJ/mol für Saccharose. Der Weg über Glykolyse und Citratzyklus bindet davon etwa 40 Prozent als ATP."
+    },
+    "oxygen-iron": {
+      "simple": "Eisen verbindet sich mit dem Sauerstoff der Luft und wird braun und bröselig. Es passiert nur dort, wo auch Wasser ist.",
+      "school": "Rost braucht mehr Platz als das Eisen, aus dem er entstand, darum blättert er ab und gibt frisches Metall zum Weiterrosten frei.",
+      "advanced": "Echter Rost enthält Wasser, FeO(OH) und Fe₂O₃·nH₂O, und bildet sich elektrochemisch mit getrennten Anoden und Kathoden auf demselben Stück Metall."
+    },
+    "oxygen-copper": {
+      "simple": "Erhitztes Kupfer wird schwarz. Darunter ist es noch blank, die Haut lässt sich abreiben.",
+      "school": "Die schwarze Schicht ist Kupferoxid. Wasserstoff kann ihr den Sauerstoff wieder nehmen und das Kupfer zurückholen.",
+      "advanced": "Unter etwa 200 °C entsteht das rote Cu₂O, darüber das schwarze CuO. Die grüne Patina im Freien braucht Jahre und enthält Carbonat und Sulfat."
+    },
+    "sulfur-silver": {
+      "simple": "Darum werden Silberlöffel in der Schublade schwarz: Schwefel aus der Luft oder aus einem Ei setzt sich darauf ab.",
+      "school": "Die schwarze Schicht ist Silbersulfid. Ein Bad mit Aluminium in Salzwasser gibt dem Silber sein Metall zurück.",
+      "advanced": "Gewöhnliche Luft enthält über Monate genug Schwefelwasserstoff dafür. Putzen trägt Metall ab; das Aluminiumbad reduziert stattdessen das Sulfid."
+    },
+    "sulfur-iron": {
+      "simple": "Erhitzt man Eisenspäne mit Schwefel, glühen sie von selbst durch. Übrig bleibt weder Eisen noch Schwefel.",
+      "school": "Der klassische Versuch zum Unterschied zwischen Gemisch und Verbindung: Ein Magnet holt das Eisen aus dem Gemisch heraus, aus dem Produkt nicht.",
+      "advanced": "Einmal gestartet hält sich die Reaktion selbst am Laufen, ΔH = −100 kJ/mol. Das Produkt wird von Säure angegriffen und gibt Schwefelwasserstoff, darum läuft es im Abzug."
+    },
+    "copperSulfate-iron": {
+      "simple": "Ein Eisennagel in blauer Lösung wird kupferfarben, und das Blau verblasst.",
+      "school": "Eisen gibt Elektronen bereitwilliger ab als Kupfer, nimmt dessen Platz in der Lösung ein, und das Kupfer setzt sich als Metall ab.",
+      "advanced": "Die Potentialdifferenz beträgt 0,78 V. Dasselbe Prinzip schützt Schiffsrümpfe: Ein Block aus unedlerem Metall wird anstelle des Stahls geopfert."
+    },
+    "copperSulfate-zinc": {
+      "simple": "Zink in blauer Lösung wird braun von Kupfer, und die Flüssigkeit wird deutlich warm.",
+      "school": "Derselbe Tausch wie mit Eisen, mit mehr Energie, weil Zink noch bereitwilliger ist.",
+      "advanced": "Trennt man die beiden Hälften in zwei Bechern mit einer Salzbrücke, treibt dieselbe Reaktion ein Daniell-Element mit 1,10 V."
+    },
+    "silverNitrate-copper": {
+      "simple": "Ein Kupferdraht in klarer Lösung lässt Silbernadeln wachsen, wie ein winziges Bäumchen. Die Lösung wird blau.",
+      "school": "Kupfer verdrängt das Silber aus seinem Salz, weil Kupfer Elektronen bereitwilliger abgibt als Silber.",
+      "advanced": "Die Potentialdifferenz beträgt 0,46 V. Die Nadeln wachsen als Dendriten, und genau dieser Wuchs lässt Lithiumakkus versagen."
+    },
+    "silverNitrate-salt": {
+      "simple": "Zwei klare Flüssigkeiten, und sofort eine weiße Wolke. Sie sinkt als weißer Feststoff zu Boden.",
+      "school": "Das ist der Standardnachweis für Chlorid. Der Feststoff dunkelt im Licht nach, und damit fing die Fotografie an.",
+      "advanced": "Das Löslichkeitsprodukt beträgt 1,8 × 10⁻¹⁰, es bleibt also fast nichts gelöst. Das Nachdunkeln ist Silbermetall, das dort entsteht, wo Licht auftrifft."
+    },
+    "silverNitrate-potassiumIodide": {
+      "simple": "Dieselbe Wolke wie mit Kochsalz, nur diesmal blassgelb.",
+      "school": "Die Farbe unterscheidet die Halogene: Chlorid ist weiß, Bromid cremefarben, Iodid gelb.",
+      "advanced": "Löslichkeitsprodukt 8,5 × 10⁻¹⁷, noch schwerer löslich als das Chlorid. Es wird bis heute zum Impfen von Wolken für Regen verwendet."
+    },
+    "limewater-carbonDioxide": {
+      "simple": "Atme durch einen Strohhalm in klares Kalkwasser, und es wird milchig. Das ist der Nachweis für das Gas, das du ausatmest.",
+      "school": "Das Gas bildet Carbonat, das sich kaum löst und die Flüssigkeit darum trübt. Bläst man weiter, wird sie wieder klar.",
+      "advanced": "Weiteres Gas macht aus dem Carbonat das lösliche Hydrogencarbonat, darum verschwindet die Trübung im Überschuss. Dasselbe Paar baut Tropfsteine."
+    },
+    "copperSulfate-causticSoda": {
+      "simple": "Blaue Lösung und Natronlauge ergeben einen hellblauen Schleim, der sich langsam absetzt.",
+      "school": "Das Hydroxid löst sich kaum und fällt darum aus. Erwärmt verliert es Wasser und wird zu schwarzem Kupferoxid.",
+      "advanced": "Das blaue Gel ist der Nachweis für Kupferionen. Im Überschuss von Ammoniak löst es sich wieder zum tiefblauen Tetramminkomplex."
+    },
+    "bleach-hydrochloricAcid": {
+      "simple": "Das ist der Unfall, der in echten Badezimmern passiert. Es entsteht ein gelbgrünes Gas, das die Lunge angreift.",
+      "school": "Die Säure setzt das Chlor frei, das im Reiniger gebunden ist. Im Ersten Weltkrieg wurde es als Waffe eingesetzt.",
+      "advanced": "Die Reaktion braucht keine Wärme und startet sofort. Zwei Reiniger in einem Eimer zu mischen ist der übliche Weg, wie Menschen sich zu Hause vergiften.",
+      "danger": "Chlorreiniger nie mit einer Säure mischen, Entkalker eingeschlossen. Das Gas ist schwerer als Luft und bleibt darum im Raum stehen; wenige Atemzüge genügen, um die Lunge zu schädigen."
+    },
+    "bleach-vinegar": {
+      "simple": "Schon Küchenessig reicht, um aus Chlorreiniger ein scharfes, gefährliches Gas zu holen.",
+      "school": "Die Säure muss nicht stark sein. Was frei wird, riecht nach Schwimmbad und reizt Augen und Hals sofort.",
+      "advanced": "Die gebildete hypochlorige Säure zerfällt weiter und gibt Chlor, die Gefahr ist also dieselbe wie mit einer starken Säure, nur langsamer im Aufbau.",
+      "danger": "Essig zählt hier als Säure. Eine Schüssel erst mit Chlorreiniger und dann mit Essig zu putzen ist derselbe Fehler wie beides auf einmal zu mischen."
+    },
+    "bleach-ammoniaWater": {
+      "simple": "Chlorreiniger und ein Glasreiniger mit Ammoniak ergeben ein Gas, dessen Geruch nicht stark genug ist, um rechtzeitig zu warnen.",
+      "school": "Es bilden sich Chloramine, die die Lunge schädigen. Schwimmbäder riechen nach ihnen, nicht nach Chlor selbst.",
+      "advanced": "Mit mehr Ammoniak kann die Reaktion bis zum Stickstofftrichlorid gehen, und das ist explosiv. Darum dürfen diese beiden sich nie begegnen.",
+      "danger": "Nie einen Chlorreiniger und einen Ammoniakreiniger auf derselben Fläche verwenden. Das Gas ist weit weniger stechend als Chlor, darum atmen Menschen es weiter ein."
+    },
+    "chlorine-hydrogen": {
+      "simple": "Licht allein genügt, um diese Mischung mit einem Knall zur Reaktion zu bringen.",
+      "school": "Es ist eine Kettenreaktion: Ein Lichtteilchen spaltet ein Chlormolekül, und Tausende Reaktionen folgen.",
+      "advanced": "Die Quantenausbeute erreicht 10⁶, darum reicht ein Sonnenblitz. Das Produkt löst sich in Wasser zu Salzsäure.",
+      "danger": "Die Mischung detoniert im Sonnenlicht ohne jeden Funken. Das gehört hinter dickes Glas und einen Schutzschild, nie auf einen offenen Tisch."
+    },
+    "chlorine-sodium": {
+      "simple": "Ein weiches Metall und ein giftiges grünes Gas werden zum Salz auf deinen Pommes. Einzeln sind beide gefährlich, zusammen sind sie Essen.",
+      "school": "Das Natrium gibt ein Elektron an das Chlor ab. Die Ionen ziehen sich an und bauen einen würfelförmigen Kristall.",
+      "advanced": "ΔH = −411 kJ/mol. Der Born-Haber-Kreisprozess zeigt, dass die Gitterenergie das Abtrennen des Elektrons mehr als bezahlt.",
+      "danger": "Beide Ausgangsstoffe sind für sich gefährlich: Chlor schädigt die Lunge, Natrium brennt bei Kontakt mit Wasser. Das Produkt ist harmlos, der Weg dorthin nicht."
+    },
+    "sulfuricAcid-sugar": {
+      "simple": "Konzentrierte Säure auf Zucker lässt eine schwarze Kohlesäule aus dem Glas wachsen, wie eine Schlange, dampfend und heiß.",
+      "school": "Die Säure entzieht dem Zucker Wasserstoff und Sauerstoff als Wasser und lässt nur den Kohlenstoff zurück. Das ist Entwässerung, kein Verbrennen.",
+      "advanced": "Zucker ist C₁₂H₂₂O₁₁: Wasserstoff und Sauerstoff stecken genau im Verhältnis von Wasser darin. Das Gas, das die Säule aufbläht, ist überwiegend Wasserdampf, dazu etwas SO₂.",
+      "danger": "Konzentrierte Schwefelsäure zerstört Haut und Augen genauso, wie sie den Zucker zerstört. Die Säule ist heiß genug zu verbrennen, und die Dämpfe reizen die Lunge."
+    },
+    "water-carbonDioxide": {
+      "simple": "Das macht Sprudel zu Sprudel. Ein kleiner Teil des Gases wird zu einer Säure, darum schmeckt es leicht scharf.",
+      "school": "Nur ein kleiner Teil des Gases reagiert wirklich; das meiste bleibt als Gas gelöst. Die entstehende Säure ist schwach und zerfällt leicht wieder.",
+      "advanced": "Nur etwa 0,2 Prozent werden zu H₂CO₃, der Rest ist CO₂(aq). Dasselbe Gleichgewicht bestimmt den pH der Ozeane und ist der Grund, warum sie saurer werden."
+    },
+    "hydrogenPeroxide-potassiumIodide": {
+      "simple": "Ein Löffel des Salzes ins Peroxid, und ein Schaumturm schießt aus der Flasche, warm und dampfend.",
+      "school": "Das Salz wird nicht verbraucht: Es hilft dem Peroxid nur, viel schneller in Wasser und Sauerstoff zu zerfallen, als es allein täte.",
+      "advanced": "Der Weg über Iodid läuft über Hypoiodit und senkt die Aktivierungsenergie von 75 auf etwa 56 kJ/mol. Katalase in deiner Leber erledigt dasselbe mit einem Enzym."
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "mixing": {
+    "explain": {
+      "simple": "Put two things together and sometimes nothing happens, and sometimes something completely new appears. Salt and water stay salt and water. Vinegar and baking soda foam up, because a gas is born that was in neither of them. The atoms are the same ones; they have only swapped partners.",
+      "school": "A reaction happens when the new arrangement of the atoms is more stable than the old one. Which way the partners swap follows patterns: an acid and a base make a salt and water, a reactive metal pushes a less reactive one out of its salt, and anything that can burn joins with oxygen. What you see is the state of the products: a gas bubbles off, a solid falls out of a clear liquid as a precipitate.",
+      "advanced": "Whether a reaction runs at all is decided by the Gibbs energy, ΔG = ΔH − TΔS; how fast, by the activation energy. A precipitation runs because the solubility product is exceeded, a neutralisation because water is a very weak electrolyte, a metal displacement because of the difference in standard potentials. A reaction that is thermodynamically possible may still be far too slow to see, which is why some mixtures need heat before anything happens."
+    },
+    "quiz": {
+      "q1": {
+        "ask": "Vinegar and baking soda foam up. Where does the gas come from?",
+        "a": "It forms in the reaction out of atoms that were in both of them",
+        "b": "It was dissolved in the vinegar and only escapes",
+        "c": "It comes from the air above the glass",
+        "why": "The carbon comes from the baking soda, the oxygen from both, and together they make carbon dioxide that existed in neither before."
+      },
+      "q2": {
+        "ask": "You put a piece of iron into blue copper sulfate solution. What happens?",
+        "a": "Copper settles on the iron and the solution loses its blue",
+        "b": "Nothing, both are metals",
+        "c": "The iron dissolves without a trace",
+        "why": "Iron gives up its electrons more readily than copper, so it takes copper's place in the solution and the copper comes out as metal."
+      },
+      "q3": {
+        "ask": "Why must you never mix bleach with an acid?",
+        "a": "Chlorine gas forms, which damages the lungs",
+        "b": "The mixture gets so cold that the glass cracks",
+        "c": "Nothing happens, it is only a waste",
+        "why": "Household accidents of this kind happen every year, usually when two cleaners are used one after the other in the same bowl."
+      }
+    },
+    "shelf": "The shelf",
+    "bench": "The bench",
+    "search": "Find a substance",
+    "noneFound": "Nothing on the shelf is called that.",
+    "slot": "Place {position}",
+    "takeOut": "Take {name} out again",
+    "clear": "Clear the bench",
+    "reacts": "reacts",
+    "inHand": "{name} is in your hand. Now choose a place.",
+    "how": "Drag two things onto the bench, or click one and then a place.",
+    "nothing": "These two do nothing with each other. Many substances simply stay side by side.",
+    "same": "The same thing twice is not a mixture. Water poured into water stays water.",
+    "equation": "The equation",
+    "becomes": "becomes",
+    "comesOut": "What comes out",
+    "dissolved": "stays dissolved",
+    "catalyst": "{name} helps without being used up, so it does not appear in the equation.",
+    "needsHeat": "needs heat",
+    "dangerTitle": "This would be dangerous in a real room",
+    "risk": {
+      "safe": "safe to watch",
+      "care": "goggles and air",
+      "danger": "dangerous"
+    },
+    "state": {
+      "solid": "solid",
+      "liquid": "liquid",
+      "gas": "gas"
+    },
+    "sign": {
+      "gas": "it fizzes",
+      "heat": "it gets warm",
+      "cold": "it gets cold",
+      "light": "it glows",
+      "colour": "the colour changes",
+      "precipitate": "something falls out",
+      "smell": "it smells",
+      "bang": "it bangs"
+    },
+    "product": {
+      "water": "water",
+      "hydrogen": "hydrogen",
+      "oxygen": "oxygen",
+      "carbonDioxide": "carbon dioxide",
+      "carbon": "carbon",
+      "salt": "table salt",
+      "silver": "silver",
+      "copper": "copper",
+      "chlorine": "chlorine",
+      "rust": "rust",
+      "limestone": "limescale",
+      "slakedLime": "slaked lime",
+      "causticSoda": "caustic soda",
+      "potassiumHydroxide": "potash lye",
+      "carbonicAcid": "carbonic acid",
+      "hypochlorousAcid": "hypochlorous acid",
+      "hydrogenChloride": "hydrogen chloride",
+      "chloramine": "chloramine",
+      "nitrogenDioxide": "nitrogen dioxide",
+      "sulfurDioxide": "sulfur dioxide",
+      "magnesiumOxide": "magnesia",
+      "copperOxide": "copper oxide",
+      "copperHydroxide": "copper hydroxide",
+      "ammoniumChloride": "salmiac",
+      "sodiumAcetate": "sodium acetate",
+      "calciumAcetate": "calcium acetate",
+      "sodiumSulfate": "Glauber's salt",
+      "sodiumNitrate": "sodium nitrate",
+      "potassiumNitrate": "saltpetre",
+      "calciumChloride": "calcium chloride",
+      "magnesiumChloride": "magnesium chloride",
+      "aluminiumChloride": "aluminium chloride",
+      "zincChloride": "zinc chloride",
+      "ironChloride": "iron chloride",
+      "zincSulfate": "zinc sulfate",
+      "ironSulfate": "green vitriol",
+      "copperNitrate": "copper nitrate",
+      "silverChloride": "silver chloride",
+      "silverIodide": "silver iodide",
+      "silverSulfide": "silver sulfide",
+      "ironSulfide": "iron sulfide"
+    }
+  },
+  "reagent": {
+    "water": { "name": "Water" },
+    "vinegar": { "name": "Vinegar" },
+    "alcohol": { "name": "Spirit" },
+    "sugar": { "name": "Sugar" },
+    "salt": { "name": "Table salt" },
+    "hydrochloricAcid": { "name": "Hydrochloric acid" },
+    "sulfuricAcid": { "name": "Sulfuric acid" },
+    "nitricAcid": { "name": "Nitric acid" },
+    "causticSoda": { "name": "Caustic soda" },
+    "limewater": { "name": "Limewater" },
+    "ammoniaWater": { "name": "Ammonia water" },
+    "sodium": { "name": "Sodium" },
+    "potassium": { "name": "Potassium" },
+    "calcium": { "name": "Calcium" },
+    "magnesium": { "name": "Magnesium" },
+    "aluminium": { "name": "Aluminium" },
+    "zinc": { "name": "Zinc" },
+    "iron": { "name": "Iron" },
+    "copper": { "name": "Copper" },
+    "silver": { "name": "Silver" },
+    "bakingSoda": { "name": "Baking soda" },
+    "limestone": { "name": "Limestone" },
+    "quicklime": { "name": "Quicklime" },
+    "copperSulfate": { "name": "Copper sulfate" },
+    "silverNitrate": { "name": "Silver nitrate" },
+    "potassiumIodide": { "name": "Potassium iodide" },
+    "bleach": { "name": "Bleach" },
+    "hydrogenPeroxide": { "name": "Hydrogen peroxide" },
+    "oxygen": { "name": "Oxygen" },
+    "hydrogen": { "name": "Hydrogen" },
+    "carbonDioxide": { "name": "Carbon dioxide" },
+    "chlorine": { "name": "Chlorine" },
+    "sulfur": { "name": "Sulfur" },
+    "carbon": { "name": "Carbon" }
+  },
+  "mix": {
+    "hydrochloricAcid-causticSoda": {
+      "simple": "A strong acid and a strong lye cancel each other out. What is left is salt water, and the glass becomes warm.",
+      "school": "Neutralisation: the H⁺ of the acid and the OH⁻ of the lye become water. The sodium and the chloride stay dissolved as ions.",
+      "advanced": "ΔH = −57.3 kJ/mol, the same value for any strong acid with any strong lye, because the only reaction is H⁺ + OH⁻ → H₂O."
+    },
+    "hydrochloricAcid-ammoniaWater": {
+      "simple": "Both smell sharp, and together they make a salt that used to be put in sweets. White smoke rises where the fumes meet.",
+      "school": "Ammonia takes a proton from the acid, which makes the ammonium ion. The white smoke is solid salmiac forming in the air.",
+      "advanced": "NH₃ + H⁺ → NH₄⁺ with pKa 9.25, so the salt reacts slightly acidic in water. The smoke is the classic test for both gases at once."
+    },
+    "sulfuricAcid-causticSoda": {
+      "simple": "Two of the sharpest things in the cupboard make a harmless salt and water, and a lot of heat.",
+      "school": "Sulfuric acid gives two protons, so it takes two units of lye. The salt is Glauber's salt, once used as a medicine.",
+      "advanced": "Two steps: the first proton comes off completely, the second with pKa 1.99. Both are far on the acid side, so the reaction goes to the end."
+    },
+    "vinegar-causticSoda": {
+      "simple": "Kitchen vinegar and caustic soda make a salt that is used in heat pads: it lets itself be warmed and gives the heat back later.",
+      "school": "A weak acid with a strong lye. The salt reacts slightly alkaline in water, because the acetate takes protons back from the water.",
+      "advanced": "The acetate buffers around pH 4.76. That is why a vinegar solution only turns alkaline once the acid is used up, not gradually."
+    },
+    "hydrochloricAcid-limewater": {
+      "simple": "Clear lime water and acid make a salt that is spread on roads in winter, because it keeps ice away down to −50 °C.",
+      "school": "One calcium hydroxide takes two units of acid, because it carries two OH⁻ groups.",
+      "advanced": "Dissolving the salt again gives off heat, which is why it is used for self-heating cans as well as for roads."
+    },
+    "vinegar-bakingSoda": {
+      "simple": "This is the volcano from the school fair. It foams because carbon dioxide is born, and the glass feels cold afterwards.",
+      "school": "The acid turns the hydrogen carbonate into carbonic acid, which falls apart at once into water and carbon dioxide.",
+      "advanced": "Carbonic acid has a half-life of about 25 seconds in solution, so the decay is what you see. The mixture cools because the overall ΔH is positive."
+    },
+    "hydrochloricAcid-bakingSoda": {
+      "simple": "Baking soda against a strong acid fizzes hard. This is what happens in your stomach when you take it against heartburn.",
+      "school": "The same carbonic-acid decay as with vinegar, only faster, because hydrochloric acid gives its proton completely.",
+      "advanced": "The stomach holds about pH 1 to 2, so a spoon of baking soda does neutralise it, but the gas it makes is why doctors prefer other antacids."
+    },
+    "hydrochloricAcid-limestone": {
+      "simple": "This is how limescale is removed from a kettle. The stone dissolves and bubbles while it goes.",
+      "school": "The carbonate of the stone becomes carbonic acid and falls apart. Geologists drip acid on a stone to see whether it holds carbonate.",
+      "advanced": "The same reaction hollows out caves, only with the far weaker carbonic acid of rainwater, over thousands of years."
+    },
+    "vinegar-limestone": {
+      "simple": "Even ordinary vinegar dissolves limescale, just more slowly than the acid from the chemistry cupboard.",
+      "school": "A weak acid is enough, because the carbonic acid that forms leaves as a gas and pulls the reaction along with it.",
+      "advanced": "Le Chatelier at work: a product that escapes keeps the equilibrium moving to the right, so even a weak acid finishes the job."
+    },
+    "hydrochloricAcid-zinc": {
+      "simple": "The metal disappears and bubbles rise. This is how hydrogen used to be made for balloons.",
+      "school": "The zinc gives its electrons to the protons of the acid, which become hydrogen gas. The zinc goes into solution as an ion.",
+      "advanced": "Standard potential of zinc is −0.76 V, so it lies above hydrogen in the series and is dissolved by acids. The gas is the test for it."
+    },
+    "hydrochloricAcid-magnesium": {
+      "simple": "Magnesium vanishes fast and the glass gets hot. The bubbles are hydrogen.",
+      "school": "The same as with zinc, but quicker: magnesium gives up its electrons more readily.",
+      "advanced": "Standard potential −2.37 V, far above hydrogen. The reaction is so brisk that it is the usual school demonstration of a metal in acid."
+    },
+    "hydrochloricAcid-iron": {
+      "simple": "Iron dissolves slowly in acid and gives off bubbles. The liquid turns a pale green.",
+      "school": "The iron goes into solution as the twofold ion, not the threefold one, as long as no air gets at it.",
+      "advanced": "Fe²⁺ is oxidised to Fe³⁺ by air, which is why the green solution turns yellow-brown when it stands open."
+    },
+    "hydrochloricAcid-aluminium": {
+      "simple": "Aluminium seems not to react at first, then suddenly it goes fast and gets hot.",
+      "school": "A thin skin of oxide protects the metal. The acid eats through it first, and only then the metal itself can react.",
+      "advanced": "That skin is why aluminium pans survive a kitchen at all. Once it is gone, the potential of −1.66 V takes over."
+    },
+    "sulfuricAcid-zinc": {
+      "simple": "Zinc and sulfuric acid make hydrogen too, and a salt that is used as a plant feed.",
+      "school": "The same electron swap as with hydrochloric acid; only the partner of the zinc is a sulfate this time.",
+      "advanced": "With dilute acid it is hydrogen. Concentrated hot sulfuric acid behaves differently: it oxidises the metal and gives sulfur dioxide instead."
+    },
+    "nitricAcid-copper": {
+      "simple": "Copper does not react with most acids, but this one attacks it. Brown fumes rise, and they are poisonous.",
+      "school": "Here the acid is the oxidant, not the proton. That is why copper reacts although it stands below hydrogen in the series.",
+      "advanced": "Dilute acid gives NO, concentrated acid the brown NO₂. This reaction is how chemists once told silver from copper in coins."
+    },
+    "water-sodium": {
+      "simple": "A soft metal that can be cut with a knife races across the water, hisses, and often catches fire.",
+      "school": "The metal pushes hydrogen out of the water and leaves a strong lye behind. The heat of the reaction sets the gas alight.",
+      "advanced": "This is why sodium is kept under oil. The lye that forms is as dangerous as the fire: it is caustic soda in solution.",
+      "danger": "Sodium on water catches fire within seconds and throws burning, caustic drops around. This is a demonstration for a fume hood behind glass, never for a sink."
+    },
+    "water-potassium": {
+      "simple": "Like sodium, only much more violent: a lilac flame, and usually a small explosion.",
+      "school": "Potassium gives its electron away even more readily than sodium, so the reaction is faster and the hydrogen ignites at once.",
+      "advanced": "The lilac flame is the line of potassium in the flame test. The bang comes from the hydrogen mixing with air before it lights.",
+      "danger": "Potassium on water explodes and scatters burning lye. Even a piece the size of a pea is too much outside a fume hood."
+    },
+    "water-calcium": {
+      "simple": "Calcium reacts with water too, but calmly. It bubbles, the water turns milky, and it gets warm.",
+      "school": "The lye that forms hardly dissolves, which is why the water goes cloudy instead of staying clear.",
+      "advanced": "Calcium lies above hydrogen but far below the alkali metals, so the reaction is steady rather than violent."
+    },
+    "water-quicklime": {
+      "simple": "Pour water on burnt lime and it hisses, steams and becomes so hot that the water boils. Builders call this slaking.",
+      "school": "The oxide takes the water up into its structure. The heat is enough to set dry wood alight.",
+      "advanced": "ΔH = −63 kJ/mol, and the volume grows by about a factor of two. Damp quicklime in a closed bag has started fires in cargo holds."
+    },
+    "oxygen-hydrogen": {
+      "simple": "The lightest gas and the gas we breathe make water, and they do it with a bang. Rockets run on this.",
+      "school": "Two volumes of hydrogen to one of oxygen is the mixture that detonates. The product is nothing but water.",
+      "advanced": "ΔH = −286 kJ per mole of liquid water. A fuel cell runs the same reaction slowly and takes the energy out as electricity.",
+      "danger": "The mixture explodes from a spark anywhere between 4 and 75 per cent hydrogen. It is demonstrated in a soap bubble, never in a vessel."
+    },
+    "oxygen-carbon": {
+      "simple": "Charcoal burns to a gas you cannot see. That is why the grill loses almost all its weight.",
+      "school": "With plenty of air the product is carbon dioxide. With too little, poisonous carbon monoxide forms instead.",
+      "advanced": "ΔH = −394 kJ/mol. The incomplete burning is why a grill must never be taken indoors: CO binds to haemoglobin 200 times harder than oxygen."
+    },
+    "oxygen-magnesium": {
+      "simple": "Magnesium burns with a white light so bright it hurts to look at. The ash left over is a white powder.",
+      "school": "The metal takes oxygen and becomes magnesia. The old flash powders of photography were made of it.",
+      "advanced": "The flame reaches about 3,100 °C and keeps burning in carbon dioxide, even under water, which is why it must not be put out with either."
+    },
+    "oxygen-sulfur": {
+      "simple": "Sulfur burns with a blue flame and a sharp smell that makes you cough at once.",
+      "school": "The gas that forms dissolves in water to a sour solution, which is one of the roots of acid rain.",
+      "advanced": "SO₂ is further oxidised in the atmosphere to SO₃ and then to sulfuric acid. Flue-gas desulfurisation catches it with limestone."
+    },
+    "oxygen-alcohol": {
+      "simple": "Spirit burns with an almost invisible blue flame, which is why a spirit fire is dangerous in daylight.",
+      "school": "Complete burning gives only carbon dioxide and water, which is why spirit burners leave no soot.",
+      "advanced": "ΔH = −1,367 kJ/mol. Whether the flame shows at all depends on soot particles, and a clean alcohol flame makes almost none."
+    },
+    "oxygen-sugar": {
+      "simple": "Sugar burns, and your body does the same thing slowly when you eat it. The energy is the same either way.",
+      "school": "This is respiration written as a single line. In the body it runs in many small steps, so the energy comes out usefully instead of as a flame.",
+      "advanced": "ΔH = −5,644 kJ/mol for sucrose. The body's route through glycolysis and the citric acid cycle captures about 40 per cent of it as ATP."
+    },
+    "oxygen-iron": {
+      "simple": "Iron joins with the oxygen of the air and turns brown and crumbly. It only happens where there is water too.",
+      "school": "Rust takes up more room than the iron it came from, so it flakes off and leaves fresh metal to rust on.",
+      "advanced": "Real rust holds water, FeO(OH) and Fe₂O₃·nH₂O, and forms electrochemically with separate anodes and cathodes on the same piece of metal."
+    },
+    "oxygen-copper": {
+      "simple": "Heated copper goes black. Underneath it is still shiny, so the skin can be rubbed off.",
+      "school": "The black layer is copper oxide. Hydrogen can take the oxygen away again and bring the copper back.",
+      "advanced": "Below about 200 °C the red Cu₂O forms, above it the black CuO. Outdoors the green patina takes years and contains carbonate and sulfate."
+    },
+    "sulfur-silver": {
+      "simple": "This is why silver spoons go black in a drawer: sulfur from the air, or from an egg, settles on them.",
+      "school": "The black layer is silver sulfide. A bath with aluminium in salt water gives the silver its metal back.",
+      "advanced": "Ordinary air holds enough hydrogen sulfide to do this over months. Polishing removes metal; the aluminium bath reduces the sulfide instead."
+    },
+    "sulfur-iron": {
+      "simple": "Heat iron filings with sulfur and they glow through by themselves. What is left is neither iron nor sulfur any more.",
+      "school": "The classic lesson on the difference between a mixture and a compound: a magnet picks the iron out of the mixture, but not out of the product.",
+      "advanced": "Once started the reaction keeps itself going, ΔH = −100 kJ/mol. The product is attacked by acid and gives hydrogen sulfide, which is why it is done in a hood."
+    },
+    "copperSulfate-iron": {
+      "simple": "An iron nail in blue solution turns copper-coloured, and the blue fades away.",
+      "school": "Iron gives up electrons more readily than copper, so it takes copper's place in the solution and the copper settles out as metal.",
+      "advanced": "The difference in potential is 0.78 V. The same principle protects ship hulls: a block of a readier metal is sacrificed instead of the steel."
+    },
+    "copperSulfate-zinc": {
+      "simple": "Zinc in blue solution goes brown with copper, and the liquid gets noticeably warm.",
+      "school": "The same swap as with iron, with more energy to give, because zinc is readier still.",
+      "advanced": "Separate the two halves into two beakers with a salt bridge and the same reaction drives a Daniell cell at 1.10 V."
+    },
+    "silverNitrate-copper": {
+      "simple": "A copper wire in a clear solution grows silver needles, like a tiny tree. The solution turns blue.",
+      "school": "Copper pushes the silver out of its salt, because copper gives up electrons more readily than silver does.",
+      "advanced": "The potential difference is 0.46 V. The needles grow as dendrites, which is the same habit that makes lithium batteries fail."
+    },
+    "silverNitrate-salt": {
+      "simple": "Two clear liquids, and at once a white cloud. It sinks to the bottom as a white solid.",
+      "school": "This is the standard test for chloride. The solid darkens in the light, which is how photography began.",
+      "advanced": "The solubility product is 1.8 × 10⁻¹⁰, so almost nothing stays dissolved. The darkening is silver metal forming where light hits it."
+    },
+    "silverNitrate-potassiumIodide": {
+      "simple": "The same kind of cloud as with salt, only pale yellow this time.",
+      "school": "The colour tells the halogens apart: chloride is white, bromide cream, iodide yellow.",
+      "advanced": "Solubility product 8.5 × 10⁻¹⁷, even less soluble than the chloride. It is still used for seeding clouds to make rain."
+    },
+    "limewater-carbonDioxide": {
+      "simple": "Breathe through a straw into clear lime water and it goes milky. This is the test for the gas you breathe out.",
+      "school": "The gas makes carbonate, which hardly dissolves, so it clouds the liquid. Keep blowing and it clears again.",
+      "advanced": "Further gas turns the carbonate into the soluble hydrogen carbonate, which is why the cloud disappears on excess. The same pair makes stalactites."
+    },
+    "copperSulfate-causticSoda": {
+      "simple": "Blue solution and caustic soda give a pale blue slime that settles slowly.",
+      "school": "The hydroxide hardly dissolves, so it drops out. Warmed, it loses water and turns into black copper oxide.",
+      "advanced": "The blue gel is the test for copper ions. It dissolves again in excess ammonia to the deep blue tetraammine complex."
+    },
+    "bleach-hydrochloricAcid": {
+      "simple": "This is the accident that happens in real bathrooms. A yellow-green gas comes off that attacks the lungs.",
+      "school": "The acid sets free the chlorine that is bound in the bleach. It was used as a weapon in the First World War.",
+      "advanced": "The reaction needs no heat and starts at once. Mixing two cleaners in one bucket is the usual way people are poisoned at home.",
+      "danger": "Never mix bleach with any acid, descaler included. The gas is heavier than air, so it stays in the room, and a few breaths are enough to injure the lungs."
+    },
+    "bleach-vinegar": {
+      "simple": "Even kitchen vinegar is enough to get a sharp, dangerous gas out of bleach.",
+      "school": "The acid does not have to be strong. What is set free smells of a swimming pool and irritates eyes and throat at once.",
+      "advanced": "The hypochlorous acid formed decays further and gives chlorine, so the danger is the same as with a strong acid, only slower to build.",
+      "danger": "Vinegar counts as an acid here. Cleaning a bowl with bleach and then with vinegar is the same mistake as mixing them in one go."
+    },
+    "bleach-ammoniaWater": {
+      "simple": "Bleach and a window cleaner with ammonia make a gas that has no smell strong enough to warn you in time.",
+      "school": "Chloramines form, which damage the lungs. Swimming pools smell of them rather than of chlorine itself.",
+      "advanced": "With more ammonia the reaction can go on to nitrogen trichloride, which is explosive. That is why these two must never meet.",
+      "danger": "Never use a bleach cleaner and an ammonia cleaner on the same surface. The gas is far less pungent than chlorine, so people keep breathing it."
+    },
+    "chlorine-hydrogen": {
+      "simple": "Light shining on this mixture is enough to set it off with a bang.",
+      "school": "It is a chain reaction: one light particle splits a chlorine molecule and thousands of reactions follow.",
+      "advanced": "The quantum yield reaches 10⁶, which is why a flash of sunlight is enough. The product dissolves in water to hydrochloric acid.",
+      "danger": "The mixture detonates in sunlight without any spark. It is a demonstration for thick glass and a shield, never for an open bench."
+    },
+    "chlorine-sodium": {
+      "simple": "A soft metal and a poisonous green gas become the salt on your chips. Both on their own are dangerous; together they are food.",
+      "school": "The sodium gives one electron to the chlorine. The ions attract each other and build a cubic crystal.",
+      "advanced": "ΔH = −411 kJ/mol. The Born–Haber cycle shows the lattice energy more than pays for pulling the electron off the sodium.",
+      "danger": "Both starting materials are dangerous on their own: chlorine damages the lungs, sodium burns on contact with water. The product is harmless, the way there is not."
+    },
+    "sulfuricAcid-sugar": {
+      "simple": "Concentrated acid on sugar makes a black column of carbon that rises out of the glass like a snake, steaming and hot.",
+      "school": "The acid takes the hydrogen and oxygen out of the sugar as water and leaves only the carbon behind. This is dehydration, not burning.",
+      "advanced": "Sugar is C₁₂H₂₂O₁₁: the hydrogen and oxygen are there in exactly the ratio of water. The gas that puffs the column up is mostly steam, with some SO₂.",
+      "danger": "Concentrated sulfuric acid destroys skin and eyes the same way it destroys the sugar. The column is hot enough to burn, and the fumes irritate the lungs."
+    },
+    "water-carbonDioxide": {
+      "simple": "This is what makes fizzy water fizzy. A little of the gas becomes an acid, which is why it tastes slightly sharp.",
+      "school": "Only a small part of the gas really reacts; most of it stays dissolved as gas. The acid that forms is weak and falls apart again easily.",
+      "advanced": "Only about 0.2 per cent becomes H₂CO₃; the rest is CO₂(aq). The same equilibrium sets the pH of the oceans and is why they are turning more acid."
+    },
+    "hydrogenPeroxide-potassiumIodide": {
+      "simple": "A spoon of the salt into the peroxide and a tower of foam shoots out of the bottle, warm and steaming.",
+      "school": "The salt is not used up: it only helps the peroxide fall apart into water and oxygen much faster than it would alone.",
+      "advanced": "The iodide route goes through hypoiodite and lowers the activation energy from 75 to about 56 kJ/mol. Catalase in your liver does the same job with an enzyme."
+    }
+  }
+}
