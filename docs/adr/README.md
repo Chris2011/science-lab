@@ -16,7 +16,8 @@ Short records of decisions that shape the code: why it is built this way, so nob
 | [009](009-accounts.md) | Signing in with Supabase, and progress that follows you | accepted |
 | [010](010-data-per-page.md) | Substance data fetched per page, not with the app | accepted |
 | [011](011-pubchem-search.md) | Searching PubChem live, from the reader's browser | accepted |
-| [012](012-hazards-and-photos.md) | Hazard data of our own, photographs of someone else's | accepted |
+| [012](012-hazards-and-photos.md) | Hazard data of our own, photographs of someone else's | accepted, decision 1 superseded by 013 |
+| [013](013-official-pictograms.md) | The official GHS pictograms, converted from the published artwork | accepted |
 
 ## Template
 

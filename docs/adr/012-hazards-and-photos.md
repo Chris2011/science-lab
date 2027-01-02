@@ -1,6 +1,6 @@
 # ADR-012: Hazard data of our own, photographs of someone else's
 
-Status: accepted (2027-01-02)
+Status: accepted (2027-01-02); decision 1 superseded by [ADR-013](013-official-pictograms.md) (2027-01-02)
 
 ## Context
 
@@ -20,6 +20,8 @@ Photographs cannot be drawn. The options were Images of Elements (one photograph
 1. **The pictograms are drawn here.** `src/hazards/pictograms.ts` holds nine SVG paths written for
    this project: a red square on its corner with a black symbol, as the UN model regulations
    describe. No image is copied in, so no licence question arises for them at all.
+   *Superseded by [ADR-013](013-official-pictograms.md): the official artwork turned out to be
+   published for download by a national authority, and a teaching tool should show the real mark.*
 
 2. **The classification comes from PubChem**, which aggregates notifications to the European
    Chemicals Agency. 81 elements carry a classification, 3 are on record as explicitly not

@@ -1,9 +1,12 @@
+import { readFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { expect, test } from 'vitest';
 import { ELEMENTS } from '@/elements/elements';
 import de from '@/hazards/de.json';
 import en from '@/hazards/en.json';
 import { hazardOf, isHazardous } from '@/hazards/hazards';
-import { PICTOGRAMS, SYMBOLS } from '@/hazards/pictograms';
+import { PICTOGRAMS } from '@/hazards/pictograms';
 
 const SYMBOLS_OF_ELEMENTS = new Set(ELEMENTS.map((one) => one.symbol));
 
@@ -33,17 +36,29 @@ test('every code used has a text in both languages', () => {
   }
 });
 
-test('every pictogram used is one we draw, and all nine are drawn', () => {
+test('every pictogram used is one we have, and all nine are named', () => {
   for (const { symbol } of ELEMENTS) {
     for (const id of hazardOf(symbol)?.pictograms ?? []) {
       expect(PICTOGRAMS, `${symbol} ${id}`).toContain(id);
-      expect(SYMBOLS[id], id).toBeTruthy();
     }
   }
   for (const id of PICTOGRAMS) {
-    expect(SYMBOLS[id], id).toMatch(/^M/);
     expect(en.hazards.pictogram, id).toHaveProperty(id);
     expect(de.hazards.pictogram, id).toHaveProperty(id);
+  }
+});
+
+test('the official artwork of all nine pictograms is in the repository', async () => {
+  const here = dirname(fileURLToPath(import.meta.url));
+  const folder = join(here, '..', '..', 'src', 'hazards', 'pictograms');
+  const credits = await readFile(join(folder, 'CREDITS.md'), 'utf8');
+  for (const id of PICTOGRAMS) {
+    const file = await readFile(join(folder, `${id}.svg`), 'utf8');
+    expect(file, id).toMatch(/^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 719\.7 719\.7">/);
+    // The regulated colours: the red of the border and the black of the symbol.
+    expect(file, id).toContain('#ff1a25');
+    expect(file, id).toContain('#000000');
+    expect(credits, id).toContain(`\`${id}.svg\``);
   }
 });
 
