@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n';
 import { SlButton } from '@/shared/ui';
 import { type Element, ELEMENTS, placeOf } from './elements';
+import ElementTile from './ElementTile.vue';
 import { colorOf, type View } from './tableView';
 
 /** The flat table: a list of links laid out on the 18 columns, so it also reads in order without the layout. */
@@ -10,7 +11,7 @@ const { t } = useI18n();
 
 function style(element: Element) {
   const { column, row } = placeOf(element);
-  return { gridColumn: column, gridRow: row, '--tile': colorOf(element, view, kelvin) };
+  return { gridColumn: column, gridRow: row };
 }
 </script>
 
@@ -21,22 +22,12 @@ function style(element: Element) {
         <SlButton
           :to="`/chemistry/elements/${element.symbol}`"
           variant="bare"
-          class="tile flex h-full flex-col rounded-sm px-1.5 py-1 hover:outline-2 hover:outline-base-content"
+          class="block h-full rounded-sm hover:outline-2 hover:outline-base-content"
+          :aria-label="t(`element.name.${element.symbol}`)"
         >
-          <span class="text-xs tabular-nums">{{ element.number }}</span>
-          <span class="text-xl leading-tight font-bold">{{ element.symbol }}</span>
-          <span class="truncate text-[0.65rem]" :title="t(`element.name.${element.symbol}`)">{{
-            t(`element.name.${element.symbol}`)
-          }}</span>
+          <ElementTile class="h-full" :element="element" :tint="colorOf(element, view, kelvin)" />
         </SlButton>
       </li>
     </ol>
   </div>
 </template>
-
-<style scoped>
-/* mixed with the page colour, so the text keeps its contrast in both themes */
-.tile {
-  background: color-mix(in oklab, var(--tile) 38%, var(--color-base-100));
-}
-</style>

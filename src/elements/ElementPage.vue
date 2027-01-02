@@ -5,10 +5,13 @@ import { useSettings } from '@/settings/settings';
 import SceneView from '@/shared/scene/SceneView.vue';
 import type { SceneSetup } from '@/shared/scene/stage';
 import { SlBadge, SlButton, SlEmpty, SlIcon } from '@/shared/ui';
+import HazardPanel from '@/hazards/HazardPanel.vue';
 import { createAtom } from './atomModel';
 import ElementFacts from './ElementFacts.vue';
 import { type Element, ELEMENTS, findElement, neutronsOf, shellsOf } from './elements';
+import ElementTile from './ElementTile.vue';
 import { registerElementTexts } from './elementTexts';
+import { colorOf } from './tableView';
 
 const { symbol } = defineProps<{ symbol: string }>();
 registerElementTexts();
@@ -44,13 +47,17 @@ const sceneLabel = (one: Element) =>
         :label="sceneLabel(element)"
       />
       <div class="flex flex-col gap-5">
-        <h1 class="flex flex-wrap items-baseline gap-x-4 text-5xl font-extrabold tracking-tight">
-          {{ name(element) }} <span class="text-3xl font-normal">{{ element.symbol }}</span>
-        </h1>
-        <SlBadge>{{ t(`elements.category.${element.category}`) }}</SlBadge>
+        <div class="flex flex-wrap items-start gap-4">
+          <ElementTile :element="element" :tint="colorOf(element, 'category', 293.15)" size="lg" class="shrink-0" />
+          <div class="flex flex-col gap-2">
+            <h1 class="text-5xl font-extrabold tracking-tight">{{ name(element) }}</h1>
+            <SlBadge class="self-start">{{ t(`elements.category.${element.category}`) }}</SlBadge>
+          </div>
+        </div>
         <p class="text-lg">{{ t(`element.use.${element.symbol}`) }}</p>
         <ElementFacts :element="element" />
         <p class="max-w-prose leading-relaxed">{{ t(`elements.atom.${settings.level}`, { electrons: element.number }) }}</p>
+        <HazardPanel :symbol="element.symbol" />
       </div>
     </div>
     <SlEmpty v-else icon="search" :title="t('notFound.title')" :text="t('elements.notFound', { symbol })" />
