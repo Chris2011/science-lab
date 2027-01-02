@@ -34,9 +34,10 @@ const nearest = (id: string) => {
 };
 
 describe('substances', () => {
+  // one file per shape (ADR-010), so warming up all of them takes longer than the default hook timeout
   beforeAll(async () => {
     await loadShapesOf(SUBSTANCES);
-  });
+  }, 60_000);
 
   it.each(SUBSTANCES.filter((s) => s.bond === 'molecule'))('the molecule of $id has the atoms of its formula $formula', (substance) => {
     expect(count(unitOf(substance))).toEqual(atomsIn(substance.formula));

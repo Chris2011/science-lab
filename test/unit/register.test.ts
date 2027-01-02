@@ -62,9 +62,11 @@ test('paging stays inside the pages there are and loses nothing', () => {
 });
 
 test('entries are grouped under their letter, each letter once', () => {
-  // the i18n keys nearly all begin with the same letter, so the grouping is tested on names of its own
+  // the i18n keys nearly all begin with the same letter, so the grouping is tested on names of its own.
+  // byLetter groups runs of a sorted list, and it is given every match rather than one page of 60,
+  // which by now can sit inside a single letter.
   const shown = (entry: Entry) => entry.key.split(':')[1]!;
-  const page = browse(ENTRIES, query({ nameOf: shown })).page;
+  const page = browse(ENTRIES, query({ nameOf: shown })).all;
   const groups = byLetter(page, shown);
   expect(groups.length).toBeGreaterThan(1);
   expect(new Set(groups.map((one) => one.letter)).size).toBe(groups.length);

@@ -13,6 +13,7 @@ const query = (over: Partial<Parameters<typeof browse>[1]> = {}) => ({
   ...over,
 });
 
+// one file per shape (ADR-010), so warming up all of them takes longer than the default timeout
 test('every substance has a shape and sensible temperatures', async () => {
   await loadShapesOf(SUBSTANCES);
   expect(SUBSTANCES.length).toBeGreaterThan(80);
@@ -26,7 +27,7 @@ test('every substance has a shape and sensible temperatures', async () => {
       expect(one.boils, one.id).toBeGreaterThanOrEqual(one.melts);
     }
   }
-});
+}, 60_000);
 
 test('what a substance is at a temperature', () => {
   const water = SUBSTANCES.find((one) => one.id === 'water')!;
