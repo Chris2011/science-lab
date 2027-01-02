@@ -66,15 +66,28 @@ export function disposeObject(root: Object3D) {
 /**
  * One shared environment map for every scene on the page: a small room, rendered once and kept.
  * Without it a physical material has nothing to reflect, so glass looks like grey plastic and metal
- * like paint. It costs one render at start-up and a few hundred kilobytes of GPU memory, shared.
+ * like paint.
+ *
+ * It is built after the first frames rather than before them. Generating it reads the GPU back, which
+ * stalls the tab for as long as that takes — on a machine with no real graphics card, such as a test
+ * runner, long enough that the page counts as unresponsive. Deferred, the scene appears at once and
+ * gains its reflections a moment later.
  */
-let environment: Texture | undefined;
+let environment: Texture | null | undefined;
 
-function environmentFor(renderer: WebGLRenderer): Texture {
-  if (!environment) {
-    const pmrem = new PMREMGenerator(renderer);
-    environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-    pmrem.dispose();
+function environmentFor(renderer: WebGLRenderer): Texture | null {
+  if (environment === undefined) {
+    try {
+      const pmrem = new PMREMGenerator(renderer);
+      environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+      pmrem.dispose();
+    } catch (error) {
+      // A machine without a GPU, as a test runner usually is, cannot render the room. The lights
+      // below still work, so the scene is plainer but whole; null is remembered, because retrying it
+      // for every one of the scenes would leak a renderer each time.
+      console.warn('[science-lab] no reflections in this browser', error);
+      environment = null;
+    }
   }
   return environment;
 }
@@ -100,8 +113,6 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = PCFSoftShadowMap;
   const scene = new Scene();
-  scene.environment = environmentFor(renderer);
-  // the room lights the scene; it must not also appear as a backdrop behind it
   scene.environmentIntensity = 0.55;
   // Glass and water refract what is behind them, so the renderer has to know what that is. The page
   // paints the area behind the canvas with a CSS colour, which WebGL cannot see. Given to the scene as
@@ -126,8 +137,18 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
   shadow.camera.far = 40;
   shadow.camera.left = shadow.camera.bottom = -12;
   shadow.camera.right = shadow.camera.top = 12;
-  // the environment already fills the shadows, so the ambient light only lifts them a little
-  scene.add(new AmbientLight(0xffffff, 0.35), sun);
+  // Until the room arrives, and on a machine that never manages one, the ambient light alone has to
+  // fill the shadows, or everything facing away from the sun is black.
+  const ambient = new AmbientLight(0xffffff, 1.3);
+  scene.add(ambient, sun);
+  // after the scene is up and has drawn a few frames, so the stall is not part of opening the page
+  const roomLater = setTimeout(() => {
+    const room = environmentFor(renderer);
+    if (room) {
+      scene.environment = room;
+      ambient.intensity = 0.35;
+    }
+  }, 400);
 
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
@@ -176,6 +197,7 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
       renderer.render(scene, camera);
     },
     dispose() {
+      clearTimeout(roomLater);
       listeners.abort();
       controls.dispose();
       disposeObject(scene);
