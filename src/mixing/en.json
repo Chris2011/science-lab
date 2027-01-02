@@ -108,7 +108,43 @@
       "silverChloride": "silver chloride",
       "silverIodide": "silver iodide",
       "silverSulfide": "silver sulfide",
-      "ironSulfide": "iron sulfide"
+      "ironSulfide": "iron sulfide",
+      "sodiumCitrate": "sodium citrate",
+      "calciumCitrate": "calcium citrate",
+      "calciumOxalate": "calcium oxalate",
+      "sodiumPhosphate": "trisodium phosphate",
+      "calciumPhosphate": "bone mineral",
+      "potassiumChloride": "potassium chloride",
+      "potassiumAcetate": "potassium acetate",
+      "potassiumAluminate": "potassium aluminate",
+      "copperCarbonate": "copper carbonate",
+      "bariumSulfate": "barium sulfate",
+      "leadIodide": "lead iodide",
+      "leadChloride": "lead chloride",
+      "manganeseChloride": "manganese chloride",
+      "potash": "potash",
+      "manganeseDioxide": "brownstone",
+      "ironSulfateThree": "iron(III) sulfate",
+      "manganeseSulfate": "manganese sulfate",
+      "potassiumSulfate": "potassium sulfate",
+      "acetylene": "acetylene",
+      "phosphorusPentoxide": "phosphorus pentoxide",
+      "ammonia": "ammonia",
+      "magnesiumNitride": "magnesium nitride",
+      "aluminiumIodide": "aluminium iodide",
+      "zincIodide": "zinc iodide",
+      "potassiumIodide": "potassium iodide",
+      "potassiumIodate": "potassium iodate",
+      "tinChloride": "tin chloride",
+      "tinIodide": "tin iodide",
+      "leadNitrate": "lead nitrate",
+      "mercurySulfide": "cinnabar",
+      "mercuryIodide": "mercury iodide",
+      "ironHydroxide": "iron hydroxide",
+      "iron": "iron",
+      "magnesiumSulfate": "Epsom salt",
+      "magnesiumAcetate": "magnesium acetate",
+      "magnesiumCitrate": "magnesium citrate"
     }
   },
   "reagent": {
@@ -145,7 +181,28 @@
     "carbonDioxide": { "name": "Carbon dioxide" },
     "chlorine": { "name": "Chlorine" },
     "sulfur": { "name": "Sulfur" },
-    "carbon": { "name": "Carbon" }
+    "carbon": { "name": "Carbon" },
+    "citricAcid": { "name": "Citric acid" },
+    "glucose": { "name": "Grape sugar" },
+    "glycerol": { "name": "Glycerine" },
+    "methanol": { "name": "Methanol" },
+    "phosphoricAcid": { "name": "Phosphoric acid" },
+    "oxalicAcid": { "name": "Oxalic acid" },
+    "potashLye": { "name": "Potash lye" },
+    "tin": { "name": "Tin" },
+    "lead": { "name": "Lead" },
+    "mercury": { "name": "Mercury" },
+    "washingSoda": { "name": "Washing soda" },
+    "ironSulfate": { "name": "Green vitriol" },
+    "bariumChloride": { "name": "Barium chloride" },
+    "leadNitrate": { "name": "Lead nitrate" },
+    "potassiumPermanganate": { "name": "Permanganate" },
+    "calciumCarbide": { "name": "Carbide" },
+    "nitrogen": { "name": "Nitrogen" },
+    "methane": { "name": "Natural gas" },
+    "acetylene": { "name": "Acetylene" },
+    "iodine": { "name": "Iodine" },
+    "phosphorus": { "name": "Phosphorus" }
   },
   "mix": {
     "hydrochloricAcid-causticSoda": {
@@ -221,7 +278,8 @@
     "nitricAcid-copper": {
       "simple": "Copper does not react with most acids, but this one attacks it. Brown fumes rise, and they are poisonous.",
       "school": "Here the acid is the oxidant, not the proton. That is why copper reacts although it stands below hydrogen in the series.",
-      "advanced": "Dilute acid gives NO, concentrated acid the brown NO₂. This reaction is how chemists once told silver from copper in coins."
+      "advanced": "Dilute acid gives NO, concentrated acid the brown NO₂. This reaction is how chemists once told silver from copper in coins.",
+      "danger": "The brown gas damages the lungs hours after it is breathed, when it feels too late to do anything. Concentrated nitric acid also stains and destroys skin on contact."
     },
     "water-sodium": {
       "simple": "A soft metal that can be cut with a knife races across the water, hisses, and often catches fire.",
@@ -376,6 +434,213 @@
       "simple": "A spoon of the salt into the peroxide and a tower of foam shoots out of the bottle, warm and steaming.",
       "school": "The salt is not used up: it only helps the peroxide fall apart into water and oxygen much faster than it would alone.",
       "advanced": "The iodide route goes through hypoiodite and lowers the activation energy from 75 to about 56 kJ/mol. Catalase in your liver does the same job with an enzyme."
+    },
+    "citricAcid-bakingSoda": {
+      "simple": "This is what fizzes in a sherbet sweet or a vitamin tablet dropped into water. Dry, the two sit together and do nothing.",
+      "school": "Both are solids, so nothing happens until water brings them together. The acid then gives up its protons and the gas comes off.",
+      "advanced": "Citric acid has three acid groups, so one of it takes three of the hydrogen carbonate. The fizzing tablet is built on exactly this ratio."
+    },
+    "citricAcid-limestone": {
+      "simple": "Lemon juice dissolves limescale too, which is why it is an old kitchen trick for the kettle.",
+      "school": "The weak acid is enough because the carbonic acid that forms escapes as gas and keeps the reaction going.",
+      "advanced": "Citrate also binds calcium as a complex, so citric acid works better on limescale than its acid strength alone would suggest."
+    },
+    "oxalicAcid-limewater": {
+      "simple": "The acid of rhubarb and sorrel makes a stone that does not dissolve again. The same stone forms in kidneys.",
+      "school": "Calcium oxalate is almost insoluble, so it falls out at once. This is why too much rhubarb is a problem for some people.",
+      "advanced": "Solubility product 2.3 × 10⁻⁹. Most kidney stones are this compound, which is why patients at risk are told to avoid oxalate-rich food."
+    },
+    "phosphoricAcid-causticSoda": {
+      "simple": "The acid that makes cola sharp, against caustic soda. What is left is a salt used as a cleaner.",
+      "school": "Phosphoric acid has three protons, so it takes three units of lye to use them all up.",
+      "advanced": "The three steps have pKa 2.1, 7.2 and 12.3, far enough apart that a titration shows three separate jumps."
+    },
+    "phosphoricAcid-limestone": {
+      "simple": "Acid on limestone fizzes, and what stays behind is the mineral that bones are made of.",
+      "school": "The salt that forms hardly dissolves, so it drops out while the gas bubbles away.",
+      "advanced": "This is how phosphate fertiliser was first made industrially, and the same compound makes up about 70 per cent of bone by weight."
+    },
+    "potashLye-hydrochloricAcid": {
+      "simple": "The other strong lye, and the same result as with caustic soda: a salt and water, and heat.",
+      "school": "Potassium instead of sodium changes almost nothing here. The salt is sold as a low-sodium table salt.",
+      "advanced": "ΔH = −57.3 kJ/mol again: with strong acids and strong lyes only H⁺ + OH⁻ → H₂O actually happens."
+    },
+    "potashLye-vinegar": {
+      "simple": "Vinegar and potash lye make a salt that pulls water out of the air so greedily it turns into a puddle.",
+      "school": "A weak acid with a strong lye. The salt is used to de-ice aircraft, because it harms metal less than road salt.",
+      "advanced": "It is one of the most hygroscopic salts there is, which is why it has to be kept in a closed jar."
+    },
+    "potashLye-aluminium": {
+      "simple": "Lye eats aluminium and hydrogen bubbles off. This is why drain cleaner must never go in an aluminium pot.",
+      "school": "Aluminium is attacked by strong lyes as well as by acids. The water of the lye is used up in the reaction.",
+      "advanced": "Aluminium is amphoteric: it reacts with both. The product is the tetrahydroxoaluminate ion, written here in its shorter form.",
+      "danger": "A strong lye in a closed aluminium container builds up hydrogen until it bursts. Drain cleaner and an aluminium pot is a real household accident, not a thought experiment."
+    },
+    "washingSoda-hydrochloricAcid": {
+      "simple": "Washing soda fizzes with acid just as baking soda does, only twice as hard for the same spoonful.",
+      "school": "Each carbonate takes two units of acid, where hydrogen carbonate takes one.",
+      "advanced": "The reaction runs through hydrogen carbonate first, so with too little acid the fizzing stops halfway."
+    },
+    "washingSoda-limewater": {
+      "simple": "Two clear liquids, and the glass goes milky: this is how washing soda softens hard water.",
+      "school": "The calcium that makes water hard is caught as limescale and drops out, leaving a lye behind.",
+      "advanced": "This is the lime-soda process, used for boiler feed water long before ion exchangers existed."
+    },
+    "washingSoda-copperSulfate": {
+      "simple": "Blue solution and washing soda give a blue-green solid, the same colour as weathered copper roofs.",
+      "school": "The carbonate hardly dissolves and falls out. Heated, it turns into black copper oxide.",
+      "advanced": "The mineral form of this is malachite, which was the first copper ore people learned to smelt."
+    },
+    "bariumChloride-sulfuricAcid": {
+      "simple": "A white cloud appears at once. This is the test for sulfate, and it works in very small amounts.",
+      "school": "Barium sulfate is one of the least soluble salts there is, so almost nothing stays in solution.",
+      "advanced": "Solubility product 1.1 × 10⁻¹⁰. The same compound is swallowed as a contrast medium for X-rays: insoluble means it is not absorbed."
+    },
+    "leadNitrate-potassiumIodide": {
+      "simple": "Two clear liquids give a bright yellow cloud, which settles as golden flakes. It is beautiful and poisonous.",
+      "school": "Lead iodide hardly dissolves cold, but it does when hot, so it can be made to crystallise again as it cools.",
+      "advanced": "The golden-rain demonstration. It is being dropped from school syllabuses because lead salts are toxic for reproduction.",
+      "danger": "Lead salts are toxic for reproduction and build up in the body. Nothing here may go down a drain, and the golden flakes must never be handled with bare hands."
+    },
+    "leadNitrate-salt": {
+      "simple": "Clear liquid and table salt give a white cloud that dissolves again in hot water.",
+      "school": "Lead chloride is one of the few chlorides that hardly dissolve, which is why it drops out here.",
+      "advanced": "Its solubility rises steeply with temperature, from 0.99 g per 100 ml at 20 °C to 3.2 g at 100 °C.",
+      "danger": "Soluble lead salts poison slowly and permanently, and children are hit hardest. Waste goes to a collection point, never into the water."
+    },
+    "potassiumPermanganate-hydrochloricAcid": {
+      "simple": "The purple salt and acid give a yellow-green gas that attacks the lungs. This was once how chlorine was made.",
+      "school": "The permanganate takes electrons from the chloride, which becomes chlorine gas. The purple colour disappears as it goes.",
+      "advanced": "Standard potential of MnO₄⁻/Mn²⁺ is 1.51 V against 1.36 V for Cl₂/Cl⁻, so the reaction runs in acid but not in neutral water.",
+      "danger": "This makes chlorine gas, which was used as a weapon of war. Even a little in a closed room is enough to injure the lungs."
+    },
+    "potassiumPermanganate-glycerol": {
+      "simple": "Purple powder on a drop of glycerine: nothing happens for half a minute, then it bursts into flame by itself.",
+      "school": "The permanganate oxidises the glycerine so fast that the heat sets the mixture alight without any match.",
+      "advanced": "The delay is the induction period while the first heat builds. It is a standard demonstration of a self-igniting reaction.",
+      "danger": "It catches fire by itself, without a flame or a spark, after a delay long enough to make you think nothing will happen. It belongs on a fireproof surface, outdoors."
+    },
+    "potassiumPermanganate-ironSulfate": {
+      "simple": "Drop by drop, the purple disappears into the green solution. The moment it stays purple, you know how much iron was in it.",
+      "school": "Iron(II) gives an electron to the permanganate. The colour itself shows when the reaction is done, so no indicator is needed.",
+      "advanced": "Permanganate titration in sulfuric acid: 5 Fe²⁺ per MnO₄⁻. Hydrochloric acid cannot be used, because chloride would be oxidised too."
+    },
+    "calciumCarbide-water": {
+      "simple": "Drip water on carbide and a gas hisses out that burns with a bright flame. Miners' lamps ran on this.",
+      "school": "The carbide falls apart in water and gives acetylene. The smell comes from impurities, not from the gas itself.",
+      "advanced": "Pure acetylene is almost odourless; the garlic smell is phosphine from calcium phosphide in technical carbide.",
+      "danger": "The gas it makes ignites from a spark and forms an explosive mixture with air over a very wide range. Carbide must never be stored where damp can reach it."
+    },
+    "acetylene-oxygen": {
+      "simple": "This flame cuts through steel. It is the hottest flame you can make with ordinary gases.",
+      "school": "Acetylene holds a lot of energy in its triple bond, and burns with pure oxygen rather than air.",
+      "advanced": "About 3,160 °C. Acetylene decomposes explosively under pressure, so cylinders hold it dissolved in acetone in a porous filling.",
+      "danger": "Acetylene under pressure can explode on its own, without any air. The flame cuts steel, so it goes through skin and bone without slowing down."
+    },
+    "methane-oxygen": {
+      "simple": "This is the flame of a gas hob. Nothing is left behind but water vapour and a gas you cannot see.",
+      "school": "With enough air the burning is complete. With too little, poisonous carbon monoxide forms instead.",
+      "advanced": "ΔH = −890 kJ/mol. The flame is a radical chain reaction with well over a hundred elementary steps."
+    },
+    "methanol-oxygen": {
+      "simple": "Methanol burns with a flame so pale it is nearly invisible in daylight. That is what makes it dangerous.",
+      "school": "It looks like spirit but it is not: a small amount swallowed causes blindness or death.",
+      "advanced": "The poison is not the methanol but its metabolites, formaldehyde and formic acid. The antidote is ethanol, which blocks the same enzyme.",
+      "danger": "Methanol looks and smells like spirit and is not. Drinking a few millilitres blinds, and more kills. Its flame is nearly invisible in daylight, so people walk into it."
+    },
+    "glucose-oxygen": {
+      "simple": "Grape sugar burns, and your body runs on the very same reaction, only slowly and in many small steps.",
+      "school": "This single line is respiration. Photosynthesis in a leaf runs it backwards, using the energy of sunlight.",
+      "advanced": "ΔH = −2,803 kJ/mol. The cell captures about 30 ATP per glucose, roughly 40 per cent of what burning would release as heat."
+    },
+    "phosphorus-oxygen": {
+      "simple": "White phosphorus catches fire by itself in air and burns with a blinding light and thick white smoke.",
+      "school": "It has to be kept under water, because air alone is enough to set it off at body temperature.",
+      "advanced": "It ignites at about 34 °C. The smoke is phosphorus pentoxide, which takes water out of the air and becomes phosphoric acid.",
+      "danger": "White phosphorus lights itself in air and keeps burning in a wound, which is why it is kept under water. The burns it causes go deep and heal badly."
+    },
+    "nitrogen-hydrogen": {
+      "simple": "The air is four fifths nitrogen, and this reaction turns it into fertiliser. It feeds about half the world.",
+      "school": "Nitrogen hardly reacts, so it needs high pressure, heat and an iron catalyst. This is the Haber-Bosch process.",
+      "advanced": "ΔH = −92 kJ/mol. It is an equilibrium: pressure raises the yield, heat lowers it but is needed for any useful rate."
+    },
+    "nitrogen-magnesium": {
+      "simple": "Burn magnesium in air and a little of it joins the nitrogen instead of the oxygen, leaving a yellow powder.",
+      "school": "This is why magnesium ash is not pure white: nitrogen reacts too, although it reacts with almost nothing else.",
+      "advanced": "The nitride gives off ammonia with water, which is the classic way to show it is there among the white oxide."
+    },
+    "iodine-aluminium": {
+      "simple": "A drop of water on the grey mixture, and purple smoke shoots up with a hiss.",
+      "school": "The water only starts it: it is the iodine and the aluminium that react, and the heat boils the rest of the iodine away.",
+      "advanced": "The water acts as a catalyst, not a reactant. The purple cloud is iodine vapour, which goes from solid to gas without melting.",
+      "danger": "It starts by itself when damp reaches it, throwing hot iodine vapour around. The purple smoke attacks eyes and airways."
+    },
+    "iodine-zinc": {
+      "simple": "Iodine and zinc in water make a colourless salt, and the brown colour of the iodine fades away.",
+      "school": "The reaction can be run backwards with electricity, which makes it a good way to show that chemistry goes both ways.",
+      "advanced": "It is a favourite classroom cell: electrolyse the solution and iodine and zinc come back out at the electrodes."
+    },
+    "iodine-potashLye": {
+      "simple": "Brown iodine poured into lye goes colourless at once. Two different things are made from the same element.",
+      "school": "One part of the iodine is pushed up and the other down: the same element ends up in two different states.",
+      "advanced": "A disproportionation. It is why iodine solutions must not be stored in alkali, and how iodised salt is made."
+    },
+    "tin-hydrochloricAcid": {
+      "simple": "Tin dissolves in acid slowly, with a thin stream of bubbles.",
+      "school": "Tin stands only just above hydrogen in the series, so it reacts, but far more calmly than zinc does.",
+      "advanced": "Standard potential −0.14 V, barely above hydrogen, so the reaction is slow and stops if the acid is dilute."
+    },
+    "tin-iodine": {
+      "simple": "Warmed together, the two give orange crystals that look like small jewels.",
+      "school": "The product dissolves in organic liquids rather than in water, which is unusual for a metal salt.",
+      "advanced": "It is molecular, not ionic: SnI₄ forms separate tetrahedral molecules, which is why it melts at only 144 °C."
+    },
+    "lead-nitricAcid": {
+      "simple": "Lead dissolves in this acid and brown poisonous fumes come off.",
+      "school": "Most acids do not touch lead, because the salt they make seals the surface. Nitric acid makes a soluble one.",
+      "advanced": "This is why lead pipes survive sulfuric acid but not nitric acid: PbSO₄ is insoluble and passivates, Pb(NO₃)₂ is not.",
+      "danger": "Two dangers at once: the brown gas damages the lungs with a delay, and the lead salt formed is a reproductive toxin that stays in the body."
+    },
+    "mercury-sulfur": {
+      "simple": "Sprinkle sulfur on spilled mercury and it binds it into a red powder that can be swept up.",
+      "school": "This is the standard way to make spilled mercury safe, because the compound does not evaporate.",
+      "advanced": "Mercury's danger is its vapour. Cinnabar is so insoluble that it was used as a pigment for centuries."
+    },
+    "mercury-iodine": {
+      "simple": "Rubbed together the two give a bright red powder that turns yellow when warmed and red again when it cools.",
+      "school": "The same substance in two different crystal forms, each with its own colour. Warmth alone switches between them.",
+      "advanced": "The change is at 127 °C: tetragonal red below it, orthorhombic yellow above. A classic demonstration of thermochromism.",
+      "danger": "Mercury compounds poison the nerves and the kidneys, and the damage does not heal. Mercury's vapour alone is dangerous, so any spill has to be bound at once."
+    },
+    "ironSulfate-causticSoda": {
+      "simple": "Pale green solution and lye give a dirty green slime that turns brown as it stands in the air.",
+      "school": "The hydroxide falls out green, then the oxygen of the air oxidises it further and the colour changes.",
+      "advanced": "Fe(OH)₂ is oxidised to FeO(OH) within minutes in air, which is why the green is almost impossible to keep."
+    },
+    "ironSulfate-zinc": {
+      "simple": "A piece of zinc in the green solution goes dark, and iron settles on it.",
+      "school": "Zinc gives up electrons more readily than iron, so it takes iron's place in the solution.",
+      "advanced": "The potential difference is only 0.32 V, so the reaction is slow compared to zinc in copper sulfate."
+    },
+    "sulfuricAcid-iron": {
+      "simple": "Iron in sulfuric acid gives bubbles and a pale green liquid.",
+      "school": "The salt left behind was once used to make ink, and for centuries it was how iron was put into medicines.",
+      "advanced": "With dilute acid it is hydrogen. Concentrated cold sulfuric acid passivates iron instead, which is why it can be shipped in steel."
+    },
+    "sulfuricAcid-magnesium": {
+      "simple": "Magnesium vanishes fast in this acid and the glass gets hot. What is left is bath salt.",
+      "school": "The same swap as with hydrochloric acid, only the partner is a sulfate this time.",
+      "advanced": "Epsom salt, named after the spring where it was first boiled out of the water in the 17th century."
+    },
+    "vinegar-magnesium": {
+      "simple": "Even kitchen vinegar dissolves magnesium, slowly, with a fine stream of bubbles.",
+      "school": "A weak acid is enough, because magnesium gives up its electrons so readily.",
+      "advanced": "The rate is set by how much of the acid is actually split into ions, which for vinegar is well under one per cent."
+    },
+    "citricAcid-magnesium": {
+      "simple": "Lemon juice on magnesium bubbles gently. The salt that forms is sold as a food supplement.",
+      "school": "Three acid groups on the citric acid means two of it are used up by three magnesium.",
+      "advanced": "Magnesium citrate is absorbed better than the oxide, which is why supplements usually use it despite costing more."
     }
   }
 }

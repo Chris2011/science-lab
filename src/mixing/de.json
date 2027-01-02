@@ -108,7 +108,43 @@
       "silverChloride": "Silberchlorid",
       "silverIodide": "Silberiodid",
       "silverSulfide": "Silbersulfid",
-      "ironSulfide": "Eisensulfid"
+      "ironSulfide": "Eisensulfid",
+      "sodiumCitrate": "Natriumcitrat",
+      "calciumCitrate": "Calciumcitrat",
+      "calciumOxalate": "Calciumoxalat",
+      "sodiumPhosphate": "Trinatriumphosphat",
+      "calciumPhosphate": "Knochenmineral",
+      "potassiumChloride": "Kaliumchlorid",
+      "potassiumAcetate": "Kaliumacetat",
+      "potassiumAluminate": "Kaliumaluminat",
+      "copperCarbonate": "Kupfercarbonat",
+      "bariumSulfate": "Bariumsulfat",
+      "leadIodide": "Bleiiodid",
+      "leadChloride": "Bleichlorid",
+      "manganeseChloride": "Manganchlorid",
+      "potash": "Pottasche",
+      "manganeseDioxide": "Braunstein",
+      "ironSulfateThree": "Eisen(III)-sulfat",
+      "manganeseSulfate": "Mangansulfat",
+      "potassiumSulfate": "Kaliumsulfat",
+      "acetylene": "Acetylen",
+      "phosphorusPentoxide": "Phosphorpentoxid",
+      "ammonia": "Ammoniak",
+      "magnesiumNitride": "Magnesiumnitrid",
+      "aluminiumIodide": "Aluminiumiodid",
+      "zincIodide": "Zinkiodid",
+      "potassiumIodide": "Kaliumiodid",
+      "potassiumIodate": "Kaliumiodat",
+      "tinChloride": "Zinnchlorid",
+      "tinIodide": "Zinniodid",
+      "leadNitrate": "Bleinitrat",
+      "mercurySulfide": "Zinnober",
+      "mercuryIodide": "Quecksilberiodid",
+      "ironHydroxide": "Eisenhydroxid",
+      "iron": "Eisen",
+      "magnesiumSulfate": "Bittersalz",
+      "magnesiumAcetate": "Magnesiumacetat",
+      "magnesiumCitrate": "Magnesiumcitrat"
     }
   },
   "reagent": {
@@ -145,7 +181,28 @@
     "carbonDioxide": { "name": "Kohlendioxid" },
     "chlorine": { "name": "Chlor" },
     "sulfur": { "name": "Schwefel" },
-    "carbon": { "name": "Kohlenstoff" }
+    "carbon": { "name": "Kohlenstoff" },
+    "citricAcid": { "name": "Zitronensäure" },
+    "glucose": { "name": "Traubenzucker" },
+    "glycerol": { "name": "Glycerin" },
+    "methanol": { "name": "Methanol" },
+    "phosphoricAcid": { "name": "Phosphorsäure" },
+    "oxalicAcid": { "name": "Oxalsäure" },
+    "potashLye": { "name": "Kalilauge" },
+    "tin": { "name": "Zinn" },
+    "lead": { "name": "Blei" },
+    "mercury": { "name": "Quecksilber" },
+    "washingSoda": { "name": "Waschsoda" },
+    "ironSulfate": { "name": "Eisenvitriol" },
+    "bariumChloride": { "name": "Bariumchlorid" },
+    "leadNitrate": { "name": "Bleinitrat" },
+    "potassiumPermanganate": { "name": "Permanganat" },
+    "calciumCarbide": { "name": "Karbid" },
+    "nitrogen": { "name": "Stickstoff" },
+    "methane": { "name": "Erdgas" },
+    "acetylene": { "name": "Acetylen" },
+    "iodine": { "name": "Iod" },
+    "phosphorus": { "name": "Phosphor" }
   },
   "mix": {
     "hydrochloricAcid-causticSoda": {
@@ -221,7 +278,8 @@
     "nitricAcid-copper": {
       "simple": "Kupfer reagiert mit den meisten Säuren nicht, diese greift es trotzdem an. Es steigen braune Dämpfe auf, und die sind giftig.",
       "school": "Hier wirkt die Säure als Oxidationsmittel, nicht über ihr Proton. Darum reagiert Kupfer, obwohl es in der Reihe unter Wasserstoff steht.",
-      "advanced": "Verdünnte Säure gibt NO, konzentrierte das braune NO₂. Mit dieser Reaktion unterschieden Chemiker früher Silber von Kupfer in Münzen."
+      "advanced": "Verdünnte Säure gibt NO, konzentrierte das braune NO₂. Mit dieser Reaktion unterschieden Chemiker früher Silber von Kupfer in Münzen.",
+      "danger": "Das braune Gas schädigt die Lunge erst Stunden nach dem Einatmen, wenn Hilfe schon zu spät kommt. Konzentrierte Salpetersäure zerstört außerdem die Haut bei Berührung."
     },
     "water-sodium": {
       "simple": "Ein weiches Metall, das sich mit dem Messer schneiden lässt, flitzt über das Wasser, zischt und fängt oft Feuer.",
@@ -376,6 +434,213 @@
       "simple": "Ein Löffel des Salzes ins Peroxid, und ein Schaumturm schießt aus der Flasche, warm und dampfend.",
       "school": "Das Salz wird nicht verbraucht: Es hilft dem Peroxid nur, viel schneller in Wasser und Sauerstoff zu zerfallen, als es allein täte.",
       "advanced": "Der Weg über Iodid läuft über Hypoiodit und senkt die Aktivierungsenergie von 75 auf etwa 56 kJ/mol. Katalase in deiner Leber erledigt dasselbe mit einem Enzym."
+    },
+    "citricAcid-bakingSoda": {
+      "simple": "Das ist das Prickeln im Brausepulver oder in einer Vitamintablette im Wasserglas. Trocken liegen beide nebeneinander und tun nichts.",
+      "school": "Beide sind fest, darum passiert nichts, bis Wasser sie zusammenbringt. Dann gibt die Säure ihre Protonen ab und das Gas entsteht.",
+      "advanced": "Zitronensäure hat drei Säuregruppen, eine davon braucht also drei Hydrogencarbonat. Genau auf diesem Verhältnis ist jede Brausetablette aufgebaut."
+    },
+    "citricAcid-limestone": {
+      "simple": "Auch Zitronensaft löst Kalk, darum ist er ein alter Küchentrick für den Wasserkocher.",
+      "school": "Die schwache Säure reicht, weil die entstehende Kohlensäure als Gas entweicht und die Reaktion mitzieht.",
+      "advanced": "Citrat bindet Calcium zusätzlich als Komplex, darum wirkt Zitronensäure auf Kalk besser, als ihre Säurestärke allein vermuten ließe."
+    },
+    "oxalicAcid-limewater": {
+      "simple": "Die Säure von Rhabarber und Sauerampfer bildet einen Stein, der sich nicht wieder löst. Derselbe Stein entsteht in Nieren.",
+      "school": "Calciumoxalat ist fast unlöslich und fällt sofort aus. Darum ist zu viel Rhabarber für manche Menschen ein Problem.",
+      "advanced": "Löslichkeitsprodukt 2,3 × 10⁻⁹. Die meisten Nierensteine bestehen daraus, darum wird gefährdeten Patienten oxalatreiche Kost abgeraten."
+    },
+    "phosphoricAcid-causticSoda": {
+      "simple": "Die Säure, die Cola scharf macht, gegen Natronlauge. Übrig bleibt ein Salz, das als Reiniger dient.",
+      "school": "Phosphorsäure hat drei Protonen, es braucht also drei Einheiten Lauge, um alle zu verbrauchen.",
+      "advanced": "Die drei Stufen liegen bei pKs 2,1, 7,2 und 12,3, weit genug auseinander, dass eine Titration drei getrennte Sprünge zeigt."
+    },
+    "phosphoricAcid-limestone": {
+      "simple": "Säure auf Kalkstein sprudelt, und zurück bleibt das Mineral, aus dem Knochen bestehen.",
+      "school": "Das entstehende Salz löst sich kaum und fällt aus, während das Gas wegperlt.",
+      "advanced": "So wurde Phosphatdünger zuerst großtechnisch gemacht, und dieselbe Verbindung macht rund 70 Gewichtsprozent eines Knochens aus."
+    },
+    "potashLye-hydrochloricAcid": {
+      "simple": "Die andere starke Lauge, und dasselbe Ergebnis wie mit Natronlauge: ein Salz, Wasser und Wärme.",
+      "school": "Kalium statt Natrium ändert hier fast nichts. Das Salz wird als natriumarmes Speisesalz verkauft.",
+      "advanced": "Wieder ΔH = −57,3 kJ/mol: Bei starken Säuren und starken Laugen passiert nur H⁺ + OH⁻ → H₂O."
+    },
+    "potashLye-vinegar": {
+      "simple": "Essig und Kalilauge ergeben ein Salz, das Wasser so gierig aus der Luft zieht, dass es zerfließt.",
+      "school": "Eine schwache Säure mit einer starken Lauge. Das Salz enteist Flugzeuge, weil es Metall weniger angreift als Streusalz.",
+      "advanced": "Es ist eines der hygroskopischsten Salze überhaupt, darum muss es im geschlossenen Glas bleiben."
+    },
+    "potashLye-aluminium": {
+      "simple": "Lauge frisst Aluminium, und Wasserstoff blubbert heraus. Darum darf Rohrreiniger nie in einen Alutopf.",
+      "school": "Aluminium wird von starken Laugen genauso angegriffen wie von Säuren. Das Wasser der Lauge wird dabei verbraucht.",
+      "advanced": "Aluminium ist amphoter, es reagiert mit beidem. Das Produkt ist das Tetrahydroxoaluminat-Ion, hier in der kürzeren Schreibweise.",
+      "danger": "Eine starke Lauge in einem geschlossenen Aluminiumbehälter baut so lange Wasserstoff auf, bis er aufreißt. Rohrreiniger im Alutopf ist ein echter Haushaltsunfall, kein Gedankenspiel."
+    },
+    "washingSoda-hydrochloricAcid": {
+      "simple": "Waschsoda sprudelt mit Säure wie Natron, nur bei gleicher Menge doppelt so heftig.",
+      "school": "Jedes Carbonat braucht zwei Einheiten Säure, wo Hydrogencarbonat nur eine braucht.",
+      "advanced": "Die Reaktion läuft erst über Hydrogencarbonat, darum hört das Sprudeln bei zu wenig Säure auf halbem Weg auf."
+    },
+    "washingSoda-limewater": {
+      "simple": "Zwei klare Flüssigkeiten, und das Glas wird milchig: So enthärtet Waschsoda hartes Wasser.",
+      "school": "Das Calcium, das Wasser hart macht, wird als Kalk gefangen und fällt aus; zurück bleibt eine Lauge.",
+      "advanced": "Das ist das Kalk-Soda-Verfahren, lange vor den Ionenaustauschern für Kesselspeisewasser benutzt."
+    },
+    "washingSoda-copperSulfate": {
+      "simple": "Blaue Lösung und Waschsoda geben einen blaugrünen Feststoff, in der Farbe verwitterter Kupferdächer.",
+      "school": "Das Carbonat löst sich kaum und fällt aus. Erhitzt wird daraus schwarzes Kupferoxid.",
+      "advanced": "Das Mineral dazu heißt Malachit und war das erste Kupfererz, das Menschen zu verhütten lernten."
+    },
+    "bariumChloride-sulfuricAcid": {
+      "simple": "Sofort entsteht eine weiße Wolke. Das ist der Nachweis für Sulfat, und er gelingt noch in kleinsten Mengen.",
+      "school": "Bariumsulfat gehört zu den am schwersten löslichen Salzen, es bleibt also fast nichts in Lösung.",
+      "advanced": "Löslichkeitsprodukt 1,1 × 10⁻¹⁰. Dieselbe Verbindung wird als Röntgenkontrastmittel geschluckt: unlöslich heißt, sie wird nicht aufgenommen."
+    },
+    "leadNitrate-potassiumIodide": {
+      "simple": "Zwei klare Flüssigkeiten geben eine leuchtend gelbe Wolke, die als goldene Blättchen niedersinkt. Schön und giftig.",
+      "school": "Bleiiodid löst sich kalt kaum, heiß aber schon, darum lässt es sich beim Abkühlen neu auskristallisieren.",
+      "advanced": "Der Goldregen-Versuch. Er verschwindet aus den Lehrplänen, weil Bleisalze fortpflanzungsgefährdend sind.",
+      "danger": "Bleisalze sind fortpflanzungsgefährdend und reichern sich im Körper an. Nichts davon darf in den Ausguss, und die goldenen Blättchen gehören nie in bloße Hände."
+    },
+    "leadNitrate-salt": {
+      "simple": "Klare Flüssigkeit und Kochsalz geben eine weiße Wolke, die sich in heißem Wasser wieder löst.",
+      "school": "Bleichlorid ist eines der wenigen Chloride, die sich kaum lösen, darum fällt es hier aus.",
+      "advanced": "Seine Löslichkeit steigt steil mit der Temperatur, von 0,99 g je 100 ml bei 20 °C auf 3,2 g bei 100 °C.",
+      "danger": "Lösliche Bleisalze vergiften langsam und bleibend, Kinder am stärksten. Reste gehören zur Sammelstelle, niemals ins Wasser."
+    },
+    "potassiumPermanganate-hydrochloricAcid": {
+      "simple": "Das violette Salz und Säure geben ein gelbgrünes Gas, das die Lunge angreift. So wurde früher Chlor hergestellt.",
+      "school": "Das Permanganat nimmt dem Chlorid die Elektronen, das dadurch zu Chlorgas wird. Die violette Farbe verschwindet dabei.",
+      "advanced": "Standardpotential MnO₄⁻/Mn²⁺ 1,51 V gegen 1,36 V für Cl₂/Cl⁻, darum läuft es in Säure, in neutralem Wasser aber nicht.",
+      "danger": "Dabei entsteht Chlorgas, das als Kriegswaffe eingesetzt wurde. Schon wenig davon in einem geschlossenen Raum schädigt die Lunge."
+    },
+    "potassiumPermanganate-glycerol": {
+      "simple": "Violettes Pulver auf einen Tropfen Glycerin: eine halbe Minute passiert nichts, dann schlägt von selbst eine Flamme hoch.",
+      "school": "Das Permanganat oxidiert das Glycerin so schnell, dass die Hitze die Mischung ohne Streichholz entzündet.",
+      "advanced": "Die Verzögerung ist die Induktionsperiode, in der sich die erste Wärme aufbaut. Ein Standardversuch zur Selbstentzündung.",
+      "danger": "Es entzündet sich von selbst, ohne Flamme und ohne Funken, nach einer Wartezeit, die einen glauben lässt, es passiere nichts. Das gehört auf feuerfesten Untergrund ins Freie."
+    },
+    "potassiumPermanganate-ironSulfate": {
+      "simple": "Tropfen für Tropfen verschwindet das Violett in der grünen Lösung. Sobald es bleibt, weiß man, wie viel Eisen darin war.",
+      "school": "Eisen(II) gibt ein Elektron an das Permanganat ab. Die Farbe selbst zeigt das Ende an, ein Indikator ist überflüssig.",
+      "advanced": "Permanganometrie in Schwefelsäure: 5 Fe²⁺ je MnO₄⁻. Salzsäure geht nicht, weil auch das Chlorid oxidiert würde."
+    },
+    "calciumCarbide-water": {
+      "simple": "Wasser auf Karbid getropft, und es zischt ein Gas heraus, das mit heller Flamme brennt. Grubenlampen liefen damit.",
+      "school": "Das Karbid zerfällt im Wasser zu Acetylen. Der Geruch kommt von Verunreinigungen, nicht vom Gas selbst.",
+      "advanced": "Reines Acetylen riecht fast nicht; der Knoblauchgeruch ist Phosphan aus Calciumphosphid im technischen Karbid.",
+      "danger": "Das entstehende Gas entzündet sich an einem Funken und bildet mit Luft über einen sehr weiten Bereich ein explosives Gemisch. Karbid darf nie dort lagern, wo Feuchtigkeit hinkommt."
+    },
+    "acetylene-oxygen": {
+      "simple": "Diese Flamme schneidet Stahl durch. Heißer wird es mit gewöhnlichen Gasen nicht.",
+      "school": "Acetylen steckt voller Energie in seiner Dreifachbindung und brennt hier mit reinem Sauerstoff statt mit Luft.",
+      "advanced": "Etwa 3.160 °C. Acetylen zerfällt unter Druck explosiv, darum steht es in Flaschen in Aceton gelöst in einer porösen Masse.",
+      "danger": "Acetylen kann unter Druck von allein explodieren, ganz ohne Luft. Die Flamme schneidet Stahl, sie geht also auch durch Haut und Knochen, ohne langsamer zu werden."
+    },
+    "methane-oxygen": {
+      "simple": "Das ist die Flamme des Gasherds. Zurück bleiben nur Wasserdampf und ein Gas, das man nicht sieht.",
+      "school": "Mit genug Luft verbrennt es vollständig. Mit zu wenig entsteht giftiges Kohlenmonoxid.",
+      "advanced": "ΔH = −890 kJ/mol. Die Flamme ist eine radikalische Kettenreaktion mit weit über hundert Elementarschritten."
+    },
+    "methanol-oxygen": {
+      "simple": "Methanol brennt mit einer so blassen Flamme, dass man sie bei Tageslicht kaum sieht. Genau das macht ihn gefährlich.",
+      "school": "Er sieht aus wie Spiritus, ist es aber nicht: Schon wenig davon getrunken macht blind oder tötet.",
+      "advanced": "Giftig ist nicht das Methanol, sondern seine Abbauprodukte Formaldehyd und Ameisensäure. Gegengift ist Ethanol, das dasselbe Enzym blockiert.",
+      "danger": "Methanol sieht aus wie Spiritus und riecht so, ist es aber nicht. Wenige Milliliter machen blind, mehr tötet. Seine Flamme ist bei Tageslicht fast unsichtbar, darum läuft man hinein."
+    },
+    "glucose-oxygen": {
+      "simple": "Traubenzucker verbrennt, und dein Körper lebt von genau dieser Reaktion, nur langsam und in vielen kleinen Schritten.",
+      "school": "Diese eine Zeile ist die Atmung. Die Photosynthese im Blatt lässt sie mit Sonnenlicht rückwärts laufen.",
+      "advanced": "ΔH = −2.803 kJ/mol. Die Zelle gewinnt etwa 30 ATP je Glucose, rund 40 Prozent dessen, was als Wärme frei würde."
+    },
+    "phosphorus-oxygen": {
+      "simple": "Weißer Phosphor entzündet sich an der Luft von selbst und brennt mit blendendem Licht und dichtem weißem Rauch.",
+      "school": "Er muss unter Wasser liegen, weil Luft allein bei Körpertemperatur zum Entzünden reicht.",
+      "advanced": "Er entzündet sich bei etwa 34 °C. Der Rauch ist Phosphorpentoxid, das der Luft Wasser entzieht und zu Phosphorsäure wird.",
+      "danger": "Weißer Phosphor entzündet sich an Luft von selbst und brennt in einer Wunde weiter, darum lagert er unter Wasser. Seine Verbrennungen gehen tief und heilen schlecht."
+    },
+    "nitrogen-hydrogen": {
+      "simple": "Die Luft besteht zu vier Fünfteln aus Stickstoff, und diese Reaktion macht Dünger daraus. Sie ernährt etwa die halbe Welt.",
+      "school": "Stickstoff reagiert kaum, darum braucht es hohen Druck, Hitze und einen Eisenkatalysator. Das ist das Haber-Bosch-Verfahren.",
+      "advanced": "ΔH = −92 kJ/mol. Es ist ein Gleichgewicht: Druck hebt die Ausbeute, Hitze senkt sie, wird aber für die Geschwindigkeit gebraucht."
+    },
+    "nitrogen-magnesium": {
+      "simple": "Verbrennt Magnesium an der Luft, verbindet sich ein Teil davon mit dem Stickstoff statt mit dem Sauerstoff. Zurück bleibt gelbes Pulver.",
+      "school": "Darum ist Magnesiumasche nicht rein weiß: Auch Stickstoff reagiert mit, obwohl er sonst fast mit nichts reagiert.",
+      "advanced": "Das Nitrid gibt mit Wasser Ammoniak ab, und genau so weist man es im weißen Oxid nach."
+    },
+    "iodine-aluminium": {
+      "simple": "Ein Tropfen Wasser auf das graue Gemisch, und violetter Rauch schießt zischend hoch.",
+      "school": "Das Wasser startet nur: Reagieren tun Iod und Aluminium, und die Hitze verdampft das übrige Iod.",
+      "advanced": "Das Wasser wirkt als Katalysator, nicht als Reaktionspartner. Die violette Wolke ist Ioddampf, der ohne Schmelzen direkt aus dem Feststoff kommt.",
+      "danger": "Sobald Feuchtigkeit hinzukommt, startet es von selbst und schleudert heißen Ioddampf umher. Der violette Rauch greift Augen und Atemwege an."
+    },
+    "iodine-zinc": {
+      "simple": "Iod und Zink in Wasser ergeben ein farbloses Salz, und das Braun des Iods verschwindet.",
+      "school": "Die Reaktion lässt sich mit Strom rückwärts laufen, darum zeigt sie gut, dass Chemie in beide Richtungen geht.",
+      "advanced": "Eine beliebte Schulzelle: Elektrolysiert man die Lösung, kommen Iod und Zink an den Elektroden wieder heraus."
+    },
+    "iodine-potashLye": {
+      "simple": "Braunes Iod in Lauge gegossen wird sofort farblos. Aus einem Element entstehen zwei verschiedene Dinge.",
+      "school": "Ein Teil des Iods wird hinauf-, der andere hinuntergestuft: Dasselbe Element landet in zwei verschiedenen Zuständen.",
+      "advanced": "Eine Disproportionierung. Darum dürfen Iodlösungen nicht alkalisch gelagert werden, und so wird Iodsalz hergestellt."
+    },
+    "tin-hydrochloricAcid": {
+      "simple": "Zinn löst sich langsam in Säure, mit einem dünnen Strom von Bläschen.",
+      "school": "Zinn steht nur knapp über Wasserstoff in der Reihe, es reagiert also, aber viel ruhiger als Zink.",
+      "advanced": "Standardpotential −0,14 V, kaum über Wasserstoff, darum ist die Reaktion langsam und kommt bei verdünnter Säure zum Erliegen."
+    },
+    "tin-iodine": {
+      "simple": "Zusammen erwärmt geben beide orangefarbene Kristalle, die wie kleine Edelsteine aussehen.",
+      "school": "Das Produkt löst sich in organischen Flüssigkeiten statt in Wasser, was für ein Metallsalz ungewöhnlich ist.",
+      "advanced": "Es ist molekular, nicht ionisch: SnI₄ bildet einzelne tetraedrische Moleküle, darum schmilzt es schon bei 144 °C."
+    },
+    "lead-nitricAcid": {
+      "simple": "Blei löst sich in dieser Säure, und es steigen braune giftige Dämpfe auf.",
+      "school": "Die meisten Säuren greifen Blei nicht an, weil ihr Salz die Oberfläche versiegelt. Salpetersäure bildet ein lösliches.",
+      "advanced": "Darum halten Bleirohre Schwefelsäure aus, Salpetersäure aber nicht: PbSO₄ ist unlöslich und passiviert, Pb(NO₃)₂ nicht.",
+      "danger": "Zwei Gefahren auf einmal: Das braune Gas schädigt die Lunge mit Verzögerung, und das entstehende Bleisalz ist fortpflanzungsgefährdend und bleibt im Körper."
+    },
+    "mercury-sulfur": {
+      "simple": "Schwefel auf verschüttetes Quecksilber gestreut bindet es zu einem roten Pulver, das sich aufkehren lässt.",
+      "school": "So macht man verschüttetes Quecksilber sicher, denn die Verbindung verdampft nicht.",
+      "advanced": "Gefährlich ist der Dampf des Quecksilbers. Zinnober ist so unlöslich, dass er jahrhundertelang als Farbpigment diente."
+    },
+    "mercury-iodine": {
+      "simple": "Verrieben ergeben beide ein leuchtend rotes Pulver, das beim Erwärmen gelb und beim Abkühlen wieder rot wird.",
+      "school": "Derselbe Stoff in zwei Kristallformen, jede mit eigener Farbe. Allein die Wärme schaltet zwischen ihnen um.",
+      "advanced": "Der Wechsel liegt bei 127 °C: darunter tetragonal rot, darüber orthorhombisch gelb. Ein klassischer Thermochromie-Versuch.",
+      "danger": "Quecksilberverbindungen vergiften Nerven und Nieren, und der Schaden heilt nicht. Schon der Dampf des Quecksilbers ist gefährlich, darum muss jeder Verschütter sofort gebunden werden."
+    },
+    "ironSulfate-causticSoda": {
+      "simple": "Blassgrüne Lösung und Lauge geben einen schmutziggrünen Schleim, der an der Luft braun wird.",
+      "school": "Das Hydroxid fällt grün aus, dann oxidiert der Sauerstoff der Luft es weiter und die Farbe schlägt um.",
+      "advanced": "Fe(OH)₂ wird an Luft binnen Minuten zu FeO(OH) oxidiert, darum lässt sich das Grün kaum festhalten."
+    },
+    "ironSulfate-zinc": {
+      "simple": "Ein Stück Zink in der grünen Lösung wird dunkel, und Eisen setzt sich darauf ab.",
+      "school": "Zink gibt Elektronen bereitwilliger ab als Eisen und nimmt dessen Platz in der Lösung ein.",
+      "advanced": "Die Potentialdifferenz beträgt nur 0,32 V, darum läuft es langsamer als Zink in Kupfersulfat."
+    },
+    "sulfuricAcid-iron": {
+      "simple": "Eisen in Schwefelsäure gibt Blasen und eine blassgrüne Flüssigkeit.",
+      "school": "Aus dem Salz wurde früher Tinte gemacht, und jahrhundertelang kam so Eisen in Arzneien.",
+      "advanced": "Mit verdünnter Säure entsteht Wasserstoff. Konzentrierte kalte Schwefelsäure passiviert Eisen, darum lässt sie sich in Stahl transportieren."
+    },
+    "sulfuricAcid-magnesium": {
+      "simple": "Magnesium verschwindet schnell in dieser Säure und das Glas wird heiß. Übrig bleibt Badesalz.",
+      "school": "Derselbe Tausch wie mit Salzsäure, nur ist der Partner diesmal ein Sulfat.",
+      "advanced": "Bittersalz, benannt nach der Quelle von Epsom, aus deren Wasser es im 17. Jahrhundert zuerst gesotten wurde."
+    },
+    "vinegar-magnesium": {
+      "simple": "Auch Küchenessig löst Magnesium, langsam und mit feinen Bläschen.",
+      "school": "Eine schwache Säure reicht, weil Magnesium seine Elektronen so bereitwillig abgibt.",
+      "advanced": "Das Tempo bestimmt, wie viel der Säure tatsächlich in Ionen zerfallen ist, und das sind bei Essig deutlich unter ein Prozent."
+    },
+    "citricAcid-magnesium": {
+      "simple": "Zitronensaft auf Magnesium blubbert sanft. Das entstehende Salz wird als Nahrungsergänzung verkauft.",
+      "school": "Drei Säuregruppen an der Zitronensäure heißt: Zwei davon werden von drei Magnesium verbraucht.",
+      "advanced": "Magnesiumcitrat wird besser aufgenommen als das Oxid, darum nutzen Präparate es trotz höherer Kosten."
     }
   }
 }
