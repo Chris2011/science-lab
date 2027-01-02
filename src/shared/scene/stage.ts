@@ -6,7 +6,6 @@ import {
   type Intersection,
   Mesh,
   type Object3D,
-  PCFSoftShadowMap,
   PerspectiveCamera,
   PMREMGenerator,
   Raycaster,
@@ -110,8 +109,6 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
   // real light falls off and clips; the filmic curve keeps a bright highlight from turning into a white blob
   renderer.toneMapping = ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1;
-  renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = PCFSoftShadowMap;
   const scene = new Scene();
   scene.environmentIntensity = 0.55;
   // Glass and water refract what is behind them, so the renderer has to know what that is. The page
@@ -128,15 +125,6 @@ export function startStage(canvas: HTMLCanvasElement, setup: SceneSetup): Runnin
   camera.position.set(0, 1.2, 8.5);
   const sun = new DirectionalLight(0xffffff, 2.2);
   sun.position.set(4, 7, 8);
-  sun.castShadow = true;
-  sun.shadow.mapSize.set(1024, 1024);
-  sun.shadow.bias = -0.0015;
-  sun.shadow.normalBias = 0.02;
-  const { shadow } = sun;
-  shadow.camera.near = 1;
-  shadow.camera.far = 40;
-  shadow.camera.left = shadow.camera.bottom = -12;
-  shadow.camera.right = shadow.camera.top = 12;
   // Until the room arrives, and on a machine that never manages one, the ambient light alone has to
   // fill the shadows, or everything facing away from the sun is black.
   const ambient = new AmbientLight(0xffffff, 1.3);

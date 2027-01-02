@@ -6,6 +6,8 @@ test('zooms from the glass of water to a hydrogen atom and on to the periodic ta
   await page.getByRole('button', { name: 'Zoom in' }).click();
   await expect(page.getByRole('heading', { name: 'Many molecules' })).toBeVisible();
   await page.getByRole('button', { name: 'Zoom in' }).click();
+  // wait for the stage to arrive before picking an atom out of it, as every other step here does
+  await expect(page.getByRole('heading', { name: 'One molecule' })).toBeVisible();
   await page.getByRole('button', { name: 'Hydrogen' }).click();
   await expect(page.getByRole('heading', { name: 'One atom' })).toBeVisible();
   await page.getByRole('link', { name: 'Hydrogen in the periodic table' }).click();
